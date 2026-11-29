@@ -691,7 +691,7 @@ Hattersheim (Main)-Eddersheim Bahnhof;50.039;8.457;2026-10-06;;;;;;;
 Haundorf (Lkr.Weißenburg-G.);49.174;10.772;2026-11-22;;;;;;;
 Hauptbahnhof;48.785;9.183;2026-11-01;;;;;;;
 Hauptbahnhof (U, Tram);48.140;11.561;2026-10-06;344321466;Hauptbahnhof;;48.139954;11.561094;tram_stop;0.008
-Haus Bahnhof;47.417;13.800;2026-10-23;;;;;;;
+Haus Bahnhof;47.417;13.800;2026-11-29;;;;;;;
 Haus Bahnhof;47.417;13.801;2026-11-01;;;;;;;
 Hausen Bahnhof;47.913;8.679;2026-10-06;1618730555;Geisingen Hausen;;47.912696;8.678773;halt;0.011
 Hausen i. K. Bahnhof;48.302;9.068;2026-10-06;252847733;Hausen-Starzeln;;48.301958;9.067947;station;0.010
@@ -844,7 +844,7 @@ Jaworzno Szczakowa;50.246;19.297;2026-10-06;1587252220;Jaworzno Szczakowa;;50.24
 Jeneč zastávka;50.095;14.213;2026-10-29;24686965;Jeneč zastávka;;50.094625;14.213292;halt;0.003
 Jerice;50.343;15.677;2026-10-06;272633388;Jeřice;;50.342823;15.676634;halt;0.003
 Jesenec;49.606;16.861;2026-10-29;303414058;Jesenec;;49.606374;16.861066;halt;0.002
-Jesenice (SI) železniška posta;46.436;14.055;2026-10-23;;;;;;;
+Jesenice (SI) železniška posta;46.436;14.055;2026-11-29;;;;;;;
 Jesenice(Gr);46.481;14.020;2026-11-08;;;;;;;
 Jesenny;50.652;15.328;2026-10-06;26025052;Jesenný;;50.651793;15.327837;station;0.002
 Jestrebi;50.614;14.600;2026-10-06;264475576;Jestřebí;5456839;50.614131;14.600396;station;0.023
@@ -1099,7 +1099,7 @@ Königshofen (Heide) Kirche;49.145;10.538;2026-11-22;;;;;;;
 Königstein (Taunus)-Schneidhain Bahnhof;50.173;8.452;2026-11-08;;;;;;;
 Köstendorf Weng;47.937;13.175;2026-10-06;5514301261;Köstendorf Weng;8101108;47.936408;13.175100;halt;0.042
 Köstendorf Weng S-Bahn;47.936;13.175;2026-11-01;;;;;;;
-Köstendorf Weng S-Bahn;47.937;13.175;2026-10-23;;;;;;;
+Köstendorf Weng S-Bahn;47.937;13.175;2026-11-29;;;;;;;
 Kühnsdorf-Klopeiner See;46.625;14.621;2026-10-06;6232991009;Kühnsdorf-Klopeiner See;8100336;46.624854;14.620888;station;0.002
 Kühnsdorf-Klopeiner See Bahnhof;46.625;14.621;2026-10-23;6232991009;Kühnsdorf-Klopeiner See;8100336;46.624854;14.620888;station;0.007
 Křemenec;49.573;16.906;2026-10-29;303416298;Křemenec;;49.572505;16.906296;halt;0.031
@@ -1263,7 +1263,7 @@ Mansfeld Schleife;51.601;11.416;2026-10-06;1679559685;Mansfeld Schleife;;51.6013
 Marbach Bahnhof;48.384;9.422;2026-10-06;6502715652;Marbach;;48.383753;9.422214;station;0.010
 Marbach Ost;48.034;8.476;2026-10-06;4517386687;Marbach Ost;8072023;48.033834;8.475839;halt;0.006
 Marbach West;48.031;8.469;2026-10-06;296999770;Marbach West;8080297;48.031354;8.469159;halt;0.011
-Maribor Železniška postaja;46.562;15.658;2026-10-23;;;;;;;
+Maribor Železniška postaja;46.562;15.658;2026-11-29;;;;;;;
 Marienau;52.105;9.573;2026-11-28;11602943955;Marienau (Coppenbrügge);8006104;52.105046;9.572225;halt;0.025
 Marienau Bahnhof;52.105;9.572;2026-10-06;11602943955;Marienau (Coppenbrügge);8006104;52.105046;9.572225;halt;0.006
 Markersdorf Alte Mühle / Schreckenstein;50.930;12.851;2026-10-06;1766621320;Alte Mühle / Schreckenstein;;50.929803;12.850831;halt;0.001
@@ -1433,7 +1433,7 @@ Neuhausen Bahnhof;48.533;9.307;2026-10-06;8658576009;Metzingen Neuhausen;;48.532
 Neuhof Bahnhof;50.454;9.620;2026-10-06;444344279;Neuhof (Kreis Fulda);;50.453576;9.620317;station;0.106
 Neukirchen b.Lambach;48.095;13.832;2026-10-06;29056884;Neukirchen bei Lambach;8101088;48.095220;13.832957;halt;0.064
 Neumarkt Bahnhof;47.073;14.415;2026-11-01;;;;;;;
-Neumarkt Bahnhof;47.074;14.415;2026-10-23;;;;;;;
+Neumarkt Bahnhof;47.074;14.415;2026-11-29;;;;;;;
 Neumühle (Weihenz.) Sägewerk;49.355;10.619;2026-11-22;;;;;;;
 Neumünster-Einfeld;54.130;9.998;2026-11-08;;;;;;;
 Neuměřice;50.241;14.218;2026-10-29;886671499;Neuměřice;;50.240557;14.217932;halt;0.002
@@ -1649,7 +1649,7 @@ Prostřední Lipka;50.099;16.754;2026-10-29;249429180;Prostřední Lipka;;50.099
 Prudká zastávka;49.419;16.367;2026-10-29;5301168138;Prudká zastávka;;49.418944;16.367157;halt;0.008
 Przemysl Zasanie;49.794;22.774;2026-10-06;2017171375;Przemyśl Zasanie;5102825;49.793475;22.773728;halt;0.033
 Przeworsk;50.067;22.503;2026-10-06;48311251;Przeworsk;5100195;50.066985;22.505444;station;0.151
-Puch S-Bahn;47.713;13.091;2026-10-23;;;;;;;
+Puch S-Bahn;47.713;13.091;2026-11-29;;;;;;;
 Puch Urstein (FH);47.724;13.088;2026-11-22;;;;;;;
 Puch b.Hallein Urstein;47.724;13.088;2026-11-08;;;;;;;
 Puch bei Hallein;47.713;13.091;2026-10-06;2647508857;Puch bei Hallein;8101406;47.712976;13.090620;halt;0.014
@@ -1730,7 +1730,7 @@ Ropice zastávka;49.717;18.627;2026-10-29;3274267644;Ropice zastávka (Ropica pr
 Ropice-Zálesí (Ropica-Zalesie);49.694;18.596;2026-10-29;;;;;;;
 Rosbach v.d. Höhe-Rodheim v.d. Höhe Bahnhof;50.268;8.696;2026-11-08;;;;;;;
 Rosenau am Sonntagberg Bahnhof;48.010;14.741;2026-11-01;;;;;;;
-Rosenau am Sonntagberg Bahnhof;48.011;14.742;2026-10-23;;;;;;;
+Rosenau am Sonntagberg Bahnhof;48.011;14.742;2026-11-29;;;;;;;
 Rosenberg (b. Rügland);49.404;10.598;2026-11-22;;;;;;;
 Rosice u Brna;49.179;16.383;2026-10-29;4370686610;Rosice u Brna;;49.178716;16.383859;halt;0.045
 Rotava;50.287;12.536;2026-10-06;10294164369;Rotava;5476515;50.287047;12.535481;station;0.026
@@ -1838,7 +1838,7 @@ Schönkirchen;54.333;10.229;2026-10-06;1802756615;Schönkirchen;8007314;54.33285
 Schönmühle/Feuchtw. Sonnenhof;49.155;10.357;2026-11-22;;;;;;;
 Schönwies Bahnhof;47.197;10.661;2026-10-23;1969220993;Schönwies;;47.197236;10.660658;station;0.018
 Schützen am Gebirge Ruster Straße;47.851;16.630;2026-11-01;;;;;;;
-Schützen am Gebirge Ruster Straße Bahnhof;47.851;16.630;2026-10-23;;;;;;;
+Schützen am Gebirge Ruster Straße Bahnhof;47.851;16.630;2026-11-29;;;;;;;
 Scinawa;51.410;16.421;2026-10-06;2147439177;Ścinawa;;51.409111;16.421815;station;0.069
 Sebnitz(Gr);50.981;14.279;2026-10-06;253994943;Sebnitz;8006062;50.975852;14.272140;station;0.761
 Seddin (PM), Bahnhof;52.292;12.985;2026-10-06;36681682;Seddin;8003496;52.291529;12.984511;station;0.033
@@ -1893,7 +1893,7 @@ Solms-Burgsolms Bahnhof;50.545;8.407;2026-11-08;;;;;;;
 Sondelfingen Bahnhof;48.515;9.237;2026-10-06;25720648;Reutlingen-Sondelfingen;8029307;48.515129;9.236804;halt;0.003
 Sonneberg, Hüttengrund (Bushaltestelle);50.383;11.198;2026-11-08;;;;;;;
 Sonnenstraße, Düsseldorf;51.212;6.791;2026-10-06;752552326;Sonnenstraße;;51.212288;6.791394;tram_stop;0.010
-Sopron pályaudvar;47.678;16.587;2026-10-23;;;;;;;
+Sopron pályaudvar;47.678;16.587;2026-11-29;;;;;;;
 Sorge Sorge Gleis 1;51.693;10.697;2026-10-06;3326701923;Sorge;;51.693347;10.697537;halt;0.013
 Sottrum(Kr Rotenburg);53.101;9.250;2026-11-08;;;;;;;
 Spalov;50.634;15.301;2026-10-06;250849918;Spálov;;50.634118;15.300797;halt;0.022
@@ -2341,7 +2341,7 @@ Zöbing Bahnhof;48.491;15.694;2026-10-23;1964153534;Zöbing;8101826;48.490642;15
 Šelešovice;49.250;17.364;2026-10-29;3307231421;Šelešovice;;49.249901;17.363846;halt;0.022
 Šenov;49.777;18.371;2026-10-29;3261712856;Šenov;;49.776531;18.370137;halt;0.052
 Šenov u Nového Jičína;49.611;17.993;2026-10-29;3282497141;Šenov u Nového Jičína;5434154;49.611360;17.993468;halt;0.006
-Šentilj železniška postaja;46.675;15.657;2026-10-23;;;;;;;
+Šentilj železniška postaja;46.675;15.657;2026-11-29;;;;;;;
 Šlapanice zastávka;49.163;16.720;2026-10-29;6490764933;Šlapanice zastávka;;49.163342;16.719870;halt;0.011
 Špičky;49.537;17.813;2026-10-29;3296532743;Špičky;;49.536821;17.812191;halt;0.051
 Štarnov;49.684;17.285;2026-10-29;3065270492;Štarnov;;49.683686;17.284779;halt;0.006
