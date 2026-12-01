@@ -689,7 +689,7 @@ Hatlerdorf(Dornbirn);47.398;9.725;2026-10-06;;;;;;;
 Hattenhof Am Weißenhof;49.033;10.944;2026-11-22;;;;;;;
 Hattersheim (Main)-Eddersheim Bahnhof;50.039;8.457;2026-10-06;;;;;;;
 Haundorf (Lkr.Weißenburg-G.);49.174;10.772;2026-11-22;;;;;;;
-Hauptbahnhof;48.785;9.183;2026-11-01;;;;;;;
+Hauptbahnhof;48.785;9.183;2026-12-01;;;;;;;
 Hauptbahnhof (U, Tram);48.140;11.561;2026-10-06;344321466;Hauptbahnhof;;48.139954;11.561094;tram_stop;0.008
 Haus Bahnhof;47.417;13.800;2026-11-29;;;;;;;
 Haus Bahnhof;47.417;13.801;2026-11-01;;;;;;;
@@ -872,7 +872,7 @@ KA Ettlinger Tor/Staatstheater;49.005;8.402;2026-11-08;;;;;;;
 KA Ettlinger Tor/Staatstheater (U);49.005;8.403;2026-11-08;;;;;;;
 KA Europahalle/Europabad;48.999;8.376;2026-11-08;;;;;;;
 KA Europaplatz (U);49.010;8.394;2026-10-06;;;;;;;
-KA Europaplatz/Postgalerie;49.010;8.395;2026-11-01;;;;;;;
+KA Europaplatz/Postgalerie;49.010;8.395;2026-12-01;;;;;;;
 KA Hirtenweg/Technologiepark;49.017;8.439;2026-10-06;3111016217;Hirtenweg - Technologiepark;;49.017215;8.438922;tram_stop;0.018
 KA Karlstor/Bundesgerichtshof;49.005;8.395;2026-11-08;;;;;;;
 KA Knielinger Allee/Städt. Klinikum;49.019;8.375;2026-11-08;;;;;;;
@@ -1560,7 +1560,7 @@ Oy, Bahnhof;47.646;10.458;2026-10-06;260270845;Oy-Mittelberg;8004742;47.646311;1
 Očelice;50.243;16.063;2026-10-29;280322048;Očelice;;50.243342;16.063259;halt;0.001
 PW-Hausberge, Porta Bahnhof;52.244;8.921;2026-11-08;;;;;;;
 Pabianice;51.661;19.325;2026-10-06;7164421348;Pabianice;5100188;51.660930;19.324976;station;0.009
-Pallien, Bahnhof Pallien;49.764;6.630;2026-11-01;;;;;;;
+Pallien, Bahnhof Pallien;49.764;6.630;2026-12-01;;;;;;;
 Pansky;50.948;14.464;2026-10-06;3203687679;Panský;5456489;50.948363;14.463032;station;0.055
 Papiermühle (b. Weihenzell);49.351;10.631;2026-11-22;;;;;;;
 Paradies (Hettstedt);51.623;11.532;2026-10-06;1931184083;Paradies;;51.623240;11.531587;halt;0.006
@@ -1584,7 +1584,7 @@ Petrov n.Des.zast. z;50.005;17.043;2026-10-29;;;;;;;
 Petrov u Strážnice;48.879;17.274;2026-10-29;5287727672;Petrov u Strážnice;;48.878919;17.273855;halt;0.004
 Petrovice nad Orlicí;50.174;16.046;2026-10-29;958685341;Petrovice nad Orlicí;;50.173723;16.046107;halt;0.013
 Petrovice nad Uhlavo;49.321;13.179;2026-10-06;49910338;Petrovice nad Úhlavou;;49.320790;13.179392;halt;0.033
-Pfalzel, Bahnhof Hafenstr.;49.792;6.690;2026-11-01;;;;;;;
+Pfalzel, Bahnhof Hafenstr.;49.792;6.690;2026-12-01;;;;;;;
 Pfalzel, Hafenstraße;49.792;6.690;2026-10-06;;;;;;;
 Pfennigbach Bahnhof;47.796;15.924;2026-10-23;319346822;Pfennigbach;8101349;47.795708;15.923888;halt;0.013
 Pfraunfeld;49.060;11.093;2026-11-22;;;;;;;
@@ -2200,7 +2200,7 @@ Weißenburg Röm. Therme;49.029;10.958;2026-11-22;;;;;;;
 Weißenburg Schulzentrum;49.023;10.976;2026-11-22;;;;;;;
 Weißwasser - Ost;51.517;14.658;2026-10-06;804890504;Weißwasser - Ost;;51.516903;14.657837;station;0.009
 Weißwasser Teichstraße;51.510;14.646;2026-10-06;804890505;Weißwasser Museumsbahnhof Anlage Mitte;;51.512429;14.647746;station;0.276
-Welzheim Breitenfürst Bf;48.860;9.630;2026-11-01;;;;;;;
+Welzheim Breitenfürst Bf;48.860;9.630;2026-12-01;;;;;;;
 Welzheim Busbahnhof;48.874;9.631;2026-10-06;286529675;Welzheim;;48.873561;9.630363;station;0.062
 Welzheim Laufenmühle;48.882;9.606;2026-11-08;;;;;;;
 Welzheim Tannwald;48.868;9.632;2026-11-01;299276328;Welzheim-Tannwald;;48.867657;9.632290;halt;0.015
