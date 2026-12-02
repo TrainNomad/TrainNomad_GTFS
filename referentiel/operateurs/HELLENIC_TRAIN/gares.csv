@@ -1,0 +1,172 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNHELLENIC_TRAIN-gr-adendro;gare;Adendro;Adendro;Adendro;;;40.674428;22.602736;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_ADENDRO;Adendro
+TNHELLENIC_TRAIN-gr-aegion;gare;Aegion;Aegion;Aegion;;;38.239756;22.103505;GR;;Q12875614;HELLENIC_TRAIN;;gtfs;;;;;GR_AEGION;Aegion
+TNHELLENIC_TRAIN-gr-ag-ioannis-pyrgou;gare;Ag. Ioannis Pyrgou;Ag. Ioannis Pyrgou;Ag. Ioannis Pyrgou;;;37.677841;21.385023;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_AG_IOANNIS_PYRGOU;Ag. Ioannis Pyrgou
+TNHELLENIC_TRAIN-gr-ag-konstantinos;gare;Ag. Konstantinos;Ag. Konstantinos;Ag. Konstantinos;;;37.673739;21.404894;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_AG_KONSTANTINOS;Ag. Konstantinos
+TNHELLENIC_TRAIN-gr-ag-marina;gare;Ag. Marina;Ag. Marina;Ag. Marina;;;38.896918;22.583976;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_AG_MARINA;Ag. Marina
+TNHELLENIC_TRAIN-gr-agios-panteleimonas;gare;Agios Panteleimonas;Agios Panteleimonas;Agios Panteleimonas;;;40.726798;21.745835;GR;;Q3557736;HELLENIC_TRAIN;;gtfs;;;;;GR_AGIOS_PANTELEIMONAS;Agios Panteleimonas
+TNHELLENIC_TRAIN-gr-aiginio;gare;Aiginio;Aiginio;Aiginio;;;40.497843;22.552374;GR;;Q2268710;HELLENIC_TRAIN;;gtfs;;;;;GR_AIGINIO;Aiginio
+TNHELLENIC_TRAIN-gr-akrata;gare;Akrata;Akrata;Akrata;;;38.153918;22.345115;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_AKRATA;Akrata
+TNHELLENIC_TRAIN-gr-alalkomenai;gare;Alalkomenai;Alalkomenai;Alalkomenai;;;38.408225;22.982464;GR;;Q2010170;HELLENIC_TRAIN;;gtfs;;;;;GR_ALALKOMENAI;Alalkomenai
+TNHELLENIC_TRAIN-gr-alexandreia;gare;Alexandreia;Alexandreia;Alexandreia;;;40.620338;22.441462;GR;;Q1014285;HELLENIC_TRAIN;;gtfs;;;;;GR_ALEXANDREIA;Alexandreia
+TNHELLENIC_TRAIN-gr-alexandroupoli-port;gare;Alexandroupoli Port;Alexandroupoli Port;Alexandroupoli Port;;;40.845225;25.87882;GR;;Q190847;HELLENIC_TRAIN;;gtfs;;;;;GR_ALEXANDROUPOLI_PORT;Alexandroupoli Port
+TNHELLENIC_TRAIN-gr-alfeios;gare;Alfeios;Alfeios;Alfeios;;;37.653704;21.503295;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_ALFEIOS;Alfeios
+TNHELLENIC_TRAIN-gr-aliartos;gare;Aliartos;Aliartos;Aliartos;;;38.379296;23.111797;GR;;Q12875619;HELLENIC_TRAIN;;gtfs;;;;;GR_ALIARTOS;Aliartos
+TNHELLENIC_TRAIN-gr-amfikleia;gare;Amfikleia;Amfikleia;Amfikleia;;;38.658429;22.594762;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_AMFIKLEIA;Amfikleia
+TNHELLENIC_TRAIN-gr-amorio;gare;Amorio;Amorio;Amorio;;;41.295625;26.443135;GR;;Q3659144;HELLENIC_TRAIN;;gtfs;;;;;GR_AMORIO;Amorio
+TNHELLENIC_TRAIN-gr-amyntaio;gare;Amyntaio;Amyntaio;Amyntaio;;;40.690909;21.685618;GR;;Q3557736;HELLENIC_TRAIN;;gtfs;;;;;GR_AMYNTAIO;Amyntaio
+TNHELLENIC_TRAIN-gr-ano-liosia;gare;Ano Liosia;Ano Liosia;Ano Liosia;;;38.070765;23.709847;GR;;Q2088514;HELLENIC_TRAIN;;gtfs;;;;;GR_ANO_LIOSIA;Ano Liosia
+TNHELLENIC_TRAIN-gr-arnissa;gare;Arnissa;Arnissa;Arnissa;;;40.79815;21.8351;GR;;Q12275550;HELLENIC_TRAIN;;gtfs;;;;;GR_ARNISSA;Arnissa
+TNHELLENIC_TRAIN-gr-athens;gare;Athens;Athens;Athens;;;37.992843;23.720149;GR;;Q1524;HELLENIC_TRAIN;;gtfs;;;;;GR_ATHENS;Athens
+TNHELLENIC_TRAIN-gr-bralos;gare;Bralos;Bralos;Bralos;;;38.702039;22.457766;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_BRALOS;Bralos
+TNHELLENIC_TRAIN-gr-brouma;gare;Brouma;Brouma;Brouma;;;37.662509;21.561957;GR;;Q16737148;HELLENIC_TRAIN;;gtfs;;;;;GR_BROUMA;Brouma
+TNHELLENIC_TRAIN-gr-cheimonio;gare;Cheimonio;Cheimonio;Cheimonio;;;41.450097;26.555819;GR;;Q16058312;HELLENIC_TRAIN;;gtfs;;;;;GR_CHEIMONIO;Cheimonio
+TNHELLENIC_TRAIN-gr-cheronia;gare;Cheronia;Cheronia;Cheronia;;;38.507845;22.859227;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_CHERONIA;Cheronia
+TNHELLENIC_TRAIN-gr-chersos;gare;Chersos;Chersos;Chersos;;;41.09025;22.783063;GR;;Q214347;HELLENIC_TRAIN;;gtfs;;;;;GR_CHERSOS;Chersos
+TNHELLENIC_TRAIN-gr-davlia;gare;Davlia;Davlia;Davlia;;;38.535119;22.811194;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_DAVLIA;Davlia
+TNHELLENIC_TRAIN-gr-diakopto;gare;Diakopto;Diakopto;Diakopto;;;38.191866;22.197718;GR;;Q21560062;HELLENIC_TRAIN;;gtfs;;;;;GR_DIAKOPTO;Diakopto
+TNHELLENIC_TRAIN-gr-didymoteicho;gare;Didymoteicho;Didymoteicho;Didymoteicho;;;41.352233;26.511232;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_DIDYMOTEICHO;Didymoteicho
+TNHELLENIC_TRAIN-gr-dikaia;gare;Dikaia;Dikaia;Dikaia;;;41.706114;26.297371;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_DIKAIA;Dikaia
+TNHELLENIC_TRAIN-gr-dilofos;gare;Dilofos;Dilofos;Dilofos;;;41.693337;26.377764;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_DILOFOS;Dilofos
+TNHELLENIC_TRAIN-gr-diminio;gare;Diminio;Diminio;Diminio;;;38.03551;22.715181;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_DIMINIO;Diminio
+TNHELLENIC_TRAIN-gr-doirani;gare;Doirani;Doirani;Doirani;;;41.172778;22.772055;GR;;Q2015968;HELLENIC_TRAIN;;gtfs;;;;;GR_DOIRANI;Doirani
+TNHELLENIC_TRAIN-gr-drama;gare;Drama;Drama;Drama;;;41.140491;24.147134;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_DRAMA;Drama
+TNHELLENIC_TRAIN-gr-edessa;gare;Edessa;Edessa;Edessa;;;40.808778;22.050056;GR;;Q209978;HELLENIC_TRAIN;;gtfs;;;;;GR_EDESSA;Edessa
+TNHELLENIC_TRAIN-gr-ekklisia;gare;Ekklisia;Ekklisia;Ekklisia;;;37.665013;21.32907;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_EKKLISIA;Ekklisia
+TNHELLENIC_TRAIN-gr-eliki;gare;Eliki;Eliki;Eliki;;;38.215614;22.142051;GR;;Q21560062;HELLENIC_TRAIN;;gtfs;;;;;GR_ELIKI;Eliki
+TNHELLENIC_TRAIN-gr-episkopi-naoussas;gare;Episkopi Naoussas;Episkopi Naoussas;Episkopi Naoussas;;;40.690557;22.141282;GR;;Q567755;HELLENIC_TRAIN;;gtfs;;;;;GR_EPISKOPI_NAOUSSAS;Episkopi Naoussas
+TNHELLENIC_TRAIN-gr-ferres;gare;Ferres;Ferres;Ferres;;;40.891133;26.185038;GR;;Q6935302;HELLENIC_TRAIN;;gtfs;;;;;GR_FERRES;Ferres
+TNHELLENIC_TRAIN-gr-florina;gare;Florina;Florina;Florina;;;40.781285;21.41516;GR;;Q12875799;HELLENIC_TRAIN;;gtfs;;;;;GR_FLORINA;Florina
+TNHELLENIC_TRAIN-gr-fylakto;gare;Fylakto;Fylakto;Fylakto;;;41.053117;26.279182;GR;;Q3659144;HELLENIC_TRAIN;;gtfs;;;;;GR_FYLAKTO;Fylakto
+TNHELLENIC_TRAIN-gr-gallikos;gare;Gallikos;Gallikos;Gallikos;;;40.859103;22.884704;GR;;Q214347;HELLENIC_TRAIN;;gtfs;;;;;GR_GALLIKOS;Gallikos
+TNHELLENIC_TRAIN-gr-iasmos;gare;Iasmos;Iasmos;Iasmos;;;41.126038;25.187406;GR;;Q2429463;HELLENIC_TRAIN;;gtfs;;;;;GR_IASMOS;Iasmos
+TNHELLENIC_TRAIN-gr-kalambaka;gare;Kalambaka;Kalambaka;Kalambaka;;;39.703014;21.62536;GR;;Q15979847;HELLENIC_TRAIN;;gtfs;;;;;GR_KALAMBAKA;Kalambaka
+TNHELLENIC_TRAIN-gr-kalavryta;gare;Kalavryta;Kalavryta;Kalavryta;;;38.03354;22.10994;GR;;Q21560417;HELLENIC_TRAIN;;gtfs;;;;;GR_KALAVRYTA;Kalavryta
+TNHELLENIC_TRAIN-gr-kalyvia-lamias;gare;Kalyvia Lamias;Kalyvia Lamias;Kalyvia Lamias;;;38.889956;22.405027;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_KALYVIA_LAMIAS;Kalyvia Lamias
+TNHELLENIC_TRAIN-gr-karditsa;gare;Karditsa;Karditsa;Karditsa;;;39.354044;21.914782;GR;;Q214212;HELLENIC_TRAIN;;gtfs;;;;;GR_KARDITSA;Karditsa
+TNHELLENIC_TRAIN-gr-kastanee;gare;Kastanee;Kastanee;Kastanee;;;41.64738;26.486541;GR;;Q16058312;HELLENIC_TRAIN;;gtfs;;;;;GR_KASTANEE;Kastanee
+TNHELLENIC_TRAIN-gr-kastanoussa;gare;Kastanoussa;Kastanoussa;Kastanoussa;;;41.276071;22.896297;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_KASTANOUSSA;Kastanoussa
+TNHELLENIC_TRAIN-gr-katakolo;gare;Katakolo;Katakolo;Katakolo;;;37.648393;21.316675;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_KATAKOLO;Katakolo
+TNHELLENIC_TRAIN-gr-katerini;gare;Katerini;Katerini;Katerini;;;40.268514;22.53153;GR;;Q210470;HELLENIC_TRAIN;;gtfs;;;;;GR_KATERINI;Katerini
+TNHELLENIC_TRAIN-gr-kavyli;gare;Kavyli;Kavyli;Kavyli;;;41.557212;26.534564;GR;;Q16058312;HELLENIC_TRAIN;;gtfs;;;;;GR_KAVYLI;Kavyli
+TNHELLENIC_TRAIN-gr-kefalochori-imathias;gare;Kefalochori Imathias;Kefalochori Imathias;Kefalochori Imathias;;;40.57881;22.364945;GR;;Q1014285;HELLENIC_TRAIN;;gtfs;;;;;GR_KEFALOCHORI_IMATHIAS;Kefalochori Imathias
+TNHELLENIC_TRAIN-gr-kerpini;gare;Kerpini;Kerpini;Kerpini;;;38.05279;22.14452;GR;;Q21560417;HELLENIC_TRAIN;;gtfs;;;;;GR_KERPINI;Kerpini
+TNHELLENIC_TRAIN-gr-kiato;gare;Kiato;Kiato;Kiato;;;38.014026;22.73498;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_KIATO;Kiato
+TNHELLENIC_TRAIN-gr-kifissos;gare;Kifissos;Kifissos;Kifissos;;;38.58571;22.745148;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_KIFISSOS;Kifissos
+TNHELLENIC_TRAIN-gr-kilkis;gare;Kilkis;Kilkis;Kilkis;;;40.958904;22.856849;GR;;Q214347;HELLENIC_TRAIN;;gtfs;;;;;GR_KILKIS;Kilkis
+TNHELLENIC_TRAIN-gr-kirki;gare;Kirki;Kirki;Kirki;;;40.97562;25.797836;GR;;Q190847;HELLENIC_TRAIN;;gtfs;;;;;GR_KIRKI;Kirki
+TNHELLENIC_TRAIN-gr-koliri;gare;Koliri;Koliri;Koliri;;;37.667015;21.473819;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_KOLIRI;Koliri
+TNHELLENIC_TRAIN-gr-komotini;gare;Komotini;Komotini;Komotini;;;41.110153;25.394212;GR;;Q208403;HELLENIC_TRAIN;;gtfs;;;;;GR_KOMOTINI;Komotini
+TNHELLENIC_TRAIN-gr-korinos;gare;Korinos;Korinos;Korinos;;;40.316652;22.578076;GR;;Q210470;HELLENIC_TRAIN;;gtfs;;;;;GR_KORINOS;Korinos
+TNHELLENIC_TRAIN-gr-korinthos;gare;Korinthos;Korinthos;Korinthos;;;37.921406;22.932332;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_KORINTHOS;Korinthos
+TNHELLENIC_TRAIN-gr-kornofolia;gare;Kornofolia;Kornofolia;Kornofolia;;;41.15659;26.301696;GR;;Q3659144;HELLENIC_TRAIN;;gtfs;;;;;GR_KORNOFOLIA;Kornofolia
+TNHELLENIC_TRAIN-gr-koskinas;gare;Koskinas;Koskinas;Koskinas;;;37.654134;21.626052;GR;;Q16737148;HELLENIC_TRAIN;;gtfs;;;;;GR_KOSKINAS;Koskinas
+TNHELLENIC_TRAIN-gr-kouloura;gare;Kouloura;Kouloura;Kouloura;;;40.549227;22.314412;GR;;Q201722;HELLENIC_TRAIN;;gtfs;;;;;GR_KOULOURA;Kouloura
+TNHELLENIC_TRAIN-gr-lagyna;gare;Lagyna;Lagyna;Lagyna;;;41.086391;26.30133;GR;;Q3659144;HELLENIC_TRAIN;;gtfs;;;;;GR_LAGYNA;Lagyna
+TNHELLENIC_TRAIN-gr-lambeti-ileias;gare;Lambeti Ileias;Lambeti Ileias;Lambeti Ileias;;;37.68028;21.45017;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_LAMBETI_ILEIAS;Lambeti Ileias
+TNHELLENIC_TRAIN-gr-lamia;gare;Lamia;Lamia;Lamia;;;38.896061;22.434707;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_LAMIA;Lamia
+TNHELLENIC_TRAIN-gr-larissa;gare;Larissa;Larissa;Larissa;;;39.629403;22.422924;GR;;Q21501285;HELLENIC_TRAIN;;gtfs;;;;;GR_LARISSA;Larissa
+TNHELLENIC_TRAIN-gr-lavara;gare;Lavara;Lavara;Lavara;;;41.268078;26.393063;GR;;Q3659144;HELLENIC_TRAIN;;gtfs;;;;;GR_LAVARA;Lavara
+TNHELLENIC_TRAIN-gr-leptokarya;gare;Leptokarya;Leptokarya;Leptokarya;;;40.058568;22.565591;GR;;Q2484671;HELLENIC_TRAIN;;gtfs;;;;;GR_LEPTOKARYA;Leptokarya
+TNHELLENIC_TRAIN-gr-levadia;gare;Levadia;Levadia;Levadia;;;38.471016;22.92698;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_LEVADIA;Levadia
+TNHELLENIC_TRAIN-gr-lianokladi;gare;Lianokladi;Lianokladi;Lianokladi;;;38.890734;22.372692;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_LIANOKLADI;Lianokladi
+TNHELLENIC_TRAIN-gr-lianovergion;gare;Lianovergion;Lianovergion;Lianovergion;;;40.630178;22.504416;GR;;Q1014285;HELLENIC_TRAIN;;gtfs;;;;;GR_LIANOVERGION;Lianovergion
+TNHELLENIC_TRAIN-gr-lilaia;gare;Lilaia;Lilaia;Lilaia;;;38.669828;22.544527;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_LILAIA;Lilaia
+TNHELLENIC_TRAIN-gr-litochoro;gare;Litochoro;Litochoro;Litochoro;;;40.124911;22.550078;GR;;Q2484671;HELLENIC_TRAIN;;gtfs;;;;;GR_LITOCHORO;Litochoro
+TNHELLENIC_TRAIN-gr-livadia-kerkinis;gare;Livadia Kerkinis;Livadia Kerkinis;Livadia Kerkinis;;;41.25538;23.072129;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_LIVADIA_KERKINIS;Livadia Kerkinis
+TNHELLENIC_TRAIN-gr-loutros;gare;Loutros;Loutros;Loutros;;;40.598069;22.398232;GR;;Q1014285;HELLENIC_TRAIN;;gtfs;;;;;GR_LOUTROS;Loutros
+TNHELLENIC_TRAIN-gr-lygia;gare;Lygia;Lygia;Lygia;;;38.126779;22.457548;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_LYGIA;Lygia
+TNHELLENIC_TRAIN-gr-lykoporia;gare;Lykoporia;Lykoporia;Lykoporia;;;38.12478;22.506476;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_LYKOPORIA;Lykoporia
+TNHELLENIC_TRAIN-gr-magoula;gare;Magoula;Magoula;Magoula;;;38.073585;23.529535;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_MAGOULA;Magoula
+TNHELLENIC_TRAIN-gr-mandra;gare;Mandra;Mandra;Mandra;;;41.265622;26.33307;GR;;Q3659144;HELLENIC_TRAIN;;gtfs;;;;;GR_MANDRA;Mandra
+TNHELLENIC_TRAIN-gr-mandraki;gare;Mandraki;Mandraki;Mandraki;;;41.260714;23.139314;GR;;Q3562826;HELLENIC_TRAIN;;gtfs;;;;;GR_MANDRAKI;Mandraki
+TNHELLENIC_TRAIN-gr-marasia;gare;Marasia;Marasia;Marasia;;;41.668994;26.469843;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_MARASIA;Marasia
+TNHELLENIC_TRAIN-gr-mega-spilaio;gare;Mega Spilaio;Mega Spilaio;Mega Spilaio;;;38.09417;22.1646;GR;;Q21560417;HELLENIC_TRAIN;;gtfs;;;;;GR_MEGA_SPILAIO;Mega Spilaio
+TNHELLENIC_TRAIN-gr-megali-vrysi;gare;Megali Vrysi;Megali Vrysi;Megali Vrysi;;;38.894527;22.474304;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_MEGALI_VRYSI;Megali Vrysi
+TNHELLENIC_TRAIN-gr-megara;gare;Megara;Megara;Megara;;;37.990953;23.361069;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_MEGARA;Megara
+TNHELLENIC_TRAIN-gr-mesi;gare;Mesi;Mesi;Mesi;;;40.526985;22.263121;GR;;Q201722;HELLENIC_TRAIN;;gtfs;;;;;GR_MESI;Mesi
+TNHELLENIC_TRAIN-gr-mesonision;gare;Mesonision;Mesonision;Mesonision;;;40.794643;21.466718;GR;;Q12875799;HELLENIC_TRAIN;;gtfs;;;;;GR_MESONISION;Mesonision
+TNHELLENIC_TRAIN-gr-mesti;gare;Mesti;Mesti;Mesti;;;40.9672;25.640446;GR;;Q6935302;HELLENIC_TRAIN;;gtfs;;;;;GR_MESTI;Mesti
+TNHELLENIC_TRAIN-gr-metallikos;gare;Metallikos;Metallikos;Metallikos;;;41.025096;22.803685;GR;;Q214347;HELLENIC_TRAIN;;gtfs;;;;;GR_METALLIKOS;Metallikos
+TNHELLENIC_TRAIN-gr-molos;gare;Molos;Molos;Molos;;;38.812322;22.657523;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_MOLOS;Molos
+TNHELLENIC_TRAIN-gr-mouries;gare;Mouries;Mouries;Mouries;;;41.26154;22.840039;GR;;Q2015968;HELLENIC_TRAIN;;gtfs;;;;;GR_MOURIES;Mouries
+TNHELLENIC_TRAIN-gr-music-school-of-lamia;gare;Music School of Lamia;Music School of Lamia;Music School of Lamia;;;38.889092;22.39505;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_MUSIC_SCHOOL_OF_LAMIA;Music School of Lamia
+TNHELLENIC_TRAIN-gr-naoussa;gare;Naoussa;Naoussa;Naoussa;;;40.621471;22.133996;GR;;Q567755;HELLENIC_TRAIN;;gtfs;;;;;GR_NAOUSSA;Naoussa
+TNHELLENIC_TRAIN-gr-nea-philadelphia;gare;Nea Philadelphia;Nea Philadelphia;Nea Philadelphia;;;40.796426;22.848779;GR;;Q21422809;HELLENIC_TRAIN;;gtfs;;;;;GR_NEA_PHILADELPHIA;Nea Philadelphia
+TNHELLENIC_TRAIN-gr-nea-vyssa;gare;Nea Vyssa;Nea Vyssa;Nea Vyssa;;;41.578762;26.534684;GR;;Q16058312;HELLENIC_TRAIN;;gtfs;;;;;GR_NEA_VYSSA;Nea Vyssa
+TNHELLENIC_TRAIN-gr-neo-petritsi;gare;Neo Petritsi;Neo Petritsi;Neo Petritsi;;;41.269983;23.297735;GR;;Q3562826;HELLENIC_TRAIN;;gtfs;;;;;GR_NEO_PETRITSI;Neo Petritsi
+TNHELLENIC_TRAIN-gr-neochorio;gare;Neochorio;Neochorio;Neochorio;;;41.220858;24.633395;GR;;Q118315821;HELLENIC_TRAIN;;gtfs;;;;;GR_NEOCHORIO;Neochorio
+TNHELLENIC_TRAIN-gr-neoi-poroi;gare;Neoi Poroi;Neoi Poroi;Neoi Poroi;;;39.976105;22.638356;GR;;Q2484671;HELLENIC_TRAIN;;gtfs;;;;;GR_NEOI_POROI;Neoi Poroi
+TNHELLENIC_TRAIN-gr-neos-dromos;gare;Neos Dromos;Neos Dromos;Neos Dromos;;;37.665788;21.332895;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_NEOS_DROMOS;Neos Dromos
+TNHELLENIC_TRAIN-gr-niamata;gare;Niamata;Niamata;Niamata;;;38.15482;22.17631;GR;;Q21560062;HELLENIC_TRAIN;;gtfs;;;;;GR_NIAMATA;Niamata
+TNHELLENIC_TRAIN-gr-nikiforos;gare;Nikiforos;Nikiforos;Nikiforos;;;41.167265;24.309919;GR;;Q957192;HELLENIC_TRAIN;;gtfs;;;;;GR_NIKIFOROS;Nikiforos
+TNHELLENIC_TRAIN-gr-nosokomeio-pyrgou;gare;Nosokomeio Pyrgou;Nosokomeio Pyrgou;Nosokomeio Pyrgou;;;37.67032;21.426024;GR;;Q12884059;HELLENIC_TRAIN;;gtfs;;;;;GR_NOSOKOMEIO_PYRGOU;Nosokomeio Pyrgou
+TNHELLENIC_TRAIN-gr-oinoi;gare;Oinoi;Oinoi;Oinoi;;;38.322168;23.609683;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_OINOI;Oinoi
+TNHELLENIC_TRAIN-gr-olympia;gare;Olympia;Olympia;Olympia;;;37.645641;21.626616;GR;;Q16737148;HELLENIC_TRAIN;;gtfs;;;;;GR_OLYMPIA;Olympia
+TNHELLENIC_TRAIN-gr-omalo-kerkinis;gare;Omalo Kerkinis;Omalo Kerkinis;Omalo Kerkinis;;;41.26136;23.196926;GR;;Q3562826;HELLENIC_TRAIN;;gtfs;;;;;GR_OMALO_KERKINIS;Omalo Kerkinis
+TNHELLENIC_TRAIN-gr-orestiada;gare;Orestiada;Orestiada;Orestiada;;;41.502984;26.537171;GR;;Q16058312;HELLENIC_TRAIN;;gtfs;;;;;GR_ORESTIADA;Orestiada
+TNHELLENIC_TRAIN-gr-ormenio;gare;Ormenio;Ormenio;Ormenio;;;41.728206;26.212587;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_ORMENIO;Ormenio
+TNHELLENIC_TRAIN-gr-pagkrati-lamias;gare;Pagkrati Lamias;Pagkrati Lamias;Pagkrati Lamias;;;38.893004;22.426128;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_PAGKRATI_LAMIAS;Pagkrati Lamias
+TNHELLENIC_TRAIN-gr-palaeofarsalos;gare;Palaeofarsalos;Palaeofarsalos;Palaeofarsalos;;;39.313519;22.243595;GR;;Q985596;HELLENIC_TRAIN;;gtfs;;;;;GR_PALAEOFARSALOS;Palaeofarsalos
+TNHELLENIC_TRAIN-gr-paranesti;gare;Paranesti;Paranesti;Paranesti;;;41.265638;24.501946;GR;;Q957192;HELLENIC_TRAIN;;gtfs;;;;;GR_PARANESTI;Paranesti
+TNHELLENIC_TRAIN-gr-parori;gare;Parori;Parori;Parori;;;38.57436;22.76213;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_PARORI;Parori
+TNHELLENIC_TRAIN-gr-patra;gare;Patra;Patra;Patra;;;38.249848;21.735122;GR;;Q118793177;HELLENIC_TRAIN;;gtfs;;;;;GR_PATRA;Patra
+TNHELLENIC_TRAIN-gr-pedino;gare;Pedino;Pedino;Pedino;;;40.915834;22.876438;GR;;Q214347;HELLENIC_TRAIN;;gtfs;;;;;GR_PEDINO;Pedino
+TNHELLENIC_TRAIN-gr-pelopio;gare;Pelopio;Pelopio;Pelopio;;;37.672101;21.59015;GR;;Q16737148;HELLENIC_TRAIN;;gtfs;;;;;GR_PELOPIO;Pelopio
+TNHELLENIC_TRAIN-gr-peplos;gare;Peplos;Peplos;Peplos;;;40.959325;26.277012;GR;;Q6935302;HELLENIC_TRAIN;;gtfs;;;;;GR_PEPLOS;Peplos
+TNHELLENIC_TRAIN-gr-petrades;gare;Petrades;Petrades;Petrades;;;41.338998;26.610936;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_PETRADES;Petrades
+TNHELLENIC_TRAIN-gr-petraia;gare;Petraia;Petraia;Petraia;;;40.720247;22.140994;GR;;Q3559728;HELLENIC_TRAIN;;gtfs;;;;;GR_PETRAIA;Petraia
+TNHELLENIC_TRAIN-gr-platania;gare;Platania;Platania;Platania;;;41.204474;24.421794;GR;;Q957192;HELLENIC_TRAIN;;gtfs;;;;;GR_PLATANIA;Platania
+TNHELLENIC_TRAIN-gr-platanos-akratas;gare;Platanos Akratas;Platanos Akratas;Platanos Akratas;;;38.171153;22.279603;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_PLATANOS_AKRATAS;Platanos Akratas
+TNHELLENIC_TRAIN-gr-platanos-olympias;gare;Platanos Olympias;Platanos Olympias;Platanos Olympias;;;37.66764;21.60585;GR;;Q16737148;HELLENIC_TRAIN;;gtfs;;;;;GR_PLATANOS_OLYMPIAS;Platanos Olympias
+TNHELLENIC_TRAIN-gr-platy;gare;Platy;Platy;Platy;;;40.636568;22.529562;GR;;Q1014285;HELLENIC_TRAIN;;gtfs;;;;;GR_PLATY;Platy
+TNHELLENIC_TRAIN-gr-pliatsikoureika;gare;Pliatsikoureika;Pliatsikoureika;Pliatsikoureika;;;38.0735;22.155;GR;;Q21560417;HELLENIC_TRAIN;;gtfs;;;;;GR_PLIATSIKOUREIKA;Pliatsikoureika
+TNHELLENIC_TRAIN-gr-polyanthos;gare;Polyanthos;Polyanthos;Polyanthos;;;41.125691;25.227823;GR;;Q2429463;HELLENIC_TRAIN;;gtfs;;;;;GR_POLYANTHOS;Polyanthos
+TNHELLENIC_TRAIN-gr-praggi;gare;Praggi;Praggi;Praggi;;;41.343001;26.575984;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_PRAGGI;Praggi
+TNHELLENIC_TRAIN-gr-psathades;gare;Psathades;Psathades;Psathades;;;41.323856;26.489911;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_PSATHADES;Psathades
+TNHELLENIC_TRAIN-gr-ptelea;gare;Ptelea;Ptelea;Ptelea;;;41.717686;26.253236;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_PTELEA;Ptelea
+TNHELLENIC_TRAIN-gr-pyrgos-ilias;gare;Pyrgos Ilias;Pyrgos Ilias;Pyrgos Ilias;;;37.676051;21.435367;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_PYRGOS_ILIAS;Pyrgos Ilias
+TNHELLENIC_TRAIN-gr-rapsani;gare;Rapsani;Rapsani;Rapsani;;;39.899002;22.614019;GR;;Q1996914;HELLENIC_TRAIN;;gtfs;;;;;GR_RAPSANI;Rapsani
+TNHELLENIC_TRAIN-gr-revenia-lamias;gare;Revenia Lamias;Revenia Lamias;Revenia Lamias;;;38.892886;22.416002;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_REVENIA_LAMIAS;Revenia Lamias
+TNHELLENIC_TRAIN-gr-rigio;gare;Rigio;Rigio;Rigio;;;41.398061;26.591528;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_RIGIO;Rigio
+TNHELLENIC_TRAIN-gr-roditsa;gare;Roditsa;Roditsa;Roditsa;;;38.895028;22.457158;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_RODITSA;Roditsa
+TNHELLENIC_TRAIN-gr-rodopolis;gare;Rodopolis;Rodopolis;Rodopolis;;;41.259234;22.999825;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_RODOPOLIS;Rodopolis
+TNHELLENIC_TRAIN-gr-sakkos;gare;Sakkos;Sakkos;Sakkos;;;41.539863;26.531719;GR;;Q16058312;HELLENIC_TRAIN;;gtfs;;;;;GR_SAKKOS;Sakkos
+TNHELLENIC_TRAIN-gr-salmoni;gare;Salmoni;Salmoni;Salmoni;;;37.653544;21.539766;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_SALMONI;Salmoni
+TNHELLENIC_TRAIN-gr-serres;gare;Serres;Serres;Serres;;;41.073951;23.536261;GR;;Q206957;HELLENIC_TRAIN;;gtfs;;;;;GR_SERRES;Serres
+TNHELLENIC_TRAIN-gr-sidirokastro;gare;Sidirokastro;Sidirokastro;Sidirokastro;;;41.229136;23.375916;GR;;Q3506552;HELLENIC_TRAIN;;gtfs;;;;;GR_SIDIROKASTRO;Sidirokastro
+TNHELLENIC_TRAIN-gr-sindos;gare;Sindos;Sindos;Sindos;;;40.674065;22.805336;GR;;Q3718500;HELLENIC_TRAIN;;gtfs;;;;;GR_SINDOS;Sindos
+TNHELLENIC_TRAIN-gr-sitaria;gare;Sitaria;Sitaria;Sitaria;;;40.778831;21.538336;GR;;Q845125;HELLENIC_TRAIN;;gtfs;;;;;GR_SITARIA;Sitaria
+TNHELLENIC_TRAIN-gr-skotoussa;gare;Skotoussa;Skotoussa;Skotoussa;;;41.129527;23.376539;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_SKOTOUSSA;Skotoussa
+TNHELLENIC_TRAIN-gr-skydra;gare;Skydra;Skydra;Skydra;;;40.768248;22.157445;GR;;Q3559728;HELLENIC_TRAIN;;gtfs;;;;;GR_SKYDRA;Skydra
+TNHELLENIC_TRAIN-gr-sofades;gare;Sofades;Sofades;Sofades;;;39.340353;22.086687;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_SOFADES;Sofades
+TNHELLENIC_TRAIN-gr-sofiko;gare;Sofiko;Sofiko;Sofiko;;;41.423596;26.565455;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_SOFIKO;Sofiko
+TNHELLENIC_TRAIN-gr-soufli;gare;Soufli;Soufli;Soufli;;;41.187863;26.301552;GR;;Q3659144;HELLENIC_TRAIN;;gtfs;;;;;GR_SOUFLI;Soufli
+TNHELLENIC_TRAIN-gr-stavroupoli-xanthis;gare;Stavroupoli Xanthis;Stavroupoli Xanthis;Stavroupoli Xanthis;;;41.193236;24.703274;GR;;Q118315821;HELLENIC_TRAIN;;gtfs;;;;;GR_STAVROUPOLI_XANTHIS;Stavroupoli Xanthis
+TNHELLENIC_TRAIN-gr-strefi;gare;Strefi;Strefi;Strefi;;;37.658412;21.557164;GR;;Q16737148;HELLENIC_TRAIN;;gtfs;;;;;GR_STREFI;Strefi
+TNHELLENIC_TRAIN-gr-strymonas;gare;Strymonas;Strymonas;Strymonas;;;41.262197;23.34564;GR;;Q3506552;HELLENIC_TRAIN;;gtfs;;;;;GR_STRYMONAS;Strymonas
+TNHELLENIC_TRAIN-gr-stylida;gare;Stylida;Stylida;Stylida;;;38.913331;22.614433;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_STYLIDA;Stylida
+TNHELLENIC_TRAIN-gr-sykia;gare;Sykia;Sykia;Sykia;;;37.658155;21.317989;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_SYKIA;Sykia
+TNHELLENIC_TRAIN-gr-sykorrachi;gare;Sykorrachi;Sykorrachi;Sykorrachi;;;40.97496;25.720359;GR;;Q6935302;HELLENIC_TRAIN;;gtfs;;;;;GR_SYKORRACHI;Sykorrachi
+TNHELLENIC_TRAIN-gr-tanagra;gare;Tanagra;Tanagra;Tanagra;;;38.342334;23.574198;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_TANAGRA;Tanagra
+TNHELLENIC_TRAIN-gr-thessaloniki;gare;Thessaloniki;Thessaloniki;Thessaloniki;;;40.645112;22.929185;GR;;Q21422680;HELLENIC_TRAIN;;gtfs;;;;;GR_THESSALONIKI;Thessaloniki
+TNHELLENIC_TRAIN-gr-thiva;gare;Thiva;Thiva;Thiva;;;38.329601;23.318326;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_THIVA;Thiva
+TNHELLENIC_TRAIN-gr-thourio;gare;Thourio;Thourio;Thourio;;;41.434494;26.561341;GR;;Q16058312;HELLENIC_TRAIN;;gtfs;;;;;GR_THOURIO;Thourio
+TNHELLENIC_TRAIN-gr-tithorea;gare;Tithorea;Tithorea;Tithorea;;;38.608238;22.717859;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_TITHOREA;Tithorea
+TNHELLENIC_TRAIN-gr-toxotes;gare;Toxotes;Toxotes;Toxotes;;;41.08687;24.780109;GR;;Q1406069;HELLENIC_TRAIN;;gtfs;;;;;GR_TOXOTES;Toxotes
+TNHELLENIC_TRAIN-gr-trikala;gare;Trikala;Trikala;Trikala;;;39.54608;21.763387;GR;;Q207467;HELLENIC_TRAIN;;gtfs;;;;;GR_TRIKALA;Trikala
+TNHELLENIC_TRAIN-gr-triklia;gare;Triklia;Triklia;Triklia;;;38.12023;22.1661;GR;;Q21560417;HELLENIC_TRAIN;;gtfs;;;;;GR_TRIKLIA;Triklia
+TNHELLENIC_TRAIN-gr-tychero;gare;Tychero;Tychero;Tychero;;;41.034906;26.293349;GR;;Q3659144;HELLENIC_TRAIN;;gtfs;;;;;GR_TYCHERO;Tychero
+TNHELLENIC_TRAIN-gr-varvasena;gare;Varvasena;Varvasena;Varvasena;;;37.656434;21.489831;GR;;Q216307;HELLENIC_TRAIN;;gtfs;;;;;GR_VARVASENA;Varvasena
+TNHELLENIC_TRAIN-gr-vassiliki;gare;Vassiliki;Vassiliki;Vassiliki;;;38.908916;22.601359;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_VASSILIKI;Vassiliki
+TNHELLENIC_TRAIN-gr-velestino;gare;Velestino;Velestino;Velestino;;;39.391218;22.758972;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_VELESTINO;Velestino
+TNHELLENIC_TRAIN-gr-veroia;gare;Veroia;Veroia;Veroia;;;40.539353;22.213565;GR;;Q201722;HELLENIC_TRAIN;;gtfs;;;;;GR_VEROIA;Veroia
+TNHELLENIC_TRAIN-gr-vevi;gare;Vevi;Vevi;Vevi;;;40.773164;21.570665;GR;;Q21469193;HELLENIC_TRAIN;;gtfs;;;;;GR_VEVI;Vevi
+TNHELLENIC_TRAIN-gr-volos;gare;Volos;Volos;Volos;;;39.364235;22.9369;GR;;Q200036;HELLENIC_TRAIN;;gtfs;;;;;GR_VOLOS;Volos
+TNHELLENIC_TRAIN-gr-vyronia;gare;Vyronia;Vyronia;Vyronia;;;41.262519;23.255415;GR;;Q3562826;HELLENIC_TRAIN;;gtfs;;;;;GR_VYRONIA;Vyronia
+TNHELLENIC_TRAIN-gr-xanthi;gare;Xanthi;Xanthi;Xanthi;;;41.12389;24.892903;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_XANTHI;Xanthi
+TNHELLENIC_TRAIN-gr-xechasmeni-imathias;gare;Xechasmeni Imathias;Xechasmeni Imathias;Xechasmeni Imathias;;;40.563823;22.338794;GR;;Q1014285;HELLENIC_TRAIN;;gtfs;;;;;GR_XECHASMENI_IMATHIAS;Xechasmeni Imathias
+TNHELLENIC_TRAIN-gr-xino-nero;gare;Xino Nero;Xino Nero;Xino Nero;;;40.69141;21.633864;GR;;Q3557736;HELLENIC_TRAIN;;gtfs;;;;;GR_XINO_NERO;Xino Nero
+TNHELLENIC_TRAIN-gr-xylokastro;gare;Xylokastro;Xylokastro;Xylokastro;;;38.076877;22.609669;GR;;VGR-;HELLENIC_TRAIN;;gtfs;;;;;GR_XYLOKASTRO;Xylokastro
+TNHELLENIC_TRAIN-gr-ypsilantis;gare;Ypsilantis;Ypsilantis;Ypsilantis;;;38.385157;23.028716;GR;;Q12875619;HELLENIC_TRAIN;;gtfs;;;;;GR_YPSILANTIS;Ypsilantis
+TNHELLENIC_TRAIN-gr-zevgolateio-korinthias;gare;Zevgolateio Korinthias;Zevgolateio Korinthias;Zevgolateio Korinthias;;;37.925942;22.805611;GR;;Q3566558;HELLENIC_TRAIN;;gtfs;;;;;GR_ZEVGOLATEIO_KORINTHIAS;Zevgolateio Korinthias

@@ -6,20 +6,24 @@ name: Tracés sur les voies
 #   <OP>.zip        tracés d'une compagnie, repris ici pour ne calculer que les nouvelles paires de gares
 # Rien n'est enregistré dans l'historique git.
 #
-# Lancement à la main uniquement : les voies changent peu, et le téléchargement d'OpenStreetMap (Overpass)
-# est lent. Si des carreaux de voies restent indisponibles, rien n'est publié : relancer plus tard (les
+# Chaque nuit de dimanche à lundi (22:00 UTC), après la mise à jour hebdomadaire des GTFS : toutes les compagnies
+# activées, seules les nouvelles paires de gares sont calculées (une nouvelle ligne, une gare ajoutée : GoVolta).
+# À la main : une compagnie, ou TOUS. Le téléchargement d'OpenStreetMap (Overpass) est lent ; les voies déjà
+# obtenues restent en cache d'une fois sur l'autre. Si des carreaux de voies restent indisponibles, rien n'est publié : relancer plus tard (les
 # carreaux déjà téléchargés sont gardés en cache), ou cocher « publier quand même ».
 #
 # Les tracés calculés sur un poste (python traces/publier.py --release) se publient en déposant le contenu
 # de traces/release/ dans la Release traces-latest.
 
 on:
+  schedule:
+    - cron: '0 22 * * 0'  # dimanche 22:00 UTC : toutes les compagnies, nouvelles paires seulement
   workflow_dispatch:
     inputs:
       operateur:
-        description: "Compagnie (identifiant de operators.json : SNCF, SNCB, EUROSTAR, EUROPEAN_SLEEPER…)"
+        description: "Compagnie (identifiant de operators.json : SNCF, NS, EUROSTAR…) ou TOUS (toutes les compagnies activées)"
         type: string
-        required: true
+        default: "TOUS"
       pays:
         description: "Limiter aux gares de ces pays (FR ou FR,BE) ; vide = toutes les gares de la compagnie"
         type: string
@@ -38,9 +42,9 @@ permissions:
 
 jobs:
   tracer:
-    name: ${{ inputs.operateur }}
+    name: ${{ inputs.operateur || 'TOUS' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 350  # TOUS : jusqu'à la limite de GitHub (6 h) ; une relance reprend le cache des voies
     concurrency:
       group: traces
       cancel-in-progress: false
@@ -89,9 +93,22 @@ jobs:
       id: calcul
       run: |
         set -o pipefail
-        python traces/build_traces.py --op "${{ inputs.operateur }}" \
-          ${{ inputs.pays != '' && format('--pays "{0}"', inputs.pays) || '' }} \
-          ${{ inputs.refaire && '--refaire' || '' }} 2>&1 | tee calcul.log
+        OP="${{ inputs.operateur || 'TOUS' }}"
+        if [ "$OP" = "TOUS" ]; then
+          OPS=$(python -c "import json; print(' '.join(o['id'] for o in json.load(open('operators.json', encoding='utf-8')) if o.get('enabled', True)))")
+        else
+          OPS="$OP"
+        fi
+        : > calcul.log
+        for op in $OPS; do
+          echo "::group::$op"
+          # une compagnie en échec (GTFS absent...) n'arrête pas les autres
+          python traces/build_traces.py --op "$op" \
+            ${{ inputs.pays != '' && format('--pays "{0}"', inputs.pays) || '' }} \
+            ${{ inputs.refaire && '--refaire' || '' }} 2>&1 | tee -a calcul.log \
+            || echo "::warning::$op : calcul des tracés en échec"
+          echo "::endgroup::"
+        done
         if grep -q "carreaux indisponibles" calcul.log; then
           echo "incomplet=true" >> "$GITHUB_OUTPUT"
           echo "::warning::Des carreaux de voies n'ont pas pu être téléchargés : certains tracés manquent ou font un détour."
@@ -118,7 +135,7 @@ jobs:
         GH_TOKEN: ${{ github.token }}
       run: |
         TAG=traces-latest
-        NOTES="Tracés des trains sur les voies, mis à jour le $(date -u +%Y-%m-%dT%H:%M:%SZ) (${{ inputs.operateur }}, run ${{ github.run_id }}). traces.tar.gz est téléchargé par le front à chaque build : ne pas supprimer."
+        NOTES="Tracés des trains sur les voies, mis à jour le $(date -u +%Y-%m-%dT%H:%M:%SZ) (${{ inputs.operateur || 'TOUS' }}, run ${{ github.run_id }}). traces.tar.gz est téléchargé par le front à chaque build : ne pas supprimer."
         if ! gh release view "$TAG" >/dev/null 2>&1; then
           gh release create "$TAG" --title "Tracés sur les voies (dernière version)" --notes "$NOTES" --latest=false
         fi

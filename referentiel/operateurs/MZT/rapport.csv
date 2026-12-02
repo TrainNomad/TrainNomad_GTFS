@@ -1,0 +1,16 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNOSM1861432131;JSN;Јане Сандански;Јане Сандански;nom;0.005;Јане Сандански;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM3799169901;ORE;Орешани;Орешани;nom;0.005;Орешани;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM1861437265;ZNK;Зелениково;Зелениково;nom;0.017;Зелениково;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM1861438735;SMS;Смесница;Смесница;nom;0.003;Смесница;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM1861440950;PCN;Пчиња;Пчиња;nom;0.005;Пчиња;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM482151152;RJZ;Рајко Жинзифов;Рајко Жинзифов;nom;0.002;Рајко Жинзифов;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TN6561808;BGM;Богомила;Богомила;nom;0.003;Богомила;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM10716398566;ORS;Ореше;Ореше;nom;0.001;Ореше;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNMZT-zgn;ZGN;Загорани;Загорани;gtfs;;;Galitchani;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM3407057892;LZN;Лознани;Лознани;nom;0.005;Лознани;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNMZT-vsj;VSJ;Вашарејца;Вашарејца;gtfs;;;Орешани;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TN6561208;MLD;Миладиновци;Миладиновци;nom;0.001;Миладиновци;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM1861423464;DLJ;Дељадровци;Дељадровци;nom;0.006;Дељадровци;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM1861421092;RMN;Романовце;Романовце;nom;0.004;Романовце;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNOSM408145471;PVJ;Превој;Превој;nom;0.006;Превој;Орешани;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

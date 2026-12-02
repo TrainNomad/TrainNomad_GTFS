@@ -1,0 +1,172 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNHELLENIC_TRAIN-gr-larissa;GR_LARISSA;Larissa;Larissa;gtfs;;;district communal de Larissa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-rapsani;GR_RAPSANI;Rapsani;Rapsani;gtfs;;;Káto Ólympos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-neoi-poroi;GR_NEOI_POROI;Neoi Poroi;Neoi Poroi;gtfs;;;dème de Díon-Ólympos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-leptokarya;GR_LEPTOKARYA;Leptokarya;Leptokarya;gtfs;;;dème de Díon-Ólympos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-litochoro;GR_LITOCHORO;Litochoro;Litochoro;gtfs;;;dème de Díon-Ólympos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-katerini;GR_KATERINI;Katerini;Katerini;gtfs;;;Kateríni;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-korinos;GR_KORINOS;Korinos;Korinos;gtfs;;;Kateríni;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-aiginio;GR_AIGINIO;Aiginio;Aiginio;gtfs;;;dème de Pýdna-Kolindrós;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-platy;GR_PLATY;Platy;Platy;gtfs;;;Alexándria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-adendro;GR_ADENDRO;Adendro;Adendro;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-sindos;GR_SINDOS;Sindos;Sindos;gtfs;;;Echédoros;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-thessaloniki;GR_THESSALONIKI;Thessaloniki;Thessaloniki;gtfs;;;district municipal de Thessalonique;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-alexandroupoli-port;GR_ALEXANDROUPOLI_PORT;Alexandroupoli Port;Alexandroupoli Port;gtfs;;;Alexandroúpoli;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-ferres;GR_FERRES;Ferres;Ferres;gtfs;;;dème d'Alexandroúpoli;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-peplos;GR_PEPLOS;Peplos;Peplos;gtfs;;;dème d'Alexandroúpoli;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-tychero;GR_TYCHERO;Tychero;Tychero;gtfs;;;dème de Souflí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-fylakto;GR_FYLAKTO;Fylakto;Fylakto;gtfs;;;dème de Souflí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-lagyna;GR_LAGYNA;Lagyna;Lagyna;gtfs;;;dème de Souflí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kornofolia;GR_KORNOFOLIA;Kornofolia;Kornofolia;gtfs;;;dème de Souflí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-soufli;GR_SOUFLI;Soufli;Soufli;gtfs;;;dème de Souflí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-mandra;GR_MANDRA;Mandra;Mandra;gtfs;;;dème de Souflí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-lavara;GR_LAVARA;Lavara;Lavara;gtfs;;;dème de Souflí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-amorio;GR_AMORIO;Amorio;Amorio;gtfs;;;dème de Souflí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-psathades;GR_PSATHADES;Psathades;Psathades;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-didymoteicho;GR_DIDYMOTEICHO;Didymoteicho;Didymoteicho;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-praggi;GR_PRAGGI;Praggi;Praggi;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-petrades;GR_PETRADES;Petrades;Petrades;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-rigio;GR_RIGIO;Rigio;Rigio;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-sofiko;GR_SOFIKO;Sofiko;Sofiko;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-thourio;GR_THOURIO;Thourio;Thourio;gtfs;;;dème d'Orestiáda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-cheimonio;GR_CHEIMONIO;Cheimonio;Cheimonio;gtfs;;;dème d'Orestiáda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-orestiada;GR_ORESTIADA;Orestiada;Orestiada;gtfs;;;dème d'Orestiáda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-sakkos;GR_SAKKOS;Sakkos;Sakkos;gtfs;;;dème d'Orestiáda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kavyli;GR_KAVYLI;Kavyli;Kavyli;gtfs;;;dème d'Orestiáda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-nea-vyssa;GR_NEA_VYSSA;Nea Vyssa;Nea Vyssa;gtfs;;;dème d'Orestiáda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kastanee;GR_KASTANEE;Kastanee;Kastanee;gtfs;;;dème d'Orestiáda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-marasia;GR_MARASIA;Marasia;Marasia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-dilofos;GR_DILOFOS;Dilofos;Dilofos;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-dikaia;GR_DIKAIA;Dikaia;Dikaia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-ptelea;GR_PTELEA;Ptelea;Ptelea;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-ormenio;GR_ORMENIO;Ormenio;Ormenio;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-athens;GR_ATHENS;Athens;Athens;gtfs;;;Athènes;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-oinoi;GR_OINOI;Oinoi;Oinoi;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-tanagra;GR_TANAGRA;Tanagra;Tanagra;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-thiva;GR_THIVA;Thiva;Thiva;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-aliartos;GR_ALIARTOS;Aliartos;Aliartos;gtfs;;;district municipal d'Alíartos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-ypsilantis;GR_YPSILANTIS;Ypsilantis;Ypsilantis;gtfs;;;district municipal d'Alíartos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-alalkomenai;GR_ALALKOMENAI;Alalkomenai;Alalkomenai;gtfs;;;Korónia;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-levadia;GR_LEVADIA;Levadia;Levadia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-cheronia;GR_CHERONIA;Cheronia;Cheronia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-davlia;GR_DAVLIA;Davlia;Davlia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-parori;GR_PARORI;Parori;Parori;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-kifissos;GR_KIFISSOS;Kifissos;Kifissos;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-tithorea;GR_TITHOREA;Tithorea;Tithorea;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-molos;GR_MOLOS;Molos;Molos;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-lianokladi;GR_LIANOKLADI;Lianokladi;Lianokladi;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-diakopto;GR_DIAKOPTO;Diakopto;Diakopto;gtfs;;;Diakoptó;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-niamata;GR_NIAMATA;Niamata;Niamata;gtfs;;;Diakoptó;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-triklia;GR_TRIKLIA;Triklia;Triklia;gtfs;;;unité démotique de Kalávryta;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-mega-spilaio;GR_MEGA_SPILAIO;Mega Spilaio;Mega Spilaio;gtfs;;;unité démotique de Kalávryta;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-pliatsikoureika;GR_PLIATSIKOUREIKA;Pliatsikoureika;Pliatsikoureika;gtfs;;;unité démotique de Kalávryta;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kerpini;GR_KERPINI;Kerpini;Kerpini;gtfs;;;unité démotique de Kalávryta;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kalavryta;GR_KALAVRYTA;Kalavryta;Kalavryta;gtfs;;;unité démotique de Kalávryta;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-drama;GR_DRAMA;Drama;Drama;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-nikiforos;GR_NIKIFOROS;Nikiforos;Nikiforos;gtfs;;;dème de Paranésti;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-platania;GR_PLATANIA;Platania;Platania;gtfs;;;dème de Paranésti;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-paranesti;GR_PARANESTI;Paranesti;Paranesti;gtfs;;;dème de Paranésti;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-neochorio;GR_NEOCHORIO;Neochorio;Neochorio;gtfs;;;district municipal de Stavroúpoli;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-stavroupoli-xanthis;GR_STAVROUPOLI_XANTHIS;Stavroupoli Xanthis;Stavroupoli Xanthis;gtfs;;;district municipal de Stavroúpoli;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-xanthi;GR_XANTHI;Xanthi;Xanthi;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-toxotes;GR_TOXOTES;Toxotes;Toxotes;gtfs;;;dème de Tópiros;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-iasmos;GR_IASMOS;Iasmos;Iasmos;gtfs;;;dème d'Íasmos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-polyanthos;GR_POLYANTHOS;Polyanthos;Polyanthos;gtfs;;;dème d'Íasmos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-komotini;GR_KOMOTINI;Komotini;Komotini;gtfs;;;Komotiní;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-mesti;GR_MESTI;Mesti;Mesti;gtfs;;;dème d'Alexandroúpoli;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-sykorrachi;GR_SYKORRACHI;Sykorrachi;Sykorrachi;gtfs;;;dème d'Alexandroúpoli;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kirki;GR_KIRKI;Kirki;Kirki;gtfs;;;Alexandroúpoli;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-pyrgos-ilias;GR_PYRGOS_ILIAS;Pyrgos Ilias;Pyrgos Ilias;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-lambeti-ileias;GR_LAMBETI_ILEIAS;Lambeti Ileias;Lambeti Ileias;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-koliri;GR_KOLIRI;Koliri;Koliri;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-varvasena;GR_VARVASENA;Varvasena;Varvasena;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-alfeios;GR_ALFEIOS;Alfeios;Alfeios;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-salmoni;GR_SALMONI;Salmoni;Salmoni;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-strefi;GR_STREFI;Strefi;Strefi;gtfs;;;district municipal d'Archéa Olympía;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-brouma;GR_BROUMA;Brouma;Brouma;gtfs;;;district municipal d'Archéa Olympía;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-pelopio;GR_PELOPIO;Pelopio;Pelopio;gtfs;;;district municipal d'Archéa Olympía;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-platanos-olympias;GR_PLATANOS_OLYMPIAS;Platanos Olympias;Platanos Olympias;gtfs;;;district municipal d'Archéa Olympía;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-koskinas;GR_KOSKINAS;Koskinas;Koskinas;gtfs;;;district municipal d'Archéa Olympía;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-olympia;GR_OLYMPIA;Olympia;Olympia;gtfs;;;district municipal d'Archéa Olympía;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-katakolo;GR_KATAKOLO;Katakolo;Katakolo;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-sykia;GR_SYKIA;Sykia;Sykia;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-ekklisia;GR_EKKLISIA;Ekklisia;Ekklisia;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-neos-dromos;GR_NEOS_DROMOS;Neos Dromos;Neos Dromos;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-ag-ioannis-pyrgou;GR_AG_IOANNIS_PYRGOU;Ag. Ioannis Pyrgou;Ag. Ioannis Pyrgou;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-ag-konstantinos;GR_AG_KONSTANTINOS;Ag. Konstantinos;Ag. Konstantinos;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-nosokomeio-pyrgou;GR_NOSOKOMEIO_PYRGOU;Nosokomeio Pyrgou;Nosokomeio Pyrgou;gtfs;;;Pýrgos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-ano-liosia;GR_ANO_LIOSIA;Ano Liosia;Ano Liosia;gtfs;;;Áno Liósia;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-magoula;GR_MAGOULA;Magoula;Magoula;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-megara;GR_MEGARA;Megara;Megara;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-korinthos;GR_KORINTHOS;Korinthos;Korinthos;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-zevgolateio-korinthias;GR_ZEVGOLATEIO_KORINTHIAS;Zevgolateio Korinthias;Zevgolateio Korinthias;gtfs;;;dème de Vócha;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kiato;GR_KIATO;Kiato;Kiato;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-diminio;GR_DIMINIO;Diminio;Diminio;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-xylokastro;GR_XYLOKASTRO;Xylokastro;Xylokastro;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-lykoporia;GR_LYKOPORIA;Lykoporia;Lykoporia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-lygia;GR_LYGIA;Lygia;Lygia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-akrata;GR_AKRATA;Akrata;Akrata;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-platanos-akratas;GR_PLATANOS_AKRATAS;Platanos Akratas;Platanos Akratas;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-eliki;GR_ELIKI;Eliki;Eliki;gtfs;;;Diakoptó;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-aegion;GR_AEGION;Aegion;Aegion;gtfs;;;district municipal d'Aigion;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-patra;GR_PATRA;Patra;Patra;gtfs;;;district municipal de Patras;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-velestino;GR_VELESTINO;Velestino;Velestino;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-volos;GR_VOLOS;Volos;Volos;gtfs;;;Vólos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kalambaka;GR_KALAMBAKA;Kalambaka;Kalambaka;gtfs;;;dème des Météores;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-trikala;GR_TRIKALA;Trikala;Trikala;gtfs;;;Tríkala;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-karditsa;GR_KARDITSA;Karditsa;Karditsa;gtfs;;;Kardítsa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-sofades;GR_SOFADES;Sofades;Sofades;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-palaeofarsalos;GR_PALAEOFARSALOS;Palaeofarsalos;Palaeofarsalos;gtfs;;;Pharsale;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-lianovergion;GR_LIANOVERGION;Lianovergion;Lianovergion;gtfs;;;Alexándria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-alexandreia;GR_ALEXANDREIA;Alexandreia;Alexandreia;gtfs;;;Alexándria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-loutros;GR_LOUTROS;Loutros;Loutros;gtfs;;;Alexándria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kefalochori-imathias;GR_KEFALOCHORI_IMATHIAS;Kefalochori Imathias;Kefalochori Imathias;gtfs;;;Alexándria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-xechasmeni-imathias;GR_XECHASMENI_IMATHIAS;Xechasmeni Imathias;Xechasmeni Imathias;gtfs;;;Alexándria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kouloura;GR_KOULOURA;Kouloura;Kouloura;gtfs;;;Véria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-mesi;GR_MESI;Mesi;Mesi;gtfs;;;Véria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-veroia;GR_VEROIA;Veroia;Veroia;gtfs;;;Véria;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-naoussa;GR_NAOUSSA;Naoussa;Naoussa;gtfs;;;Náoussa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-episkopi-naoussas;GR_EPISKOPI_NAOUSSAS;Episkopi Naoussas;Episkopi Naoussas;gtfs;;;Náoussa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-petraia;GR_PETRAIA;Petraia;Petraia;gtfs;;;dème de Skýdra;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-skydra;GR_SKYDRA;Skydra;Skydra;gtfs;;;dème de Skýdra;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-edessa;GR_EDESSA;Edessa;Edessa;gtfs;;;Édessa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-arnissa;GR_ARNISSA;Arnissa;Arnissa;gtfs;;;dème d'Édessa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-agios-panteleimonas;GR_AGIOS_PANTELEIMONAS;Agios Panteleimonas;Agios Panteleimonas;gtfs;;;dème d'Amýnteo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-amyntaio;GR_AMYNTAIO;Amyntaio;Amyntaio;gtfs;;;dème d'Amýnteo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-xino-nero;GR_XINO_NERO;Xino Nero;Xino Nero;gtfs;;;dème d'Amýnteo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-vevi;GR_VEVI;Vevi;Vevi;gtfs;;;district municipal de Pérasma;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-sitaria;GR_SITARIA;Sitaria;Sitaria;gtfs;;;district municipal de Meliti;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-mesonision;GR_MESONISION;Mesonision;Mesonision;gtfs;;;district municipal de Flórina;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-florina;GR_FLORINA;Florina;Florina;gtfs;;;district municipal de Flórina;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-nea-philadelphia;GR_NEA_PHILADELPHIA;Nea Philadelphia;Nea Philadelphia;gtfs;;;Kallithea Municipal Unit;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-gallikos;GR_GALLIKOS;Gallikos;Gallikos;gtfs;;;Kilkís;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-pedino;GR_PEDINO;Pedino;Pedino;gtfs;;;Kilkís;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kilkis;GR_KILKIS;Kilkis;Kilkis;gtfs;;;Kilkís;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-metallikos;GR_METALLIKOS;Metallikos;Metallikos;gtfs;;;Kilkís;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-chersos;GR_CHERSOS;Chersos;Chersos;gtfs;;;Kilkís;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-doirani;GR_DOIRANI;Doirani;Doirani;gtfs;;;dème de Kilkís;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-mouries;GR_MOURIES;Mouries;Mouries;gtfs;;;dème de Kilkís;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-kastanoussa;GR_KASTANOUSSA;Kastanoussa;Kastanoussa;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-rodopolis;GR_RODOPOLIS;Rodopolis;Rodopolis;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-livadia-kerkinis;GR_LIVADIA_KERKINIS;Livadia Kerkinis;Livadia Kerkinis;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-mandraki;GR_MANDRAKI;Mandraki;Mandraki;gtfs;;;Petrítsi;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-omalo-kerkinis;GR_OMALO_KERKINIS;Omalo Kerkinis;Omalo Kerkinis;gtfs;;;Petrítsi;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-vyronia;GR_VYRONIA;Vyronia;Vyronia;gtfs;;;Petrítsi;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-neo-petritsi;GR_NEO_PETRITSI;Neo Petritsi;Neo Petritsi;gtfs;;;Petrítsi;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-strymonas;GR_STRYMONAS;Strymonas;Strymonas;gtfs;;;dème de Sindikí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-sidirokastro;GR_SIDIROKASTRO;Sidirokastro;Sidirokastro;gtfs;;;dème de Sindikí;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-skotoussa;GR_SKOTOUSSA;Skotoussa;Skotoussa;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-serres;GR_SERRES;Serres;Serres;gtfs;;;Serrès;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNHELLENIC_TRAIN-gr-amfikleia;GR_AMFIKLEIA;Amfikleia;Amfikleia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-lilaia;GR_LILAIA;Lilaia;Lilaia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-bralos;GR_BRALOS;Bralos;Bralos;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-music-school-of-lamia;GR_MUSIC_SCHOOL_OF_LAMIA;Music School of Lamia;Music School of Lamia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-kalyvia-lamias;GR_KALYVIA_LAMIAS;Kalyvia Lamias;Kalyvia Lamias;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-revenia-lamias;GR_REVENIA_LAMIAS;Revenia Lamias;Revenia Lamias;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-pagkrati-lamias;GR_PAGKRATI_LAMIAS;Pagkrati Lamias;Pagkrati Lamias;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-lamia;GR_LAMIA;Lamia;Lamia;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-roditsa;GR_RODITSA;Roditsa;Roditsa;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-megali-vrysi;GR_MEGALI_VRYSI;Megali Vrysi;Megali Vrysi;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-ag-marina;GR_AG_MARINA;Ag. Marina;Ag. Marina;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-vassiliki;GR_VASSILIKI;Vassiliki;Vassiliki;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNHELLENIC_TRAIN-gr-stylida;GR_STYLIDA;Stylida;Stylida;gtfs;;;Δημοτική Ενότητα Χαλκηδόνος;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"

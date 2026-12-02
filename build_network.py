@@ -81,7 +81,9 @@ NO_DROPOFF = 2
 # Croatie, Slovénie : flux nationaux sans les gares étrangères ; la partie croate ou slovène des trains
 # internationaux (Zagreb - Ljubljana, Budapest, Villach, Graz), publiés en entier par ÖBB et MÁV, est écartée.
 # Les numéros sont comparés sur leurs chiffres : "EC 163" (flux suisse et autrichien) = "163" (flux néerlandais).
-DEDUP_AGAINST_EARLIER = {"SNCB", "NS", "TRENORD", "OBB", "CD", "PKP", "ZSSK", "MAV", "HZPP", "SZ"}
+# Serbie, Monténégro : Bar - Belgrade publié par Srbija Voz et ŽPCG sous le même numéro ; Subotica - Szeged par MÁV.
+DEDUP_AGAINST_EARLIER = {"SNCB", "NS", "TRENORD", "OBB", "CD", "PKP", "ZSSK", "MAV", "HZPP", "SRBIJAVOZ", "ZPCG",
+                         "SZ"}
 # Flux sans numéro de train (Allemagne) : même dédoublonnage, mais en comparant gares et horaires
 # (à TIME_TOLERANCE minutes près). Le numéro du trajet déjà connu est repris.
 DEDUP_BY_TIMES = {"DB", "DB_REGIO", "FLIXTRAIN"}
@@ -783,6 +785,16 @@ class StationRef:
         elif op in ("LTG_LINK", "VIVI", "ELRON"):
             # pays baltes : aucun UIC dans les flux (Lettonie : "atd-1018395", qui n'est pas un UIC) ; gares
             # rapprochées seulement par codes.csv (referentiel/build_gares_ltg_link.py, _vivi.py, _elron.py)
+            rid = None
+        elif op in ("SRBIJAVOZ", "BDZ", "MZT"):
+            # Serbie et Bulgarie : stop_id = UIC à 7 chiffres (7216001 = Beograd Centar, 52xxxxx en Bulgarie, 53xxxxx
+            # pour Bucarest) ; Macédoine du Nord : UIC dans stop_code quand il existe (6500001 = Skopje). Sinon
+            # codes.csv (referentiel/build_gares_srbijavoz.py, _bdz.py, _mzt.py)
+            code = stop_code if op == "MZT" else stop_id
+            rid = self.by_uic.get(code) if re.fullmatch(r"\d{7}", code or "") else None
+        elif op in ("ZPCG", "HELLENIC_TRAIN"):
+            # Monténégro (stop_id internes) et Grèce (stop_id « GR_LARISSA », GREECE/gares.csv) : aucun UIC ;
+            # gares rapprochées seulement par codes.csv (referentiel/build_gares_zpcg.py, _hellenic_train.py)
             rid = None
         elif op in ("HZPP", "SZ"):
             # Croatie (stop_id interne "i-o523") et Slovénie (stop_id national à 7 chiffres, "1122804" =
@@ -1573,9 +1585,11 @@ class NetworkBuilder:
             number = meta.get("trip_short_name", "")  # "1840" ; vide pour un bus de remplacement
             label = "Bus" if route.get("route_type") == "3" else "Vlak"
             ttype = f"{BALKAN_BRANDS[op_id]} {label}"
-        elif op_id in ("LTG_LINK", "VIVI", "ELRON"):
+        elif op_id in ("LTG_LINK", "VIVI", "ELRON", "SRBIJAVOZ", "ZPCG", "BDZ", "MZT", "HELLENIC_TRAIN"):
             # BALTICS/ingest_baltics_gtfs.py : type dans route_desc ("LTG Link", "Vivi", "Elron"), numéro dans
-            # trip_short_name (Elron : la ligne, "R12")
+            # trip_short_name (Elron : la ligne, "R12"). Même forme : BALKANS/ingest_balkans_gtfs.py ("Srbija Voz
+            # InterCity", "ŽPCG"), NORTH_MACEDONIA/ingest_mk_gtfs.py ("MŽT"), GREECE/ingest_gr_pdf.py
+            # ("Hellenic Train", "Hellenic Train Bus" pour les cars de remplacement, numéro "C634")
             number = meta.get("trip_short_name", "")
             ttype = meta.get("route_desc", "") or route.get("route_desc", "") or op_id
         elif op_id == "DSB":

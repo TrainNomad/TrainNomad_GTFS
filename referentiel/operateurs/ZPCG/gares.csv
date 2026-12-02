@@ -1,0 +1,56 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TN6231008;gare;Sutomore;Sutomore;Sutomore;6231008;;42.139724;19.050252;ME;;Q685112;ZPCG;;nom;7198645521;Q3971060;;;3;Sutomore
+TN6231319;gare;Kruševački Potok;Kruševački Potok;Kruševački Potok;6231319;;42.663522;19.413712;ME;;Q3305250;ZPCG;;nom;1846516823;Q111995301;;;47;Kruševački Potok
+TNOSM10728069934;gare;Nikšić;Nikšić;Nikšić;;;42.770466;18.944533;ME;;Q200733;ZPCG;;nom;10728069934;Q54408517;;;25;Nikšić
+TNOSM1395906256;gare;Lješnica;Bijelo Polje Lješnica;Bijelo Polje Lješnica;;;43.037442;19.746074;ME;;Q207470;ZPCG;;nom;1395906256;Q111995814;;;21;Lješnica
+TNOSM1768837946;gare;Kruševo;Kruševo;Kruševo;;;43.002352;19.735084;ME;;Q4086488;ZPCG;;nom;1768837946;Q31182436;;;20;Kruševo
+TNOSM1793533341;gare;Vranjina;Vranjina;Vranjina;;;42.278466;19.129258;ME;;Q3563551;ZPCG;;nom;1793533341;Q111993470;;;44;Vranjina
+TNOSM1846487777;gare;Šušanj;Šušanj;Šušanj;;;42.110427;19.100016;ME;;Q2533313;ZPCG;;nom;1846487777;Q3971403;;;2;Šušanj
+TNOSM1846488218;gare;Crmnica;Crmnica;Crmnica;;;42.210811;19.07502;ME;;Q3050759;ZPCG;;nom;1846488218;Q111993445;;;43;Crmnica
+TNOSM1846488577;gare;Zeta;Zeta;Zeta;;;42.295658;19.158669;ME;;Q2904829;ZPCG;;nom;1846488577;Q31182464;;;5;Zeta
+TNOSM1846489402;gare;Golubovci;Golubovci;Golubovci;;;42.343645;19.218265;ME;;Q3117364;ZPCG;;nom;1846489402;Q31182466;;;6;Golubovci
+TNOSM1846494328;gare;Morača;Morača;Morača;;;42.315565;19.206708;ME;;Q3111061;ZPCG;;nom;1846494328;Q111993482;;;45;Morača
+TNOSM1846513097;gare;Trebešica;Trebešica;Trebešica;;;42.686085;19.475529;ME;;Q3305250;ZPCG;;nom;1846513097;Q31182490;;;12;Trebešica
+TNOSM1846517445;gare;Kos;Kos;Kos;;;42.742293;19.496241;ME;;Q3303233;ZPCG;;nom;1846517445;Q31182441;;;48;Kos
+TNOSM1846518344;gare;Selište;Selište;Selište;;;42.726148;19.484473;ME;;Q3303233;ZPCG;;nom;1846518344;Q111995310;;;13;Selište
+TNOSM1846524147;gare;Mijatovo Kolo;Mijatovo Kolo;Mijatovo Kolo;;;42.984431;19.652474;ME;;Q4086488;ZPCG;;nom;1846524147;Q31182471;;;19;Mijatovo Kolo
+TNOSM1846527787;gare;Ravna Rijeka;Ravna Rijeka;Ravna Rijeka;;;42.987012;19.710154;ME;;Q4086488;ZPCG;;nom;1846527787;Q111995796;;;53;Ravna Rijeka
+TNOSM1846530089;gare;Ostrog;Ostrog;Ostrog;;;42.653926;19.030651;ME;;Q3741507;ZPCG;;nom;1846530089;Q111988500;;;40;Ostrog
+TNOSM1947214421;gare;Spuž;Spuž;Spuž;;;42.513459;19.20157;ME;;Q3741507;ZPCG;;nom;1947214421;Q31182568;;;23;Spuž
+TNOSM1947214538;gare;Danilovgrad;Danilovgrad;Danilovgrad;;;42.559383;19.113744;ME;;Q275630;ZPCG;;nom;1947214538;Q61123473;;;24;Danilovgrad
+TNOSM2043767191;gare;Pričelje;Pričelje;Pričelje;;;42.503897;19.223166;ME;;Q3305250;ZPCG;;nom;2043767191;Q111992896;;;35;Pričelje
+TNOSM2043767874;gare;Ljutotuk;Ljutotuk;Ljutotuk;;;42.550415;19.158199;ME;;Q3741507;ZPCG;;nom;2043767874;Q111992806;;;36;Ljutotuk
+TNOSM2043768820;gare;Slap;Slap;Slap;;;42.604195;19.088811;ME;;Q3741507;ZPCG;;nom;2043768820;Q111992775;;;37;Slap
+TNOSM2043771030;gare;Šobajići;Šobajići;Šobajići;;;42.632302;19.061556;ME;;Q3741507;ZPCG;;nom;2043771030;Q111992710;;;39;Šobajići
+TNOSM2043771859;gare;Dabovići;Dabovichi;Dabovići;;;42.675942;19.017077;ME;;Q3741507;ZPCG;;nom;2043771859;Q111988496;;;41;Dabovići
+TNOSM2043774728;gare;Stubica;Stubica;Stubica;;;42.704201;18.971095;ME;;Q4865016;ZPCG;;nom;2043774728;Q111988485;;;42;Stubica
+TNOSM2431193290;gare;Slijepač Most;Slijepač Most;Slijepač Most;;;42.98968;19.685927;ME;;Q4086488;ZPCG;;nom;2431193290;Q111995791;;;52;Slijepač Most
+TNOSM276675368;gare;Zlatica;Zlatica;Zlatica;;;42.469043;19.295451;ME;;Q23564;ZPCG;;nom;276675368;Q111993513;;;9;Zlatica
+TNOSM301885814;gare;Podgorica;Podgorica;Podgorica;;;42.432008;19.269415;ME;;Q23564;ZPCG;;nom;301885814;Q3502897;;;8;Podgorica
+TNOSM312404997;gare;Žari;Žari;Žari;;;42.985009;19.617934;ME;;Q3299782;ZPCG;;nom;312404997;Q111995745;;;51;Žari
+TNOSM4172717201;gare;Trebaljevo;Trebaljevo;Trebaljevo;;;42.888296;19.542157;ME;;Q3303233;ZPCG;;nom;4172717201;Q31182475;;;50;Trebaljevo
+TNOSM4172717211;gare;Kolašin;Kolašin;Kolašin;;;42.819552;19.53735;ME;;Q3303233;ZPCG;;nom;4172717211;Q31182442;;;15;Kolašin
+TNOSM4172717220;gare;Padež;Padež;Padež;;;42.793516;19.548443;ME;;Q3303233;ZPCG;;nom;4172717220;Q111995713;;;49;Padež
+TNOSM4172717221;gare;Mateševo;Mateševo;Mateševo;;;42.768869;19.533865;ME;;Q3303233;ZPCG;;nom;4172717221;Q111995324;;;14;Mateševo
+TNOSM418346188;gare;Bioče;Bioče;Bioče;;;42.527794;19.367311;ME;;Q3305250;ZPCG;;nom;418346188;Q31182472;;;46;Bioče
+TNOSM418346303;gare;Bratonožići;Bratonožići;Bratonožići;;;42.556374;19.348975;ME;;Q3305250;ZPCG;;nom;418346303;Q31182489;;;10;Bratonožići
+TNOSM418346401;gare;Lutovo;Lutovo;Lutovo;;;42.627998;19.385698;ME;;Q3305250;ZPCG;;nom;418346401;Q31182488;;;11;Lutovo
+TNOSM420105032;gare;Mojkovac;Mojkovac;Mojkovac;;;42.952844;19.586367;ME;;Q500080;ZPCG;;nom;420105032;Q31182435;;;18;Mojkovac
+TNOSM420428656;gare;Štitarička Rijeka;Štitarička Rijeka;Štitarička Rijeka;;;42.928938;19.57234;ME;;Q3299782;ZPCG;;nom;420428656;Q111995724;;;17;Štitarička Rijeka
+TNOSM420429664;gare;Oblutak;Oblutak;Oblutak;;;42.863699;19.536047;ME;;Q3303233;ZPCG;;nom;420429664;Q111995718;;;16;Oblutak
+TNOSM7198645520;gare;Virpazar;Virpazar;Virpazar;;;42.239492;19.084046;ME;;Q1027457;ZPCG;;nom;7198645520;Q3971343;;;4;Virpazar
+TNOSM7198645522;gare;Bijelo Polje;Bijelo Polje;Bijelo Polje;;;43.054348;19.769432;ME;;Q3182717;ZPCG;;nom;7198645522;Q31182437;;;22;Bijelo Polje
+TNOSM7198645524;gare;Aerodrom;Aerodrom;Aerodrom;;;42.365306;19.234533;ME;;Q3182910;ZPCG;;nom;7198645524;Q111993492;;;7;Aerodrom
+TNZPCG-1;gare;Bar;Bar;Bar;;;42.087261;19.10549;ME;;Q3124700;ZPCG;;gtfs;;;;;1;Bar
+TNZPCG-26;gare;Prijepolje;Prijepolje;Prijepolje;;;43.392849;19.640026;RS;Europe/Belgrade;Q2500681;ZPCG;;gtfs;;;;;26;Prijepolje
+TNZPCG-27;gare;Priboj;Priboj;Priboj;;;43.58189;19.524929;RS;Europe/Belgrade;Q464053;ZPCG;;gtfs;;;;;27;Priboj
+TNZPCG-28;gare;Užice;Užice;Užice;;;43.853447;19.839695;RS;Europe/Belgrade;Q59473;ZPCG;;gtfs;;;;;28;Užice
+TNZPCG-29;gare;Požega;Požega;Požega;;;43.840408;20.028872;RS;Europe/Belgrade;Q2500701;ZPCG;;gtfs;;;;;29;Požega
+TNZPCG-30;gare;Valjevo;Valjevo;Valjevo;;;44.270599;19.907227;RS;Europe/Belgrade;Q2041751;ZPCG;;gtfs;;;;;30;Valjevo
+TNZPCG-31;gare;Beograd Centar;Beograd Centar;Beograd Centar;;;44.793629;20.453129;RS;Europe/Belgrade;Q3711;ZPCG;;gtfs;;;;;31;Beograd Centar
+TNZPCG-38;gare;Bare Šumanovića;Bare Šumanovića;Bare Šumanovića;;;42.619312;19.07802;ME;;Q3741507;ZPCG;;gtfs;;;;;38;Bare Šumanovića
+TNZPCG-55;gare;Prijepolje teretna;Prijepolje teretna;Prijepolje teretna;;;43.366436;19.633482;RS;Europe/Belgrade;Q2500681;ZPCG;;gtfs;;;;;55;Prijepolje teretna
+TNZPCG-61;gare;Rakovica;Rakovica;Rakovica;;;44.746651;20.442955;RS;Europe/Belgrade;Q936767;ZPCG;;gtfs;;;;;61;Rakovica
+TNZPCG-62;gare;Kosjerić;Kosjerić;Kosjerić;;;44.000431;19.91889;RS;Europe/Belgrade;Q2500654;ZPCG;;gtfs;;;;;62;Kosjerić
+TNZPCG-65;gare;Lazarevac;Lazarevac;Lazarevac;;;44.384876;20.245434;RS;Europe/Belgrade;Q3471112;ZPCG;;gtfs;;;;;65;Lazarevac
+TNZPCG-66;gare;Lajkovac;Lajkovac;Lajkovac;;;44.36787;20.164234;RS;Europe/Belgrade;Q2048243;ZPCG;;gtfs;;;;;66;Lajkovac

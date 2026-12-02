@@ -1,0 +1,15 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNZPCG-1;1;Bar;Bar;gtfs;;;Polje;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM1395906256;21;Lješnica;Lješnica;nom;0.0;Bijelo Polje Lješnica;Bijelo Polje;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNZPCG-26;26;Prijepolje;Prijepolje;gtfs;;;Prijepolje;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-27;27;Priboj;Priboj;gtfs;;;Priboj;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-28;28;Užice;Užice;gtfs;;;Užice;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-29;29;Požega;Požega;gtfs;;;Požega;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-30;30;Valjevo;Valjevo;gtfs;;;Grad Valjevo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-31;31;Beograd Centar;Beograd Centar;gtfs;;;Belgrade;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-38;38;Bare Šumanovića;Bare Šumanovića;gtfs;;;Danilovgrad;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-55;55;Prijepolje teretna;Prijepolje teretna;gtfs;;;Prijepolje;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-61;61;Rakovica;Rakovica;gtfs;;;Rakovica;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-62;62;Kosjerić;Kosjerić;gtfs;;;Kosjerić;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-65;65;Lazarevac;Lazarevac;gtfs;;;Lazarevac;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNZPCG-66;66;Lajkovac;Lajkovac;gtfs;;;Lajkovac;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass

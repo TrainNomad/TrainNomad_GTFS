@@ -22,7 +22,12 @@ Rapprochement des gares (colonne stop_code = id Trainline de stations.csv) :
 Le nom affiché est toujours celui de stations.csv (build_network.py reprend la gare Trainline).
 
 Usage :
-    python GERMANY/ingest_de_gtfs.py
+    python GERMANY/ingest_de_gtfs.py                          # flux gratuits gtfs.de (fenêtre d'environ 1 mois)
+    python GERMANY/ingest_de_gtfs.py --delfi chemin/delfi.zip # GTFS complet DELFI (Open Data ÖPNV, plusieurs mois)
+
+Le GTFS DELFI complet se télécharge à la main (compte gratuit sur opendata-oepnv.de, licence CC BY 4.0,
+attribution « DELFI e.V. ») : il contient bus, trams et métros. split_delfi() n'en garde que les trains et le
+coupe en deux zips au format des flux gtfs.de (grandes lignes / régional), traités ensuite comme avant.
 """
 import difflib
 import gzip
@@ -176,6 +181,90 @@ def download(url: str, dest: str, extra_headers: dict | None = None) -> None:
 
 def read(z: zipfile.ZipFile, name: str) -> pd.DataFrame:
     return pd.read_csv(z.open(name), dtype=str, keep_default_na=False, encoding="utf-8-sig")
+
+
+# ---------------------------------------------------------------------------
+# GTFS DELFI complet -> deux flux « fv » / « rv » comme ceux de gtfs.de
+# ---------------------------------------------------------------------------
+
+# catégories grandes lignes, reconnues au début du nom de ligne ("ICE 23", "IC", "EC 62", "NJ"...)
+FV_CATEGORIES = r"^(ICE|ICD|IC|EC|ECE|EN|NJ|RJ|RJX|TGV|EST|ES|D)(\s|\d|$)"
+FV_ROUTE_TYPES = {101, 102, 105}  # types étendus GTFS : grande vitesse, grandes lignes, trains de nuit
+DELFI_CHUNK = 2_000_000
+
+
+def split_delfi(src: str, dst_fv: str, dst_rv: str) -> None:
+    """Le GTFS DELFI (plus d'1 Go une fois décompressé) est lu par morceaux : seuls les arrêts des trains sont
+    gardés en mémoire. FlixTrain (FLX) est retiré : il vient de son propre GTFS (FLIXTRAIN/)."""
+    logging.info(f"✂️  Découpage du GTFS DELFI {src}")
+    with zipfile.ZipFile(src) as z:
+        names = set(z.namelist())
+        routes, trips = read(z, "routes.txt"), read(z, "trips.txt")
+        rt = pd.to_numeric(routes["route_type"], errors="coerce").fillna(-1).astype(int)
+        routes = routes[(rt == 2) | rt.between(100, 117)].copy()
+        name = routes["route_short_name"].fillna("").str.strip()
+        routes = routes[~name.str.match(r"^FLX(\s|\d|$)")]
+        rt = pd.to_numeric(routes["route_type"], errors="coerce").fillna(-1).astype(int)
+        name = routes["route_short_name"].fillna("").str.strip()
+        is_fv = name.str.match(FV_CATEGORIES) | rt.isin(FV_ROUTE_TYPES)
+        cats = name.str.extract(r"^([A-Za-z]+)")[0].fillna("?")
+        logging.info(f"   lignes ferroviaires : {len(routes)} (grandes lignes {int(is_fv.sum())})")
+        logging.info(f"   catégories grandes lignes : {cats[is_fv].value_counts().head(15).to_dict()}")
+        logging.info(f"   catégories régionales : {cats[~is_fv].value_counts().head(15).to_dict()}")
+        trips = trips[trips["route_id"].isin(routes["route_id"])]
+        fv_routes = set(routes.loc[is_fv, "route_id"])
+        trip_fv = trips["route_id"].isin(fv_routes)
+        rail_trips = set(trips["trip_id"])
+        logging.info(f"   trajets ferroviaires : {len(trips)} (grandes lignes {int(trip_fv.sum())})")
+
+        parts = []
+        for chunk in pd.read_csv(z.open("stop_times.txt"), dtype=str, keep_default_na=False,
+                                 encoding="utf-8-sig", chunksize=DELFI_CHUNK):
+            parts.append(chunk[chunk["trip_id"].isin(rail_trips)])
+        st = pd.concat(parts, ignore_index=True)
+        del parts
+        stops = read(z, "stops.txt")
+        agency = read(z, "agency.txt")
+        cal = read(z, "calendar.txt") if "calendar.txt" in names else pd.DataFrame(
+            columns=["service_id", *WEEKDAYS, "start_date", "end_date"])
+        cd = read(z, "calendar_dates.txt") if "calendar_dates.txt" in names else pd.DataFrame(
+            columns=["service_id", "date", "exception_type"])
+        feed_info = read(z, "feed_info.txt") if "feed_info.txt" in names else pd.DataFrame(
+            [{"feed_publisher_name": "DELFI e.V.", "feed_publisher_url": "https://www.delfi.de", "feed_lang": "de"}])
+    for col in ("pickup_type", "drop_off_type"):
+        if col not in st.columns:
+            st[col] = ""
+    if "parent_station" not in stops.columns:
+        stops["parent_station"] = ""
+
+    # période couverte
+    dates = []
+    if len(cal):
+        dates += [cal["start_date"].min(), cal["end_date"].max()]
+    added = cd.loc[cd["exception_type"] == "1", "date"]
+    if len(added):
+        dates += [added.min(), added.max()]
+    if dates:
+        logging.info(f"   📅 période couverte : {min(dates)} -> {max(dates)}")
+
+    for dst, mask in ((dst_fv, trip_fv), (dst_rv, ~trip_fv)):
+        t = trips[mask]
+        tid = set(t["trip_id"])
+        s_ = st[st["trip_id"].isin(tid)]
+        r = routes[routes["route_id"].isin(t["route_id"])]
+        sids = set(t["service_id"])
+        used = set(s_["stop_id"])
+        parents = set(stops.loc[stops["stop_id"].isin(used), "parent_station"]) - {""}
+        tables = {"agency.txt": agency[agency["agency_id"].isin(r["agency_id"])], "feed_info.txt": feed_info,
+                  "routes.txt": r, "stops.txt": stops[stops["stop_id"].isin(used | parents)], "trips.txt": t,
+                  "calendar.txt": cal[cal["service_id"].isin(sids)],
+                  "calendar_dates.txt": cd[cd["service_id"].isin(sids)], "stop_times.txt": s_}
+        with zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED, compresslevel=1) as out:
+            for n, df in tables.items():
+                buf = io.StringIO()
+                df.to_csv(buf, index=False)
+                out.writestr(n, buf.getvalue())
+        logging.info(f"   -> {os.path.basename(dst)} : {len(t)} trajets, {len(s_)} arrêts")
 
 
 def to_min(hms: str) -> int:
@@ -587,18 +676,23 @@ def build(src: str, dst: str, matcher: StationMatcher, report_csv: str = REPORT_
 
 
 def main():
-    """python GERMANY/ingest_de_gtfs.py [fv] [rv]   (les deux par défaut)"""
+    """python GERMANY/ingest_de_gtfs.py [fv] [rv] [--delfi fichier.zip]   (les deux par défaut)"""
     names = [a for a in sys.argv[1:] if a in FEEDS] or list(FEEDS)
+    delfi = None
+    if "--delfi" in sys.argv:
+        delfi = os.path.abspath(sys.argv[sys.argv.index("--delfi") + 1])
+        split_delfi(delfi, FEEDS["fv"]["zip"] + ".raw", FEEDS["rv"]["zip"] + ".raw")
     osm = OsmLookup()
     matcher = StationMatcher(StationRef(STATIONS_CSV), osm)
     for name in names:
         feed = FEEDS[name]
         print("=" * 60)
-        print(f"🚄 Ingestion GTFS Allemagne {name} (gtfs.de / DELFI)")
+        print(f"🚄 Ingestion GTFS Allemagne {name} ({'DELFI complet' if delfi else 'gtfs.de / DELFI'})")
         print("=" * 60)
         raw = feed["zip"] + ".raw"
         try:
-            download(feed["url"], raw)
+            if not delfi:
+                download(feed["url"], raw)
             stats = build(raw, feed["zip"], matcher, feed["report"], feed["exclude_agencies"], feed["same_line_only"],
                           feed["exclude_lines"])
         finally:

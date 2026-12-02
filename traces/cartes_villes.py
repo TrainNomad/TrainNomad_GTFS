@@ -103,6 +103,11 @@ OPERATORS = {            # couleur, nom affiché
     "NI_RAILWAYS": ("#2dd4bf", "NI Railways"),
     "HZPP": ("#38bdf8", "HŽPP"),
     "SZ": ("#a3e635", "SŽ"),
+    "SRBIJAVOZ": ("#ef4444", "Srbija Voz"),
+    "ZPCG": ("#f59e0b", "ŽPCG"),
+    "BDZ": ("#34d399", "BDŽ"),
+    "MZT": ("#e879f9", "MŽT"),
+    "HELLENIC_TRAIN": ("#22d3ee", "Hellenic Train"),
     "FERRY": ("#9fd8ff", "Bateau"),
 }
 FALLBACK = ["#f4a259", "#3cc9b4", "#b38cff", "#ff5d6c", "#7fa8ff", "#9fe26a", "#5cc8ff"]
