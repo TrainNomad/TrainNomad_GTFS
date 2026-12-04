@@ -46,6 +46,9 @@ RELATIONS = [
     ("Sofia", "Plovdiv", "BDZ"),
     ("Skopje", "Bitola", "MZT"),
     ("Athènes", "Thessalonique", "HELLENIC_TRAIN"),
+    ("Copenhague", "Aarhus", "DSB"),
+    ("Oslo", "Bergen", "VY"),
+    ("Stockholm", "Göteborg", "SJ"),
 ]
 IN_CI = os.environ.get("GITHUB_ACTIONS") == "true"
 OPERATORS_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "operators.json")

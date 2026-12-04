@@ -86,7 +86,7 @@ DEDUP_AGAINST_EARLIER = {"SNCB", "NS", "TRENORD", "OBB", "CD", "PKP", "ZSSK", "M
                          "SZ"}
 # Flux sans numéro de train (Allemagne) : même dédoublonnage, mais en comparant gares et horaires
 # (à TIME_TOLERANCE minutes près). Le numéro du trajet déjà connu est repris.
-DEDUP_BY_TIMES = {"DB", "DB_REGIO", "FLIXTRAIN"}
+DEDUP_BY_TIMES = {"DB", "DB_REGIO", "FLIXTRAIN", "SJ"}
 TIME_TOLERANCE = 2
 
 # Horaires estimés : un flux qui s'arrête avant la fin de la fenêtre (PKP et DB ne publient que 30 jours,
@@ -329,9 +329,11 @@ SK_AGENCY_OPERATOR = {
 HU_AGENCY_OPERATOR = {"GYSEV Zrt.": "GYSEV"}
 # Flux danois (DENMARK/ingest_dk_gtfs.py) : les trains suédois qui y passent vendent leurs propres billets
 DK_AGENCY_OPERATOR = {"Skånetrafiken": "SKANETRAFIKEN", "Snälltåget AB": "SNALLTAGET"}
+# Flux norvégien (NORWAY/ingest_no_gtfs.py) : Vy reste dans le flux VY
+NO_AGENCY_OPERATOR = {"SJ Nord": "SJ_NORD", "Go-Ahead Norge AS": "GO_AHEAD_NORGE", "Flytoget": "FLYTOGET"}
 AGENCY_OPERATOR = {"DB": DE_AGENCY_OPERATOR, "DB_REGIO": DE_AGENCY_OPERATOR, "CD": CZ_AGENCY_OPERATOR,
                    "PKP": PL_AGENCY_OPERATOR, "ZSSK": SK_AGENCY_OPERATOR, "MAV": HU_AGENCY_OPERATOR,
-                   "DSB": DK_AGENCY_OPERATOR}
+                   "DSB": DK_AGENCY_OPERATOR, "VY": NO_AGENCY_OPERATOR}
 # Opérateurs sans GTFS propre, ajoutés au réseau dès qu'un de leurs trains y entre (nom affiché par l'API)
 EXTRA_OPERATORS = {
     "OBB": "ÖBB", "PKP": "PKP", "CD": "ČD",
@@ -344,6 +346,7 @@ EXTRA_OPERATORS = {
     "KOLEJE_MALOPOLSKIE": "Koleje Małopolskie", "LKA": "ŁKA", "ARRIVA_PL": "Arriva",
     "GYSEV": "GYSEV",
     "SKANETRAFIKEN": "Skånetrafiken", "SNALLTAGET": "Snälltåget",
+    "SJ_NORD": "SJ Nord", "GO_AHEAD_NORGE": "Go-Ahead Norge", "FLYTOGET": "Flytoget",
 }
 # Marque affichée devant le type des trains régionaux allemands ("HLB Regionalbahn") : le logo en dépend.
 # Les autres compagnies gardent leur nom, sans forme juridique ("NordWestBahn", "metronom").
@@ -792,6 +795,10 @@ class StationRef:
             # codes.csv (referentiel/build_gares_srbijavoz.py, _bdz.py, _mzt.py)
             code = stop_code if op == "MZT" else stop_id
             rid = self.by_uic.get(code) if re.fullmatch(r"\d{7}", code or "") else None
+        elif op in ("VY", "SJ"):
+            # Norvège (stop_id NSR:StopPlace) et Suède (stop_id national) : aucun UIC ; gares rapprochées seulement
+            # par codes.csv (referentiel/build_gares_vy.py, _sj.py)
+            rid = None
         elif op in ("ZPCG", "HELLENIC_TRAIN"):
             # Monténégro (stop_id internes) et Grèce (stop_id « GR_LARISSA », GREECE/gares.csv) : aucun UIC ;
             # gares rapprochées seulement par codes.csv (referentiel/build_gares_zpcg.py, _hellenic_train.py)
@@ -1585,11 +1592,12 @@ class NetworkBuilder:
             number = meta.get("trip_short_name", "")  # "1840" ; vide pour un bus de remplacement
             label = "Bus" if route.get("route_type") == "3" else "Vlak"
             ttype = f"{BALKAN_BRANDS[op_id]} {label}"
-        elif op_id in ("LTG_LINK", "VIVI", "ELRON", "SRBIJAVOZ", "ZPCG", "BDZ", "MZT", "HELLENIC_TRAIN"):
+        elif op_id in ("LTG_LINK", "VIVI", "ELRON", "SRBIJAVOZ", "ZPCG", "BDZ", "MZT", "HELLENIC_TRAIN", "VY", "SJ"):
             # BALTICS/ingest_baltics_gtfs.py : type dans route_desc ("LTG Link", "Vivi", "Elron"), numéro dans
             # trip_short_name (Elron : la ligne, "R12"). Même forme : BALKANS/ingest_balkans_gtfs.py ("Srbija Voz
             # InterCity", "ŽPCG"), NORTH_MACEDONIA/ingest_mk_gtfs.py ("MŽT"), GREECE/ingest_gr_pdf.py
-            # ("Hellenic Train", "Hellenic Train Bus" pour les cars de remplacement, numéro "C634")
+            # ("Hellenic Train", "Hellenic Train Bus" pour les cars de remplacement, numéro "C634"),
+            # NORWAY/ingest_no_gtfs.py ("Vy Fjerntog", "SJ Nord Buss for tog"), SWEDEN/ingest_se_gtfs.py ("SJ Snabbtåg")
             number = meta.get("trip_short_name", "")
             ttype = meta.get("route_desc", "") or route.get("route_desc", "") or op_id
         elif op_id == "DSB":

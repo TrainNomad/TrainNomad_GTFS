@@ -342,7 +342,7 @@
   {
     "id": "DSB",
     "name": "DSB (Danemark)",
-    "enabled": false,
+    "enabled": true,
     "gtfs_path": "./DENMARK/dk_gtfs.zip",
     "script_path": "./DENMARK/ingest_dk_gtfs.py",
     "gtfs_url": "https://www.rejseplanen.info/labs/GTFS.zip",
@@ -357,6 +357,39 @@
       "Snälltåget"
     ],
     "note": "GTFS national Rejseplanen (ouvert), trains seuls : DSB, DSB Vores Tog, chemins de fer locaux, Öresundståg (Copenhague - Malmö - Göteborg / Kalmar / Karlskrona, opérateur SKANETRAFIKEN) et Snälltåget de nuit (Stockholm - Hambourg / Berlin, opérateur SNALLTAGET). Sans S-tog de Copenhague (banlieue). Après CD (son Railjet Copenhague - Prague, complet ici, remplace le morceau tchèque), avant SNCB et DB : la DB écarte les trains déjà publiés (EuroCity-Express Hambourg - Copenhague)."
+  },
+  {
+    "id": "VY",
+    "name": "Norvège (Vy, SJ Nord, Go-Ahead, Flytoget)",
+    "enabled": true,
+    "gtfs_path": "./NORWAY/no_gtfs.zip",
+    "script_path": "./NORWAY/ingest_no_gtfs.py",
+    "gtfs_url": "https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_vyg-aggregated-gtfs.zip",
+    "transport_types": [
+      "Vy Fjerntog",
+      "Vy Regionekspress",
+      "Vy Regiontog",
+      "Vy Lokaltog",
+      "SJ Nord Fjerntog",
+      "Go-Ahead Fjerntog",
+      "Flytoget"
+    ],
+    "note": "GTFS officiels Entur (NLOD, sans clé), un par compagnie (VYG, GOA, SJN, FLT) réunis par NORWAY/ingest_no_gtfs.py. Numéro du train au début du trip_id ; bus de remplacement (Buss for tog) gardés en bus. Quais ramenés à la gare (NSR:StopPlace), aucun UIC : gares rapprochées par referentiel/build_gares_vy.py. SJ Nord, Go-Ahead et Flytoget rattachés à leur compagnie par build_network.py. Après DSB, avant SJ (la Suède écarte les trains Vy Oslo - Göteborg / Karlstad déjà publiés ici)."
+  },
+  {
+    "id": "SJ",
+    "name": "Suède (SJ, Snälltåget, trains régionaux)",
+    "enabled": false,
+    "gtfs_path": "./SWEDEN/se_gtfs.zip",
+    "script_path": "./SWEDEN/ingest_se_gtfs.py",
+    "gtfs_url": "https://opendata.samtrafiken.se/gtfs-sweden/sweden.zip",
+    "transport_types": [
+      "SJ Snabbtåg",
+      "SJ InterCity",
+      "SJ Nattåg",
+      "SJ Regional"
+    ],
+    "note": "GTFS Sverige 2 de Trafiklab / Samtrafiken (officiel, CC0). Clé API gratuite requise : secret GitHub TRAFIKLAB_KEY. À activer après un premier essai avec la clé (contrôler les compagnies et route_type du flux). Après DSB et VY : les trains déjà publiés (Öresundståg, Snälltåget, Vy) sont écartés par comparaison des horaires (DEDUP_BY_TIMES)."
   },
   {
     "id": "LTG_LINK",

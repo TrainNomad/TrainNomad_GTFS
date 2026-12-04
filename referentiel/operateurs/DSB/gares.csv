@@ -302,10 +302,10 @@ TN8600814;gare;Lundby;Lundby;Lundby;8600814;;55.110298;11.86944;DK;Europe/Copenh
 TN8600816;gare;Vordingborg;Vordingborg;Vordingborg;8600816;;55.011803;11.89923;DK;Europe/Copenhagen;Q183572;DSB;;nom;341505548;Q593600;;;000008600816;Vordingborg
 TN8600821;gare;Nørre Alslev;Nørre Alslev;Nørre Alslev;8600821;;54.897099;11.885756;DK;Europe/Copenhagen;Q510997;DSB;;nom;130861643;Q12329636;;;000008600821;Nørre Alslev
 TN8600822;gare;Eskilstrup;Eskilstrup;Eskilstrup;8600822;;54.856068;11.885338;DK;Europe/Copenhagen;Q510997;DSB;;nom;399568525;Q12310622;;;000008600822;Eskilstrup
-TN8600824;gare;Nykøbing F;Nykøbing F;Nykøbing F;8600824;;54.766889;11.877834;DK;Europe/Copenhagen;Q510997;DSB;;nom;4177059309;Q2227551;;;000008600824;Nykøbing F
+TN8600824;gare;Nykøbing F;Nykøbing F;Nykøbing F;8600824;;54.766889;11.877834;DK;Europe/Copenhagen;Q510997;DSB;;nom;4177059309;Q2227551;;;000008600824;Nykøbing Falster
 TN8600856;gare;Ørestad;Ørestad;Ørestad;8600856;;55.629013;12.579355;DK;Europe/Copenhagen;Q1748;DSB;;nom;2089115303;Q124393834;;;000008600856;Ørestad
 TN8600857;gare;Tårnby;Tårnby;Tårnby;8600857;;55.629799;12.601581;DK;Europe/Copenhagen;Q282496;DSB;;nom;1057448125;Q1924055;;;000008600857;Tårnby
-TN8600858;gare;CPH Lufthavn;CPH Lufthavn;CPH Lufthavn;8600858;;55.629443;12.649166;DK;Europe/Copenhagen;Q282496;DSB;;gtfs;;;;;000008600858;CPH Lufthavn
+TN8600858;gare;CPH Lufthavn;CPH Lufthavn;CPH Lufthavn;8600858;;55.629443;12.649166;DK;Europe/Copenhagen;Q282496;DSB;;gtfs;;;;;000008600858;Københavns Lufthavn
 TN8600901;gare;Egøje;Egøje;Egøje;8600901;;55.424335;12.190041;DK;Europe/Copenhagen;Q504664;DSB;;nom;559987092;Q12309518;;;000008600901;Egøje
 TN8600902;gare;Vallø;Vallø;Vallø;8600902;;55.400116;12.192096;DK;Europe/Copenhagen;Q503153;DSB;;nom;1037390977;Q12343686;;;000008600902;Vallø
 TN8600903;gare;Grubberholm;Grubberholm;Grubberholm;8600903;;55.380112;12.201552;DK;Europe/Copenhagen;Q503153;DSB;;nom;1037390750;Q12314388;;;000008600903;Grubberholm
@@ -328,9 +328,9 @@ TN8601407;gare;Gribsø;Gribsø;Gribsø;8601407;;55.987232;12.302227;DK;Europe/Co
 TN8601409;gare;Græsted;Græsted;Græsted;8601409;;56.072892;12.28678;DK;Europe/Copenhagen;Q494827;DSB;;nom;974395704;Q12314467;;;000008601409;Græsted
 TN8601411;gare;Helsinge;Helsinge;Helsinge;8601411;;56.02312;12.205455;DK;Europe/Copenhagen;Q494827;DSB;;nom;30334748;Q12316163;;;000008601411;Helsinge
 TN8601417;gare;Holløse;Holløse;Holløse;8601417;;56.059526;12.117284;DK;Europe/Copenhagen;Q494827;DSB;;nom;270507353;Q12317108;;;000008601417;Holløse
-TN8601421;gare;Kagerup St. (Hillerød);Kagerup St. (Hillerød);Kagerup St. (Hillerød);8601421;;55.997578;12.285833;DK;Europe/Copenhagen;Q494827;DSB;;gtfs;;;;;000008601421;Kagerup St. (Hillerød)
+TN8601421;gare;Kagerup St. (Hillerød);Kagerup St. (Hillerød);Kagerup St. (Hillerød);8601421;;55.997578;12.285833;DK;Europe/Copenhagen;Q494827;DSB;;gtfs;;;;;000008601421;Kagerup
 TN8601424;gare;Troldebakkerne;Troldebakkerne;Troldebakkerne;8601424;;56.032266;12.190365;DK;Europe/Copenhagen;Q494827;DSB;;nom;9349973613;Q110015791;;;000008601424;Troldebakkerne
-TN8601427;gare;Mårum (Græsted-Gilleleje);Mårum (Græsted-Gilleleje);Mårum (Græsted-Gilleleje);8601427;;56.030727;12.317024;DK;Europe/Copenhagen;Q494827;DSB;;gtfs;;;;;000008601427;Mårum (Græsted-Gilleleje)
+TN8601427;gare;Mårum (Græsted-Gilleleje);Mårum (Græsted-Gilleleje);Mårum (Græsted-Gilleleje);8601427;;56.030727;12.317024;DK;Europe/Copenhagen;Q494827;DSB;;gtfs;;;;;000008601427;Mårum
 TN8601428;gare;Græsted syd;Græsted syd;Græsted syd;8601428;;56.063203;12.295638;DK;Europe/Copenhagen;Q494827;DSB;;nom;409130897;Q12314468;;;000008601428;Græsted Syd
 TN8601429;gare;Pårup;Pårup;Pårup;8601429;;56.100776;12.301394;DK;Europe/Copenhagen;Q494827;DSB;;nom;974079715;Q12332625;;;000008601429;Pårup
 TN8601431;gare;Saltrup;Saltrup;Saltrup;8601431;;56.054409;12.321828;DK;Europe/Copenhagen;Q494827;DSB;;nom;982618713;Q12334411;;;000008601431;Saltrup
@@ -339,9 +339,9 @@ TN8601437;gare;Tisvildeleje;Tisvildeleje;Tisvildeleje;8601437;;56.05939;12.07798
 TN8601439;gare;Vejby;Vejby;Vejby;8601439;;56.062536;12.136326;DK;Europe/Copenhagen;Q494827;DSB;;nom;30334728;Q12343746;;;000008601439;Vejby
 TN8601443;gare;Ørby;Ørby;Ørby;8601443;;56.055691;12.162618;DK;Europe/Copenhagen;Q494827;DSB;;nom;30334737;Q12342018;;;000008601443;Ørby
 TN8601601;gare;Dronningmølle;Dronningmølle;Dronningmølle;8601601;;56.097632;12.387563;DK;Europe/Copenhagen;Q494827;DSB;;nom;3378132455;Q12308992;;;000008601601;Dronningmølle
-TN8601603;gare;Firhøj St. (Gilleleje);Firhøj St. (Gilleleje);Firhøj St. (Gilleleje);8601603;;56.098237;12.355886;DK;Europe/Copenhagen;Q494827;DSB;;gtfs;;;;;000008601603;Firhøj St. (Gilleleje)
+TN8601603;gare;Firhøj St. (Gilleleje);Firhøj St. (Gilleleje);Firhøj St. (Gilleleje);8601603;;56.098237;12.355886;DK;Europe/Copenhagen;Q494827;DSB;;gtfs;;;;;000008601603;Firhøj
 TN8601604;gare;Gilleleje Øst;Gilleleje Øst;Gilleleje Øst;8601604;;56.122592;12.30917;DK;Europe/Copenhagen;Q494827;DSB;;nom;1106552903;Q12313889;;;000008601604;Gilleleje Øst
-TN8601606;gare;Grønnehave St. (Helsingør);Grønnehave St. (Helsingør);Grønnehave St. (Helsingør);8601606;;56.04035;12.610912;DK;Europe/Copenhagen;Q511546;DSB;;gtfs;;;;;000008601606;Grønnehave St. (Helsingør)
+TN8601606;gare;Grønnehave St. (Helsingør);Grønnehave St. (Helsingør);Grønnehave St. (Helsingør);8601606;;56.04035;12.610912;DK;Europe/Copenhagen;Q511546;DSB;;gtfs;;;;;000008601606;Grønnehave
 TN8601607;gare;Hellebæk;Hellebæk;Hellebæk;8601607;;56.066616;12.554024;DK;Europe/Copenhagen;Q511546;DSB;;nom;1029779166;Q12316088;;;000008601607;Hellebæk
 TN8601613;gare;Hornbæk;Hornbæk;Hornbæk;8601613;;56.089147;12.459751;DK;Europe/Copenhagen;Q511546;DSB;;nom;973877157;Q12317219;;;000008601613;Hornbæk
 TN8601615;gare;Horneby Sand;Horneby Sand;Horneby Sand;8601615;;56.089918;12.435309;DK;Europe/Copenhagen;Q511546;DSB;;nom;974277027;Q12317225;;;000008601615;Horneby Sand
@@ -352,7 +352,7 @@ TN8601623;gare;Marienlyst;Marienlyst;Marienlyst;8601623;;56.043286;12.602338;DK;
 TN8601625;gare;Saunte;Saunte;Saunte;8601625;;56.077001;12.485569;DK;Europe/Copenhagen;Q511546;DSB;;nom;974278697;Q12334696;;;000008601625;Saunte
 TN8601627;gare;Skibstrup St;Skibstrup St;Skibstrup St;8601627;;56.078389;12.51314;DK;Europe/Copenhagen;Q511546;DSB;;nom;981794046;Q12335647;;;000008601627;Skibstrup
 TN8601630;gare;Stæremosen;Stæremosen;Stæremosen;8601630;;56.112207;12.318846;DK;Europe/Copenhagen;Q494827;DSB;;nom;3378133411;Q12337609;;;000008601630;Stæremosen
-TN8601631;gare;Søborg St. (Gilleleje);Søborg St. (Gilleleje);Søborg St. (Gilleleje);8601631;;56.100491;12.333787;DK;Europe/Copenhagen;Q494827;DSB;;gtfs;;;;;000008601631;Søborg St. (Gilleleje)
+TN8601631;gare;Søborg St. (Gilleleje);Søborg St. (Gilleleje);Søborg St. (Gilleleje);8601631;;56.100491;12.333787;DK;Europe/Copenhagen;Q494827;DSB;;gtfs;;;;;000008601631;Søborg
 TN8601633;gare;Ålsgårde;Ålsgårde;Ålsgårde;8601633;;56.075;12.538316;DK;Europe/Copenhagen;Q511546;DSB;;nom;1029779062;Q15280883;;;000008601633;Ålsgårde
 TN8601705;gare;Brødeskov;Brødeskov;Brødeskov;8601705;;55.893549;12.279527;DK;Europe/Copenhagen;Q221394;DSB;;nom;998155928;Q12304533;;;000008601705;Brødeskov
 TN8601707;gare;Dyssekilde;Dyssekilde;Dyssekilde;8601707;;55.985424;11.942738;DK;Europe/Copenhagen;Q505130;DSB;;nom;2125774244;Q12309132;;;000008601707;Dyssekilde
@@ -401,7 +401,7 @@ TN8603001;gare;Brede;Brede;Brede;8603001;;55.793725;12.500822;DK;Europe/Copenhag
 TN8603003;gare;Fuglevad;Fuglevad;Fuglevad;8603003;;55.784963;12.497364;DK;Europe/Copenhagen;Q493826;DSB;;nom;28321897;Q12313148;;;000008603003;Fuglevad
 TN8603007;gare;Lyngby Lokal;Lyngby Lokal;Lyngby Lokal;8603007;;55.773917;12.505606;DK;Europe/Copenhagen;Q493826;DSB;;nom;28321846;Q12325241;;;000008603007;Lyngby Lokal
 TN8603009;gare;Nærum;Nærum;Nærum;8603009;;55.813874;12.528191;DK;Europe/Copenhagen;Q511949;DSB;;nom;5767992044;Q12329544;;;000008603009;Nærum
-TN8603010;gare;Nørgaardsvej;Nørgaardsvej;Nørgaardsvej;8603010;;55.770628;12.513124;DK;Europe/Copenhagen;Q493826;DSB;;nom;3626973487;Q12329622;;;000008603010;Nørgaardsvej
+TN8603010;gare;Nørgaardsvej;Nørgaardsvej;Nørgaardsvej;8603010;;55.770628;12.513124;DK;Europe/Copenhagen;Q493826;DSB;;nom;3626973487;Q12329622;;;000008603010;Nørgaardsvej St. (Nørregårdsvej St.)
 TN8603011;gare;Ravnholm;Ravnholm;Ravnholm;8603011;;55.802056;12.519623;DK;Europe/Copenhagen;Q493826;DSB;;nom;28321948;Q12332992;;;000008603011;Ravnholm
 TN8603013;gare;Ørholm;Ørholm;Ørholm;8603013;;55.799759;12.509784;DK;Europe/Copenhagen;Q493826;DSB;;nom;28321940;Q12342048;;;000008603013;Ørholm
 TN8603505;gare;Asnæs;Asnæs;Asnæs;8603505;;55.808577;11.499574;DK;Europe/Copenhagen;Q1425064;DSB;;nom;996203382;Q12302338;;;000008603505;Asnæs
@@ -463,3 +463,5 @@ TN8604825;gare;Thyborøn;Thyborøn;Thyborøn;8604825;;56.704123;8.214716;DK;Euro
 TN8604828;gare;Victoria Street Station;Victoria Street Station;Victoria Street Station;8604828;;56.577542;8.143115;DK;Europe/Copenhagen;Q502644;DSB;;nom;502869881;Q12343913;;;000008604828;Victoria Street Station
 TN8604829;gare;Vrist;Vrist;Vrist;8604829;;56.601595;8.1484;DK;Europe/Copenhagen;Q502644;DSB;;nom;499503680;Q12344084;;;000008604829;Vrist
 TN8604831;gare;Sprogøvej;Sprogøvej;Sprogøvej;8604831;;56.692238;8.209757;DK;Europe/Copenhagen;Q502644;DSB;;nom;7765449582;Q17338657;;;000008604831;Sprogøvej
+TN8651611;gare;Ringsted St. (togbus);Ringsted St. (togbus);Ringsted St. (togbus);8651611;;55.438204;11.785603;DK;Europe/Copenhagen;Q503116;DSB;;gtfs;;;;;000008651611;Ringsted St. (togbus)
+TN8657797;gare;Køge Nord St. (togbus);Køge Nord St. (togbus);Køge Nord St. (togbus);8657797;;55.499559;12.171513;DK;Europe/Copenhagen;Q504664;DSB;;gtfs;;;;;000008657797;Køge Nord St. (togbus)

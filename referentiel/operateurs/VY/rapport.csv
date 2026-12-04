@@ -1,0 +1,28 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNVY-nsr-stopplace-136;NSR:StopPlace:136;Skien;Skien;gtfs;;;Skien;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-27;NSR:StopPlace:27;Rånåsfoss;Rånåsfoss;gtfs;;;Nes;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-374;NSR:StopPlace:374;Göteborg Centralstation;Göteborg Centralstation;gtfs;;;Göteborg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-425;NSR:StopPlace:425;Vinstra;Vinstra;gtfs;;;Nord-Fron;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM9962541815;NSR:StopPlace:45;Reinunga;Reinunga haldeplass;nom;0.006;Reinunga haldeplass;Aurland;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM5526332036;NSR:StopPlace:535;Kjosfossen;Kjosfossen holdeplass;nom;0.013;Kjosfossen haldeplass;Aurland;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNVY-nsr-stopplace-559;NSR:StopPlace:559;Åmotfors;Åmotfors;gtfs;;;Eda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-58392;NSR:StopPlace:58392;Malmö Centralstation;Malmö Centralstation;gtfs;;;Malmö;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-58623;NSR:StopPlace:58623;Katrineholm Centralstation;Katrineholm Centralstation;gtfs;;;Katrineholm;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-58635;NSR:StopPlace:58635;Stockholm Centralstation;Stockholm Centralstation;gtfs;;;Stockholm;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-59392;NSR:StopPlace:59392;Västerås Centralstation;Västerås Centralstation;gtfs;;;Västerås;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-623;NSR:StopPlace:623;Karlstad Centralstation;Karlstad Centralstation;gtfs;;;Karlstad;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-63185;NSR:StopPlace:63185;Helsingborg Centralstation;Helsingborg Centralstation;gtfs;;;Helsingborg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-63189;NSR:StopPlace:63189;Halmstad Centralstation;Halmstad Centralstation;gtfs;;;Halmstad;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-634;NSR:StopPlace:634;Degerfors;Degerfors;gtfs;;;Degerfors;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-681;NSR:StopPlace:681;Trollhättan Centralstation;Trollhättan Centralstation;gtfs;;;Trollhättan;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVY-nsr-stopplace-199;NSR:StopPlace:199;Moi;Moi;gtfs;;;Lund;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM5526331842;NSR:StopPlace:161;Lønsdal;Lønsdal / Luonosvágge (Lønsdalen);nom;0.003;Lønsdal / Luonosvágge (Lønsdalen);Saltdal;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM5526331918;NSR:StopPlace:173;Majavatn;Majavatn stasjon;nom;0.027;Majavatn / Maajehjaevrie;Grane;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM5526332225;NSR:StopPlace:176;Fauske;Fauske / Fuossko;nom;0.003;Fauske / Fuossko;Fauske;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM5526332068;NSR:StopPlace:195;Mo i Rana;Mo i Rana stasjon;nom;0.025;Mo i Rana / Måefie;Rana;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM5526331862;NSR:StopPlace:214;Melhus skysstasjon;Melhus holdeplass;nom;0.004;Melhus;Melhus;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNVY-nsr-stopplace-332;NSR:StopPlace:332;Os;Os;gtfs;;;Os;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM1928128732;NSR:StopPlace:456;Trondheim lufthavn;Trondheim lufthavn (Værnes);nom;0.021;Trondheim lufthavn (Værnes);Stjørdal;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7601388;NSR:StopPlace:507;Bodø;Bodø stasjon - Bådådjo ruovdderahtestasjåvnnå;nom;0.005;Bodø - Bådåddjo;Bodø;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM4746750336;NSR:StopPlace:673;Snåsa;Snåsa stasjon;nom;0.003;Snåsa - Snåase;Snåsa;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM5715348828;NSR:StopPlace:77;Røkland;Røkland holdeplass;nom;0.037;Røkland / Rævkka;Saltdal;wikidata;vérifier que la gare OSM est la bonne (nom différent)

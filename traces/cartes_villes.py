@@ -82,6 +82,8 @@ OPERATORS = {            # couleur, nom affiché
     "TRAVELSKI": ("#93c5fd", "Travelski Night Express"),
     "ZOU": ("#facc15", "ZOU ! Intermétropole"),
     "DSB": ("#fb7185", "DSB"),
+    "VY": ("#e11d48", "Vy"),
+    "SJ": ("#2563eb", "SJ"),
     "SKANETRAFIKEN": ("#f472b6", "Öresundståg"),
     "SNALLTAGET": ("#a78bfa", "Snälltåget"),
     "LTG_LINK": ("#fbbf24", "LTG Link"),

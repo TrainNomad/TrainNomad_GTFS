@@ -1,0 +1,496 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TN7400025;gare;Storlien;Storlien;Storlien;7400025;;63.316262;12.099894;SE;Europe/Stockholm;Q271153;VY;;nom;8494472482;Q3082277;;;NSR:StopPlace:591;Storlien
+TN7400055;gare;Södertälje syd övre;Södertälje Syd;Södertälje Syd;7400055;;59.162555;17.645767;SE;Europe/Stockholm;Q26518;VY;;nom;43487870;Q3429432;;;NSR:StopPlace:58660;Södertälje syd
+TN7400072;gare;Enköping;Enköping;Enköping;7400072;;59.644619;17.088268;SE;Europe/Stockholm;Q509568;VY;;nom;10948526767;Q19800871;;;NSR:StopPlace:63027;Enköping
+TN7400077;gare;Hallsberg;Hallsberg;Hallsberg;7400077;;59.06712;15.110798;SE;Europe/Stockholm;Q508180;VY;;nom;4290856989;Q54324;;XVHA;NSR:StopPlace:184;Hallsberg
+TN7400120;gare;Lund centralstation;Lund centralstation;Lund centralstation;7400120;;55.706725;13.186384;SE;Europe/Stockholm;Q2167;VY;;nom;5248540702;Q766707;;;NSR:StopPlace:63180;Lund Centralstation
+TN7400133;gare;Örebro centralstation;Örebro centralstation;Örebro centralstation;7400133;;59.278019;15.210671;SE;Europe/Stockholm;Q25732;VY;;nom;8137601572;Q8079003;;;NSR:StopPlace:570;Örebro Centralstation
+TN7400167;gare;Köping;Köping;Köping;7400167;;59.505956;16.007392;SE;Europe/Stockholm;Q42009;VY;;nom;13756732937;Q109681357;;;NSR:StopPlace:63030;Köping
+TN7400206;gare;Kil;Kil;Kil;7400206;;59.50478;13.315873;SE;Europe/Stockholm;Q499393;VY;;nom;3002644717;Q15506125;;;NSR:StopPlace:525;Kil
+TN7400221;gare;Arvika;Arvika;Arvika;7400221;;59.653509;12.591341;SE;Europe/Stockholm;Q511365;VY;;nom;304891750;Q11959252;;;NSR:StopPlace:405;Arvika
+TN7400222;gare;Kristinehamn;Kristinehamn;Kristinehamn;7400222;;59.317251;14.107583;SE;Europe/Stockholm;Q510364;VY;;nom;8115368640;Q15493980;;;NSR:StopPlace:598;Kristinehamn
+TN7400262;gare;Arboga;Arboga;Arboga;7400262;;59.397109;15.840705;SE;Europe/Stockholm;Q431271;VY;;nom;9489335459;Q77700211;;;NSR:StopPlace:63029;Arboga
+TN7400620;gare;Charlottenberg;Charlottenberg;Charlottenberg;7400620;;59.884127;12.298093;SE;Europe/Stockholm;Q498447;VY;;nom;251357455;Q83037;;;NSR:StopPlace:615;Charlottenberg
+TN7400660;gare;Bålsta;Bålsta;Bålsta;7400660;;59.568474;17.533535;SE;Europe/Stockholm;Q511253;VY;;nom;13031967127;Q15580475;;;NSR:StopPlace:63028;Bålsta
+TN7600100;gare;Oslo sentralstasjon;Oslo Central Station;Oslo S;7600100;;59.911025;10.753138;NO;Europe/Oslo;Q5245991;VY;;nom;660921;Q1410317;;;NSR:StopPlace:337;Oslo S
+TN7600180;gare;Nationaltheatret holdeplass;National Theatre;Nationaltheatret;7600180;;59.914852;10.730217;NO;Europe/Oslo;Q5245991;VY;;nom;26681684;Q1773147;;;NSR:StopPlace:288;Nationaltheatret
+TN7600200;gare;Bryn stasjon;Bryn;Bryn;7600200;;59.908389;10.819438;NO;Europe/Oslo;Q5245991;VY;;nom;2011317766;Q764143;;;NSR:StopPlace:529;Bryn
+TN7600202;gare;Grorud stasjon;Grorud;Grorud;7600202;;59.949879;10.887902;NO;Europe/Oslo;Q5245991;VY;;nom;690171777;Q892345;;;NSR:StopPlace:359;Grorud
+TN7600203;gare;Høybråten holdeplass;Høybråten;Høybråten;7600203;;59.947995;10.92762;NO;Europe/Oslo;Q5245991;VY;;nom;2012791852;Q978711;;;NSR:StopPlace:313;Høybråten
+TN7600204;gare;Lørenskog stasjon;Lørenskog;Lørenskog;7600204;;59.944821;10.945155;NO;Europe/Oslo;Q57860;VY;;nom;2012791855;Q3096943;;;NSR:StopPlace:163;Lørenskog
+TN7600205;gare;Fjellhamar stasjon;Fjellhamar;Fjellhamar;7600205;;59.94071;10.981817;NO;Europe/Oslo;Q57860;VY;;nom;2012791843;Q891917;;;NSR:StopPlace:208;Fjellhamar
+TN7600206;gare;Strømmen stasjon;Strømmen;Strømmen;7600206;;59.94946;11.001906;NO;Europe/Oslo;Q60806432;VY;;nom;5526331866;Q892095;;;NSR:StopPlace:716;Strømmen
+TN7600207;gare;Lillestrøm stasjon;Lillestrøm;Lillestrøm;7600207;;59.953415;11.045153;NO;Europe/Oslo;Q60806432;VY;;nom;3088222120;Q172289;;;NSR:StopPlace:451;Lillestrøm
+TN7600208;gare;Leirsund holdeplass;Leirsund;Leirsund;7600208;;59.999957;11.087046;NO;Europe/Oslo;Q60806432;VY;;nom;721744992;Q891923;;;NSR:StopPlace:475;Leirsund
+TN7600209;gare;Frogner stasjon;Frogner;Frogner;7600209;;60.022807;11.103181;NO;Europe/Oslo;Q60806432;VY;;nom;5720557869;Q866539;;;NSR:StopPlace:255;Frogner
+TN7600211;gare;Kløfta stasjon;Kløfta;Kløfta;7600211;;60.075343;11.13915;NO;Europe/Oslo;Q57917;VY;;nom;2409183972;Q867310;;;NSR:StopPlace:553;Kløfta
+TN7600212;gare;Jessheim stasjon;Jessheim;Jessheim;7600212;;60.142311;11.176861;NO;Europe/Oslo;Q57917;VY;;nom;2409183970;Q979157;;;NSR:StopPlace:344;Jessheim
+TN7600213;gare;Hauerseter stasjon;Hauerseter;Hauerseter;7600213;;60.184611;11.195658;NO;Europe/Oslo;Q57917;VY;;nom;5720557902;Q798543;;;NSR:StopPlace:268;Hauerseter
+TN7600216;gare;Eidsvoll stasjon;Eidsvoll;Eidsvoll;7600216;;60.329676;11.247669;NO;Europe/Oslo;Q57080;VY;;nom;2411364285;Q195406;;;NSR:StopPlace:159;Eidsvoll
+TN7600220;gare;Oslo lufthavn stasjon;Oslo Airport;Oslo lufthavn;7600220;;60.19315;11.096816;NO;Europe/Oslo;Q57917;VY;;nom;2410171846;Q3356558;;;NSR:StopPlace:269;Oslo lufthavn
+TN7600222;gare;Eidsvoll verk holdeplass;Eidsvoll verk;Eidsvoll verk;7600222;;60.287864;11.169407;NO;Europe/Oslo;Q57080;VY;;nom;2411364279;Q5348845;;;NSR:StopPlace:166;Eidsvoll verk
+TN7600303;gare;Fetsund stasjon;Fetsund;Fetsund;7600303;;59.927063;11.162348;NO;Europe/Oslo;Q60806432;VY;;nom;5720557907;Q4352324;;;NSR:StopPlace:186;Fetsund
+TN7600305;gare;Sørumsand stasjon;Sørumsand;Sørumsand;7600305;;59.985827;11.240836;NO;Europe/Oslo;Q60806432;VY;;nom;5720557891;Q4474171;;;NSR:StopPlace:640;Sørumsand
+TN7600307;gare;Blaker stasjon;Blaker;Blaker;7600307;;60.004915;11.301349;NO;Europe/Oslo;Q60806432;VY;;nom;5526331879;Q4474138;;;NSR:StopPlace:487;Blaker
+TN7600309;gare;Haga stasjon;Haga;Haga;7600309;;60.053742;11.373128;NO;Europe/Oslo;Q488026;VY;;nom;5526331881;Q4562757;;;NSR:StopPlace:51;Haga
+TN7600310;gare;Bodung holdeplass;Bodung;Bodung;7600310;;60.085107;11.419931;NO;Europe/Oslo;Q488026;VY;;nom;5526332057;Q4474220;;;NSR:StopPlace:512;Bodung
+TN7600311;gare;Årnes stasjon;Årnes;Årnes;7600311;;60.123637;11.464874;NO;Europe/Oslo;Q488026;VY;;nom;5720557910;Q4474209;;;NSR:StopPlace:540;Årnes
+TN7600315;gare;Skarnes stasjon;Skarnes;Skarnes;7600315;;60.25386;11.680403;NO;Europe/Oslo;Q48615;VY;;nom;5720557882;Q4474198;;;NSR:StopPlace:123;Skarnes
+TN7600318;gare;Kongsvinger stasjon;Kongsvinger;Kongsvinger;7600318;;60.187508;12.003596;NO;Europe/Oslo;Q109499;VY;;nom;5720557880;Q4503384;;;NSR:StopPlace:635;Kongsvinger
+TN7600358;gare;Upsete holdeplass;Upsete;Upsete;7600358;;60.725287;7.011658;NO;Europe/Oslo;Q486700;VY;;nom;33055255;;;;NSR:StopPlace:349;Upsete
+TN7600443;gare;Ljosanbotn holdeplass;Ljosanbotn;Ljosanbotn;7600443;;60.708796;6.900979;NO;Europe/Oslo;Q109031;VY;;nom;5526332091;;;;NSR:StopPlace:439;Ljosanbotn
+TN7600501;gare;Nordstrand holdeplass;Nordstrand;Nordstrand;7600501;;59.863525;10.78583;NO;Europe/Oslo;Q5245991;VY;;nom;2811385243;Q1777943;;;NSR:StopPlace:279;Nordstrand
+TN7600502;gare;Ljan holdeplass;Ljan;Ljan;7600502;;59.85278;10.784992;NO;Europe/Oslo;Q5245991;VY;;nom;5720557905;Q1778948;;;NSR:StopPlace:433;Ljan
+TN7600503;gare;Hauketo holdeplass;Hauketo;Hauketo;7600503;;59.846011;10.803111;NO;Europe/Oslo;Q5245991;VY;;nom;2809399640;Q1777504;;;NSR:StopPlace:287;Hauketo
+TN7600504;gare;Kolbotn stasjon;Kolbotn;Kolbotn;7600504;;59.810726;10.801122;NO;Europe/Oslo;Q45303406;VY;;nom;5649073884;Q1777750;;;NSR:StopPlace:572;Kolbotn
+TN7600507;gare;Langhus stasjon;Langhus;Langhus;7600507;;59.749673;10.836611;NO;Europe/Oslo;Q45303406;VY;;nom;5720557889;Q1777678;;;NSR:StopPlace:375;Langhus
+TN7600508;gare;Ski stasjon;Ski;Ski;7600508;;59.719033;10.83428;NO;Europe/Oslo;Q45303406;VY;;nom;5460200898;Q1779005;;;NSR:StopPlace:127;Ski
+TN7600510;gare;Ås stasjon;Ås;Ås;7600510;;59.663043;10.794491;NO;Europe/Oslo;Q54062;VY;;nom;5720557893;Q728979;;;NSR:StopPlace:547;Ås
+TN7600511;gare;Vestby stasjon;Vestby;Vestby;7600511;;59.603518;10.748352;NO;Europe/Oslo;Q57918;VY;;nom;5720557904;Q1778918;;;NSR:StopPlace:384;Vestby
+TN7600513;gare;Kambo stasjon;Kambo;Kambo;7600513;;59.477645;10.692322;NO;Europe/Oslo;Q13418001;VY;;nom;306215792;Q1777930;;;NSR:StopPlace:513;Kambo
+TN7600516;gare;Moss stasjon;Moss;Moss;7600516;;59.431954;10.657342;NO;Europe/Oslo;Q13418001;VY;;nom;5720557915;Q1777558;;;NSR:StopPlace:203;Moss
+TN7600518;gare;Rygge stasjon;Rygge;Rygge;7600518;;59.377968;10.748022;NO;Europe/Oslo;Q13418001;VY;;nom;2408227290;Q1778999;;;NSR:StopPlace:70;Rygge
+TN7600519;gare;Råde stasjon;Råde;Råde;7600519;;59.347424;10.865418;NO;Europe/Oslo;Q483906;VY;;nom;5720559124;Q1778903;;;NSR:StopPlace:84;Råde
+TN7600522;gare;Fredrikstad stasjon;Fredrikstad;Fredrikstad;7600522;;59.208993;10.950307;NO;Europe/Oslo;Q10498783;VY;;nom;5526331839;Q1777898;;;NSR:StopPlace:239;Fredrikstad
+TN7600527;gare;Sarpsborg stasjon;Sarpsborg;Sarpsborg;7600527;;59.286221;11.117763;NO;Europe/Oslo;Q10661956;VY;;nom;2408227293;Q1777653;;;NSR:StopPlace:94;Sarpsborg
+TN7600528;gare;Kråkstad stasjon;Kråkstad;Kråkstad;7600528;;59.683395;10.890903;NO;Europe/Oslo;Q45303406;VY;;nom;5720557859;Q1778956;;;NSR:StopPlace:617;Kråkstad
+TN7600530;gare;Tomter stasjon;Tomter;Tomter;7600530;;59.659828;11.002628;NO;Europe/Oslo;Q42293305;VY;;nom;5720559121;Q1778930;;;NSR:StopPlace:667;Tomter
+TN7600532;gare;Spydeberg stasjon;Spydeberg;Spydeberg;7600532;;59.620794;11.079339;NO;Europe/Oslo;Q42293305;VY;;nom;5720557884;Q1777743;;;NSR:StopPlace:691;Spydeberg
+TN7600533;gare;Askim stasjon;Askim;Askim;7600533;;59.581751;11.163087;NO;Europe/Oslo;Q42293305;VY;;nom;5720559127;Q1777912;;;NSR:StopPlace:412;Askim
+TN7600534;gare;Slitu holdeplass;Slitu;Slitu;7600534;;59.566886;11.262081;NO;Europe/Oslo;Q42293305;VY;;nom;5720557870;Q1777696;;;NSR:StopPlace:654;Slitu
+TN7600536;gare;Mysen stasjon;Mysen;Mysen;7600536;;59.553783;11.324032;NO;Europe/Oslo;Q42293305;VY;;nom;5720559123;Q1778011;;;NSR:StopPlace:226;Mysen
+TN7600537;gare;Eidsberg holdeplass;Eidsberg;Eidsberg;7600537;;59.513551;11.303786;NO;Europe/Oslo;Q42293305;VY;;nom;5720557899;Q1777687;;;NSR:StopPlace:63;Eidsberg
+TN7600539;gare;Rakkestad stasjon;Rakkestad;Rakkestad;7600539;;59.427125;11.339398;NO;Europe/Oslo;Q483969;VY;;nom;5720557877;Q1777766;;;NSR:StopPlace:64;Rakkestad
+TN7600546;gare;Halden stasjon;Halden;Halden;7600546;;59.119974;11.383354;NO;Europe/Oslo;Q109042;VY;;nom;5720557883;Q1778979;;;NSR:StopPlace:192;Halden
+TN7600600;gare;Tøyen holdeplass;Tøyen;Tøyen;7600600;;59.92096;10.780678;NO;Europe/Oslo;Q5245991;VY;;nom;5526331908;Q3815297;;;NSR:StopPlace:339;Tøyen
+TN7600601;gare;Grefsen stasjon;Grefsen;Grefsen;7600601;;59.941816;10.780436;NO;Europe/Oslo;Q5245991;VY;;nom;5720557901;Q3603459;;;NSR:StopPlace:343;Grefsen
+TN7600603;gare;Kjelsås stasjon;Kjelsås;Kjelsås;7600603;;59.966062;10.78303;NO;Europe/Oslo;Q5245991;VY;;nom;5720557871;Q607303;;;NSR:StopPlace:530;Kjelsås
+TN7600605;gare;Movatn stasjon;Movatn;Movatn;7600605;;60.037828;10.813006;NO;Europe/Oslo;Q5245991;VY;;nom;2901483147;Q4121007;;;NSR:StopPlace:218;Movatn
+TN7600606;gare;Nittedal stasjon;Nittedal;Nittedal;7600606;;60.058275;10.864475;NO;Europe/Oslo;Q57865;VY;;nom;5720557862;Q4121006;;;NSR:StopPlace:267;Nittedal
+TN7600607;gare;Åneby stasjon;Åneby;Åneby;7600607;;60.085464;10.862759;NO;Europe/Oslo;Q57865;VY;;nom;5720557897;Q3443650;;;NSR:StopPlace:502;Åneby
+TN7600608;gare;Hakadal stasjon;Hakadal;Hakadal;7600608;;60.117342;10.829446;NO;Europe/Oslo;Q57865;VY;;nom;5720557874;Q3443569;;;NSR:StopPlace:61;Hakadal
+TN7600612;gare;Grua stasjon;Grua;Grua;7600612;;60.259057;10.664948;NO;Europe/Oslo;Q488398;VY;;nom;5720557906;Q5239013;;;NSR:StopPlace:365;Grua
+TN7600613;gare;Roa stasjon;Roa;Roa;7600613;;60.283492;10.620933;NO;Europe/Oslo;Q488398;VY;;nom;5720557913;Q3441087;;;NSR:StopPlace:46;Roa
+TN7600614;gare;Lunner holdeplass;Lunner;Lunner;7600614;;60.304825;10.584533;NO;Europe/Oslo;Q488398;VY;;nom;5720557911;Q1799130;;;NSR:StopPlace:494;Lunner
+TN7600615;gare;Gran stasjon;Gran;Gran;7600615;;60.358849;10.569894;NO;Europe/Oslo;Q501518;VY;;nom;5720557916;Q3428028;;;NSR:StopPlace:338;Gran
+TN7600616;gare;Jaren stasjon;Jaren;Jaren;7600616;;60.392944;10.555777;NO;Europe/Oslo;Q501518;VY;;nom;5720557917;Q3441070;;;NSR:StopPlace:336;Jaren
+TN7600617;gare;Bleiken holdeplass;Bleiken;Bleiken;7600617;;60.468648;10.500459;NO;Europe/Oslo;Q501518;VY;;nom;5720557881;Q3428017;;;NSR:StopPlace:478;Bleiken
+TN7600620;gare;Eina stasjon;Eina;Eina;7600620;;60.630319;10.597494;NO;Europe/Oslo;Q48717;VY;;nom;5720557885;Q4141236;;;NSR:StopPlace:105;Eina
+TN7600621;gare;Reinsvoll holdeplass;Reinsvoll;Reinsvoll;7600621;;60.678983;10.616454;NO;Europe/Oslo;Q48717;VY;;nom;5720557866;Q4141614;;;NSR:StopPlace:67;Reinsvoll
+TN7600622;gare;Raufoss stasjon;Raufoss;Raufoss;7600622;;60.722241;10.613501;NO;Europe/Oslo;Q48717;VY;;nom;5720557865;Q4141743;;;NSR:StopPlace:15;Raufoss
+TN7600626;gare;Gjøvik stasjon;Gjøvik;Gjøvik;7600626;;60.797008;10.694541;NO;Europe/Oslo;Q108031;VY;;nom;5720557887;Q211592;;;NSR:StopPlace:302;Gjøvik
+TN7600720;gare;Moelv stasjon;Moelv;Moelv;7600720;;60.92962;10.698954;NO;Europe/Oslo;Q113466;VY;;nom;5720557876;Q1778817;;;NSR:StopPlace:191;Moelv
+TN7600928;gare;Tynset stasjon;Tynset;Tynset;7600928;;62.274763;10.776248;NO;Europe/Oslo;Q488779;VY;;nom;5526332067;Q3097916;;;NSR:StopPlace:699;Tynset
+TN7601017;gare;Singsås stasjon;Singsås;Singsås;7601017;;62.95622;10.729336;NO;Europe/Oslo;Q492244;VY;;nom;5720559126;Q63799;;;NSR:StopPlace:118;Singsås
+TN7601122;gare;Heimdal stasjon;Heimdal;Heimdal;7601122;;63.350835;10.357723;NO;Europe/Oslo;Q25804;VY;;nom;5526331872;Q723495;;;NSR:StopPlace:210;Heimdal
+TN7601123;gare;Selsbakk stasjon;Selsbakk;Selsbakk;7601123;;63.389396;10.373356;NO;Europe/Oslo;Q25804;VY;;nom;5526332025;Q591002;;;NSR:StopPlace:155;Selsbakk
+TN7601124;gare;Marienborg holdeplass;Marienborg;Marienborg;7601124;;63.418648;10.382684;NO;Europe/Oslo;Q25804;VY;;nom;941370331;Q723326;;;NSR:StopPlace:618;Marienborg
+TN7601126;gare;Trondheim sentralstasjon;Trondheim Central Station;Trondheim S;7601126;;63.436597;10.399955;NO;Europe/Oslo;Q25804;VY;;nom;5526332028;Q3095584;;XOT;NSR:StopPlace:659;Trondheim S
+TN7601127;gare;Lerkendal holdeplass;Lerkendal;Lerkendal;7601127;;63.413891;10.409262;NO;Europe/Oslo;Q25804;VY;;nom;5526331871;Q723534;;;NSR:StopPlace:469;Lerkendal
+TN7601201;gare;Leangen stasjon;Leangen;Leangen;7601201;;63.437586;10.461462;NO;Europe/Oslo;Q25804;VY;;nom;5526331898;Q723487;;;NSR:StopPlace:393;Leangen
+TN7601203;gare;Ranheim stasjon;Ranheim;Ranheim;7601203;;63.428039;10.534658;NO;Europe/Oslo;Q25804;VY;;nom;5526331487;Q17195009;;;NSR:StopPlace:33;Ranheim
+TN7601208;gare;Hell stasjon;Hell;Hell;7601208;;63.446104;10.896668;NO;Europe/Oslo;Q217802;VY;;nom;5526331883;Q1781011;;;NSR:StopPlace:141;Hell
+TN7601388;gare;Bodø stasjon - Bådådjo ruovdderahtestasjåvnnå;Bodø - Bådåddjo;Bodø - Bådåddjo;7601388;;67.286319;14.390816;NO;Europe/Oslo;Q221119;VY;;nom;5526331885;Q1781685;;;NSR:StopPlace:507;Bodø
+TN7601402;gare;Skøyen stasjon;Skøyen;Skøyen;7601402;;59.922429;10.678499;NO;Europe/Oslo;Q5245991;VY;;nom;240488929;Q1965557;;;NSR:StopPlace:152;Skøyen
+TN7601404;gare;Lysaker stasjon;Lysaker;Lysaker;7601404;;59.913445;10.636978;NO;Europe/Oslo;Q57076;VY;;nom;5526332060;Q1966229;;;NSR:StopPlace:157;Lysaker
+TN7601405;gare;Stabekk stasjon;Stabekk;Stabekk;7601405;;59.908049;10.607332;NO;Europe/Oslo;Q57076;VY;;nom;240488207;Q1530887;;;NSR:StopPlace:706;Stabekk
+TN7601406;gare;Høvik stasjon;Høvik;Høvik;7601406;;59.900934;10.582187;NO;Europe/Oslo;Q57076;VY;;nom;240487830;Q1393850;;;NSR:StopPlace:303;Høvik
+TN7601408;gare;Sandvika stasjon;Sandvika;Sandvika;7601408;;59.892595;10.524522;NO;Europe/Oslo;Q57076;VY;;nom;26560744;Q1280378;;;NSR:StopPlace:610;Sandvika
+TN7601413;gare;Asker stasjon;Asker;Asker;7601413;;59.833489;10.43448;NO;Europe/Oslo;Q80593157;VY;;nom;2014813979;Q2037995;;;NSR:StopPlace:418;Asker
+TN7601419;gare;Brakerøya stasjon;Brakerøya;Brakerøya;7601419;;59.743703;10.232815;NO;Europe/Oslo;Q15138612;VY;;nom;2409857393;Q2038007;;;NSR:StopPlace:536;Brakerøya
+TN7601421;gare;Drammen stasjon;Drammen;Drammen;7601421;;59.740157;10.203823;NO;Europe/Oslo;Q15138612;VY;;nom;4352888893;Q196058;;;NSR:StopPlace:11;Drammen
+TN7601505;gare;Holmestrand stasjon;Holmestrand;Holmestrand;7601505;;59.490146;10.310725;NO;Europe/Oslo;Q483871;VY;;nom;5527685977;Q5883698;;;NSR:StopPlace:259;Holmestrand
+TN7601514;gare;Sandefjord stasjon;Sandefjord;Sandefjord;7601514;;59.13542;10.222897;NO;Europe/Oslo;Q13100072;VY;;nom;2824949856;Q4582035;;;NSR:StopPlace:108;Sandefjord
+TN7601600;gare;Gulskogen stasjon;Gulskogen;Gulskogen;7601600;;59.743843;10.160789;NO;Europe/Oslo;Q15138612;VY;;nom;4353505986;Q3330648;;;NSR:StopPlace:18;Gulskogen
+TN7601603;gare;Mjøndalen stasjon;Mjøndalen;Mjøndalen;7601603;;59.750864;10.010844;NO;Europe/Oslo;Q26525;VY;;nom;5720557912;Q3330637;;;NSR:StopPlace:187;Mjøndalen
+TN7601604;gare;Steinberg stasjon;Steinberg;Steinberg;7601604;;59.759524;9.96144;NO;Europe/Oslo;Q26525;VY;;nom;5720557918;Q4566131;;;NSR:StopPlace:91;Steinberg
+TN7601605;gare;Hokksund stasjon;Hokksund;Hokksund;7601605;;59.767265;9.910741;NO;Europe/Oslo;Q110311;VY;;nom;4353513414;Q2378145;;;NSR:StopPlace:245;Hokksund
+TN7601612;gare;Vikersund stasjon;Vikersund;Vikersund;7601612;;59.969149;9.99827;NO;Europe/Oslo;Q484001;VY;;nom;5526332084;Q7929420;;;NSR:StopPlace:429;Vikersund
+TN7601617;gare;Hønefoss stasjon;Hønefoss;Hønefoss;7601617;;60.169279;10.24909;NO;Europe/Oslo;Q110848;VY;;nom;5526332055;Q3577026;;;NSR:StopPlace:158;Hønefoss
+TN7601627;gare;Vestfossen stasjon;Vestfossen;Vestfossen;7601627;;59.734352;9.867345;NO;Europe/Oslo;Q110311;VY;;nom;5720559125;Q2376789;;;NSR:StopPlace:401;Vestfossen
+TN7601628;gare;Darbu stasjon;Darbu;Darbu;7601628;;59.701418;9.799915;NO;Europe/Oslo;Q110311;VY;;nom;5720557898;Q2270756;;;NSR:StopPlace:628;Darbu
+TN7601631;gare;Kongsberg stasjon;Kongsberg;Kongsberg;7601631;;59.672197;9.650559;NO;Europe/Oslo;Q108988;VY;;nom;4353516731;Q2268853;;;NSR:StopPlace:519;Kongsberg
+TN7601810;gare;Nordagutu stasjon;Nordagutu;Nordagutu;7601810;;59.418006;9.322699;NO;Europe/Oslo;Q56405258;VY;;nom;5720557878;Q1783261;;;NSR:StopPlace:263;Nordagutu
+TN7601821;gare;Porsgrunn stasjon;Porsgrunn;Porsgrunn;7601821;;59.140096;9.658597;NO;Europe/Oslo;Q10637941;VY;;nom;5720557908;Q7230415;;;NSR:StopPlace:12;Porsgrunn
+TN7602002;gare;Bø stasjon;Bø;Bø;7602002;;59.409325;9.069541;NO;Europe/Oslo;Q56405258;VY;;nom;5720557900;Q2753937;;;NSR:StopPlace:590;Bø
+TN7602005;gare;Lunde stasjon;Lunde;Lunde;7602005;;59.298848;9.101159;NO;Europe/Oslo;Q2375;VY;;nom;5720557894;Q3096623;;;NSR:StopPlace:501;Lunde
+TN7602103;gare;Drangedal stasjon;Drangedal;Drangedal;7602103;;59.096108;9.064131;NO;Europe/Oslo;Q2367;VY;;nom;5720557879;Q3096407;;;NSR:StopPlace:1;Drangedal
+TN7602105;gare;Neslandsvatn stasjon;Neslandsvatn;Neslandsvatn;7602105;;58.971517;9.156166;NO;Europe/Oslo;Q2367;VY;;nom;5720557890;Q257532;;;NSR:StopPlace:297;Neslandsvatn
+TN7602107;gare;Gjerstad stasjon;Gjerstad;Gjerstad;7602107;;58.86986;9.023335;NO;Europe/Oslo;Q88813;VY;;nom;5720557875;Q3181604;;;NSR:StopPlace:296;Gjerstad
+TN7602113;gare;Nelaug stasjon;Nelaug;Nelaug;7602113;;58.657473;8.630729;NO;Europe/Oslo;Q90601;VY;;nom;5526332095;Q3097189;;;NSR:StopPlace:250;Nelaug
+TN7602124;gare;Vennesla stasjon;Vennesla;Vennesla;7602124;;58.253175;7.967625;NO;Europe/Oslo;Q500227;VY;;nom;5720557895;Q3181364;;;NSR:StopPlace:435;Vennesla
+TN7602130;gare;Kristiansand stasjon;Kristiansand;Kristiansand;7602130;;58.14564;7.987168;NO;Europe/Oslo;Q26772254;VY;;nom;5720557860;Q2454239;;;NSR:StopPlace:609;Kristiansand
+TN7602140;gare;Froland holdeplass;Froland;Froland;7602140;;58.52945;8.654452;NO;Europe/Oslo;Q88810;VY;;nom;5526332050;Q276834;;;NSR:StopPlace:247;Froland
+TN7602142;gare;Rise holdeplass;Rise;Rise;7602142;;58.468606;8.623484;NO;Europe/Oslo;Q2699921;VY;;nom;5720557914;Q251202;;;NSR:StopPlace:35;Rise
+TN7602181;gare;Snartemo stasjon;Snartemo;Snartemo;7602181;;58.331673;7.211586;NO;Europe/Oslo;Q488962;VY;;nom;5720557919;Q3275066;;;NSR:StopPlace:658;Snartemo
+TN7602183;gare;Storekvina holdeplass;Storekvina;Storekvina;7602183;;58.379563;6.958154;NO;Europe/Oslo;Q488747;VY;;nom;5720559122;Q3274736;;;NSR:StopPlace:585;Storekvina
+TN7602232;gare;Mariero holdeplass;Mariero;Mariero;7602232;;58.933305;5.754031;NO;Europe/Oslo;Q25416;VY;;nom;5526331854;Q3609390;;;NSR:StopPlace:206;Mariero
+TN7602234;gare;Stavanger stasjon;Stavanger;Stavanger;7602234;;58.966577;5.732216;NO;Europe/Oslo;Q25416;VY;;nom;5720557872;Q3355141;;;NSR:StopPlace:596;Stavanger
+TN7602313;gare;Nesbyen stasjon;Nesbyen;Nesbyen;7602313;;60.576915;9.112863;NO;Europe/Oslo;Q483986;VY;;nom;5720557886;Q6997199;;;NSR:StopPlace:260;Nesbyen
+TN7602317;gare;Ål stasjon;Ål;Ål;7602317;;60.626475;8.562571;NO;Europe/Oslo;Q113538;VY;;nom;1073811214;Q12011493;;;NSR:StopPlace:508;Ål
+TN7602319;gare;Geilo stasjon;Geilo;Geilo;7602319;;60.534526;8.206372;NO;Europe/Oslo;Q484057;VY;;nom;5526332074;Q5530140;;;NSR:StopPlace:318;Geilo
+TN7602320;gare;Ustaoset stasjon;Ustaoset;Ustaoset;7602320;;60.496613;8.045219;NO;Europe/Oslo;Q484057;VY;;nom;5526331882;Q4567675;;;NSR:StopPlace:358;Ustaoset
+TN7602321;gare;Haugastøl stasjon;Haugastøl;Haugastøl;7602321;;60.511284;7.870144;NO;Europe/Oslo;Q484057;VY;;nom;5720557861;Q1783002;;;NSR:StopPlace:99;Haugastøl
+TN7602324;gare;Myrdal stasjon;Myrdal;Myrdal;7602324;;60.735171;7.122829;NO;Europe/Oslo;Q486700;VY;;nom;5526332022;Q671729;;;NSR:StopPlace:222;Myrdal
+TN7602330;gare;Voss stasjon;Voss;Voss;7602330;;60.629105;6.410115;NO;Europe/Oslo;Q109031;VY;;nom;5720559128;Q1783061;;;NSR:StopPlace:440;Voss
+TN7602334;gare;Bolstadøyri stasjon;Bolstadøyri;Bolstadøyri;7602334;;60.637952;5.957854;NO;Europe/Oslo;Q109031;VY;;nom;5526332224;Q1801824;;;NSR:StopPlace:518;Bolstadøyri
+TN7602339;gare;Trengereid stasjon;Trengereid;Trengereid;7602339;;60.429008;5.624305;NO;Europe/Oslo;Q10428388;VY;;nom;5526332111;Q1783861;;;NSR:StopPlace:677;Trengereid
+TN7602342;gare;Arna stasjon;Arna;Arna;7602342;;60.420062;5.465872;NO;Europe/Oslo;Q10428388;VY;;nom;5526332229;Q1783876;;;NSR:StopPlace:398;Arna
+TN7602358;gare;Vatnahalsen holdeplass;Vatnahalsen;Vatnahalsen;7602358;;60.743807;7.12965;NO;Europe/Oslo;Q486700;VY;;nom;5526332101;Q4566805;;;NSR:StopPlace:448;Vatnahalsen
+TN7602359;gare;Berekvam stasjon;Berekvam;Berekvam;7602359;;60.788241;7.095775;NO;Europe/Oslo;Q486700;VY;;nom;5526331863;Q4891238;;;NSR:StopPlace:457;Berekvam
+TN7602361;gare;Flåm stasjon;Flåm;Flåm;7602361;;60.862953;7.113178;NO;Europe/Oslo;Q486700;VY;;nom;59438430;Q3096451;;;NSR:StopPlace:231;Flåm
+TNOSM1069972499;gare;Slependen holdeplass;Slependen;Slependen;;;59.885722;10.502694;NO;Europe/Oslo;Q57076;VY;;nom;1069972499;;;;NSR:StopPlace:648;Slependen
+TNOSM11761567425;gare;Väse;Väse;Väse;;;59.381701;13.852307;SE;Europe/Stockholm;Q498453;VY;;nom;11761567425;;;;NSR:StopPlace:579;Väse
+TNOSM1239160554;gare;Tuen holdeplass;Tuen;Tuen;;;59.943012;11.102268;NO;Europe/Oslo;Q60806432;VY;;nom;1239160554;;;;NSR:StopPlace:695;Tuen
+TNOSM12677275426;gare;Ed;Ed;Ed;;;58.913425;11.932452;SE;Europe/Stockholm;Q503132;VY;;nom;12677275426;Q12309336;;;NSR:StopPlace:73;Ed
+TNOSM13008765406;gare;Varberg;Varberg;Varberg;;;57.111914;12.249408;SE;Europe/Stockholm;Q179180;VY;;nom;13008765406;;;;NSR:StopPlace:63191;Varberg
+TNOSM13287392129;gare;Horten;Horten;Horten;;;59.375987;10.394621;NO;Europe/Oslo;Q109048;VY;;nom;13287392129;Q128303524;;;NSR:StopPlace:63811;Horten
+TNOSM1399122793;gare;Mørkved holdeplass;Mørkved;Mørkved;;;67.283844;14.55611;NO;Europe/Oslo;Q221119;VY;;nom;1399122793;;;;NSR:StopPlace:234;Mørkved
+TNOSM14232394184;gare;Välsviken;Välsviken;Välsviken;;;59.391222;13.582599;SE;Europe/Stockholm;Q25457;VY;;nom;14232394184;;;;NSR:StopPlace:452;Välsviken
+TNOSM1480364055;gare;Breland stasjon;Breland;Breland;;;58.199576;7.720224;NO;Europe/Oslo;Q80571266;VY;;nom;1480364055;;;;NSR:StopPlace:555;Breland
+TNOSM1612020256;gare;Tangen stasjon;Tangen;Tangen;;;60.61612;11.269564;NO;Europe/Oslo;Q48542;VY;;nom;1612020256;;;;NSR:StopPlace:646;Tangen
+TNOSM1928128732;gare;Trondheim lufthavn (Værnes);Trondheim lufthavn (Værnes);Trondheim lufthavn (Værnes);;;63.454093;10.91395;NO;Europe/Oslo;Q217802;VY;;nom;1928128732;;;;NSR:StopPlace:456;Trondheim lufthavn
+TNOSM197705493;gare;Hjerkinn stasjon;Hjerkinn;Hjerkinn;;;62.219865;9.541239;NO;Europe/Oslo;Q486677;VY;;nom;197705493;;;;NSR:StopPlace:175;Hjerkinn
+TNOSM198045799;gare;Stjørdal stasjon;Stjørdal;Stjørdal;;;63.470387;10.913756;NO;Europe/Oslo;Q217802;VY;;nom;198045799;;;;NSR:StopPlace:712;Stjørdal
+TNOSM2012791840;gare;Alna holdeplass;Alna;Alna;;;59.932417;10.835276;NO;Europe/Oslo;Q5245991;VY;;nom;2012791840;Q891931;;;NSR:StopPlace:385;Alna
+TNOSM2012791848;gare;Hanaborg stasjon;Hanaborg;Hanaborg;;;59.938864;10.966239;NO;Europe/Oslo;Q57860;VY;;nom;2012791848;Q891927;;;NSR:StopPlace:41;Hanaborg
+TNOSM2015100953;gare;Bondivann holdeplass;Bondivann;Bondivann;;;59.820603;10.432787;NO;Europe/Oslo;Q80593157;VY;;nom;2015100953;;;;NSR:StopPlace:523;Bondivann
+TNOSM2015100959;gare;Gullhella holdeplass;Gullhella;Gullhella;;;59.806922;10.4363;NO;Europe/Oslo;Q80593157;VY;;nom;2015100959;;;;NSR:StopPlace:289;Gullhella
+TNOSM2015100982;gare;Spikkestad stasjon;Spikkestad;Spikkestad;;;59.74504;10.343144;NO;Europe/Oslo;Q80593157;VY;;nom;2015100982;;;;NSR:StopPlace:694;Spikkestad
+TNOSM2015155923;gare;Sagdalen holdeplass;Sagdalen;Sagdalen;;;59.956314;11.015752;NO;Europe/Oslo;Q60806432;VY;;nom;2015155923;Q892350;;;NSR:StopPlace:101;Sagdalen
+TNOSM227004719;gare;Høn holdeplass;Høn;Høn;;;59.843681;10.456069;NO;Europe/Oslo;Q80593157;VY;;nom;227004719;;;;NSR:StopPlace:319;Høn
+TNOSM2366226822;gare;Nordby holdeplass;Nordby;Nordby;;;60.155404;11.181631;NO;Europe/Oslo;Q57917;VY;;nom;2366226822;;;;NSR:StopPlace:238;Nordby
+TNOSM2372517031;gare;Sonsveien holdeplass;Sonsveien;Sonsveien;;;59.515924;10.726029;NO;Europe/Oslo;Q57918;VY;;nom;2372517031;;;;NSR:StopPlace:684;Sonsveien
+TNOSM2375332466;gare;Heia holdeplass;Heia;Heia;;;59.473014;11.329716;NO;Europe/Oslo;Q483969;VY;;nom;2375332466;;;;NSR:StopPlace:133;Heia
+TNOSM2409183975;gare;Lier holdeplass;Lier;Lier;;;59.763354;10.290016;NO;Europe/Oslo;Q488607;VY;;nom;2409183975;;;;NSR:StopPlace:426;Lier
+TNOSM249755768;gare;Røros stasjon;Røros;Røros;;;62.57457;11.379013;NO;Europe/Oslo;Q108999;VY;;nom;249755768;;;;NSR:StopPlace:53;Røros
+TNOSM251360651;gare;Ottebol;Ottebol;Ottebol;;;59.696081;12.46952;SE;Europe/Stockholm;Q511365;VY;;nom;251360651;Q11994394;;;NSR:StopPlace:61818;Ottebol
+TNOSM251364296;gare;Edane;Edane;Edane;;;59.626952;12.829578;SE;Europe/Stockholm;Q511365;VY;;nom;251364296;Q15527420;;;NSR:StopPlace:128;Edane
+TNOSM251365262;gare;Brunsberg;Brunsberg;Brunsberg;;;59.617663;12.961182;SE;Europe/Stockholm;Q511365;VY;;nom;251365262;;;;NSR:StopPlace:63872;Brunsberg
+TNOSM251411320;gare;Högboda;Högboda;Högboda;;;59.557313;13.052659;SE;Europe/Stockholm;Q499393;VY;;nom;251411320;Q10532227;;;NSR:StopPlace:107;Högboda
+TNOSM251411799;gare;Lene;Lene;Lene;;;59.544091;13.121133;SE;Europe/Stockholm;Q499393;VY;;nom;251411799;Q16459433;;;NSR:StopPlace:61819;Lene
+TNOSM254433023;gare;Meråker holdeplass;Meråker;Meråker;;;63.423;11.760515;NO;Europe/Oslo;Q48732;VY;;nom;254433023;;;;NSR:StopPlace:180;Meråker
+TNOSM255869926;gare;Kopperå stasjon;Kopperå;Kopperå;;;63.392162;11.848392;NO;Europe/Oslo;Q48732;VY;;nom;255869926;;;;NSR:StopPlace:592;Kopperå
+TNOSM26560773;gare;Billingstad stasjon;Billingstad;Billingstad;;;59.874796;10.483076;NO;Europe/Oslo;Q80593157;VY;;nom;26560773;;;;NSR:StopPlace:577;Billingstad
+TNOSM26560811;gare;Hvalstad stasjon;Hvalstad;Hvalstad;;;59.858766;10.46189;NO;Europe/Oslo;Q80593157;VY;;nom;26560811;;;;NSR:StopPlace:295;Hvalstad
+TNOSM26560822;gare;Vakås holdeplass;Vakås;Vakås;;;59.849657;10.466993;NO;Europe/Oslo;Q80593157;VY;;nom;26560822;;;;NSR:StopPlace:368;Vakås
+TNOSM2759271745;gare;Stange stasjon;Stange;Stange;;;60.717751;11.194892;NO;Europe/Oslo;Q48542;VY;;nom;2759271745;;;;NSR:StopPlace:708;Stange
+TNOSM2770844472;gare;Hamar stasjon;Hamar;Hamar;;;60.791424;11.077169;NO;Europe/Oslo;Q3738335;VY;;nom;2770844472;;;;NSR:StopPlace:219;Hamar
+TNOSM2776232692;gare;Brumunddal stasjon;Brumunddal;Brumunddal;;;60.880424;10.937705;NO;Europe/Oslo;Q113466;VY;;nom;2776232692;;;;NSR:StopPlace:542;Brumunddal
+TNOSM2778334154;gare;Auli holdeplass;Auli;Auli;;;60.039276;11.352037;NO;Europe/Oslo;Q488026;VY;;nom;2778334154;Q4474150;;;NSR:StopPlace:441;Auli
+TNOSM2793357892;gare;Sande holdeplass;Sande;Sande;;;59.585854;10.204422;NO;Europe/Oslo;Q483871;VY;;nom;2793357892;;;;NSR:StopPlace:662;Sande
+TNOSM2811775854;gare;Tønsberg stasjon;Tønsberg;Tønsberg;;;59.27206;10.409316;NO;Europe/Oslo;Q10853792;VY;;nom;2811775854;;;;NSR:StopPlace:653;Tønsberg
+TNOSM2824949862;gare;Stokke stasjon;Stokke;Stokke;;;59.221246;10.300166;NO;Europe/Oslo;Q13100072;VY;;nom;2824949862;;;;NSR:StopPlace:132;Stokke
+TNOSM2824949863;gare;Torp holdeplass;Torp;Torp;;;59.165649;10.266358;NO;Europe/Oslo;Q13100072;VY;;nom;2824949863;;;;NSR:StopPlace:672;Torp
+TNOSM2848811255;gare;Larvik stasjon;Larvik;Larvik;;;59.050149;10.031387;NO;Europe/Oslo;Q156125;VY;;nom;2848811255;;;;NSR:StopPlace:506;Larvik
+TNOSM2899223985;gare;Stryken stasjon;Stryken;Stryken;;;60.165517;10.720238;NO;Europe/Oslo;Q488398;VY;;nom;2899223985;;;;NSR:StopPlace:630;Stryken
+TNOSM35219524;gare;Heggedal stasjon;Heggedal;Heggedal;;;59.787028;10.431128;NO;Europe/Oslo;Q80593157;VY;;nom;35219524;;;;NSR:StopPlace:126;Heggedal
+TNOSM35219560;gare;Røyken holdeplass;Røyken;Røyken;;;59.746803;10.389935;NO;Europe/Oslo;Q80593157;VY;;nom;35219560;;;;NSR:StopPlace:80;Røyken
+TNOSM409022264;gare;Nodeland stasjon;Nodeland;Nodeland;;;58.157015;7.83505;NO;Europe/Oslo;Q2415;VY;;nom;409022264;;;;NSR:StopPlace:246;Nodeland
+TNOSM450204466;gare;Lindeberg stasjon;Lindeberg;Lindeberg;;;60.039691;11.128435;NO;Europe/Oslo;Q60806432;VY;;nom;450204466;;;;NSR:StopPlace:382;Lindeberg
+TNOSM4746750336;gare;Snåsa stasjon;Snåsa - Snåase;Snåsa - Snåase;;;64.245785;12.380161;NO;Europe/Oslo;Q493846;VY;;nom;4746750336;;;;NSR:StopPlace:673;Snåsa
+TNOSM4919366664;gare;Bergen stasjon;Bergen;Bergen;;;60.390279;5.333397;NO;Europe/Oslo;Q10428388;VY;;nom;4919366664;;;;NSR:StopPlace:548;Bergen
+TNOSM499551477;gare;Røra stasjon;Røra;Røra;;;63.857446;11.401322;NO;Europe/Oslo;Q488970;VY;;nom;499551477;;;;NSR:StopPlace:74;Røra
+TNOSM5226477075;gare;Oteråga;Oteråga;Oteråga;;;67.299104;14.871169;NO;Europe/Oslo;Q221119;VY;;nom;5226477075;;;;NSR:StopPlace:58415;Oteråga
+TNOSM5526331835;gare;Øyeflaten holdeplass;Øyeflaten;Øyeflaten;;;60.68021;6.627865;NO;Europe/Oslo;Q109031;VY;;nom;5526331835;;;;NSR:StopPlace:474;Øyeflaten
+TNOSM5526331836;gare;Kløve holdeplass;Kløve;Kløve;;;60.663252;6.535044;NO;Europe/Oslo;Q109031;VY;;nom;5526331836;;;;NSR:StopPlace:549;Kløve
+TNOSM5526331838;gare;Vieren holdeplass;Vieren;Vieren;;;60.709239;6.979544;NO;Europe/Oslo;Q487711;VY;;nom;5526331838;;;;NSR:StopPlace:445;Vieren
+TNOSM5526331840;gare;Skiple holdeplass;Skiple;Skiple;;;60.681174;6.679773;NO;Europe/Oslo;Q109031;VY;;nom;5526331840;;;;NSR:StopPlace:698;Skiple
+TNOSM5526331841;gare;Gjerdåker holdeplass;Gjerdåker;Gjerdåker;;;60.639414;6.463667;NO;Europe/Oslo;Q109031;VY;;nom;5526331841;;;;NSR:StopPlace:311;Gjerdåker
+TNOSM5526331842;gare;Lønsdal / Luonosvágge (Lønsdalen);Lønsdal / Luonosvágge (Lønsdalen);Lønsdal / Luonosvágge (Lønsdalen);;;66.742664;15.46309;NO;Europe/Oslo;Q48880;VY;;nom;5526331842;;;;NSR:StopPlace:161;Lønsdal
+TNOSM5526331843;gare;Skansen holdeplass;Skansen;Skansen;;;63.431084;10.377554;NO;Europe/Oslo;Q25804;VY;;nom;5526331843;;;;NSR:StopPlace:144;Skansen
+TNOSM5526331844;gare;Langlete holdeplass;Langlete;Langlete;;;62.960638;10.979223;NO;Europe/Oslo;Q484084;VY;;nom;5526331844;;;;NSR:StopPlace:446;Langlete
+TNOSM5526331845;gare;Ørneberget holdeplass;Ørneberget;Ørneberget;;;60.703316;6.94132;NO;Europe/Oslo;Q109031;VY;;nom;5526331845;;;;NSR:StopPlace:468;Ørneberget
+TNOSM5526331846;gare;Paradis holdeplass;Paradis;Paradis;;;58.956016;5.742257;NO;Europe/Oslo;Q25416;VY;;nom;5526331846;;;;NSR:StopPlace:8;Paradis
+TNOSM5526331847;gare;Skonseng stasjon;Skonseng;Skonseng;;;66.36214;14.344874;NO;Europe/Oslo;Q484322;VY;;nom;5526331847;;;;NSR:StopPlace:104;Skonseng
+TNOSM5526331848;gare;Drevvatn stasjon;Drevvatn;Drevvatn;;;66.071253;13.455631;NO;Europe/Oslo;Q503654;VY;;nom;5526331848;;;;NSR:StopPlace:44;Drevvatn
+TNOSM5526331849;gare;Koppang stasjon;Koppang;Koppang;;;61.572907;11.044491;NO;Europe/Oslo;Q48526;VY;;nom;5526331849;;;;NSR:StopPlace:580;Koppang
+TNOSM5526331850;gare;Lesjaverk holdeplass;Lesjaverk;Lesjaverk;;;62.192497;8.53818;NO;Europe/Oslo;Q488405;VY;;nom;5526331850;;;;NSR:StopPlace:488;Lesjaverk
+TNOSM5526331851;gare;Sandnes sentrum holdeplass;Sandnes sentrum;Sandnes sentrum;;;58.852343;5.736627;NO;Europe/Oslo;Q14955813;VY;;nom;5526331851;;;;NSR:StopPlace:702;Sandnes sentrum
+TNOSM5526331852;gare;Kongsvoll stasjon;Kongsvoll;Kongsvoll;;;62.307012;9.605797;NO;Europe/Oslo;Q113595;VY;;nom;5526331852;;;;NSR:StopPlace:641;Kongsvoll
+TNOSM5526331853;gare;Klepp stasjon;Klepp;Klepp;;;58.771663;5.677681;NO;Europe/Oslo;Q500223;VY;;nom;5526331853;;;;NSR:StopPlace:543;Klepp
+TNOSM5526331855;gare;Namsskogan stasjon;Namsskogan;Namsskogan;;;64.925912;13.152266;NO;Europe/Oslo;Q493996;VY;;nom;5526331855;;;;NSR:StopPlace:275;Namsskogan
+TNOSM5526331856;gare;Varingskollen holdeplass;Varingskollen;Varingskollen;;;60.106014;10.847156;NO;Europe/Oslo;Q57865;VY;;nom;5526331856;;;;NSR:StopPlace:379;Varingskollen
+TNOSM5526331857;gare;Snippen holdeplass;Snippen;Snippen;;;60.023911;10.80998;NO;Europe/Oslo;Q5245991;VY;;nom;5526331857;Q4027020;;;NSR:StopPlace:666;Snippen
+TNOSM5526331859;gare;Steinvik holdeplass;Steinvik;Steinvik;;;61.251311;11.324133;NO;Europe/Oslo;Q48526;VY;;nom;5526331859;;;;NSR:StopPlace:669;Steinvik
+TNOSM5526331860;gare;Gol stasjon;Gol;Gol;;;60.699072;8.970919;NO;Europe/Oslo;Q493301;VY;;nom;5526331860;;;;NSR:StopPlace:324;Gol
+TNOSM5526331862;gare;Melhus holdeplass;Melhus;Melhus;;;63.284407;10.276816;NO;Europe/Oslo;Q488762;VY;;nom;5526331862;;;;NSR:StopPlace:214;Melhus skysstasjon
+TNOSM5526331864;gare;Bryne stasjon;Bryne;Bryne;;;58.734774;5.649559;NO;Europe/Oslo;Q493981;VY;;nom;5526331864;;;;NSR:StopPlace:568;Bryne
+TNOSM5526331865;gare;Lunden holdeplass;Lunden;Lunden;;;60.850771;7.113865;NO;Europe/Oslo;Q486700;VY;;nom;5526331865;Q4566345;;;NSR:StopPlace:466;Lunden
+TNOSM5526331869;gare;Otta stasjon;Otta;Otta;;;61.77227;9.537007;NO;Europe/Oslo;Q507499;VY;;nom;5526331869;;;;NSR:StopPlace:4;Otta
+TNOSM5526331870;gare;Knapstad holdeplass;Knapstad;Knapstad;;;59.62634;11.032346;NO;Europe/Oslo;Q42293305;VY;;nom;5526331870;;;;NSR:StopPlace:560;Knapstad
+TNOSM5526331873;gare;Skatval stasjon;Skatval;Skatval;;;63.508616;10.826393;NO;Europe/Oslo;Q217802;VY;;nom;5526331873;;;;NSR:StopPlace:148;Skatval
+TNOSM5526331874;gare;Blakstad holdeplass;Blakstad;Blakstad;;;58.50748;8.648718;NO;Europe/Oslo;Q88810;VY;;nom;5526331874;;;;NSR:StopPlace:472;Blakstad
+TNOSM5526331875;gare;Lundamo stasjon;Lundamo;Lundamo;;;63.151991;10.280108;NO;Europe/Oslo;Q488762;VY;;nom;5526331875;;;;NSR:StopPlace:461;Lundamo
+TNOSM5526331876;gare;Bøylestad holdeplass;Bøylestad;Bøylestad;;;58.576599;8.705686;NO;Europe/Oslo;Q88810;VY;;nom;5526331876;;;;NSR:StopPlace:597;Bøylestad
+TNOSM5526331877;gare;Jørstad holdeplass;Jørstad;Jørstad;;;64.206591;12.242303;NO;Europe/Oslo;Q493846;VY;;nom;5526331877;;;;NSR:StopPlace:357;Jørstad
+TNOSM5526331878;gare;Løten stasjon;Løten;Løten;;;60.818787;11.342275;NO;Europe/Oslo;Q488951;VY;;nom;5526331878;;;;NSR:StopPlace:169;Løten
+TNOSM5526331884;gare;Verdal stasjon;Verdal;Verdal;;;63.791103;11.484613;NO;Europe/Oslo;Q503660;VY;;nom;5526331884;;;;NSR:StopPlace:390;Verdal
+TNOSM5526331887;gare;Glåmos stasjon;Glåmos;Glåmos;;;62.674436;11.416766;NO;Europe/Oslo;Q108999;VY;;nom;5526331887;;;;NSR:StopPlace:331;Glåmos
+TNOSM5526331888;gare;Røstad holdeplass;Røstad;Røstad;;;63.753059;11.319198;NO;Europe/Oslo;Q216430;VY;;nom;5526331888;;;;NSR:StopPlace:54;Røstad
+TNOSM5526331889;gare;Åsen stasjon;Åsen;Åsen;;;63.609451;11.052058;NO;Europe/Oslo;Q216430;VY;;nom;5526331889;;;;NSR:StopPlace:554;Åsen
+TNOSM5526331891;gare;Svingen holdeplass;Svingen;Svingen;;;59.928977;11.177339;NO;Europe/Oslo;Q60806432;VY;;nom;5526331891;;;;NSR:StopPlace:613;Svingen
+TNOSM5526331892;gare;Evanger stasjon;Evanger;Evanger;;;60.647038;6.109698;NO;Europe/Oslo;Q109031;VY;;nom;5526331892;;;;NSR:StopPlace:151;Evanger
+TNOSM5526331893;gare;Dale stasjon;Dale;Dale;;;60.586245;5.815886;NO;Europe/Oslo;Q48928;VY;;nom;5526331893;;;;NSR:StopPlace:639;Dale
+TNOSM5526331894;gare;Skogn stasjon;Skogn;Skogn;;;63.705099;11.19406;NO;Europe/Oslo;Q216430;VY;;nom;5526331894;;;;NSR:StopPlace:110;Skogn
+TNOSM5526331895;gare;Harestua holdeplass;Harestua;Harestua;;;60.206817;10.723215;NO;Europe/Oslo;Q488398;VY;;nom;5526331895;;;;NSR:StopPlace:280;Harestua
+TNOSM5526331896;gare;Bråstad holdeplass;Bråstad;Bråstad;;;58.462758;8.689515;NO;Europe/Oslo;Q2699921;VY;;nom;5526331896;;;;NSR:StopPlace:608;Bråstad
+TNOSM5526331897;gare;Vaksdal stasjon;Vaksdal;Vaksdal;;;60.478699;5.735095;NO;Europe/Oslo;Q48928;VY;;nom;5526331897;;;;NSR:StopPlace:364;Vaksdal
+TNOSM5526331899;gare;Dunderland stasjon;Dunderland;Dunderland;;;66.44616;14.837791;NO;Europe/Oslo;Q484322;VY;;nom;5526331899;;;;NSR:StopPlace:25;Dunderland
+TNOSM5526331900;gare;Hanestad stasjon;Hanestad;Hanestad;;;61.838045;10.878653;NO;Europe/Oslo;Q488229;VY;;nom;5526331900;;;;NSR:StopPlace:81;Hanestad
+TNOSM5526331901;gare;Ronglan stasjon;Ronglan;Ronglan;;;63.666334;11.113224;NO;Europe/Oslo;Q216430;VY;;nom;5526331901;;;;NSR:StopPlace:38;Ronglan
+TNOSM5526331902;gare;Atna stasjon;Atna;Atna;;;61.732476;10.834708;NO;Europe/Oslo;Q48526;VY;;nom;5526331902;;;;NSR:StopPlace:427;Atna
+TNOSM5526331903;gare;Vikhammer stasjon;Vikhammer;Vikhammer;;;63.438851;10.623627;NO;Europe/Oslo;Q493988;VY;;nom;5526331903;;;;NSR:StopPlace:416;Vikhammer
+TNOSM5526331904;gare;Gausel holdeplass;Gausel;Gausel;;;58.899959;5.740187;NO;Europe/Oslo;Q25416;VY;;nom;5526331904;Q3443965;;;NSR:StopPlace:282;Gausel
+TNOSM5526331905;gare;Marnardal stasjon;Marnardal;Marnardal;;;58.212735;7.512567;NO;Europe/Oslo;Q80571266;VY;;nom;5526331905;;;;NSR:StopPlace:177;Marnardal
+TNOSM5526331906;gare;Bjorli stasjon;Bjorli;Bjorli;;;62.258532;8.201454;NO;Europe/Oslo;Q488405;VY;;nom;5526331906;;;;NSR:StopPlace:467;Bjorli
+TNOSM5526331907;gare;Oppdal stasjon;Oppdal;Oppdal;;;62.593158;9.694399;NO;Europe/Oslo;Q113595;VY;;nom;5526331907;;;;NSR:StopPlace:316;Oppdal
+TNOSM5526331909;gare;Urdland stasjon;Urdland;Urdland;;;60.679506;6.592761;NO;Europe/Oslo;Q109031;VY;;nom;5526331909;;;;NSR:StopPlace:354;Urdland
+TNOSM5526331910;gare;Alvdal stasjon;Alvdal;Alvdal;;;62.108887;10.632882;NO;Europe/Oslo;Q48723;VY;;nom;5526331910;;;;NSR:StopPlace:392;Alvdal
+TNOSM5526331911;gare;Nisterud holdeplass;Nisterud;Nisterud;;;59.300458;9.485013;NO;Europe/Oslo;Q12375138;VY;;nom;5526331911;;;;NSR:StopPlace:291;Nisterud
+TNOSM5526331912;gare;Rognes holdeplass;Rognes;Rognes;;;63.004671;10.458641;NO;Europe/Oslo;Q492244;VY;;nom;5526331912;;;;NSR:StopPlace:31;Rognes
+TNOSM5526331913;gare;Berkåk stasjon;Berkåk;Berkåk;;;62.823043;10.014392;NO;Europe/Oslo;Q488124;VY;;nom;5526331913;;;;NSR:StopPlace:602;Berkåk
+TNOSM5526331914;gare;Trofors stasjon;Trofors;Trofors;;;65.537853;13.383152;NO;Europe/Oslo;Q493758;VY;;nom;5526331914;;;;NSR:StopPlace:685;Trofors
+TNOSM5526331915;gare;Rena stasjon;Rena;Rena;;;61.134723;11.369759;NO;Europe/Oslo;Q271063;VY;;nom;5526331915;;;;NSR:StopPlace:23;Rena
+TNOSM5526331916;gare;Harran stasjon;Harran;Harran;;;64.568668;12.494095;NO;Europe/Oslo;Q258084;VY;;nom;5526331916;;;;NSR:StopPlace:90;Harran
+TNOSM5526331917;gare;Hellvik stasjon;Hellvik;Hellvik;;;58.485674;5.897446;NO;Europe/Oslo;Q483877;VY;;nom;5526331917;;;;NSR:StopPlace:149;Hellvik
+TNOSM5526331918;gare;Majavatn stasjon;Majavatn / Maajehjaevrie;Majavatn / Maajehjaevrie;;;65.164575;13.367937;NO;Europe/Oslo;Q493758;VY;;nom;5526331918;;;;NSR:StopPlace:173;Majavatn
+TNOSM5526331919;gare;Håreina holdeplass;Håreina;Håreina;;;60.839741;7.122709;NO;Europe/Oslo;Q486700;VY;;nom;5526331919;;;;NSR:StopPlace:326;Håreina
+TNOSM5526332021;gare;Nærbø stasjon;Nærbø;Nærbø;;;58.665672;5.640495;NO;Europe/Oslo;Q485608;VY;;nom;5526332021;;;;NSR:StopPlace:242;Nærbø
+TNOSM5526332023;gare;Kvam stasjon;Kvam;Kvam;;;61.664801;9.701032;NO;Europe/Oslo;Q488401;VY;;nom;5526332023;;;;NSR:StopPlace:629;Kvam
+TNOSM5526332024;gare;Rosenholm holdeplass;Rosenholm;Rosenholm;;;59.823923;10.79774;NO;Europe/Oslo;Q5245991;VY;;nom;5526332024;Q1777522;;;NSR:StopPlace:60;Rosenholm
+TNOSM5526332026;gare;Øksnavadporten holdeplass;Øksnavadporten;Øksnavadporten;;;58.786693;5.701673;NO;Europe/Oslo;Q500223;VY;;nom;5526332026;;;;NSR:StopPlace:480;Øksnavadporten
+TNOSM5526332027;gare;Hallingskeid stasjon;Hallingskeid;Hallingskeid;;;60.667913;7.252325;NO;Europe/Oslo;Q487711;VY;;nom;5526332027;;;;NSR:StopPlace:71;Hallingskeid
+TNOSM5526332029;gare;Kotsøy holdeplass;Kotsøy;Kotsøy;;;62.976339;10.56136;NO;Europe/Oslo;Q492244;VY;;nom;5526332029;;;;NSR:StopPlace:586;Kotsøy
+TNOSM5526332030;gare;Vevelstad holdeplass;Vevelstad;Vevelstad;;;59.756401;10.837242;NO;Europe/Oslo;Q45303406;VY;;nom;5526332030;;;;NSR:StopPlace:396;Vevelstad
+TNOSM5526332032;gare;Haltdalen stasjon;Haltdalen;Haltdalen;;;62.92842;11.144166;NO;Europe/Oslo;Q484084;VY;;nom;5526332032;;;;NSR:StopPlace:116;Haltdalen
+TNOSM5526332033;gare;Egersund stasjon;Egersund;Egersund;;;58.461243;6.0019;NO;Europe/Oslo;Q483877;VY;;nom;5526332033;;;;NSR:StopPlace:82;Egersund
+TNOSM5526332034;gare;Ilseng holdeplass;Ilseng;Ilseng;;;60.776837;11.222448;NO;Europe/Oslo;Q3738335;VY;;nom;5526332034;;;;NSR:StopPlace:329;Ilseng
+TNOSM5526332035;gare;Brusand stasjon;Brusand;Brusand;;;58.540324;5.749172;NO;Europe/Oslo;Q485608;VY;;nom;5526332035;;;;NSR:StopPlace:561;Brusand
+TNOSM5526332036;gare;Kjosfossen holdeplass;Kjosfossen haldeplass;Kjosfossen haldeplass;;;60.747051;7.135772;NO;Europe/Oslo;Q486700;VY;;nom;5526332036;;;;NSR:StopPlace:535;Kjosfossen
+TNOSM5526332037;gare;Hegra holdeplass;Hegra;Hegra;;;63.461032;11.103809;NO;Europe/Oslo;Q217802;VY;;nom;5526332037;;;;NSR:StopPlace:253;Hegra
+TNOSM5526332040;gare;Ogna stasjon;Ogna;Ogna;;;58.519704;5.803404;NO;Europe/Oslo;Q485608;VY;;nom;5526332040;;;;NSR:StopPlace:309;Ogna
+TNOSM5526332041;gare;Nyland holdeplass;Nyland;Nyland;;;59.943611;10.870845;NO;Europe/Oslo;Q5245991;VY;;nom;5526332041;Q892712;;;NSR:StopPlace:305;Nyland
+TNOSM5526332043;gare;Ringebu stasjon;Ringebu;Ringebu;;;61.529174;10.139317;NO;Europe/Oslo;Q48637;VY;;nom;5526332043;;;;NSR:StopPlace:17;Ringebu
+TNOSM5526332044;gare;Vegårshei stasjon;Vegårshei;Vegårshei;;;58.760819;8.85569;NO;Europe/Oslo;Q90600;VY;;nom;5526332044;;;;NSR:StopPlace:407;Vegårshei
+TNOSM5526332045;gare;Trykkerud holdeplass;Trykkerud;Trykkerud;;;59.512068;9.336218;NO;Europe/Oslo;Q2326;VY;;nom;5526332045;;;;NSR:StopPlace:690;Trykkerud
+TNOSM5526332046;gare;Levanger stasjon;Levanger;Levanger;;;63.744783;11.300352;NO;Europe/Oslo;Q216430;VY;;nom;5526332046;;;;NSR:StopPlace:413;Levanger
+TNOSM5526332047;gare;Kvål holdeplass;Kvål;Kvål;;;63.233362;10.280006;NO;Europe/Oslo;Q488762;VY;;nom;5526332047;;;;NSR:StopPlace:369;Kvål
+TNOSM5526332048;gare;Stanghelle stasjon;Stanghelle;Stanghelle;;;60.549137;5.733156;NO;Europe/Oslo;Q48928;VY;;nom;5526332048;;;;NSR:StopPlace:710;Stanghelle
+TNOSM5526332049;gare;Solbråtan holdeplass;Solbråtan;Solbråtan;;;59.800984;10.804505;NO;Europe/Oslo;Q45303406;VY;;nom;5526332049;;;;NSR:StopPlace:680;Solbråtan
+TNOSM5526332051;gare;Seimsgrend holdeplass;Seimsgrend;Seimsgrend;;;60.632437;6.236309;NO;Europe/Oslo;Q109031;VY;;nom;5526332051;;;;NSR:StopPlace:114;Seimsgrend
+TNOSM5526332052;gare;Gudå stasjon;Gudå;Gudå;;;63.44379;11.618278;NO;Europe/Oslo;Q48732;VY;;nom;5526332052;;;;NSR:StopPlace:3;Gudå
+TNOSM5526332053;gare;Reitan holdeplass;Reitan;Reitan;;;62.807508;11.37923;NO;Europe/Oslo;Q484084;VY;;nom;5526332053;;;;NSR:StopPlace:20;Reitan
+TNOSM5526332054;gare;Sparbu holdeplass;Sparbu;Sparbu;;;63.919014;11.428837;NO;Europe/Oslo;Q110431;VY;;nom;5526332054;;;;NSR:StopPlace:687;Sparbu
+TNOSM5526332058;gare;Rotvoll holdeplass;Rotvoll;Rotvoll;;;63.436665;10.48061;NO;Europe/Oslo;Q25804;VY;;nom;5526332058;Q4578170;;;NSR:StopPlace:57;Rotvoll
+TNOSM5526332059;gare;Stoa holdeplass;Stoa;Stoa;;;58.465986;8.709426;NO;Europe/Oslo;Q2699921;VY;;nom;5526332059;;;;NSR:StopPlace:676;Stoa
+TNOSM5526332061;gare;Sira stasjon;Sira;Sira;;;58.41763;6.660647;NO;Europe/Oslo;Q493481;VY;;nom;5526332061;;;;NSR:StopPlace:120;Sira
+TNOSM5526332062;gare;Gyland stasjon;Gyland;Gyland;;;58.384331;6.837721;NO;Europe/Oslo;Q493481;VY;;nom;5526332062;;;;NSR:StopPlace:29;Gyland
+TNOSM5526332063;gare;Mosjøen stasjon;Mosjøen;Mosjøen;;;65.844742;13.20026;NO;Europe/Oslo;Q503654;VY;;nom;5526332063;;;;NSR:StopPlace:211;Mosjøen
+TNOSM5526332064;gare;Lademoen holdeplass;Lademoen;Lademoen;;;63.437225;10.416639;NO;Europe/Oslo;Q25804;VY;;nom;5526332064;Q4577718;;;NSR:StopPlace:271;Lademoen
+TNOSM5526332065;gare;Opphus stasjon;Opphus;Opphus;;;61.331558;11.260678;NO;Europe/Oslo;Q48526;VY;;nom;5526332065;;;;NSR:StopPlace:328;Opphus
+TNOSM5526332066;gare;Rognan stasjon;Rognan;Rognan;;;67.093449;15.398473;NO;Europe/Oslo;Q48880;VY;;nom;5526332066;;;;NSR:StopPlace:49;Rognan
+TNOSM5526332068;gare;Mo i Rana stasjon;Mo i Rana / Måefie;Mo i Rana / Måefie;;;66.309608;14.1335;NO;Europe/Oslo;Q484322;VY;;nom;5526332068;;;;NSR:StopPlace:195;Mo i Rana
+TNOSM5526332069;gare;Stai holdeplass;Stai;Stai;;;61.494453;11.058921;NO;Europe/Oslo;Q48526;VY;;nom;5526332069;;;;NSR:StopPlace:704;Stai
+TNOSM5526332070;gare;Dombås stasjon;Dombås;Dombås;;;62.068817;9.125545;NO;Europe/Oslo;Q486677;VY;;nom;5526332070;;;;NSR:StopPlace:645;Dombås
+TNOSM5526332072;gare;Lesja stasjon;Lesja;Lesja;;;62.118553;8.853813;NO;Europe/Oslo;Q488405;VY;;nom;5526332072;;;;NSR:StopPlace:406;Lesja
+TNOSM5526332075;gare;Auma holdeplass;Auma;Auma;;;62.22066;10.658616;NO;Europe/Oslo;Q488779;VY;;nom;5526332075;;;;NSR:StopPlace:447;Auma
+TNOSM5526332076;gare;Bulken stasjon;Bulken;Bulken;;;60.630659;6.284518;NO;Europe/Oslo;Q109031;VY;;nom;5526332076;;;;NSR:StopPlace:584;Bulken
+TNOSM5526332077;gare;Arendal stasjon;Arendal;Arendal;;;58.465024;8.769524;NO;Europe/Oslo;Q2699921;VY;;nom;5526332077;;;;NSR:StopPlace:380;Arendal
+TNOSM5526332078;gare;Nydalen holdeplass;Nydalen;Nydalen;;;59.951778;10.771704;NO;Europe/Oslo;Q5245991;VY;;nom;5526332078;Q3915455;;;NSR:StopPlace:301;Nydalen
+TNOSM5526332079;gare;Ygre holdeplass;Ygre;Ygre;;;60.64532;6.507082;NO;Europe/Oslo;Q109031;VY;;nom;5526332079;;;;NSR:StopPlace:462;Ygre
+TNOSM5526332080;gare;Bjerka stasjon;Bjerka;Bjerka;;;66.149737;13.83142;NO;Europe/Oslo;Q488776;VY;;nom;5526332080;;;;NSR:StopPlace:460;Bjerka
+TNOSM5526332081;gare;Evenstad holdeplass;Evenstad;Evenstad;;;61.42325;11.099562;NO;Europe/Oslo;Q48526;VY;;nom;5526332081;;;;NSR:StopPlace:143;Evenstad
+TNOSM5526332082;gare;Skeiane stasjon;Skeiane;Skeiane;;;58.847495;5.733783;NO;Europe/Oslo;Q14955813;VY;;nom;5526332082;;;;NSR:StopPlace:87;Skeiane
+TNOSM5526332083;gare;Mjølfjell stasjon;Mjølfjell;Mjølfjell;;;60.693883;6.840287;NO;Europe/Oslo;Q109031;VY;;nom;5526332083;;;;NSR:StopPlace:183;Mjølfjell
+TNOSM5526332085;gare;Varhaug stasjon;Varhaug;Varhaug;;;58.618218;5.646337;NO;Europe/Oslo;Q485608;VY;;nom;5526332085;;;;NSR:StopPlace:411;Varhaug
+TNOSM5526332086;gare;Ganddal stasjon;Ganddal;Ganddal;;;58.823419;5.717256;NO;Europe/Oslo;Q14955813;VY;;nom;5526332086;;;;NSR:StopPlace:261;Ganddal
+TNOSM5526332087;gare;Blomheller holdeplass;Blomheller;Blomheller;;;60.771671;7.101824;NO;Europe/Oslo;Q486700;VY;;nom;5526332087;;;;NSR:StopPlace:484;Blomheller
+TNOSM5526332088;gare;Jåttåvågen holdeplass;Jåttåvågen;Jåttåvågen;;;58.914057;5.728865;NO;Europe/Oslo;Q25416;VY;;nom;5526332088;Q3460285;;;NSR:StopPlace:362;Jåttåvågen
+TNOSM5526332089;gare;Dovre stasjon;Dovre;Dovre;;;61.984535;9.257012;NO;Europe/Oslo;Q486677;VY;;nom;5526332089;;;;NSR:StopPlace:652;Dovre
+TNOSM5526332090;gare;Reimegrend stasjon;Reimegrend;Reimegrend;;;60.678197;6.73076;NO;Europe/Oslo;Q109031;VY;;nom;5526332090;;;;NSR:StopPlace:42;Reimegrend
+TNOSM5526332092;gare;Grong stasjon;Grong;Grong;;;64.458324;12.337445;NO;Europe/Oslo;Q258084;VY;;nom;5526332092;;;;NSR:StopPlace:351;Grong
+TNOSM5526332093;gare;Greverud holdeplass;Greverud;Greverud;;;59.772988;10.806218;NO;Europe/Oslo;Q45303406;VY;;nom;5526332093;;;;NSR:StopPlace:6;Greverud
+TNOSM5526332094;gare;Flå stasjon;Flå;Flå;;;60.432269;9.473075;NO;Europe/Oslo;Q93703;VY;;nom;5526332094;;;;NSR:StopPlace:223;Flå
+TNOSM5526332096;gare;Kvitfjell holdeplass;Kvitfjell;Kvitfjell;;;61.472592;10.165852;NO;Europe/Oslo;Q48637;VY;;nom;5526332096;;;;NSR:StopPlace:59129;Kvitfjell
+TNOSM5526332097;gare;Sirevåg holdeplass;Sirevåg;Sirevåg;;;58.502654;5.807304;NO;Europe/Oslo;Q485608;VY;;nom;5526332097;;;;NSR:StopPlace:624;Sirevåg
+TNOSM5526332098;gare;Lassemoen stasjon;Lassemoen;Lassemoen;;;64.696265;12.714866;NO;Europe/Oslo;Q493996;VY;;nom;5526332098;;;;NSR:StopPlace:481;Lassemoen
+TNOSM5526332099;gare;Vigrestad stasjon;Vigrestad;Vigrestad;;;58.570343;5.687559;NO;Europe/Oslo;Q485608;VY;;nom;5526332099;;;;NSR:StopPlace:421;Vigrestad
+TNOSM5526332100;gare;Steinkjer stasjon;Steinkjer;Steinkjer;;;64.01243;11.494995;NO;Europe/Oslo;Q110431;VY;;nom;5526332100;;;;NSR:StopPlace:714;Steinkjer
+TNOSM5526332103;gare;Myrvoll holdeplass;Myrvoll;Myrvoll;;;59.786015;10.800484;NO;Europe/Oslo;Q45303406;VY;;nom;5526332103;;;;NSR:StopPlace:230;Myrvoll
+TNOSM5526332105;gare;Skotbu holdeplass;Skotbu;Skotbu;;;59.665732;10.946063;NO;Europe/Oslo;Q45303406;VY;;nom;5526332105;;;;NSR:StopPlace:97;Skotbu
+TNOSM5526332106;gare;Holmlia holdeplass;Holmlia;Holmlia;;;59.834725;10.797043;NO;Europe/Oslo;Q5245991;VY;;nom;5526332106;;;;NSR:StopPlace:202;Holmlia
+TNOSM5526332107;gare;Flaten holdeplass;Flaten;Flaten;;;58.636199;8.680724;NO;Europe/Oslo;Q90601;VY;;nom;5526332107;;;;NSR:StopPlace:216;Flaten
+TNOSM5526332108;gare;Ler stasjon;Ler;Ler;;;63.198941;10.29849;NO;Europe/Oslo;Q488762;VY;;nom;5526332108;;;;NSR:StopPlace:400;Ler
+TNOSM5526332109;gare;Elverum stasjon;Elverum;Elverum;;;60.882822;11.546583;NO;Europe/Oslo;Q109140;VY;;nom;5526332109;;;;NSR:StopPlace:117;Elverum
+TNOSM5526332110;gare;Støren stasjon;Støren;Støren;;;63.051567;10.284985;NO;Europe/Oslo;Q492244;VY;;nom;5526332110;;;;NSR:StopPlace:603;Støren
+TNOSM5526332112;gare;Ålen holdeplass;Ålen;Ålen;;;62.846515;11.314977;NO;Europe/Oslo;Q484084;VY;;nom;5526332112;;;;NSR:StopPlace:514;Ålen
+TNOSM5526332113;gare;Valnesfjord holdeplass;Valnesfjord;Valnesfjord;;;67.299462;15.192119;NO;Europe/Oslo;Q48696;VY;;nom;5526332113;;;;NSR:StopPlace:372;Valnesfjord
+TNOSM5526332115;gare;Tolga stasjon;Tolga;Tolga;;;62.408545;10.997984;NO;Europe/Oslo;Q507549;VY;;nom;5526332115;;;;NSR:StopPlace:663;Tolga
+TNOSM5526332116;gare;Hovin stasjon;Hovin;Hovin;;;63.098842;10.23044;NO;Europe/Oslo;Q488762;VY;;nom;5526332116;;;;NSR:StopPlace:237;Hovin
+TNOSM5526332118;gare;Lillehammer stasjon;Lillehammer;Lillehammer;;;61.114746;10.461307;NO;Europe/Oslo;Q101341;VY;;nom;5526332118;;;;NSR:StopPlace:420;Lillehammer
+TNOSM5526332120;gare;Hommelvik stasjon;Hommelvik;Hommelvik;;;63.411588;10.79408;NO;Europe/Oslo;Q493988;VY;;nom;5526332120;;;;NSR:StopPlace:229;Hommelvik
+TNOSM5526332221;gare;Hunderfossen holdeplass;Hunderfossen;Hunderfossen;;;61.223336;10.438616;NO;Europe/Oslo;Q101341;VY;;nom;5526332221;Q1778420;;;NSR:StopPlace:274;Hunderfossen
+TNOSM5526332222;gare;Audnedal stasjon;Audnedal;Audnedal;;;58.318826;7.367471;NO;Europe/Oslo;Q505952;VY;;nom;5526332222;;;;NSR:StopPlace:434;Audnedal
+TNOSM5526332223;gare;Bellingmo holdeplass;Bellingmo;Bellingmo;;;62.030101;10.785134;NO;Europe/Oslo;Q48723;VY;;nom;5526332223;;;;NSR:StopPlace:500;Bellingmo
+TNOSM5526332225;gare;Fauske / Fuossko;Fauske / Fuossko;Fauske / Fuossko;;;67.264051;15.399;NO;Europe/Oslo;Q48696;VY;;nom;5526332225;;;;NSR:StopPlace:176;Fauske
+TNOSM5526332226;gare;Åndalsnes stasjon;Åndalsnes;Åndalsnes;;;62.567389;7.690779;NO;Europe/Oslo;Q500205;VY;;nom;5526332226;;;;NSR:StopPlace:520;Åndalsnes
+TNOSM5526332227;gare;Tverlandet holdeplass;Tverlandet;Tverlandet;;;67.301255;14.746466;NO;Europe/Oslo;Q221119;VY;;nom;5526332227;;;;NSR:StopPlace:575;Tverlandet
+TNOSM5526332228;gare;Nerdrum holdeplass;Nerdrum;Nerdrum;;;59.922932;11.141044;NO;Europe/Oslo;Q60806432;VY;;nom;5526332228;;;;NSR:StopPlace:254;Nerdrum
+TNOSM5526332230;gare;Notodden;Notodden;Notodden;;;59.55702;9.257131;NO;Europe/Oslo;Q2326;VY;;nom;5526332230;;;;NSR:StopPlace:61101;Notodden
+TNOSM5595130954;gare;Bergsgrav stasjon;Bergsgrav;Bergsgrav;;;63.771189;11.471373;NO;Europe/Oslo;Q503660;VY;;nom;5595130954;;;;NSR:StopPlace:453;Bergsgrav
+TNOSM5715348828;gare;Røkland holdeplass;Røkland / Rævkka;Røkland / Rævkka;;;66.98138;15.313056;NO;Europe/Oslo;Q48880;VY;;nom;5715348828;;;;NSR:StopPlace:77;Røkland
+TNOSM5720557868;gare;Blommenholm holdeplass;Blommenholm;Blommenholm;;;59.897215;10.554731;NO;Europe/Oslo;Q57076;VY;;nom;5720557868;;;;NSR:StopPlace:493;Blommenholm
+TNOSM5720557873;gare;Oppegård stasjon;Oppegård;Oppegård;;;59.765168;10.813269;NO;Europe/Oslo;Q45303406;VY;;nom;5720557873;;;;NSR:StopPlace:323;Oppegård
+TNOSM5720557909;gare;Dal stasjon;Dal;Dal;;;60.248917;11.202858;NO;Europe/Oslo;Q57080;VY;;nom;5720557909;;;;NSR:StopPlace:621;Dal
+TNOSM638975290;gare;Haugenstua holdeplass;Haugenstua;Haugenstua;;;59.951474;10.90854;NO;Europe/Oslo;Q5245991;VY;;nom;638975290;Q762314;;;NSR:StopPlace:167;Haugenstua
+TNOSM853265630;gare;Fagerås;Fagerås;Fagerås;;;59.519265;13.220583;SE;Europe/Stockholm;Q499393;VY;;nom;853265630;;;;NSR:StopPlace:193;Fagerås
+TNOSM888934184;gare;Lilleby holdeplass;Lilleby;Lilleby;;;63.439901;10.432449;NO;Europe/Oslo;Q25804;VY;;nom;888934184;;;;NSR:StopPlace:388;Lilleby
+TNOSM911914715;gare;Finse stasjon;Finse;Finse;;;60.601813;7.504008;NO;Europe/Oslo;Q487711;VY;;nom;911914715;;;;NSR:StopPlace:200;Finse
+TNOSM9962541815;gare;Reinunga haldeplass;Reinunga haldeplass;Reinunga haldeplass;;;60.743918;7.139115;NO;Europe/Oslo;Q486700;VY;;nom;9962541815;;;;NSR:StopPlace:45;Reinunga
+TNVY-nsr-stopplace-103;arret_car;Haugastøl;Haugastøl;Haugastøl;;;60.511218;7.870278;NO;Europe/Oslo;Q484057;;BUS;gtfs;;;;;NSR:StopPlace:103;Haugastøl
+TNVY-nsr-stopplace-10559;arret_car;Hamar skysstasjon;Hamar skysstasjon;Hamar skysstasjon;;;60.791363;11.080375;NO;Europe/Oslo;Q3738335;;BUS;gtfs;;;;;NSR:StopPlace:10559;Hamar skysstasjon
+TNVY-nsr-stopplace-11053;arret_car;Lunner;Lunner;Lunner;;;60.305142;10.584329;NO;Europe/Oslo;Q488398;;BUS;gtfs;;;;;NSR:StopPlace:11053;Lunner
+TNVY-nsr-stopplace-11155;arret_car;Roa;Roa;Roa;;;60.283603;10.621148;NO;Europe/Oslo;Q488398;;BUS;gtfs;;;;;NSR:StopPlace:11155;Roa
+TNVY-nsr-stopplace-11200;arret_car;Grua;Grua;Grua;;;60.258623;10.664932;NO;Europe/Oslo;Q488398;;BUS;gtfs;;;;;NSR:StopPlace:11200;Grua
+TNVY-nsr-stopplace-11267;arret_car;Harestua;Harestua;Harestua;;;60.205956;10.722627;NO;Europe/Oslo;Q488398;;BUS;gtfs;;;;;NSR:StopPlace:11267;Harestua
+TNVY-nsr-stopplace-11272;arret_car;Vinstra skysstasjon;Vinstra skysstasjon;Vinstra skysstasjon;;;61.595439;9.747473;NO;Europe/Oslo;Q488401;;BUS;gtfs;;;;;NSR:StopPlace:11272;Vinstra skysstasjon
+TNVY-nsr-stopplace-1132;arret_car;Spydeberg;Spydeberg;Spydeberg;;;59.62084;11.080385;NO;Europe/Oslo;Q42293305;;BUS;gtfs;;;;;NSR:StopPlace:1132;Spydeberg
+TNVY-nsr-stopplace-11615;arret_car;Otta skysstasjon;Otta skysstasjon;Otta skysstasjon;;;61.772605;9.536131;NO;Europe/Oslo;Q507499;;BUS;gtfs;;;;;NSR:StopPlace:11615;Otta skysstasjon
+TNVY-nsr-stopplace-11687;arret_car;Jaren;Jaren;Jaren;;;60.392439;10.555973;NO;Europe/Oslo;Q501518;;BUS;gtfs;;;;;NSR:StopPlace:11687;Jaren
+TNVY-nsr-stopplace-11871;arret_car;Gran;Gran;Gran;;;60.358992;10.570108;NO;Europe/Oslo;Q501518;;BUS;gtfs;;;;;NSR:StopPlace:11871;Gran
+TNVY-nsr-stopplace-129;arret_car;Ski Vestveien P-plass;Ski Vestveien P-plass;Ski Vestveien P-plass;;;59.717578;10.833053;NO;Europe/Oslo;Q45303406;;BUS;gtfs;;;;;NSR:StopPlace:129;Ski Vestveien P-plass
+TNVY-nsr-stopplace-1338;arret_car;Sarpsborg;Sarpsborg;Sarpsborg;;;59.285555;11.118167;NO;Europe/Oslo;Q10661956;;BUS;gtfs;;;;;NSR:StopPlace:1338;Sarpsborg
+TNVY-nsr-stopplace-134;arret_car;Stokke;Stokke;Stokke;;;59.221254;10.300371;NO;Europe/Oslo;Q13100072;;BUS;gtfs;;;;;NSR:StopPlace:134;Stokke
+TNVY-nsr-stopplace-13425;arret_car;Ringebu skysstasjon;Ringebu skysstasjon;Ringebu skysstasjon;;;61.529511;10.138547;NO;Europe/Oslo;Q48637;;BUS;gtfs;;;;;NSR:StopPlace:13425;Ringebu skysstasjon
+TNVY-nsr-stopplace-136;gare;Skien;Skien;Skien;;;59.21921;9.603542;NO;Europe/Oslo;Q12375138;VY;;gtfs;;;;;NSR:StopPlace:136;Skien
+TNVY-nsr-stopplace-137;arret_car;Heia;Heia;Heia;;;59.473062;11.329654;NO;Europe/Oslo;Q483969;;BUS;gtfs;;;;;NSR:StopPlace:137;Heia
+TNVY-nsr-stopplace-14115;arret_car;Lillehammer skysstasjon;Lillehammer skysstasjon;Lillehammer skysstasjon;;;61.114744;10.461624;NO;Europe/Oslo;Q101341;;BUS;gtfs;;;;;NSR:StopPlace:14115;Lillehammer skysstasjon
+TNVY-nsr-stopplace-14319;arret_car;Hjerkinn;Hjerkinn;Hjerkinn;;;62.22025;9.541358;NO;Europe/Oslo;Q486677;;BUS;gtfs;;;;;NSR:StopPlace:14319;Hjerkinn
+TNVY-nsr-stopplace-14334;arret_car;Dombås;Dombås;Dombås;;;62.069028;9.125438;NO;Europe/Oslo;Q486677;;BUS;gtfs;;;;;NSR:StopPlace:14334;Dombås
+TNVY-nsr-stopplace-145;arret_car;Hell;Hell;Hell;;;63.445864;10.895938;NO;Europe/Oslo;Q217802;;BUS;gtfs;;;;;NSR:StopPlace:145;Hell
+TNVY-nsr-stopplace-15196;arret_car;Hokksund;Hokksund;Hokksund;;;59.767265;9.91132;NO;Europe/Oslo;Q110311;;BUS;gtfs;;;;;NSR:StopPlace:15196;Hokksund
+TNVY-nsr-stopplace-153;arret_car;Skøyen;Skøyen;Skøyen;;;59.921956;10.677136;NO;Europe/Oslo;Q5245991;;BUS;gtfs;;;;;NSR:StopPlace:153;Skøyen
+TNVY-nsr-stopplace-154;arret_car;Hellvik;Hellvik;Hellvik;;;58.485703;5.896987;NO;Europe/Oslo;Q483877;;BUS;gtfs;;;;;NSR:StopPlace:154;Hellvik
+TNVY-nsr-stopplace-15817;arret_car;Ustaoset;Ustaoset;Ustaoset;;;60.498905;8.040985;NO;Europe/Oslo;Q484057;;BUS;gtfs;;;;;NSR:StopPlace:15817;Ustaoset
+TNVY-nsr-stopplace-15986;arret_car;Ål;Ål;Ål;;;60.626533;8.561273;NO;Europe/Oslo;Q113538;;BUS;gtfs;;;;;NSR:StopPlace:15986;Ål
+TNVY-nsr-stopplace-16240;arret_car;Geilo;Geilo;Geilo;;;60.534301;8.205862;NO;Europe/Oslo;Q484057;;BUS;gtfs;;;;;NSR:StopPlace:16240;Geilo
+TNVY-nsr-stopplace-16469;arret_car;Gol;Gol;Gol;;;60.699074;8.96888;NO;Europe/Oslo;Q493301;;BUS;gtfs;;;;;NSR:StopPlace:16469;Gol
+TNVY-nsr-stopplace-165;arret_car;Hønefoss;Hønefoss;Hønefoss;;;60.169198;10.249879;NO;Europe/Oslo;Q110848;;BUS;gtfs;;;;;NSR:StopPlace:165;Hønefoss
+TNVY-nsr-stopplace-1676;arret_car;Knapstad;Knapstad;Knapstad;;;59.620434;11.03102;NO;Europe/Oslo;Q42293305;;BUS;gtfs;;;;;NSR:StopPlace:1676;Knapstad
+TNVY-nsr-stopplace-16806;arret_car;Vikersund bussterminal;Vikersund bussterminal;Vikersund bussterminal;;;59.968566;9.998024;NO;Europe/Oslo;Q484001;;BUS;gtfs;;;;;NSR:StopPlace:16806;Vikersund bussterminal
+TNVY-nsr-stopplace-1687;arret_car;Tomter;Tomter;Tomter;;;59.660082;11.001421;NO;Europe/Oslo;Q42293305;;BUS;gtfs;;;;;NSR:StopPlace:1687;Tomter
+TNVY-nsr-stopplace-17680;arret_car;Sande;Sande;Sande;;;59.585037;10.205939;NO;Europe/Oslo;Q483871;;BUS;gtfs;;;;;NSR:StopPlace:17680;Sande
+TNVY-nsr-stopplace-17692;arret_car;Sandefjord lufthavn Torp;Sandefjord lufthavn Torp;Sandefjord lufthavn Torp;;;59.179105;10.252672;NO;Europe/Oslo;Q13100072;;BUS;gtfs;;;;;NSR:StopPlace:17692;Sandefjord lufthavn Torp
+TNVY-nsr-stopplace-181;arret_car;Meråker;Meråker;Meråker;;;63.422374;11.759869;NO;Europe/Oslo;Q48732;;BUS;gtfs;;;;;NSR:StopPlace:181;Meråker
+TNVY-nsr-stopplace-182;arret_car;Fauske;Fauske;Fauske;;;67.264641;15.397647;NO;Europe/Oslo;Q48696;;BUS;gtfs;;;;;NSR:StopPlace:182;Fauske
+TNVY-nsr-stopplace-18259;arret_car;Holmestrand;Holmestrand;Holmestrand;;;59.492533;10.312225;NO;Europe/Oslo;Q483871;;BUS;gtfs;;;;;NSR:StopPlace:18259;Holmestrand
+TNVY-nsr-stopplace-1937;arret_car;Rakkestad;Rakkestad;Rakkestad;;;59.42751;11.33958;NO;Europe/Oslo;Q483969;;BUS;gtfs;;;;;NSR:StopPlace:1937;Rakkestad
+TNVY-nsr-stopplace-19653;arret_car;Drangedal;Drangedal;Drangedal;;;59.096184;9.06404;NO;Europe/Oslo;Q2367;;BUS;gtfs;;;;;NSR:StopPlace:19653;Drangedal
+TNVY-nsr-stopplace-198;arret_car;Halden;Halden;Halden;;;59.120365;11.384811;NO;Europe/Oslo;Q109042;;BUS;gtfs;;;;;NSR:StopPlace:198;Halden
+TNVY-nsr-stopplace-199;gare;Moi;Moi;Moi;;;58.45789;6.551789;NO;Europe/Oslo;Q515536;VY;;gtfs;;;;;NSR:StopPlace:199;Moi
+TNVY-nsr-stopplace-2;arret_car;Oslo S Trelastgata;Oslo S Trelastgata;Oslo S Trelastgata;;;59.909584;10.755165;NO;Europe/Oslo;Q5245991;;BUS;gtfs;;;;;NSR:StopPlace:2;Oslo S Trelastgata
+TNVY-nsr-stopplace-20155;arret_car;Lunde;Lunde;Lunde;;;59.299242;9.101119;NO;Europe/Oslo;Q2375;;BUS;gtfs;;;;;NSR:StopPlace:20155;Lunde
+TNVY-nsr-stopplace-204;arret_car;Moss;Moss;Moss;;;59.432015;10.65765;NO;Europe/Oslo;Q13418001;;BUS;gtfs;;;;;NSR:StopPlace:204;Moss
+TNVY-nsr-stopplace-20633;arret_car;Neslandsvatn;Neslandsvatn;Neslandsvatn;;;58.97105;9.156538;NO;Europe/Oslo;Q2367;;BUS;gtfs;;;;;NSR:StopPlace:20633;Neslandsvatn
+TNVY-nsr-stopplace-20694;arret_car;Nordagutu;Nordagutu;Nordagutu;;;59.416448;9.322703;NO;Europe/Oslo;Q56405258;;BUS;gtfs;;;;;NSR:StopPlace:20694;Nordagutu
+TNVY-nsr-stopplace-21;arret_car;Drammen;Drammen;Drammen;;;59.739789;10.204445;NO;Europe/Oslo;Q15138612;;BUS;gtfs;;;;;NSR:StopPlace:21;Drammen
+TNVY-nsr-stopplace-21153;arret_car;Bø;Bø;Bø;;;59.409554;9.069495;NO;Europe/Oslo;Q56405258;;BUS;gtfs;;;;;NSR:StopPlace:21153;Bø
+TNVY-nsr-stopplace-221;arret_car;Movatn;Movatn;Movatn;;;60.037838;10.812682;NO;Europe/Oslo;Q5245991;;BUS;gtfs;;;;;NSR:StopPlace:221;Movatn
+TNVY-nsr-stopplace-2211;arret_car;Slitu;Slitu;Slitu;;;59.58014;11.262348;NO;Europe/Oslo;Q42293305;;BUS;gtfs;;;;;NSR:StopPlace:2211;Slitu
+TNVY-nsr-stopplace-22314;arret_car;Vegårshei;Vegårshei;Vegårshei;;;58.76085;8.856122;NO;Europe/Oslo;Q90600;;BUS;gtfs;;;;;NSR:StopPlace:22314;Vegårshei
+TNVY-nsr-stopplace-2251;arret_car;Mysen;Mysen;Mysen;;;59.553708;11.324483;NO;Europe/Oslo;Q42293305;;BUS;gtfs;;;;;NSR:StopPlace:2251;Mysen
+TNVY-nsr-stopplace-23174;arret_car;Nelaug;Nelaug;Nelaug;;;58.658014;8.629552;NO;Europe/Oslo;Q90601;;BUS;gtfs;;;;;NSR:StopPlace:23174;Nelaug
+TNVY-nsr-stopplace-2466;arret_car;Eidsberg Stasjonsveien;Eidsberg Stasjonsveien;Eidsberg Stasjonsveien;;;59.515325;11.303735;NO;Europe/Oslo;Q42293305;;BUS;gtfs;;;;;NSR:StopPlace:2466;Eidsberg Stasjonsveien
+TNVY-nsr-stopplace-25460;arret_car;Gjerstad;Gjerstad;Gjerstad;;;58.869841;9.023737;NO;Europe/Oslo;Q88813;;BUS;gtfs;;;;;NSR:StopPlace:25460;Gjerstad
+TNVY-nsr-stopplace-256;arret_car;Nerdrum;Nerdrum;Nerdrum;;;59.923106;11.140739;NO;Europe/Oslo;Q60806432;;BUS;gtfs;;;;;NSR:StopPlace:256;Nerdrum
+TNVY-nsr-stopplace-262;arret_car;Nesbyen;Nesbyen;Nesbyen;;;60.577037;9.112371;NO;Europe/Oslo;Q483986;;BUS;gtfs;;;;;NSR:StopPlace:262;Nesbyen
+TNVY-nsr-stopplace-26970;arret_car;Moi;Moi;Moi;;;58.457908;6.55147;NO;Europe/Oslo;Q515536;;BUS;gtfs;;;;;NSR:StopPlace:26970;Moi
+TNVY-nsr-stopplace-27;gare;Rånåsfoss;Rånåsfoss;Rånåsfoss;;;60.029226;11.327921;NO;Europe/Oslo;Q488026;VY;;gtfs;;;;;NSR:StopPlace:27;Rånåsfoss
+TNVY-nsr-stopplace-277;arret_car;Hunderfossen;Hunderfossen;Hunderfossen;;;61.223343;10.437578;NO;Europe/Oslo;Q101341;;BUS;gtfs;;;;;NSR:StopPlace:277;Hunderfossen
+TNVY-nsr-stopplace-28829;arret_car;Egersund;Egersund;Egersund;;;58.460764;6.003095;NO;Europe/Oslo;Q483877;;BUS;gtfs;;;;;NSR:StopPlace:28829;Egersund
+TNVY-nsr-stopplace-30810;arret_car;Bergen busstasjon;Bergen busstasjon;Bergen busstasjon;;;60.388114;5.333857;NO;Europe/Oslo;Q10428388;;BUS;gtfs;;;;;NSR:StopPlace:30810;Bergen busstasjon
+TNVY-nsr-stopplace-3097;arret_car;Eidsvoll;Eidsvoll;Eidsvoll;;;60.330174;11.247125;NO;Europe/Oslo;Q57080;;BUS;gtfs;;;;;NSR:StopPlace:3097;Eidsvoll
+TNVY-nsr-stopplace-310;arret_car;Ogna;Ogna;Ogna;;;58.51953;5.805086;NO;Europe/Oslo;Q485608;;BUS;gtfs;;;;;NSR:StopPlace:310;Ogna
+TNVY-nsr-stopplace-3137;arret_car;Eidsvoll verk;Eidsvoll verk;Eidsvoll verk;;;60.287486;11.169724;NO;Europe/Oslo;Q57080;;BUS;gtfs;;;;;NSR:StopPlace:3137;Eidsvoll verk
+TNVY-nsr-stopplace-32154;arret_car;Arna terminal;Arna terminal;Arna terminal;;;60.420066;5.464154;NO;Europe/Oslo;Q10428388;;BUS;gtfs;;;;;NSR:StopPlace:32154;Arna terminal
+TNVY-nsr-stopplace-3247;arret_car;Asker;Asker;Asker;;;59.83331;10.433721;NO;Europe/Oslo;Q80593157;;BUS;gtfs;;;;;NSR:StopPlace:3247;Asker
+TNVY-nsr-stopplace-32913;arret_car;Dale;Dale;Dale;;;60.586395;5.815459;NO;Europe/Oslo;Q48928;;BUS;gtfs;;;;;NSR:StopPlace:32913;Dale
+TNVY-nsr-stopplace-332;gare;Os;Os;Os;;;62.497287;11.227196;NO;Europe/Oslo;Q507562;VY;;gtfs;;;;;NSR:StopPlace:332;Os
+TNVY-nsr-stopplace-374;gare;Göteborg Centralstation;Göteborg Centralstation;Göteborg Centralstation;;;57.709156;11.972901;SE;Europe/Stockholm;Q25287;VY;;gtfs;;;;;NSR:StopPlace:374;Göteborg Centralstation
+TNVY-nsr-stopplace-383;arret_car;Arendal;Arendal;Arendal;;;58.46519;8.76901;NO;Europe/Oslo;Q2699921;;BUS;gtfs;;;;;NSR:StopPlace:383;Arendal
+TNVY-nsr-stopplace-387;arret_car;Vestby;Vestby;Vestby;;;59.603794;10.749055;NO;Europe/Oslo;Q57918;;BUS;gtfs;;;;;NSR:StopPlace:387;Vestby
+TNVY-nsr-stopplace-4021;arret_car;Sandefjord;Sandefjord;Sandefjord;;;59.135159;10.222424;NO;Europe/Oslo;Q13100072;;BUS;gtfs;;;;;NSR:StopPlace:4021;Sandefjord
+TNVY-nsr-stopplace-4030;arret_car;Sandvika bussterminal;Sandvika bussterminal;Sandvika bussterminal;;;59.892905;10.524556;NO;Europe/Oslo;Q57076;;BUS;gtfs;;;;;NSR:StopPlace:4030;Sandvika bussterminal
+TNVY-nsr-stopplace-415;arret_car;Askim;Askim;Askim;;;59.58153;11.163291;NO;Europe/Oslo;Q42293305;;BUS;gtfs;;;;;NSR:StopPlace:415;Askim
+TNVY-nsr-stopplace-41831;arret_car;Hommelvik;Hommelvik;Hommelvik;;;63.41145;10.794617;NO;Europe/Oslo;Q493988;;BUS;gtfs;;;;;NSR:StopPlace:41831;Hommelvik
+TNVY-nsr-stopplace-42196;arret_car;Vikhammer;Vikhammer;Vikhammer;;;63.437236;10.626821;NO;Europe/Oslo;Q493988;;BUS;gtfs;;;;;NSR:StopPlace:42196;Vikhammer
+TNVY-nsr-stopplace-425;gare;Vinstra;Vinstra;Vinstra;;;61.595462;9.74704;NO;Europe/Oslo;Q488401;VY;;gtfs;;;;;NSR:StopPlace:425;Vinstra
+TNVY-nsr-stopplace-42582;arret_car;Heimdal;Heimdal;Heimdal;;;63.35186;10.357183;NO;Europe/Oslo;Q25804;;BUS;gtfs;;;;;NSR:StopPlace:42582;Heimdal
+TNVY-nsr-stopplace-42707;arret_car;Støren;Støren;Støren;;;63.051811;10.284678;NO;Europe/Oslo;Q492244;;BUS;gtfs;;;;;NSR:StopPlace:42707;Støren
+TNVY-nsr-stopplace-4296;arret_car;Fetsund;Fetsund;Fetsund;;;59.927156;11.162142;NO;Europe/Oslo;Q60806432;;BUS;gtfs;;;;;NSR:StopPlace:4296;Fetsund
+TNVY-nsr-stopplace-43300;arret_car;Kongsvold Fjeldstue;Kongsvold Fjeldstue;Kongsvold Fjeldstue;;;62.303643;9.605061;NO;Europe/Oslo;Q113595;;BUS;gtfs;;;;;NSR:StopPlace:43300;Kongsvold Fjeldstue
+TNVY-nsr-stopplace-43543;arret_car;Oppdal skysstasjon;Oppdal skysstasjon;Oppdal skysstasjon;;;62.593534;9.695334;NO;Europe/Oslo;Q113595;;BUS;gtfs;;;;;NSR:StopPlace:43543;Oppdal skysstasjon
+TNVY-nsr-stopplace-43711;arret_car;Berkåk;Berkåk;Berkåk;;;62.823557;10.013478;NO;Europe/Oslo;Q488124;;BUS;gtfs;;;;;NSR:StopPlace:43711;Berkåk
+TNVY-nsr-stopplace-4377;arret_car;Lysaker;Lysaker;Lysaker;;;59.913093;10.637742;NO;Europe/Oslo;Q57076;;BUS;gtfs;;;;;NSR:StopPlace:4377;Lysaker
+TNVY-nsr-stopplace-44117;arret_car;Hegra;Hegra;Hegra;;;63.460827;11.103911;NO;Europe/Oslo;Q217802;;BUS;gtfs;;;;;NSR:StopPlace:44117;Hegra
+TNVY-nsr-stopplace-443;arret_car;Voss;Voss;Voss;;;60.628988;6.412247;NO;Europe/Oslo;Q109031;;BUS;gtfs;;;;;NSR:StopPlace:443;Voss
+TNVY-nsr-stopplace-44591;arret_car;Kopperå;Kopperå;Kopperå;;;63.391962;11.847076;NO;Europe/Oslo;Q48732;;BUS;gtfs;;;;;NSR:StopPlace:44591;Kopperå
+TNVY-nsr-stopplace-44665;arret_car;Gudå;Gudå;Gudå;;;63.444171;11.62137;NO;Europe/Oslo;Q48732;;BUS;gtfs;;;;;NSR:StopPlace:44665;Gudå
+TNVY-nsr-stopplace-44738;arret_car;Hegramo;Hegramo;Hegramo;;;63.463358;11.1145;NO;Europe/Oslo;Q217802;;BUS;gtfs;;;;;NSR:StopPlace:44738;Hegramo
+TNVY-nsr-stopplace-4489;arret_car;Lillestrøm bussterminal;Lillestrøm bussterminal;Lillestrøm bussterminal;;;59.953894;11.043521;NO;Europe/Oslo;Q60806432;;BUS;gtfs;;;;;NSR:StopPlace:4489;Lillestrøm bussterminal
+TNVY-nsr-stopplace-46655;arret_car;Storlien;Storlien;Storlien;;;63.316327;12.100418;SE;Europe/Stockholm;Q271153;;BUS;gtfs;;;;;NSR:StopPlace:46655;Storlien
+TNVY-nsr-stopplace-4771;arret_car;Åneby;Åneby;Åneby;;;60.089416;10.872822;NO;Europe/Oslo;Q57865;;BUS;gtfs;;;;;NSR:StopPlace:4771;Åneby
+TNVY-nsr-stopplace-4779;arret_car;Nittedal;Nittedal;Nittedal;;;60.057902;10.864097;NO;Europe/Oslo;Q57865;;BUS;gtfs;;;;;NSR:StopPlace:4779;Nittedal
+TNVY-nsr-stopplace-4791;arret_car;Varingskollen;Varingskollen;Varingskollen;;;60.107264;10.854798;NO;Europe/Oslo;Q57865;;BUS;gtfs;;;;;NSR:StopPlace:4791;Varingskollen
+TNVY-nsr-stopplace-4800;arret_car;Sagstua;Sagstua;Sagstua;;;60.117249;10.837435;NO;Europe/Oslo;Q57865;;BUS;gtfs;;;;;NSR:StopPlace:4800;Sagstua
+TNVY-nsr-stopplace-48292;arret_car;Valnesfjord trafikknutepunkt;Valnesfjord trafikknutepunkt;Valnesfjord trafikknutepunkt;;;67.299331;15.191704;NO;Europe/Oslo;Q48696;;BUS;gtfs;;;;;NSR:StopPlace:48292;Valnesfjord trafikknutepunkt
+TNVY-nsr-stopplace-50104;arret_car;Rognan;Rognan;Rognan;;;67.093617;15.398854;NO;Europe/Oslo;Q48880;;BUS;gtfs;;;;;NSR:StopPlace:50104;Rognan
+TNVY-nsr-stopplace-50180;arret_car;Mørkved;Mørkved;Mørkved;;;67.283343;14.55467;NO;Europe/Oslo;Q221119;;BUS;gtfs;;;;;NSR:StopPlace:50180;Mørkved
+TNVY-nsr-stopplace-5069;arret_car;Svingen;Svingen;Svingen;;;59.928787;11.177324;NO;Europe/Oslo;Q60806432;;BUS;gtfs;;;;;NSR:StopPlace:5069;Svingen
+TNVY-nsr-stopplace-510;arret_car;Bodø;Bodø;Bodø;;;67.286488;14.390354;NO;Europe/Oslo;Q221119;;BUS;gtfs;;;;;NSR:StopPlace:510;Bodø
+TNVY-nsr-stopplace-517;arret_car;Bodung;Bodung;Bodung;;;60.0853;11.420403;NO;Europe/Oslo;Q488026;;BUS;gtfs;;;;;NSR:StopPlace:517;Bodung
+TNVY-nsr-stopplace-522;arret_car;Kongsberg stasjon Baneveien;Kongsberg stasjon Baneveien;Kongsberg stasjon Baneveien;;;59.672477;9.651487;NO;Europe/Oslo;Q108988;;BUS;gtfs;;;;;NSR:StopPlace:522;Kongsberg stasjon Baneveien
+TNVY-nsr-stopplace-5357;arret_car;Oslo lufthavn;Oslo lufthavn;Oslo lufthavn;;;60.193473;11.097244;NO;Europe/Oslo;Q57917;;BUS;gtfs;;;;;NSR:StopPlace:5357;Oslo lufthavn
+TNVY-nsr-stopplace-545;arret_car;Brumunddal;Brumunddal;Brumunddal;;;60.880776;10.93826;NO;Europe/Oslo;Q113466;;BUS;gtfs;;;;;NSR:StopPlace:545;Brumunddal
+TNVY-nsr-stopplace-551;arret_car;Ås;Ås;Ås;;;59.663209;10.794907;NO;Europe/Oslo;Q54062;;BUS;gtfs;;;;;NSR:StopPlace:551;Ås
+TNVY-nsr-stopplace-552;arret_car;Bergen;Bergen;Bergen;;;60.390551;5.33376;NO;Europe/Oslo;Q10428388;;BUS;gtfs;;;;;NSR:StopPlace:552;Bergen
+TNVY-nsr-stopplace-559;gare;Åmotfors;Åmotfors;Åmotfors;;;59.768861;12.366856;SE;Europe/Stockholm;Q498447;VY;;gtfs;;;;;NSR:StopPlace:559;Åmotfors
+TNVY-nsr-stopplace-578;arret_car;Tverlandet;Tverlandet;Tverlandet;;;67.301025;14.74579;NO;Europe/Oslo;Q221119;;BUS;gtfs;;;;;NSR:StopPlace:578;Tverlandet
+TNVY-nsr-stopplace-58392;gare;Malmö Centralstation;Malmö Centralstation;Malmö Centralstation;;;55.609016;12.999967;SE;Europe/Stockholm;Q2211;VY;;gtfs;;;;;NSR:StopPlace:58392;Malmö Centralstation
+TNVY-nsr-stopplace-58623;gare;Katrineholm Centralstation;Katrineholm Centralstation;Katrineholm Centralstation;;;58.996853;16.208138;SE;Europe/Stockholm;Q508140;VY;;gtfs;;;;;NSR:StopPlace:58623;Katrineholm Centralstation
+TNVY-nsr-stopplace-58635;gare;Stockholm Centralstation;Stockholm Centralstation;Stockholm Centralstation;;;59.330007;18.057967;SE;Europe/Stockholm;Q1754;VY;;gtfs;;;;;NSR:StopPlace:58635;Stockholm Centralstation
+TNVY-nsr-stopplace-59392;gare;Västerås Centralstation;Västerås Centralstation;Västerås Centralstation;;;59.60765;16.551847;SE;Europe/Stockholm;Q25412;VY;;gtfs;;;;;NSR:StopPlace:59392;Västerås Centralstation
+TNVY-nsr-stopplace-59447;arret_car;Meråker sentrum;Meråker sentrum;Meråker sentrum;;;63.418456;11.737478;NO;Europe/Oslo;Q48732;;BUS;gtfs;;;;;NSR:StopPlace:59447;Meråker sentrum
+TNVY-nsr-stopplace-59971;arret_car;Circle K Øyer;Circle K Øyer;Circle K Øyer;;;61.242573;10.433607;NO;Europe/Oslo;Q316779;;BUS;gtfs;;;;;NSR:StopPlace:59971;Circle K Øyer
+TNVY-nsr-stopplace-60296;arret_car;Grenstøl bussterminal;Grenstøl bussterminal;Grenstøl bussterminal;;;58.614471;8.901307;NO;Europe/Oslo;Q90597;;BUS;gtfs;;;;;NSR:StopPlace:60296;Grenstøl bussterminal
+TNVY-nsr-stopplace-6037;arret_car;Sinsen T;Sinsen T;Sinsen T;;;59.936408;10.78225;NO;Europe/Oslo;Q5245991;;BUS;gtfs;;;;;NSR:StopPlace:6037;Sinsen T
+TNVY-nsr-stopplace-60600;arret_car;Asker stasjon Lensmannslia;Asker stasjon Lensmannslia;Asker stasjon Lensmannslia;;;59.831306;10.433484;NO;Europe/Oslo;Q80593157;;BUS;gtfs;;;;;NSR:StopPlace:60600;Asker stasjon Lensmannslia
+TNVY-nsr-stopplace-6062;arret_car;Haga;Haga;Haga;;;60.053466;11.375967;NO;Europe/Oslo;Q488026;;BUS;gtfs;;;;;NSR:StopPlace:6062;Haga
+TNVY-nsr-stopplace-60694;arret_car;Lillestrøm;Lillestrøm;Lillestrøm;;;59.952598;11.046117;NO;Europe/Oslo;Q60806432;;BUS;gtfs;;;;;NSR:StopPlace:60694;Lillestrøm
+TNVY-nsr-stopplace-6076;arret_car;Nydalen T;Nydalen T;Nydalen T;;;59.949012;10.767579;NO;Europe/Oslo;Q5245991;;BUS;gtfs;;;;;NSR:StopPlace:6076;Nydalen T
+TNVY-nsr-stopplace-61188;arret_car;Haga;Haga;Haga;;;60.054087;11.37424;NO;Europe/Oslo;Q488026;;BUS;gtfs;;;;;NSR:StopPlace:61188;Haga
+TNVY-nsr-stopplace-6121;arret_car;Kjelsås;Kjelsås;Kjelsås;;;59.965662;10.782258;NO;Europe/Oslo;Q5245991;;BUS;gtfs;;;;;NSR:StopPlace:6121;Kjelsås
+TNVY-nsr-stopplace-61353;arret_car;Oteråga gamle ferjekai;Oteråga gamle ferjekai;Oteråga gamle ferjekai;;;67.29846;14.874823;NO;Europe/Oslo;Q221119;;BUS;gtfs;;;;;NSR:StopPlace:61353;Oteråga gamle ferjekai
+TNVY-nsr-stopplace-614;arret_car;Kristiansand;Kristiansand;Kristiansand;;;58.145482;7.987997;NO;Europe/Oslo;Q26772254;;BUS;gtfs;;;;;NSR:StopPlace:614;Kristiansand
+TNVY-nsr-stopplace-61875;arret_car;Sirevåg;Sirevåg;Sirevåg;;;58.502571;5.807133;NO;Europe/Oslo;Q485608;;BUS;gtfs;;;;;NSR:StopPlace:61875;Sirevåg
+TNVY-nsr-stopplace-620;arret_car;Kråkstad;Kråkstad;Kråkstad;;;59.683129;10.891005;NO;Europe/Oslo;Q45303406;;BUS;gtfs;;;;;NSR:StopPlace:620;Kråkstad
+TNVY-nsr-stopplace-623;gare;Karlstad Centralstation;Karlstad Centralstation;Karlstad Centralstation;;;59.377987;13.499043;SE;Europe/Stockholm;Q25457;VY;;gtfs;;;;;NSR:StopPlace:623;Karlstad Centralstation
+TNVY-nsr-stopplace-62454;arret_car;Strømsø torg;Strømsø torg;Strømsø torg;;;59.739191;10.201903;NO;Europe/Oslo;Q15138612;;BUS;gtfs;;;;;NSR:StopPlace:62454;Strømsø torg
+TNVY-nsr-stopplace-63185;gare;Helsingborg Centralstation;Helsingborg Centralstation;Helsingborg Centralstation;;;56.043912;12.694586;SE;Europe/Stockholm;Q25411;VY;;gtfs;;;;;NSR:StopPlace:63185;Helsingborg Centralstation
+TNVY-nsr-stopplace-63189;gare;Halmstad Centralstation;Halmstad Centralstation;Halmstad Centralstation;;;56.669432;12.864712;SE;Europe/Stockholm;Q26521;VY;;gtfs;;;;;NSR:StopPlace:63189;Halmstad Centralstation
+TNVY-nsr-stopplace-632;arret_car;Kvam;Kvam;Kvam;;;61.665093;9.700952;NO;Europe/Oslo;Q488401;;BUS;gtfs;;;;;NSR:StopPlace:632;Kvam
+TNVY-nsr-stopplace-634;gare;Degerfors;Degerfors;Degerfors;;;59.229012;14.440286;SE;Europe/Stockholm;Q509469;VY;;gtfs;;;;;NSR:StopPlace:634;Degerfors
+TNVY-nsr-stopplace-6344;arret_car;Asker;Asker;Asker;;;59.832847;10.434753;NO;Europe/Oslo;Q80593157;;BUS;gtfs;;;;;NSR:StopPlace:6344;Asker
+TNVY-nsr-stopplace-64545;arret_car;Horten;Horten;Horten;;;59.37554;10.394209;NO;Europe/Oslo;Q109048;;BUS;gtfs;;;;;NSR:StopPlace:64545;Horten
+TNVY-nsr-stopplace-655;arret_car;Dovre;Dovre;Dovre;;;61.984575;9.256717;NO;Europe/Oslo;Q486677;;BUS;gtfs;;;;;NSR:StopPlace:655;Dovre
+TNVY-nsr-stopplace-656;arret_car;Tønsberg;Tønsberg;Tønsberg;;;59.271845;10.408898;NO;Europe/Oslo;Q10853792;;BUS;gtfs;;;;;NSR:StopPlace:656;Tønsberg
+TNVY-nsr-stopplace-661;arret_car;Trondheim S Fosenkaia;Trondheim S Fosenkaia;Trondheim S Fosenkaia;;;63.435897;10.397184;NO;Europe/Oslo;Q25804;;BUS;gtfs;;;;;NSR:StopPlace:661;Trondheim S Fosenkaia
+TNVY-nsr-stopplace-668;arret_car;Snippen;Snippen;Snippen;;;60.02572;10.808449;NO;Europe/Oslo;Q5245991;;BUS;gtfs;;;;;NSR:StopPlace:668;Snippen
+TNVY-nsr-stopplace-681;gare;Trollhättan Centralstation;Trollhättan Centralstation;Trollhättan Centralstation;;;58.28749;12.298653;SE;Europe/Stockholm;Q54339;VY;;gtfs;;;;;NSR:StopPlace:681;Trollhättan Centralstation
+TNVY-nsr-stopplace-709;arret_car;Stange;Stange;Stange;;;60.715767;11.198791;NO;Europe/Oslo;Q48542;;BUS;gtfs;;;;;NSR:StopPlace:709;Stange
+TNVY-nsr-stopplace-72;arret_car;Rygge;Rygge;Rygge;;;59.377958;10.747126;NO;Europe/Oslo;Q13418001;;BUS;gtfs;;;;;NSR:StopPlace:72;Rygge
+TNVY-nsr-stopplace-7544;arret_car;Tangen;Tangen;Tangen;;;60.61801;11.26635;NO;Europe/Oslo;Q48542;;BUS;gtfs;;;;;NSR:StopPlace:7544;Tangen
+TNVY-nsr-stopplace-85;arret_car;Råde;Råde;Råde;;;59.347373;10.867445;NO;Europe/Oslo;Q483906;;BUS;gtfs;;;;;NSR:StopPlace:85;Råde
+TNVY-nsr-stopplace-98;arret_car;Skotbu;Skotbu;Skotbu;;;59.665356;10.946985;NO;Europe/Oslo;Q45303406;;BUS;gtfs;;;;;NSR:StopPlace:98;Skotbu
+TNVY-nsr-stopplace-9835;arret_car;Moelv;Moelv;Moelv;;;60.930157;10.69876;NO;Europe/Oslo;Q113466;;BUS;gtfs;;;;;NSR:StopPlace:9835;Moelv
