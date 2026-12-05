@@ -118,6 +118,7 @@ Bechhofen (Lkr AN) Post;49.159;10.551;2026-11-22;;;;;;;
 Bechhofen (Lkr. AN) Kirche;49.165;10.560;2026-11-22;;;;;;;
 Bechhofen (Lkr. AN) Marktplatz;49.158;10.549;2026-11-22;;;;;;;
 Bechhofen (Lkr. AN) Schule;49.164;10.554;2026-11-22;;;;;;;
+Bechhofen (Lkr. AN) Schule;49.165;10.553;2026-12-05;;;;;;;
 Beeskow, Oegeln Bhf;52.173;14.271;2026-11-08;;;;;;;
 Beeskow, Schneeberg Bhf;52.165;14.330;2026-11-08;;;;;;;
 Beifang, Bahnhof;51.694;7.455;2026-10-06;289235814;Selm-Beifang;8005526;51.693496;7.454715;halt;0.038
@@ -510,6 +511,7 @@ Ettlingen Erbprinz / Schloss;48.941;8.405;2026-10-06;3109464774;Ettlingen Erbpri
 Ettlingen Neuwiesenreben;48.953;8.401;2026-10-06;3109389306;Ettlingen Neuwiesenreben;;48.953091;8.400606;halt;0.013
 Ettlingen Spinnerei;48.935;8.442;2026-10-06;8442697173;Ettlingen Spinnerei;;48.934687;8.441852;halt;0.031
 Ettlingen Wasen;48.945;8.399;2026-10-06;3109464776;Ettlingen Wasen;;48.945244;8.398751;halt;0.001
+Europaplatz/Postgalerie, Karlsruhe;49.010;8.394;2026-12-05;2930680344;Europaplatz (Kaiserstraße);;49.010041;8.394184;tram_stop;0.022
 Euskirchen Kuchenheim Bf;50.656;6.834;2026-10-06;3237973064;Euskirchen-Kuchenheim;8003462;50.655460;6.833751;station;0.051
 Eysölden Marktplatz;49.131;11.213;2026-11-22;;;;;;;
 Eysölden Mittelsteig;49.131;11.203;2026-11-22;;;;;;;
@@ -746,6 +748,7 @@ Holthusen b Schwerin Bahnhof;53.555;11.366;2026-10-06;3607507615;Holthusen;80273
 Holzingen;49.023;10.922;2026-11-22;;;;;;;
 Hoogstede;52.576;6.947;2026-11-22;14361788239;Hoogstede;;52.575903;6.946407;station;0.012
 Hopfengarten (b. Dürrwangen);49.095;10.355;2026-11-22;;;;;;;
+Hoppetenzell;47.895;9.008;2026-12-05;13301358676;Hoppetenzell;;47.894426;9.007691;halt;0.025
 Horka (OL) Bahnhof;51.304;14.902;2026-10-06;2805153632;Horka Pbf;8047969;51.303904;14.902085;station;0.020
 Horka u Chrudimi;49.882;15.912;2026-10-29;246566864;Horka u Chrudimi;;49.882269;15.911689;halt;0.004
 Horka u St.Paky;50.527;15.568;2026-10-06;25986882;Horka u Staré Paky;;50.526637;15.570641;station;0.182
@@ -794,6 +797,7 @@ Huslenky zastávka;49.309;18.120;2026-10-29;304916281;Huslenky zastávka;;49.309
 Hvězdoňovice;49.223;15.758;2026-10-29;33960397;Hvězdoňovice;;49.222795;15.758372;halt;0.005
 Hynčice;50.624;16.288;2026-10-29;252666454;Hynčice;;50.624283;16.288701;halt;0.035
 Háj u Duchcova;50.619;13.725;2026-10-29;214215411;Háj u Duchcova;5454129;50.619537;13.725501;halt;0.013
+Häuslingen;49.185;10.484;2026-12-05;;;;;;;
 Häuslingen;49.186;10.484;2026-11-22;;;;;;;
 Höchheim;50.363;10.450;2026-11-22;;;;;;;
 Höfstetten (b. Heilsbronn);49.361;10.753;2026-11-22;;;;;;;
@@ -1115,6 +1119,7 @@ Lahntal-Goßfelden Bahnhof;50.868;8.738;2026-11-08;;;;;;;
 Lahntal-Sarnau Bahnhof;50.871;8.756;2026-10-06;3624025150;Lahntal-Sarnau;8005291;50.871099;8.755700;halt;0.038
 Lahntal-Sterzhausen Bahnhof;50.862;8.709;2026-11-08;;;;;;;
 Laibstadt Nord;49.101;11.133;2026-11-22;;;;;;;
+Laibstadt Nord;49.102;11.133;2026-12-05;;;;;;;
 Laim;48.144;11.503;2026-10-06;2468901141;Laim;8020345;48.144497;11.502966;station;0.069
 Lambach Markt;48.094;13.870;2026-10-06;2500106749;Lambach Markt;8101223;48.094345;13.870113;halt;0.018
 Lambach OÖ Bahnhof;48.094;13.889;2026-11-22;;;;;;;
@@ -1193,6 +1198,8 @@ Litultovice;49.887;17.734;2026-10-29;304599820;Litultovice;;49.887430;17.734338;
 Litvínov město;50.591;13.614;2026-10-29;12857242118;Litvínov město;5453709;50.591522;13.614296;halt;0.029
 Lobkovice;50.251;14.531;2026-10-29;9500661694;Lobkovice;;50.250871;14.530761;halt;0.001
 Lohmar Honrath Bf;50.911;7.253;2026-11-08;;;;;;;
+Lohsa Gl. 1;51.374;14.405;2026-12-05;;;;;;;
+Lohsa Gl. 2;51.374;14.404;2026-12-05;;;;;;;
 Lohsa Haltepunkt;51.374;14.405;2026-10-06;4905016624;Lohsa / Łaz;;51.374032;14.404404;halt;0.018
 Lollar-Odenhausen Friedelhausen Bf;50.672;8.711;2026-11-08;;;;;;;
 Lom u Mostu;50.593;13.661;2026-10-29;987531575;Lom u Mostu;5454109;50.593277;13.661213;halt;0.014
@@ -2187,6 +2194,11 @@ Weikersdorf;49.120;10.380;2026-11-22;;;;;;;
 Weilerswist Derkum Bf;50.705;6.817;2026-10-06;3027980569;Weilerswist-Derkum;8001416;50.706961;6.816832;station;0.223
 Weiltingen Schule;49.036;10.454;2026-11-22;;;;;;;
 Weiltingen Wilburgstet. Str.;49.036;10.447;2026-11-22;;;;;;;
+Weimar, BBZ Weimar;50.999;11.312;2026-12-05;;;;;;;
+Weimar, Ettersburger Straße;50.993;11.321;2026-12-05;;;;;;;
+Weimar, Heldrunger Straße;50.996;11.319;2026-12-05;;;;;;;
+Weimar, Lützendorf;50.998;11.306;2026-12-05;;;;;;;
+Weimar, Stauffenbergstraße;50.995;11.309;2026-12-05;;;;;;;
 Weimersh. b.WUG Alesheimer Str;49.039;10.922;2026-11-22;;;;;;;
 Weinbach-Fürfurt Bahnhof;50.431;8.253;2026-11-08;;;;;;;
 Weinbach-Gräveneck Bahnhof;50.452;8.251;2026-11-08;;;;;;;
