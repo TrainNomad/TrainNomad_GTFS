@@ -379,7 +379,7 @@
   {
     "id": "SJ",
     "name": "Suède (SJ, Snälltåget, trains régionaux)",
-    "enabled": false,
+    "enabled": true,
     "gtfs_path": "./SWEDEN/se_gtfs.zip",
     "script_path": "./SWEDEN/ingest_se_gtfs.py",
     "gtfs_url": "https://opendata.samtrafiken.se/gtfs-sweden/sweden.zip",
