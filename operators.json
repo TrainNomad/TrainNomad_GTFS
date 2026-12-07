@@ -382,14 +382,14 @@
     "enabled": true,
     "gtfs_path": "./SWEDEN/se_gtfs.zip",
     "script_path": "./SWEDEN/ingest_se_gtfs.py",
-    "gtfs_url": "https://opendata.samtrafiken.se/gtfs-sweden/sweden.zip",
+    "gtfs_url": "https://api.resrobot.se/gtfs/sweden.zip",
     "transport_types": [
       "SJ Snabbtåg",
       "SJ InterCity",
       "SJ Nattåg",
       "SJ Regional"
     ],
-    "note": "GTFS Sverige 2 de Trafiklab / Samtrafiken (officiel, CC0). Clé API gratuite requise : secret GitHub TRAFIKLAB_KEY. À activer après un premier essai avec la clé (contrôler les compagnies et route_type du flux). Après DSB et VY : les trains déjà publiés (Öresundståg, Snälltåget, Vy) sont écartés par comparaison des horaires (DEDUP_BY_TIMES)."
+    "note": "GTFS national de Trafiklab / Samtrafiken (officiel, CC0) : GTFS Sweden 3, sinon GTFS Sverige 2 selon la clé. Clé API gratuite requise : secret GitHub TRAFIKLAB_KEY. À activer après un premier essai avec la clé (contrôler les compagnies et route_type du flux). Après DSB et VY : les trains déjà publiés (Öresundståg, Snälltåget, Vy) sont écartés par comparaison des horaires (DEDUP_BY_TIMES)."
   },
   {
     "id": "LTG_LINK",

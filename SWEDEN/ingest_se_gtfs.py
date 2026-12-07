@@ -3,9 +3,12 @@ Télécharge et prépare le GTFS ferroviaire suédois : SJ (Snabbtåg Stockholm 
 de nuit vers le nord), Snälltåget, Vy Tåg (Norrland, Stockholm - Narvik), Mälartåg, Västtågen, Pågatåg et
 Öresundståg (Skånetrafiken), Norrtåg, Krösatåg, Tåg i Bergslagen, X-tåget, Arlanda Express...
 
-Source : Trafiklab / Samtrafiken, « GTFS Sverige 2 », GTFS national officiel de tous les transports publics
-suédois (licence CC0). Clé API gratuite à créer sur https://www.trafiklab.se (projet + clé « GTFS Sverige 2 ») :
-variable d'environnement TRAFIKLAB_KEY (secret GitHub du même nom pour le workflow gtfs-sweden.yml).
+Source : Trafiklab / Samtrafiken, GTFS national officiel de tous les transports publics suédois (licence CC0).
+Deux jeux, chacun avec sa propre clé API (gratuite, https://developer.trafiklab.se) :
+  - « GTFS Sweden 3 » : https://opendata.samtrafiken.se/gtfs-sweden/sweden.zip?key=...
+  - « GTFS Sverige 2 » : https://api.resrobot.se/gtfs/sweden.zip?key=... (50 téléchargements par mois en Bronze)
+Le script essaie Sweden 3 puis Sverige 2 avec la même clé : variable d'environnement TRAFIKLAB_KEY (secret GitHub
+du même nom pour le workflow gtfs-sweden.yml).
 
 Ce que fait le script :
   ✓ trains seuls (route_type 2 et 100 à 117) ; pendeltåg de Stockholm et Göteborg (109, banlieue) non repris,
@@ -31,6 +34,7 @@ import zipfile
 from datetime import date, timedelta
 
 import pandas as pd
+import requests
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 
@@ -40,7 +44,9 @@ sys.path.insert(0, os.path.join(GTFS_DIR, "GERMANY"))
 from ingest_de_gtfs import download  # noqa: E402
 
 OUTPUT_ZIP = os.path.join(BASE_DIR, "se_gtfs.zip")
-SOURCE_URL = "https://opendata.samtrafiken.se/gtfs-sweden/sweden.zip?key={key}"
+# (nom, adresse) : une clé n'ouvre que le jeu pour lequel elle a été créée (403 / 401 sinon)
+SOURCES = [("GTFS Sweden 3", "https://opendata.samtrafiken.se/gtfs-sweden/sweden.zip?key={key}"),
+           ("GTFS Sverige 2", "https://api.resrobot.se/gtfs/sweden.zip?key={key}")]
 
 RAIL_ROUTE_TYPES = {"2"} | {str(t) for t in range(100, 118)} - {"109"}
 # catégorie selon route_type (types étendus GTFS), pour SJ seulement
@@ -143,8 +149,17 @@ def main():
             key = os.environ.get("TRAFIKLAB_KEY")
             if not key:
                 raise RuntimeError("clé Trafiklab absente (variable TRAFIKLAB_KEY, secret GitHub du même nom)")
-            # Samtrafiken refuse (HTTP 406) toute requête qui n'accepte pas gzip ; download() défait la compression
-            download(SOURCE_URL.format(key=key), raw, {"Accept-Encoding": "gzip"})
+            for i, (label, url) in enumerate(SOURCES):
+                try:
+                    # Samtrafiken refuse (HTTP 406) toute requête qui n'accepte pas gzip ; download() la défait
+                    download(url.format(key=key), raw, {"Accept-Encoding": "gzip"})
+                    logging.info(f"   source : {label}")
+                    break
+                except requests.HTTPError as e:
+                    code = e.response.status_code if e.response is not None else 0
+                    if code not in (401, 403) or i == len(SOURCES) - 1:
+                        raise
+                    logging.info(f"   clé refusée par {label} (HTTP {code}) : essai de {SOURCES[i + 1][0]}")
         stats = build(raw, OUTPUT_ZIP)
     finally:
         if not args.input and os.path.exists(raw):
