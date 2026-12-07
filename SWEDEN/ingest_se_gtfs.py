@@ -143,7 +143,8 @@ def main():
             key = os.environ.get("TRAFIKLAB_KEY")
             if not key:
                 raise RuntimeError("clé Trafiklab absente (variable TRAFIKLAB_KEY, secret GitHub du même nom)")
-            download(SOURCE_URL.format(key=key), raw)
+            # Samtrafiken refuse (HTTP 406) toute requête qui n'accepte pas gzip ; download() défait la compression
+            download(SOURCE_URL.format(key=key), raw, {"Accept-Encoding": "gzip"})
         stats = build(raw, OUTPUT_ZIP)
     finally:
         if not args.input and os.path.exists(raw):
