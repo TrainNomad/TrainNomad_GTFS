@@ -1,6 +1,7 @@
 id;nom;operateur_retenu;ville_retenue;autre_operateur;autre_nom;autre_ville;km
 TN5433254;Ropice zastávka;CD;Q2166312;ZSSK;Ropice zast. (Ropica przystanek);Q278877;0.109
 TN5477025;Bayerisch Eisenstein;DB_REGIO;Q491435;CD;Ž. Ruda-Alžbětín;Q327749;0.11
+TN7401554;Landskrona;SJ;Q502298;DSB;Landskrona;Q502298;2.091
 TN8101591;Linz/Donau Hauptbahnhof;OBB;Q487958;DB;Linz/Donau Hbf;Q41329;3.06
 TN8101591;Linz/Donau Hauptbahnhof;OBB;Q487958;DB_REGIO;Linz/Donau Hbf;Q41329;3.06
 TN8775625;Nice Saint-Augustin;SNCF;Q33959;ZOU;Nice-St-Augustin;VTN8775625;0.513

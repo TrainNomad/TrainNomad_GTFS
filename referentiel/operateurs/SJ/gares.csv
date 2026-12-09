@@ -1,0 +1,586 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TN1001408;gare;Haparanda;Haparanda;Haparanda;1001408;;65.828131;24.130895;SE;Europe/Stockholm;Q510310;SJ;;nom;1798579162;Q11861113;;;740000372;Haparanda
+TN7400002;gare;Göteborg C;Göteborg C;Göteborg C;7400002;;57.708896;11.973479;SE;Europe/Stockholm;Q25287;SJ;;gtfs;;;;;740000002;Göteborg C
+TN7400003;gare;Malmö central;Malmö central;Malmö central;7400003;;55.609137;13.000661;SE;Europe/Stockholm;Q2211;SJ;;nom;25589138;Q575797;;;740000003;Malmö C
+TN7400004;gare;Alvesta;Alvesta;Alvesta;7400004;;56.898992;14.55723;SE;Europe/Stockholm;Q182007;SJ;;nom;7781275779;Q11957628;;;740000004;Alvesta
+TN7400005;gare;Uppsala central;Uppsala central;Uppsala central;7400005;;59.858221;17.646564;SE;Europe/Stockholm;Q25286;SJ;;nom;12625853738;Q2522177;;;740000005;Uppsala C
+TN7400006;gare;Hässleholm C;Hässleholm C;Hässleholm C;7400006;;56.157854;13.763574;SE;Europe/Stockholm;Q508125;SJ;;nom;way/419690632;Q3375660;;;740000006;Hässleholm C
+TN7400008;gare;Skövde resecentrum;Skövde;Skövde;7400008;;58.389599;13.852323;SE;Europe/Stockholm;Q501452;SJ;;nom;12208560941;Q10671304;;;740000008;Skövde C
+TN7400009;gare;Linköpings centralstation;Linköping C;Linköping C;7400009;;58.41655;15.625881;SE;Europe/Stockholm;Q25413;SJ;;nom;7023751649;Q3270957;;;740000009;Linköping C
+TN7400018;gare;Alingsås;Alingsås;Alingsås;7400018;;57.927049;12.532323;SE;Europe/Stockholm;Q503162;SJ;;nom;447805557;Q10405299;;;740000018;Alingsås
+TN7400019;gare;Leksand;Leksand;Leksand;7400019;;60.734211;15.00288;SE;Europe/Stockholm;Q509651;SJ;;nom;33584710;Q109681420;;;740000019;Leksand
+TN7400020;gare;Kalmar C;Kalmar C;Kalmar C;7400020;;56.661498;16.35972;SE;Europe/Stockholm;Q26345;SJ;;nom;265687518;Q10542835;;;740000020;Kalmar C
+TN7400023;gare;Säffle;Säffle;Säffle;7400023;;59.132333;12.916287;SE;Europe/Stockholm;Q511326;SJ;;nom;13715246535;Q24189051;;;740000023;Säffle
+TN7400025;gare;Storlien;Storlien;Storlien;7400025;;63.316262;12.099894;SE;Europe/Stockholm;Q271153;SJ;;nom;8494472482;Q3082277;;;740000025;Storlien
+TN7400026;gare;Säter;Säter;Säter;7400026;;60.346707;15.75721;SE;Europe/Stockholm;Q1345439;SJ;;nom;13756923580;Q28041341;;;740000026;Säter
+TN7400030;gare;Falun;Falun;Falun;7400030;;60.602958;15.642921;SE;Europe/Stockholm;Q26509;SJ;;nom;33560427;Q9257892;;;740000030;Falun C
+TN7400031;gare;Flemingsberg;Flemingsberg;Flemingsberg;7400031;;59.218597;17.946588;SE;Europe/Stockholm;Q492575;SJ;;nom;7110863406;Q11969224;;;740000031;Flemingsberg
+TN7400032;gare;Bräcke;Bräcke;Bräcke;7400032;;62.75015;15.417394;SE;Europe/Stockholm;Q504261;SJ;;nom;12227787495;Q5394415;;;740000032;Bräcke
+TN7400036;gare;Floby;Floby;Floby;7400036;;58.139189;13.334974;SE;Europe/Stockholm;Q503214;SJ;;nom;3158682504;Q29365067;;;740000036;Floby
+TN7400037;gare;Ånn;Ånn;Ånn;7400037;;63.321329;12.539115;SE;Europe/Stockholm;Q271153;SJ;;nom;8492204783;Q12011536;;;740000037;Ånn
+TN7400039;gare;Mellerud;Mellerud;Mellerud;7400039;;58.70199;12.464846;SE;Europe/Stockholm;Q501438;SJ;;nom;25745959;Q15882312;;;740000039;Mellerud
+TN7400040;gare;Herrljunga station;Herrljunga;Herrljunga;7400040;;58.078861;13.020861;SE;Europe/Stockholm;Q503111;SJ;;nom;9896317305;Q29363480;;;740000040;Herrljunga
+TN7400041;gare;Tranås;Tranås;Tranås;7400041;;58.038168;14.975165;SE;Europe/Stockholm;Q505071;SJ;;nom;3166461030;Q99194018;;;740000041;Tranås
+TN7400042;gare;Hedemora;Hedemora;Hedemora;7400042;;60.274174;15.980138;SE;Europe/Stockholm;Q507684;SJ;;nom;60121108;Q26256860;;;740000042;Hedemora
+TN7400044;gare;Helsingborg C;Helsingborg C;Helsingborg C;7400044;;56.043853;12.694683;SE;Europe/Stockholm;Q25411;SJ;;nom;247470668;Q122406159;;;740000044;Helsingborg C
+TN7400045;gare;Älmhult;Älmhult;Älmhult;7400045;;56.550933;14.1369;SE;Europe/Stockholm;Q254799;SJ;;nom;7781275781;Q12344258;;;740000045;Älmhult
+TN7400050;gare;Nyköping C;Nyköping C;Nyköping C;7400050;;58.756527;16.99681;SE;Europe/Stockholm;Q54356;SJ;;nom;7782215818;Q23013001;;;740000050;Nyköping C
+TN7400052;gare;Värnamo;Värnamo;Värnamo;7400052;;57.186292;14.035848;SE;Europe/Stockholm;Q280562;SJ;;nom;8420922295;Q108293522;;;740000052;Värnamo
+TN7400055;gare;Södertälje syd övre;Södertälje Syd;Södertälje Syd;7400055;;59.162555;17.645767;SE;Europe/Stockholm;Q26518;SJ;;nom;43487870;Q3429432;;;740000055;Södertälje Syd
+TN7400058;gare;Laholm;Laholm;Laholm;7400058;;56.502253;12.99906;SE;Europe/Stockholm;Q487502;SJ;;nom;3168368408;Q12323579;;;740000058;Laholm
+TN7400059;gare;Björkliden;Björkliden;Björkliden;7400059;;68.406528;18.685627;SE;Europe/Stockholm;Q499474;SJ;;nom;11383125340;Q11854321;;;740000059;Björkliden
+TN7400060;gare;Falköping resecentrum;Falköping;Falköping;7400060;;58.175826;13.552601;SE;Europe/Stockholm;Q503214;SJ;;nom;9896317304;Q9257852;;;740000060;Falköping C
+TN7400063;gare;Enafors;Enafors;Enafors;7400063;;63.289659;12.337296;SE;Europe/Stockholm;Q271153;SJ;;nom;89543024;Q10483551;;;740000063;Enafors
+TN7400064;gare;Ängelholm;Ängelholm;Ängelholm;7400064;;56.245615;12.853959;SE;Europe/Stockholm;Q255206;SJ;;nom;9355097353;Q10725868;;;740000064;Ängelholm
+TN7400065;gare;Dingle station;Dingle;Dingle;7400065;;58.529661;11.579336;SE;Europe/Stockholm;Q389040;SJ;;nom;9467961974;Q10473012;;;740000065;Dingle
+TN7400067;gare;Läggesta;Läggesta;Läggesta;7400067;;59.247815;17.168605;SE;Europe/Stockholm;Q501532;SJ;;nom;2905794937;Q10571809;;;740000067;Läggesta
+TN7400069;gare;Ronneby resecentrum;Ronneby;Ronneby;7400069;;56.206988;15.282989;SE;Europe/Stockholm;Q515373;SJ;;nom;5516384282;Q99463064;;;740000069;Ronneby Resecentrum
+TN7400071;gare;Gårdsjö;Gårdsjö;Gårdsjö;7400071;;58.872147;14.333535;SE;Europe/Stockholm;Q503193;SJ;;nom;4228041630;Q29556040;;;740000071;Gårdsjö
+TN7400072;gare;Enköping;Enköping;Enköping;7400072;;59.644619;17.088268;SE;Europe/Stockholm;Q509568;SJ;;nom;10948526767;Q19800871;;;740000072;Enköping
+TN7400073;gare;Karlshamn;Karlshamn;Karlshamn;7400073;;56.176846;14.867588;SE;Europe/Stockholm;Q510223;SJ;;nom;12120943391;Q99462145;;;740000073;Karlshamn Resecentrum
+TN7400076;gare;Åmål;Åmål;Åmål;7400076;;59.046593;12.698334;SE;Europe/Stockholm;Q271079;SJ;;nom;120358057;Q24189050;;;740000076;Åmål
+TN7400077;gare;Hallsberg;Hallsberg;Hallsberg;7400077;;59.06712;15.110798;SE;Europe/Stockholm;Q508180;SJ;;nom;4290856989;Q54324;;XVHA;740000077;Hallsberg
+TN7400079;gare;Sölvesborg Resecentrum;Sölvesborg Resecentrum;Sölvesborg Resecentrum;7400079;;56.049941;14.582737;SE;Europe/Stockholm;Q515409;SJ;;gtfs;;;;;740000079;Sölvesborg Resecentrum
+TN7400080;gare;Halmstad C;Halmstad C;Halmstad C;7400080;;56.669297;12.864254;SE;Europe/Stockholm;Q26521;SJ;;nom;8476150857;Q11973759;;;740000080;Halmstad C
+TN7400082;gare;Västervik;Västervik;Västervik;7400082;;57.755576;16.642886;SE;Europe/Stockholm;Q515477;SJ;;nom;7781374073;Q30313436;;;740000082;Västervik
+TN7400089;gare;Hestra;Hestra;Hestra;7400089;;57.443165;13.595643;SE;Europe/Stockholm;Q505259;SJ;;nom;9949946088;Q31899881;;;740000089;Hestra
+TN7400090;gare;Jönköping Centralstation;Jönköping Centralstation;Jönköping Centralstation;7400090;;57.78458;14.162989;SE;Europe/Stockholm;Q25415;SJ;;nom;9921106009;Q10542117;;;740000090;Jönköping C
+TN7400096;gare;Emmaboda;Emmaboda;Emmaboda;7400096;;56.629783;15.534735;SE;Europe/Stockholm;Q509452;SJ;;nom;12398514609;Q99511219;;;740000096;Emmaboda
+TN7400099;gare;Västerås Central;Västerås Central;Västerås Central;7400099;;59.607412;16.552295;SE;Europe/Stockholm;Q25412;SJ;;nom;10381569083;Q7944414;;;740000099;Västerås C
+TN7400100;gare;Limmared station;Limmared;Limmared;7400100;;57.535774;13.353005;SE;Europe/Stockholm;Q501479;SJ;;nom;9894624075;Q31899882;;;740000100;Limmared
+TN7400105;gare;Ånge;Ånge;Ånge;7400105;;62.523312;15.658819;SE;Europe/Stockholm;Q21721335;SJ;;nom;12227964163;Q16459363;;;740000105;Ånge
+TN7400108;gare;Strängnäs;Strängnäs;Strängnäs;7400108;;59.37044;17.027887;SE;Europe/Stockholm;Q501532;SJ;;nom;7787940362;Q10682104;;;740000108;Strängnäs
+TN7400112;gare;Gnosjö station;Gnosjö;Gnosjö;7400112;;57.358362;13.735412;SE;Europe/Stockholm;Q509609;SJ;;nom;9949978531;Q108297279;;;740000112;Gnosjö
+TN7400114;gare;Abisko Turiststation;Abisko Turiststation;Abisko Turiststation;7400114;;68.357378;18.782472;SE;Europe/Stockholm;Q499474;SJ;;nom;14258408485;Q4412158;;;740000114;Abisko turiststation
+TN7400120;gare;Lund centralstation;Lund centralstation;Lund centralstation;7400120;;55.706725;13.186384;SE;Europe/Stockholm;Q2167;SJ;;nom;5248540702;Q766707;;;740000120;Lund C
+TN7400123;gare;Östersund C;Östersund C;Östersund C;7400123;;63.170613;14.637642;SE;Europe/Stockholm;Q26515;SJ;;nom;14257788054;Q2599270;;;740000123;Östersund C
+TN7400126;gare;Järpen;Järpen;Järpen;7400126;;63.342405;13.472015;SE;Europe/Stockholm;Q271153;SJ;;nom;94290951;Q11979621;;;740000126;Järpen
+TN7400128;gare;Bollnäs;Bollnäs;Bollnäs;7400128;;61.350443;16.391979;SE;Europe/Stockholm;Q62469;SJ;;nom;75864303;Q11961827;;;740000128;Bollnäs
+TN7400130;gare;Sundsvall C;Sundsvall C;Sundsvall C;7400130;;62.386841;17.315359;SE;Europe/Stockholm;Q26476;SJ;;nom;10308747444;Q10683844;;;740000130;Sundsvall C
+TN7400133;gare;Örebro centralstation;Örebro centralstation;Örebro centralstation;7400133;;59.278019;15.210671;SE;Europe/Stockholm;Q25732;SJ;;nom;8137601572;Q8079003;;;740000133;Örebro C
+TN7400141;gare;Bromölla;Bromölla;Bromölla;7400141;;56.067199;14.480765;SE;Europe/Stockholm;Q514830;SJ;;nom;13685018956;Q10436057;;;740000141;Bromölla
+TN7400142;gare;Undersåker;Undersåker;Undersåker;7400142;;63.314324;13.24102;SE;Europe/Stockholm;Q271153;SJ;;nom;255869934;Q12008410;;;740000142;Undersåker
+TN7400144;gare;Luleå C;Luleå C;Luleå C;7400144;;65.584102;22.165486;SE;Europe/Stockholm;Q26268;SJ;;nom;57101735;Q3360372;;;740000144;Luleå C
+TN7400146;gare;Järvsö;Järvsö;Järvsö;7400146;;61.715796;16.172173;SE;Europe/Stockholm;Q515235;SJ;;nom;13025441613;Q109680171;;;740000146;Järvsö
+TN7400150;gare;Boden C;Boden C;Boden C;7400150;;65.828854;21.708231;SE;Europe/Stockholm;Q509476;SJ;;nom;8930884280;Q11854453;;;740000150;Boden C/Resecentrum
+TN7400151;gare;Abisko Östra;Abisko Östra;Abisko Östra;7400151;;68.349004;18.828601;SE;Europe/Stockholm;Q499474;SJ;;nom;11383125341;Q11849667;;;740000151;Abisko Östra
+TN7400153;gare;Mörsil;Mörsil;Mörsil;7400153;;63.308513;13.657713;SE;Europe/Stockholm;Q271153;SJ;;nom;13715320558;Q106336007;;;740000153;Mörsil
+TN7400154;gare;Söderhamn;Söderhamn;Söderhamn;7400154;;61.299353;17.03529;SE;Europe/Stockholm;Q145835;SJ;;nom;1581663020;Q49097039;;;740000154;Söderhamn
+TN7400156;gare;Älvsbyn;Älvsbyn;Älvsbyn;7400156;;65.678251;20.994755;SE;Europe/Stockholm;Q255025;SJ;;nom;14258408489;Q16459410;;;740000156;Älvsbyn
+TN7400158;gare;Rättvik;Rättvik;Rättvik;7400158;;60.885327;15.114899;SE;Europe/Stockholm;Q504244;SJ;;nom;706105105;Q56301249;;;740000158;Rättvik
+TN7400161;gare;Kungsbacka station;Kungsbacka;Kungsbacka;7400161;;57.490063;12.079879;SE;Europe/Stockholm;Q499380;SJ;;nom;3168257162;Q10550266;;;740000161;Kungsbacka
+TN7400166;gare;Katrineholm C;Katrineholm C;Katrineholm C;7400166;;58.996573;16.208076;SE;Europe/Stockholm;Q508140;SJ;;nom;3158244405;Q11980424;;;740000166;Katrineholm C
+TN7400167;gare;Köping;Köping;Köping;7400167;;59.505956;16.007392;SE;Europe/Stockholm;Q42009;SJ;;nom;13756732937;Q109681357;;;740000167;Köping
+TN7400170;gare;Eskilstuna C;Eskilstuna C;Eskilstuna C;7400170;;59.369224;16.505694;SE;Europe/Stockholm;Q26498;SJ;;nom;7787940363;Q109592598;;;740000170;Eskilstuna C
+TN7400180;gare;Mjölby;Mjölby;Mjölby;7400180;;58.322763;15.131975;SE;Europe/Stockholm;Q267030;SJ;;nom;7775425182;Q16459384;;;740000180;Mjölby
+TN7400185;gare;Höör;Höör;Höör;7400185;;55.936918;13.541597;SE;Europe/Stockholm;Q266401;SJ;;nom;13274492482;Q12317725;;;740000185;Höör
+TN7400187;gare;Hudiksvall;Hudiksvall;Hudiksvall;7400187;;61.724167;17.108857;SE;Europe/Stockholm;Q29963;SJ;;nom;3563511209;Q30335022;;;740000187;Hudiksvall
+TN7400189;gare;Nybro;Nybro;Nybro;7400189;;56.742317;15.908479;SE;Europe/Stockholm;Q515318;SJ;;nom;9951356779;Q99520868;;;740000189;Nybro
+TN7400191;gare;Trollhättan C;Trollhättan C;Trollhättan C;7400191;;58.28758;12.299218;SE;Europe/Stockholm;Q54339;SJ;;gtfs;;;;;740000191;Trollhättan C
+TN7400192;gare;Kumla;Kumla;Kumla;7400192;;59.126913;15.140643;SE;Europe/Stockholm;Q504988;SJ;;nom;3159279164;Q17487550;;;740000192;Kumla
+TN7400194;gare;Laxå;Laxå;Laxå;7400194;;58.989317;14.616206;SE;Europe/Stockholm;Q515326;SJ;;nom;12574123687;Q10555322;;;740000194;Laxå
+TN7400198;gare;Ljusdal;Ljusdal;Ljusdal;7400198;;61.826746;16.096819;SE;Europe/Stockholm;Q515235;SJ;;nom;860047179;Q16459375;;;740000198;Ljusdal
+TN7400200;gare;Kristianstad C;Kristianstad C;Kristianstad C;7400200;;56.031716;14.151303;SE;Europe/Stockholm;Q498857;SJ;;nom;9953095669;Q4993166;;;740000200;Kristianstad C
+TN7400202;gare;Insjön;Insjön;Insjön;7400202;;60.674388;15.095575;SE;Europe/Stockholm;Q509651;SJ;;nom;33584711;Q109680142;;;740000202;Insjön
+TN7400206;gare;Kil;Kil;Kil;7400206;;59.50478;13.315873;SE;Europe/Stockholm;Q499393;SJ;;nom;3002644717;Q15506125;;;740000206;Kil
+TN7400208;gare;Vassijaure;Vassijaure;Vassijaure;7400208;;68.429795;18.25902;SE;Europe/Stockholm;Q499474;SJ;;nom;14257788046;Q3377544;;;740000208;Vassijaure
+TN7400217;gare;Grums;Grums;Grums;7400217;;59.353753;13.114229;SE;Europe/Stockholm;Q503122;SJ;;nom;120334875;Q15882304;;;740000217;Grums
+TN7400219;gare;Hällnäs;Hällnäs;Hällnäs;7400219;;64.305881;19.62581;SE;Europe/Stockholm;Q504505;SJ;;nom;57841765;Q96739394;;;740000219;Hällnäs
+TN7400220;gare;Kramfors;Kramfors;Kramfors;7400220;;62.929007;17.778619;SE;Europe/Stockholm;Q21721343;SJ;;nom;10308742789;Q10548507;;;740000220;Kramfors
+TN7400221;gare;Arvika;Arvika;Arvika;7400221;;59.653509;12.591341;SE;Europe/Stockholm;Q511365;SJ;;nom;304891750;Q11959252;;;740000221;Arvika
+TN7400222;gare;Kristinehamn;Kristinehamn;Kristinehamn;7400222;;59.317251;14.107583;SE;Europe/Stockholm;Q510364;SJ;;nom;8115368640;Q15493980;;;740000222;Kristinehamn
+TN7400228;gare;Krokom;Krokom;Krokom;7400228;;63.325906;14.448089;SE;Europe/Stockholm;Q514707;SJ;;nom;13673324529;Q11982203;;;740000228;Krokom
+TN7400229;gare;Riksgränsen;Riksgränsen;Riksgränsen;7400229;;68.426643;18.120789;SE;Europe/Stockholm;Q499474;SJ;;nom;14258408483;Q211486;;;740000229;Riksgränsen
+TN7400230;gare;Karlskrona centralstation;Karlskrona C;Karlskrona C;7400230;;56.166494;15.585366;SE;Europe/Stockholm;Q25789;SJ;;nom;8071101289;Q12321415;;;740000230;Karlskrona C
+TN7400233;gare;Tanum station;Tanum;Tanum;7400233;;58.713687;11.295772;SE;Europe/Stockholm;Q511228;SJ;;nom;9467961971;Q29538994;;;740000233;Tanum
+TN7400235;gare;Lessebo station;Lessebo;Lessebo;7400235;;56.749749;15.259218;SE;Europe/Stockholm;Q509488;SJ;;nom;9951356782;Q99510945;;;740000235;Lessebo
+TN7400241;gare;Vänersborg centralstation;Vänersborg C;Vänersborg C;7400241;;58.377573;12.318274;SE;Europe/Stockholm;Q511426;SJ;;nom;9894588900;Q10717356;;;740000241;Vänersborg C
+TN7400242;gare;Timrå;Timrå;Timrå;7400242;;62.485871;17.330026;SE;Europe/Stockholm;VSE-timra-distrikt;SJ;;nom;11428753980;Q17355811;;;740000242;Timrå
+TN7400250;gare;Växjö;Växjö;Växjö;7400250;;56.876538;14.805036;SE;Europe/Stockholm;Q26152;SJ;;nom;88790091;Q99470334;;;740000250;Växjö
+TN7400260;gare;Eslöv station;Eslöv;Eslöv;7400260;;55.837732;13.305129;SE;Europe/Stockholm;Q1130264;SJ;;nom;9953049120;Q4992347;;;740000260;Eslöv
+TN7400262;gare;Arboga;Arboga;Arboga;7400262;;59.397109;15.840705;SE;Europe/Stockholm;Q431271;SJ;;nom;9489335459;Q77700211;;;740000262;Arboga
+TN7400268;gare;Murjek;Murjek;Murjek;7400268;;66.484638;20.880985;SE;Europe/Stockholm;Q512048;SJ;;nom;13715267157;Q11883439;;;740000268;Murjek
+TN7400282;gare;Jörn;Jörn;Jörn;7400282;;65.053923;20.029871;SE;Europe/Stockholm;Q430780;SJ;;nom;13715735940;Q11979660;;;740000282;Jörn
+TN7400288;gare;Flen;Flen;Flen;7400288;;59.057372;16.587757;SE;Europe/Stockholm;Q27982;SJ;;nom;3158244402;Q11969226;;;740000288;Flen
+TN7400294;gare;Bastuträsk;Bastuträsk;Bastuträsk;7400294;;64.78975;20.041725;SE;Europe/Stockholm;Q507644;SJ;;nom;13715754764;Q11853963;;;740000294;Bastuträsk
+TN7400295;gare;Osby;Osby;Osby;7400295;;56.381147;13.995534;SE;Europe/Stockholm;Q504594;SJ;;nom;3167560946;Q12330479;;;740000295;Osby
+TN7400300;gare;Borås central;Borås C;Borås C;7400300;;57.720836;12.931853;SE;Europe/Stockholm;Q26040;SJ;;nom;7135739559;Q9178033;;;740000300;Borås C
+TN7400302;gare;Mora;Mora;Mora;7400302;;61.009051;14.558875;SE;Europe/Stockholm;Q504239;SJ;;nom;14257960539;Q15882313;;;740000302;Mora
+TN7400308;gare;Duved;Duved;Duved;7400308;;63.389974;12.917607;SE;Europe/Stockholm;Q271153;SJ;;nom;13715292382;Q11966216;;;740000308;Duved
+TN7400315;gare;Mölndal;Mölndal;Mölndal;7400315;;57.656252;12.018592;SE;Europe/Stockholm;Q511270;SJ;;nom;8442270465;Q10546761;;;740000315;Mölndal
+TN7400324;gare;Gällö;Gällö;Gällö;7400324;;62.911217;15.228686;SE;Europe/Stockholm;Q504261;SJ;;nom;14257788049;Q106086515;;;740000324;Gällö
+TN7400325;gare;Ljungaverk;Ljungaverk;Ljungaverk;7400325;;62.495603;16.067831;SE;Europe/Stockholm;VSE-torps-distrikt;SJ;;nom;13864130715;Q101041274;;;740000325;Ljungaverk
+TN7400326;gare;Kaitum;Kaitum;Kaitum;7400326;;67.5427;20.103541;SE;Europe/Stockholm;Q493815;SJ;;nom;14257788048;Q24258355;;;740000326;Kaitum
+TN7400338;gare;Åtvidaberg;Åtvidaberg;Åtvidaberg;7400338;;58.203697;16.002046;SE;Europe/Stockholm;Q271340;SJ;;nom;7781374071;Q109682907;;;740000338;Åtvidaberg
+TN7400348;gare;Hultsfred;Hultsfred;Hultsfred;7400348;;57.486763;15.846607;SE;Europe/Stockholm;Q512002;SJ;;nom;265686471;Q30333600;;;740000348;Hultsfred
+TN7400351;gare;Vimmerby;Vimmerby;Vimmerby;7400351;;57.663161;15.858063;SE;Europe/Stockholm;Q505057;SJ;;nom;278838661;Q108370467;;;740000351;Vimmerby
+TN7400361;gare;Örebro Södra;Örebro Södra;Örebro Södra;7400361;;59.269701;15.202067;SE;Europe/Stockholm;Q25732;SJ;;nom;8137615577;Q10689070;;;740000361;Örebro Södra
+TN7400365;gare;Rimforsa;Rimforsa;Rimforsa;7400365;;58.135481;15.68178;SE;Europe/Stockholm;Q515299;SJ;;nom;7775547656;Q108393203;;;740000365;Rimforsa
+TN7400378;gare;Fränsta;Fränsta;Fränsta;7400378;;62.495941;16.168005;SE;Europe/Stockholm;VSE-torps-distrikt;SJ;;nom;13756887748;Q101040977;;;740000378;Fränsta
+TN7400380;gare;Stöde;Stöde;Stöde;7400380;;62.419799;16.599577;SE;Europe/Stockholm;Q504994;SJ;;nom;845060985;Q100793760;;;740000380;Stöde
+TN7400484;gare;Hova;Hova;Hova;7400484;;58.854797;14.215336;SE;Europe/Stockholm;Q503193;SJ;;nom;12998013792;Q29556441;;;740000484;Hova
+TN7400500;gare;Berga;Berga;Berga;7400500;;57.216524;16.032974;SE;Europe/Stockholm;Q510233;SJ;;nom;265687101;Q29587239;;;740000500;Berga
+TN7400511;gare;Hovmantorp station;Hovmantorp;Hovmantorp;7400511;;56.785919;15.140842;SE;Europe/Stockholm;Q509488;SJ;;nom;9951356783;Q99496966;;;740000511;Hovmantorp
+TN7400526;gare;Brunflo;Brunflo;Brunflo;7400526;;63.076528;14.831407;SE;Europe/Stockholm;Q306789;SJ;;nom;845061114;Q11854660;;;740000526;Brunflo
+TN7400559;gare;Knivsta;Knivsta;Knivsta;7400559;;59.725313;17.786936;SE;Europe/Stockholm;Q504465;SJ;;nom;385667731;Q17154056;;;740000559;Knivsta
+TN7400605;gare;Vagnhärad;Vagnhärad;Vagnhärad;7400605;;58.945811;17.498431;SE;Europe/Stockholm;Q505064;SJ;;nom;7782215817;Q60848848;;;740000605;Vagnhärad
+TN7400620;gare;Charlottenberg;Charlottenberg;Charlottenberg;7400620;;59.884127;12.298093;SE;Europe/Stockholm;Q498447;SJ;;nom;251357455;Q83037;;;740000048;Charlottenberg
+TN7400653;gare;Pilgrimstad;Pilgrimstad;Pilgrimstad;7400653;;62.95493;15.040681;SE;Europe/Stockholm;Q504261;SJ;;nom;13756892843;Q106086574;;;740000653;Pilgrimstad
+TN7400660;gare;Bålsta;Bålsta;Bålsta;7400660;;59.568474;17.533535;SE;Europe/Stockholm;Q511253;SJ;;nom;13031967127;Q15580475;;;740000660;Bålsta
+TN7400676;gare;Kungsör;Kungsör;Kungsör;7400676;;59.427753;16.102388;SE;Europe/Stockholm;Q47169;SJ;;nom;14253550045;Q109681257;;;740000676;Kungsör
+TN7400686;gare;Stavre;Stavre;Stavre;7400686;;62.829869;15.304738;SE;Europe/Stockholm;Q504261;SJ;;nom;3572195393;Q106086342;;;740000686;Stavre
+TN7400688;gare;Torpshammar;Torpshammar;Torpshammar;7400688;;62.472519;16.335724;SE;Europe/Stockholm;VSE-torps-distrikt;SJ;;nom;13863627753;Q101040266;;;740000688;Torpshammar
+TN7400694;gare;Gnesta;Gnesta;Gnesta;7400694;;59.048594;17.31222;SE;Europe/Stockholm;Q239332;SJ;;nom;7784932711;Q11972254;;;740000694;Gnesta
+TN7400773;gare;Sundbyberg;Sundbyberg;Sundbyberg;7400773;;59.360742;17.971871;SE;Europe/Stockholm;Q972564;SJ;;nom;1357212248;Q31891014;;;740000773;Sundbyberg
+TN7400839;gare;Vingåker;Vingåker;Vingåker;7400839;;59.041879;15.87359;SE;Europe/Stockholm;Q249378;SJ;;nom;7781492598;Q16459401;;;740000839;Vingåker
+TN7400842;gare;Erikslund;Erikslund;Erikslund;7400842;;62.528133;15.923504;SE;Europe/Stockholm;Q21721335;SJ;;nom;57319378;Q101041820;;;740000842;Erikslund
+TN7400923;gare;Högsby;Högsby;Högsby;7400923;;57.166079;16.027269;SE;Europe/Stockholm;Q510233;SJ;;nom;13704906637;Q108393334;;;740000923;Högsby
+TN7400924;gare;Stenstorp;Stenstorp;Stenstorp;7400924;;58.273875;13.714933;SE;Europe/Stockholm;Q503214;SJ;;nom;581834457;Q99194348;;;740000924;Stenstorp
+TN7400939;gare;Dösjebro;Dösjebro;Dösjebro;7400939;;55.823023;13.032353;SE;Europe/Stockholm;Q513370;SJ;;nom;3168442677;Q96943481;;;740000939;Dösjebro
+TN7400945;gare;Kävlinge;Kävlinge;Kävlinge;7400945;;55.794879;13.111328;SE;Europe/Stockholm;Q513370;SJ;;nom;3168442681;Q10551964;;;740000945;Kävlinge
+TN7401000;gare;Blomstermåla;Blomstermåla;Blomstermåla;7401000;;56.980964;16.331044;SE;Europe/Stockholm;Q515250;SJ;;nom;3170533214;Q108338320;;;740001000;Blomstermåla
+TN7401270;gare;Ramlösa;Ramlösa;Ramlösa;7401270;;56.023662;12.727713;SE;Europe/Stockholm;Q25411;SJ;;nom;3168442682;Q10649089;;;740001270;Ramlösa
+TN7401336;gare;Tannefors station;Tannefors;Tannefors;7401336;;58.400441;15.660244;SE;Europe/Stockholm;Q25413;SJ;;nom;9949928094;Q109682717;;;740001336;Tannefors
+TN7401432;gare;Katterjåkk;Katterjåkk;Katterjåkk;7401432;;68.419763;18.161444;SE;Europe/Stockholm;Q499474;SJ;;nom;14258408484;Q11980430;;;740001432;Katterjåkk
+TN7401433;gare;Låktatjåkka;Låktatjåkka;Låktatjåkka;7401433;;68.42364;18.324995;SE;Europe/Stockholm;Q499474;SJ;;nom;12565339827;Q2411443;;;740001433;Låktatjåkka
+TN7401437;gare;Sjisjka;Sjisjka;Sjisjka;7401437;;67.625874;20.234468;SE;Europe/Stockholm;Q493815;SJ;;nom;14257788047;Q24204072;;;740001437;Sjisjka
+TN7401537;gare;Bergåsa station;Bergåsa;Bergåsa;7401537;;56.182756;15.601202;SE;Europe/Stockholm;Q25789;SJ;;nom;148567640;Q99463150;;;740001537;Bergåsa
+TN7401554;gare;Landskrona;Landskrona;Landskrona;7401554;;55.879078;12.857514;SE;Europe/Stockholm;Q502298;SJ;;nom;2364253221;Q10553944;;;740001554;Landskrona
+TN7401569;gare;Örnsköldsvik Norra;Örnsköldsvik Norra;Örnsköldsvik Norra;7401569;;63.302769;18.715588;SE;Europe/Stockholm;Q28327;SJ;;nom;11428753982;Q29398252;;;740001569;Örnsköldsvik Norra
+TN7401579;gare;Falkenberg station;Falkenberg;Falkenberg;7401579;;56.919537;12.50824;SE;Europe/Stockholm;Q508168;SJ;;nom;3157228354;Q946397;;;740001579;Falkenberg
+TN7401581;gare;Umeå Östra;Umeå Östra;Umeå Östra;7401581;;63.817551;20.293693;SE;Europe/Stockholm;Q25579;SJ;;nom;14258408486;Q3377376;;;740001581;Umeå Östra
+TN7401584;gare;Husum;Husum;Husum;7401584;;63.343978;19.155926;SE;Europe/Stockholm;VSE-grundsunda-distrikt;SJ;;nom;11428753983;Q29396233;;;740001584;Husum
+TN7401602;gare;Kiruna;Kiruna;Kiruna;7401602;;67.867715;20.199994;SE;Europe/Stockholm;Q499474;SJ;;nom;11383125342;Q3360360;;;740001602;Kiruna
+TN7401603;gare;Båstad station;Båstad;Båstad;7401603;;56.431164;12.905787;SE;Europe/Stockholm;Q499464;SJ;;nom;868202711;Q10438632;;;740001603;Båstad
+TN7401604;gare;Åsa station;Åsa;Åsa;7401604;;57.363265;12.135672;SE;Europe/Stockholm;Q499380;SJ;;nom;3157230665;Q19979168;;;740001604;Åsa
+TN7401609;gare;Tvärålund;Tvärålund;Tvärålund;7401609;;64.097177;19.674509;SE;Europe/Stockholm;Q504505;SJ;;nom;846358616;Q96951054;;;740001609;Tvärålund
+TN7402930;gare;Norrköping C;Norrköping C;Norrköping C;7402930;;58.596666;16.183137;SE;Europe/Stockholm;Q25724;SJ;;nom;3162532806;Q3359812;;;740000007;Norrköping C
+TN7403012;gare;Nässjö C;Nässjö C;Nässjö C;7403012;;57.652047;14.694183;SE;Europe/Stockholm;Q505096;SJ;;nom;309480751;Q11992879;;;740000140;Nässjö C
+TN7403751;gare;Stockholm Central;Stockholm Central;Stockholm Central;7403751;;59.329875;18.057501;SE;Europe/Stockholm;Q1754;SJ;;nom;25948183;Q54315;;;740000001;Stockholm C
+TN7413770;gare;Vännäsby;Vännäsby;Vännäsby;7413770;;63.915233;19.818115;SE;Europe/Stockholm;Q500210;SJ;;nom;14258408488;Q96955839;;;740013770;Vännäsby
+TN7420045;gare;Sundsvall Västra;Sundsvall Västra;Sundsvall Västra;7420045;;62.389645;17.292277;SE;Europe/Stockholm;Q21721378;SJ;;nom;3170460513;Q10683858;;;740020045;Sundsvall Västra
+TN7420168;gare;Östersund Västra;Östersund Västra;Östersund Västra;7420168;;63.178029;14.631316;SE;Europe/Stockholm;Q26515;SJ;;nom;14257715770;Q12011767;;;740020168;Östersund Västra
+TN7422983;gare;Sunderby sjukhus;Sunderby sjukhus;Sunderby sjukhus;7422983;;65.673627;21.934956;SE;Europe/Stockholm;Q177019;SJ;;nom;8068214995;Q16459044;;;740022983;Sunderby sjukhus
+TN7430062;gare;Överums bruk station;Överums bruk;Överums bruk;7430062;;57.989752;16.319369;SE;Europe/Stockholm;Q515477;SJ;;nom;9949928088;Q10728693;;;740030062;Överums Bruk
+TN7600100;gare;Oslo sentralstasjon;Oslo Central Station;Oslo S;7600100;;59.911025;10.753138;NO;Europe/Oslo;Q5245991;SJ;;nom;660921;Q1410317;;;760000100;Oslo S
+TN7600207;gare;Lillestrøm stasjon;Lillestrøm;Lillestrøm;7600207;;59.953415;11.045153;NO;Europe/Oslo;Q60806432;SJ;;nom;3088222120;Q172289;;;760000207;Lillestrøm
+TN7600305;gare;Sørumsand stasjon;Sørumsand;Sørumsand;7600305;;59.985827;11.240836;NO;Europe/Oslo;Q60806432;SJ;;nom;5720557891;Q4474171;;;760000305;Sørumsand
+TN7600311;gare;Årnes stasjon;Årnes;Årnes;7600311;;60.123637;11.464874;NO;Europe/Oslo;Q488026;SJ;;nom;5720557910;Q4474209;;;760000311;Årnes
+TN7600315;gare;Skarnes stasjon;Skarnes;Skarnes;7600315;;60.25386;11.680403;NO;Europe/Oslo;Q48615;SJ;;nom;5720557882;Q4474198;;;760000315;Skarnes
+TN7600318;gare;Kongsvinger stasjon;Kongsvinger;Kongsvinger;7600318;;60.187508;12.003596;NO;Europe/Oslo;Q109499;SJ;;nom;5720557880;Q4503384;;;760000318;Kongsvinger
+TN7600508;gare;Ski stasjon;Ski;Ski;7600508;;59.719033;10.83428;NO;Europe/Oslo;Q45303406;SJ;;nom;5460200898;Q1779005;;;760000508;Ski stasjon
+TN7600516;gare;Moss stasjon;Moss;Moss;7600516;;59.431954;10.657342;NO;Europe/Oslo;Q13418001;SJ;;nom;5720557915;Q1777558;;;760000516;Moss stasjon
+TN7600518;gare;Rygge stasjon;Rygge;Rygge;7600518;;59.377968;10.748022;NO;Europe/Oslo;Q13418001;SJ;;nom;2408227290;Q1778999;;;760000518;Rygge stasjon
+TN7600519;gare;Råde stasjon;Råde;Råde;7600519;;59.347424;10.865418;NO;Europe/Oslo;Q483906;SJ;;nom;5720559124;Q1778903;;;760000519;Råde stasjon
+TN7600522;gare;Fredrikstad stasjon;Fredrikstad;Fredrikstad;7600522;;59.208993;10.950307;NO;Europe/Oslo;Q10498783;SJ;;nom;5526331839;Q1777898;;;760000522;Fredrikstad stasjon
+TN7600527;gare;Sarpsborg stasjon;Sarpsborg;Sarpsborg;7600527;;59.286221;11.117763;NO;Europe/Oslo;Q10661956;SJ;;nom;2408227293;Q1777653;;;760000527;Sarpsborg stasjon
+TN7600546;gare;Halden stasjon;Halden;Halden;7600546;;59.119974;11.383354;NO;Europe/Oslo;Q109042;SJ;;nom;5720557883;Q1778979;;;760000546;Halden stasjon
+TN7601126;gare;Trondheim Sentral;Trondheim Sentral;Trondheim Sentral;7601126;;63.436616;10.399534;NO;Europe/Oslo;Q25804;SJ;;gtfs;;;;;760001126;Trondheim Sentral
+TN7601208;gare;Hell stasjon;Hell;Hell;7601208;;63.446104;10.896668;NO;Europe/Oslo;Q217802;SJ;;nom;5526331883;Q1781011;;;760001208;Hell
+TN7602319;gare;Geilo stasjon;Geilo;Geilo;7602319;;60.534526;8.206372;NO;Europe/Oslo;Q484057;SJ;;nom;5526332074;Q5530140;;;760002319;Geilo
+TN7602402;gare;Narvik stasjon;Narvik;Narvik;7602402;;68.44155;17.441113;NO;Europe/Oslo;Q1215658;SJ;;nom;5526332038;Q3097173;;;760002402;Narvik
+TN7602405;gare;Katterat stasjon;Katterat;Katterat;7602405;;68.397533;17.965793;NO;Europe/Oslo;Q1215658;SJ;;nom;5526331868;Q245786;;;760002405;Katterat
+TN8001071;gare;Hamburg Hbf;Hamburg Central Station;Hamburg Hauptbahnhof;8001071;;53.553199;10.006436;DE;Europe/Berlin;Q1055;SJ;;nom;1680910488;Q6456;;AH;800020400;Hamburg Hbf
+TN8001093;gare;Hamburg-Altona (S-Bahn);Hamburg-Altona;Hamburg-Altona;8001093;;53.552153;9.934565;DE;Europe/Berlin;Q1055;SJ;;nom;3357946758;Q650270;;AAS;800020403;Hamburg-Altona
+TN8006050;gare;Dresden Hbf;Dresden Hbf;Dresden Hbf;8006050;;51.040245;13.732077;DE;Europe/Berlin;Q1731;SJ;;nom;25397500;Q704354;;DH;800001305;Dresden Hbf
+TN8007799;gare;Berlin-Gesundbrunnen;Berlin Gesundbrunnen;Berlin Gesundbrunnen;8007799;;52.548645;13.390217;DE;Europe/Berlin;Q64;SJ;;nom;459277140;Q678286;;BGS;800010102;Berlin Gesundbrunnen
+TN8033452;gare;Berlin Hauptbahnhof-Lehrter Bf (Stadtb);Berlin Central Station;Berlin Hauptbahnhof;8033452;;52.524945;13.369661;DE;Europe/Berlin;Q64;SJ;;nom;3856100103;Q1097;;BLS;800010100;Berlin Hbf
+TN8100043;gare;St. Johann im Pongau;St. Johann im Pongau;St. Johann im Pongau;8100043;;47.348416;13.194888;AT;Europe/Vienna;Q251022;SJ;;nom;3508395181;;;;810000310;St Johann im Pongau
+TN8101114;gare;Salzburg Hbf;Salzburg Hauptbahnhof;Salzburg Hauptbahnhof;8101114;;47.813062;13.045853;AT;Europe/Vienna;Q34713;SJ;;nom;302097253;Q694694;;XASB;810000462;Salzburg Hbf
+TN8101145;gare;Zell am See;Zell am See;Zell am See;8101145;;47.320665;12.796885;AT;Europe/Vienna;Q187572;SJ;;nom;3508434078;Q111045655;;;810000320;Zell am See
+TN8101157;gare;St. Johann in Tirol;St. Johann in Tirol;St. Johann in Tirol;8101157;;47.519601;12.430819;AT;Europe/Vienna;Q699599;SJ;;nom;36635331;Q72833891;;;810000328;St Johann in Tirol
+TN8101160;gare;Kitzbühel;Kitzbühel;Kitzbühel;8101160;;47.454235;12.391016;AT;Europe/Vienna;Q264665;SJ;;nom;36635240;Q72833788;;;810000329;Kitzbühel
+TN8101176;gare;Jenbach;Jenbach;Jenbach;8101176;;47.388425;11.778271;AT;Europe/Vienna;Q668227;SJ;;nom;26827614;Q663697;;XAJB;810000509;Jenbach
+TN8101187;gare;Innsbruck Hbf;Innsbruck Hauptbahnhof;Innsbruck Hauptbahnhof;8101187;;47.263297;11.401021;AT;Europe/Vienna;Q1735;SJ;;nom;337863237;Q668727;;XAI;810000522;Innsbruck Hbf
+TN8600083;gare;Kolding;Kolding;Kolding;8600083;;55.490554;9.48144;DK;Europe/Copenhagen;Q27119;SJ;;nom;1433117250;Q3283910;;XDKO;860000083;Kolding
+TN8600100;gare;Padborg;Padborg;Padborg;8600100;;54.823556;9.358963;DK;Europe/Copenhagen;Q21152;SJ;;nom;442957822;Q1965072;;XDPA;860000100;Padborg
+TN8600512;gare;Odense;Odense;Odense;8600512;;55.401838;10.386199;DK;Europe/Copenhagen;Q25331;SJ;;nom;4994107827;Q2203165;;;860000512;Odense
+TN8600626;gare;Köpenhamn H;Köpenhamn H;Köpenhamn H;8600626;;55.673058;12.564473;DK;Europe/Copenhagen;Q1748;SJ;;gtfs;;;;;860000626;Köpenhamn H
+TN8600646;gare;Köpenhamn Nörreport;Köpenhamn Nörreport;Köpenhamn Nörreport;8600646;;55.683519;12.569572;DK;Europe/Copenhagen;Q1748;SJ;;gtfs;;;;;860000646;Köpenhamn Nörreport
+TN8600650;gare;Köpenhamn Österport;Köpenhamn Österport;Köpenhamn Österport;8600650;;55.693524;12.589143;DK;Europe/Copenhagen;Q1748;SJ;;gtfs;;;;;860000650;Köpenhamn Österport
+TN8600783;gare;Köpenhamn Syd;Köpenhamn Syd;Köpenhamn Syd;8600783;;55.652382;12.515687;DK;Europe/Copenhagen;Q1748;SJ;;gtfs;;;;;860000783;Köpenhamn Syd
+TN8600798;gare;Höje Taastrup;Höje Taastrup;Höje Taastrup;8600798;;55.648825;12.2692;DK;Europe/Copenhagen;Q499400;SJ;;gtfs;;;;;860000798;Höje Taastrup
+TN8600857;gare;Tårnby;Tårnby;Tårnby;8600857;;55.629799;12.601581;DK;Europe/Copenhagen;Q282496;SJ;;nom;1057448125;Q1924055;;;860000857;Tårnby
+TN8600858;gare;Copenhagen Airport;Copenhagen Airport;Copenhagen Airport;8600858;;55.629503;12.645194;DK;Europe/Copenhagen;Q282496;SJ;;gtfs;;;;;860000858;Copenhagen Airport
+TN8603315;gare;Ørestad;Ørestad;Ørestad;8603315;;55.629013;12.579355;DK;Europe/Copenhagen;Q1748;SJ;;nom;2089115303;Q124393834;;;860000856;Örestad
+TNOSM10059059406;gare;Solna station;Solna station;Solna station;;;59.363874;18.008488;SE;Europe/Stockholm;Q109010;SJ;;nom;10059059406;Q110702230;;;740000759;Solna
+TNOSM10098540616;gare;Ytterby station;Ytterby;Ytterby;;;57.862339;11.917615;SE;Europe/Stockholm;Q511394;SJ;;nom;10098540616;Q107543043;;;740000585;Ytterby
+TNOSM11104504568;gare;Kinnared station;Kinnared;Kinnared;;;57.02532;13.107269;SE;Europe/Stockholm;Q498477;SJ;;nom;11104504568;;;;740000021;Kinnared
+TNOSM11104504570;gare;Sannarp;Sannarp;Sannarp;;;56.686116;12.892544;SE;Europe/Stockholm;Q26521;SJ;;nom;11104504570;;;;740001290;Sannarp
+TNOSM11104558667;gare;Landeryd station;Landeryd;Landeryd;;;57.076789;13.265181;SE;Europe/Stockholm;Q498477;SJ;;nom;11104558667;;;;740000116;Landeryd
+TNOSM11388486125;gare;Nälden;Nälden;Nälden;;;63.348701;14.254173;SE;Europe/Stockholm;Q514707;SJ;;nom;11388486125;;;;740000165;Nälden
+TNOSM11410907480;gare;Klostergården;Klostergården;Klostergården;;;55.69536;13.172705;SE;Europe/Stockholm;Q2167;SJ;;nom;11410907480;Q122735329;;;740001375;Klostergården
+TNOSM11412527154;gare;Hjärup;Hjärup;Hjärup;;;55.673259;13.135068;SE;Europe/Stockholm;Q504609;SJ;;nom;11412527154;Q108319395;;;740000942;Hjärup
+TNOSM11412527155;gare;Åkarp;Åkarp;Åkarp;;;55.65514;13.104552;SE;Europe/Stockholm;Q186662;SJ;;nom;11412527155;Q107751766;;;740000960;Åkarp
+TNOSM11761567425;gare;Väse;Väse;Väse;;;59.381701;13.852307;SE;Europe/Stockholm;Q498453;SJ;;nom;11761567425;;;;740000287;Väse
+TNOSM118405120;gare;Arvidsjaur;Arvidsjaur;Arvidsjaur;;;65.588771;19.169994;SE;Europe/Stockholm;Q499404;SJ;;nom;118405120;Q15107120;;;740000479;Arvidsjaur
+TNOSM120404873;gare;Storuman;Storuman;Storuman;;;65.096861;17.112367;SE;Europe/Stockholm;Q499415;SJ;;nom;120404873;Q11894506;;;740000428;Storuman
+TNOSM12048042111;gare;Vattholma;Vattholma;Vattholma;;;60.025369;17.730916;SE;Europe/Stockholm;Q59091;SJ;;nom;12048042111;Q115983221;;;740000458;Vattholma
+TNOSM12070132761;gare;Lindome station;Lindome;Lindome;;;57.576041;12.078671;SE;Europe/Stockholm;Q511270;SJ;;nom;12070132761;Q10562605;;;740000557;Lindome
+TNOSM12120943390;gare;Bräkne Hoby;Bräkne Hoby;Bräkne Hoby;;;56.231074;15.115927;SE;Europe/Stockholm;Q515373;SJ;;nom;12120943390;;;;740000368;Bräkne-Hoby
+TNOSM12120943392;gare;Mörrum;Mörrum;Mörrum;;;56.186814;14.743469;SE;Europe/Stockholm;Q510223;SJ;;nom;12120943392;;;;740000366;Mörrum
+TNOSM12148860787;gare;Oskarström;Oskarström;Oskarström;;;56.806479;12.971913;SE;Europe/Stockholm;Q504692;SJ;;nom;12148860787;Q111748870;;;740000313;Oskarström
+TNOSM12153880457;gare;Forserum;Forserum;Forserum;;;57.697577;14.475317;SE;Europe/Stockholm;Q505096;SJ;;nom;12153880457;Q115983172;;;740000034;Forserum
+TNOSM12153935102;gare;Kinna station;Kinna;Kinna;;;57.505836;12.697815;SE;Europe/Stockholm;Q500153;SJ;;nom;12153935102;Q115983230;;;740000553;Kinna
+TNOSM12153958504;gare;Björketorp Station;Björketorp;Björketorp;;;57.427327;12.523409;SE;Europe/Stockholm;Q500153;SJ;;nom;12153958504;Q115984401;;;740000981;Björketorp
+TNOSM12227780475;gare;Dorotea;Dorotea;Dorotea;;;64.258241;16.406343;SE;Europe/Stockholm;Q132334;SJ;;nom;12227780475;Q11856290;;;740000550;Dorotea
+TNOSM12227854796;gare;Skyttorp;Skyttorp;Skyttorp;;;60.079929;17.737074;SE;Europe/Stockholm;Q59091;SJ;;nom;12227854796;Q115983219;;;740000438;Skyttorp
+TNOSM12227866561;gare;Frövi;Frövi;Frövi;;;59.467407;15.363448;SE;Europe/Stockholm;Q514858;SJ;;nom;12227866561;Q10499816;;;740000293;Frövi
+TNOSM12301596570;gare;Assberg;Assberg;Assberg;;;57.494661;12.669268;SE;Europe/Stockholm;Q500153;SJ;;nom;12301596570;Q115983198;;;740000286;Assberg
+TNOSM12301596571;gare;Skene;Skene;Skene;;;57.48843;12.649401;SE;Europe/Stockholm;Q500153;SJ;;nom;12301596571;Q130742644;;;740000314;Skene
+TNOSM12567489396;gare;Grästorp;Grästorp;Grästorp;;;58.334709;12.685017;SE;Europe/Stockholm;Q503148;SJ;;nom;12567489396;;;;740000107;Grästorp
+TNOSM12573691835;gare;Vara;Vara;Vara;;;58.261069;12.951481;SE;Europe/Stockholm;Q501428;SJ;;nom;12573691835;;;;740000016;Vara
+TNOSM12640604657;gare;Njurundabommen;Njurundabommen;Njurundabommen;;;62.268318;17.377484;SE;Europe/Stockholm;Q21721360;SJ;;nom;12640604657;;;;740001622;Njurundabommen
+TNOSM126616462;gare;Moskosel;Moskosel;Moskosel;;;65.882411;19.4266;SE;Europe/Stockholm;Q499404;SJ;;nom;126616462;Q102426523;;;740001246;Moskosel
+TNOSM12677275426;gare;Ed;Ed;Ed;;;58.913425;11.932452;SE;Europe/Stockholm;Q503132;SJ;;nom;12677275426;Q12309336;;;740000283;Ed
+TNOSM128742223;gare;Porjus;Porjus;Porjus;;;66.9659;19.829357;SE;Europe/Stockholm;Q512048;SJ;;nom;128742223;Q101283209;;;740000473;Porjus
+TNOSM13008765406;gare;Varberg;Varberg;Varberg;;;57.111914;12.249408;SE;Europe/Stockholm;Q179180;SJ;;nom;13008765406;;;;740000110;Varberg
+TNOSM13009228506;gare;Berghem;Berghem;Berghem;;;57.46736;12.59871;SE;Europe/Stockholm;Q500153;SJ;;nom;13009228506;Q115983206;;;740000339;Berghem
+TNOSM13009228507;gare;Tofta;Tofta;Tofta;;;57.173397;12.300401;SE;Europe/Stockholm;Q179180;SJ;;nom;13009228507;Q115983191;;;740000225;Tofta
+TNOSM13009228508;gare;Derome;Derome;Derome;;;57.230575;12.320036;SE;Europe/Stockholm;Q179180;SJ;;nom;13009228508;Q115983196;;;740000271;Derome
+TNOSM13009228509;gare;Veddige;Veddige;Veddige;;;57.266709;12.336842;SE;Europe/Stockholm;Q179180;SJ;;nom;13009228509;Q115983211;;;740000363;Veddige
+TNOSM13009228510;gare;Horred;Horred;Horred;;;57.353414;12.477309;SE;Europe/Stockholm;Q500153;SJ;;nom;13009228510;Q115983216;;;740000402;Horred
+TNOSM13052416073;gare;Viskafors;Viskafors;Viskafors;;;57.629246;12.845114;SE;Europe/Stockholm;Q26040;SJ;;nom;13052416073;Q115983187;;;740000159;Viskafors
+TNOSM13270347895;gare;Mollaryd;Mollaryd;Mollaryd;;;57.906458;13.022629;SE;Europe/Stockholm;Q503111;SJ;;nom;13270347895;;;;740000546;Mollaryd
+TNOSM13270519680;gare;Torpåkra;Torpåkra;Torpåkra;;;57.940747;13.029524;SE;Europe/Stockholm;Q503111;SJ;;nom;13270519680;;;;740000552;Torpåkra
+TNOSM13542942557;gare;Furuvik;Furuvik;Furuvik;;;60.65135;17.33034;SE;Europe/Stockholm;Q510010;SJ;;nom;13542942557;Q115984409;;;740001061;Furuvik
+TNOSM13542942558;gare;Marma Norra;Marma;Marma;;;60.491406;17.430738;SE;Europe/Stockholm;Q59858;SJ;;nom;13542942558;Q115983232;;;740000627;Marma
+TNOSM13542942559;gare;Mehedeby;Mehedeby;Mehedeby;;;60.450492;17.400582;SE;Europe/Stockholm;Q510198;SJ;;nom;13542942559;Q115984436;;;740001573;Mehedeby
+TNOSM13542942560;gare;Tobo;Tobo;Tobo;;;60.258885;17.633992;SE;Europe/Stockholm;Q510198;SJ;;nom;13542942560;Q115984413;;;740001345;Tobo
+TNOSM135950976;gare;Kåbdalis;Kåbdalis;Kåbdalis;;;66.153633;19.98755;SE;Europe/Stockholm;Q512048;SJ;;nom;135950976;Q18691286;;;740001148;Kåbdalis
+TNOSM13623702113;gare;Trelleborg C;Trelleborg C;Trelleborg C;;;55.371713;13.159393;SE;Europe/Stockholm;Q504219;SJ;;nom;13623702113;Q29392779;;;740000088;Trelleborg C
+TNOSM1370551623;gare;Forshem;Forshem;Forshem;;;58.618019;13.491269;SE;Europe/Stockholm;Q511281;SJ;;nom;1370551623;;;;740001051;Forshem
+TNOSM13715318505;gare;Sveg;Sveg;Sveg;;;62.035447;14.352395;SE;Europe/Stockholm;Q513421;SJ;;nom;13715318505;;;;740000408;Sveg
+TNOSM13756738049;gare;Kolbäck;Kolbäck;Kolbäck;;;59.564261;16.233448;SE;Europe/Stockholm;Q47019;SJ;;nom;13756738049;Q115983204;;;740000321;Kolbäck
+TNOSM13756740439;gare;Morgongåva;Morgongåva;Morgongåva;;;59.932946;16.961259;SE;Europe/Stockholm;Q516308;SJ;;nom;13756740439;Q115983241;;;740000736;Morgongåva
+TNOSM14227713120;gare;Holmsjö;Holmsjö;Holmsjö;;;56.421945;15.542259;SE;Europe/Stockholm;Q1128384;SJ;;nom;14227713120;;;;740000771;Holmsjö
+TNOSM14232394184;gare;Välsviken;Välsviken;Välsviken;;;59.391222;13.582599;SE;Europe/Stockholm;Q25457;SJ;;nom;14232394184;;;;740025002;Välsviken
+TNOSM14232765651;gare;Hasslerör;Hasslerör;Hasslerör;;;58.750281;13.93986;SE;Europe/Stockholm;Q427422;SJ;;nom;14232765651;Q112930347;;;740001079;Hasslerör
+TNOSM14232765761;gare;Lyrestad;Lyrestad;Lyrestad;;;58.805089;14.056929;SE;Europe/Stockholm;Q427422;SJ;;nom;14232765761;Q112930619;;;740000468;Lyrestad
+TNOSM14232765821;gare;Torved;Torved;Torved;;;58.824416;14.099138;SE;Europe/Stockholm;Q427422;SJ;;nom;14232765821;Q112930628;;;740001348;Torved
+TNOSM14254460231;gare;Horndals bruk;Horndals bruk;Horndals bruk;;;60.296156;16.41342;SE;Europe/Stockholm;Q500071;SJ;;nom;14254460231;Q115983233;;;740000630;Horndals Bruk
+TNOSM14254460232;gare;Surahammar;Surahammar;Surahammar;;;59.706518;16.219208;SE;Europe/Stockholm;Q34078;SJ;;nom;14254460232;Q15613450;;;740000384;Surahammar
+TNOSM14255212207;gare;Storfors;Storfors;Storfors;;;59.532874;14.271715;SE;Europe/Stockholm;Q505936;SJ;;nom;14255212207;Q115983209;;;740000347;Storfors
+TNOSM14255270462;gare;Hofors;Hofors;Hofors;;;60.569363;16.267163;SE;Europe/Stockholm;Q62464;SJ;;nom;14255270462;Q35947137;;;740000218;Hofors
+TNOSM14255270463;gare;Storå;Storå;Storå;;;59.713594;15.143281;SE;Europe/Stockholm;Q514858;SJ;;nom;14255270463;Q17488024;;;740001567;Storå
+TNOSM14255270464;gare;Storvik;Storvik;Storvik;;;60.582328;16.535176;SE;Europe/Stockholm;Q149539;SJ;;nom;14255270464;Q35949569;;;740000244;Storvik
+TNOSM14255270465;gare;Lindesberg;Lindesberg;Lindesberg;;;59.595043;15.228112;SE;Europe/Stockholm;Q514858;SJ;;nom;14255270465;Q15882309;;;740000093;Lindesberg
+TNOSM14257715753;gare;Slagnäs;Slagnäs;Slagnäs;;;65.585698;18.158099;SE;Europe/Stockholm;Q493855;SJ;;nom;14257715753;Q104145348;;;740004451;Slagnäs
+TNOSM14257715754;gare;Buresjön;Buresjön;Buresjön;;;65.553885;17.852858;SE;Europe/Stockholm;Q501463;SJ;;nom;14257715754;Q104369199;;;740004411;Buresjön
+TNOSM14257715755;gare;Sorsele;Sorsele;Sorsele;;;65.534881;17.542634;SE;Europe/Stockholm;Q501463;SJ;;nom;14257715755;Q104369268;;;740000577;Sorsele
+TNOSM14257715756;gare;Blattnicksele;Blattnicksele;Blattnicksele;;;65.344677;17.589307;SE;Europe/Stockholm;Q501463;SJ;;nom;14257715756;Q104369366;;;740013944;Blattnicksele
+TNOSM14257715757;gare;Sandsjönäs;Sandsjönäs;Sandsjönäs;;;65.243388;17.663624;SE;Europe/Stockholm;Q501463;SJ;;nom;14257715757;Q104369682;;;740004449;Sandsjönäs
+TNOSM14257715758;gare;Vojmån;Vojmån;Vojmån;;;64.79205;16.816337;SE;Europe/Stockholm;Q515861;SJ;;nom;14257715758;Q104454526;;;740004461;Vojmån
+TNOSM14257715759;gare;Vilhelmina norra;Vilhelmina norra;Vilhelmina norra;;;64.646389;16.613684;SE;Europe/Stockholm;Q515861;SJ;;nom;14257715759;Q104454943;;;740073617;Vilhelmina Norra
+TNOSM14257715760;gare;Vilhelmina;Vilhelmina;Vilhelmina;;;64.622859;16.651494;SE;Europe/Stockholm;Q515861;SJ;;nom;14257715760;Q19711129;;;740000451;Vilhelmina
+TNOSM14257715761;gare;Meselefors;Meselefors;Meselefors;;;64.443019;16.817024;SE;Europe/Stockholm;Q515861;SJ;;nom;14257715761;Q11882199;;;740004434;Meselefors
+TNOSM14257715762;gare;Dorotea Camping;Dorotea Camping;Dorotea Camping;;;64.256366;16.389823;SE;Europe/Stockholm;Q132334;SJ;;nom;14257715762;Q104523813;;;740030399;Dorotea camping
+TNOSM14257715763;gare;Hoting;Hoting;Hoting;;;64.115877;16.201668;SE;Europe/Stockholm;Q21595788;SJ;;nom;14257715763;Q11863670;;;740000434;Hoting
+TNOSM14257715765;gare;Ulriksfors;Ulriksfors;Ulriksfors;;;63.832357;15.620287;SE;Europe/Stockholm;Q514770;SJ;;nom;14257715765;Q104763279;;;740030055;Ulriksfors
+TNOSM14257715766;gare;Jämtlands Sikås;Jämtlands Sikås;Jämtlands Sikås;;;63.626261;15.206893;SE;Europe/Stockholm;Q514770;SJ;;nom;14257715766;Q11868333;;;740013519;Sikås
+TNOSM14257715767;gare;Häggenås;Häggenås;Häggenås;;;63.385737;14.879894;SE;Europe/Stockholm;Q306789;SJ;;nom;14257715767;Q105046699;;;740004416;Häggenås
+TNOSM14257715768;gare;Lit;Lit;Lit;;;63.318411;14.856722;SE;Europe/Stockholm;Q306789;SJ;;nom;14257715768;Q105046766;;;740000669;Lit
+TNOSM14257715769;gare;Jamtli;Jamtli;Jamtli;;;63.186965;14.631675;SE;Europe/Stockholm;Q26515;SJ;;nom;14257715769;Q105609152;;;740024250;Östersund Jamtli
+TNOSM14257788051;gare;Åsarna södra;Åsarna södra;Åsarna södra;;;62.640818;14.371847;SE;Europe/Stockholm;Q845930;SJ;;nom;14257788051;Q133730346;;;740073936;Åsarna södra
+TNOSM14257788053;gare;Svenstavik Centrum;Svenstavik Centrum;Svenstavik Centrum;;;62.767187;14.436253;SE;Europe/Stockholm;Q845930;SJ;;nom;14257788053;Q109612299;;;740001552;Svenstavik centrum
+TNOSM14257960540;gare;Orsa;Orsa;Orsa;;;61.118923;14.620896;SE;Europe/Stockholm;Q504630;SJ;;nom;14257960540;;;;740000334;Orsa
+TNOSM14258325677;gare;Lillhamra;Lillhamra;Lillhamra;;;61.641607;14.796005;SE;Europe/Stockholm;Q515235;SJ;;nom;14258325677;;;;740030025;Lillhamra
+TNOSM14258325688;gare;Överhogdal;Överhogdal;Överhogdal;;;62.274976;14.800738;SE;Europe/Stockholm;Q513421;SJ;;nom;14258325688;;;;740013309;Överhogdal
+TNOSM14258325689;gare;Sörtjärn;Sörtjärn;Sörtjärn;;;62.342714;14.629881;SE;Europe/Stockholm;Q845930;SJ;;nom;14258325689;;;;740004447;Sörtjärn
+TNOSM14258325690;gare;Röjan;Röjan;Röjan;;;62.479176;14.359155;SE;Europe/Stockholm;Q845930;SJ;;nom;14258325690;Q115984456;;;740030041;Röjan
+TNOSM14258325691;gare;Kvarnsjö;Kvarnsjö;Kvarnsjö;;;62.565784;14.372386;SE;Europe/Stockholm;Q845930;SJ;;nom;14258325691;;;;740004426;Kvarnsjö
+TNOSM14258325692;gare;Hackås;Hackås;Hackås;;;62.924215;14.522064;SE;Europe/Stockholm;Q845930;SJ;;nom;14258325692;;;;740000443;Hackås
+TNOSM14258325693;gare;Fåker;Fåker;Fåker;;;62.993134;14.574459;SE;Europe/Stockholm;Q306789;SJ;;nom;14258325693;;;;740030013;Fåker
+TNOSM14258325694;gare;Tandsbyn;Tandsbyn;Tandsbyn;;;62.998651;14.743518;SE;Europe/Stockholm;Q306789;SJ;;nom;14258325694;;;;740004453;Tandsbyn
+TNOSM148618237;gare;Vissefjärda;Vissefjärda;Vissefjärda;;;56.539552;15.581152;SE;Europe/Stockholm;Q509452;SJ;;nom;148618237;Q108327942;;;740001380;Vissefjärda
+TNOSM1649252094;gare;Skee station;Skee;Skee;;;58.922377;11.262943;SE;Europe/Stockholm;Q501424;SJ;;nom;1649252094;;;;740000075;Skee
+TNOSM1695076890;gare;Moheda;Moheda;Moheda;;;57.002451;14.576444;SE;Europe/Stockholm;Q182007;SJ;;nom;1695076890;Q115983182;;;740000122;Moheda
+TNOSM1705319157;gare;Frykåsen;Frykåsen;Frykåsen;;;59.626601;13.184646;SE;Europe/Stockholm;Q499393;SJ;;nom;1705319157;Q24091739;;;740001419;Frykåsen
+TNOSM1776359735;gare;Lammhult;Lammhult;Lammhult;;;57.171582;14.585512;SE;Europe/Stockholm;Q500217;SJ;;nom;1776359735;Q115984458;;;740037092;Lammhult
+TNOSM1880457762;gare;Avaviken;Avaviken;Avaviken;;;65.605066;18.651112;SE;Europe/Stockholm;Q499404;SJ;;nom;1880457762;Q104145150;;;740004407;Avaviken
+TNOSM194779833;gare;Ockelbo;Ockelbo;Ockelbo;;;60.891456;16.721043;SE;Europe/Stockholm;Q505109;SJ;;nom;194779833;;;;740000277;Ockelbo
+TNOSM195923523;gare;Lingbo;Lingbo;Lingbo;;;61.045176;16.672854;SE;Europe/Stockholm;Q505109;SJ;;nom;195923523;Q115983234;;;740000635;Lingbo
+TNOSM195987025;gare;Holmsveden;Holmsveden;Holmsveden;;;61.118417;16.72118;SE;Europe/Stockholm;Q145835;SJ;;nom;195987025;;;;740000632;Holmsveden
+TNOSM2082653117;gare;Iggesund;Iggesund;Iggesund;;;61.645051;17.081481;SE;Europe/Stockholm;Q29963;SJ;;nom;2082653117;Q18290910;;;740001560;Iggesund
+TNOSM2082662571;gare;Ljusne;Ljusne;Ljusne;;;61.212492;17.11223;SE;Europe/Stockholm;Q145835;SJ;;nom;2082662571;Q99239176;;;740001559;Ljusne
+TNOSM2082685505;gare;Gävle;Gävle;Gävle;;;60.675928;17.150916;SE;Europe/Stockholm;Q25748;SJ;;nom;2082685505;Q3377707;;;740000210;Gävle C
+TNOSM21487443;gare;Töreboda;Töreboda;Töreboda;;;58.705472;14.127794;SE;Europe/Stockholm;Q501470;SJ;;nom;21487443;;;;740000183;Töreboda
+TNOSM21620113;gare;Skinnskatteberg;Skinnskatteberg;Skinnskatteberg;;;59.832697;15.691848;SE;Europe/Stockholm;Q37462;SJ;;nom;21620113;Q10670212;;;740000186;Skinnskatteberg
+TNOSM21620756;gare;Fagersta C;Fagersta C;Fagersta C;;;59.990579;15.816048;SE;Europe/Stockholm;Q47018;SJ;;nom;21620756;Q10493577;;;740000266;Fagersta C
+TNOSM21621856;gare;Fors;Fors;Fors;;;60.208437;16.314491;SE;Europe/Stockholm;Q500071;SJ;;nom;21621856;Q115983240;;;740000704;Fors
+TNOSM21622022;gare;Torsåker;Torsåker;Torsåker;;;60.513528;16.488466;SE;Europe/Stockholm;Q62464;SJ;;nom;21622022;Q115984434;;;740001563;Torsåker
+TNOSM2198677548;gare;Örbyhus;Örbyhus;Örbyhus;;;60.229205;17.703968;SE;Europe/Stockholm;Q510198;SJ;;nom;2198677548;Q49103476;;;740000476;Örbyhus
+TNOSM2403952719;gare;Varjisträsk;Varjisträsk;Varjisträsk;;;66.044877;19.531855;SE;Europe/Stockholm;Q512048;SJ;;nom;2403952719;Q102426358;;;740004457;Varjisträsk
+TNOSM251360651;gare;Ottebol;Ottebol;Ottebol;;;59.696081;12.46952;SE;Europe/Stockholm;Q511365;SJ;;nom;251360651;Q11994394;;;740000359;Ottebol
+TNOSM251364296;gare;Edane;Edane;Edane;;;59.626952;12.829578;SE;Europe/Stockholm;Q511365;SJ;;nom;251364296;Q15527420;;;740000410;Edane
+TNOSM251365262;gare;Brunsberg;Brunsberg;Brunsberg;;;59.617663;12.961182;SE;Europe/Stockholm;Q511365;SJ;;nom;251365262;;;;740001423;Brunsberg
+TNOSM251411320;gare;Högboda;Högboda;Högboda;;;59.557313;13.052659;SE;Europe/Stockholm;Q499393;SJ;;nom;251411320;Q10532227;;;740000418;Högboda
+TNOSM251411799;gare;Lene;Lene;Lene;;;59.544091;13.121133;SE;Europe/Stockholm;Q499393;SJ;;nom;251411799;Q16459433;;;740001422;Lene
+TNOSM254433023;gare;Meråker holdeplass;Meråker;Meråker;;;63.423;11.760515;NO;Europe/Oslo;Q48732;SJ;;nom;254433023;;;;760001214;Meråker
+TNOSM255869926;gare;Kopperå stasjon;Kopperå;Kopperå;;;63.392162;11.848392;NO;Europe/Oslo;Q48732;SJ;;nom;255869926;;;;760001215;Kopperå
+TNOSM2633651957;gare;Kimstad;Kimstad;Kimstad;;;58.546183;15.971974;SE;Europe/Stockholm;Q504676;SJ;;nom;2633651957;Q115984459;;;740068883;Kimstad
+TNOSM2734976865;gare;Sunne;Sunne;Sunne;;;59.835643;13.148679;SE;Europe/Stockholm;Q501205;SJ;;nom;2734976865;;;;740000184;Sunne
+TNOSM2782037841;gare;Karbenning;Karbenning;Karbenning;;;60.036798;16.072816;SE;Europe/Stockholm;Q37404;SJ;;nom;2782037841;Q115984224;;;740000903;Karbenning
+TNOSM278841439;gare;Astrid Lindgrens värld;Astrid Lindgrens värld;Astrid Lindgrens värld;;;57.672825;15.839949;SE;Europe/Stockholm;Q505057;SJ;;nom;278841439;Q134396373;;;740001013;Astrid Lindgrens Värld
+TNOSM286781638;gare;Ransta;Ransta;Ransta;;;59.810289;16.639937;SE;Europe/Stockholm;Q37399;SJ;;nom;286781638;Q115983238;;;740000679;Ransta
+TNOSM29624547;gare;Bäckebron;Bäckebron;Bäckebron;;;59.661558;13.166149;SE;Europe/Stockholm;Q501205;SJ;;nom;29624547;Q24091737;;;740000542;Bäckebron
+TNOSM29624575;gare;Västra Ämtervik;Västra Ämtervik;Västra Ämtervik;;;59.727902;13.146945;SE;Europe/Stockholm;Q501205;SJ;;nom;29624575;Q24188450;;;740000504;Västra Ämtervik
+TNOSM29625765;gare;Edsbjörke;Edsbjörke;Edsbjörke;;;59.901218;13.171055;SE;Europe/Stockholm;Q501205;SJ;;nom;29625765;;;;740001415;Edsbjörke
+TNOSM29626017;gare;Oleby;Oleby;Oleby;;;60.130013;13.038453;SE;Europe/Stockholm;Q510135;SJ;;nom;29626017;Q24188453;;;740001411;Oleby
+TNOSM3145244216;gare;Håkantorp;Håkantorp;Håkantorp;;;58.307021;12.907335;SE;Europe/Stockholm;Q501428;SJ;;nom;3145244216;Q29361825;;;740000083;Håkantorp
+TNOSM3157150231;gare;Bohus;Bohus;Bohus;;;57.852466;12.013742;SE;Europe/Stockholm;Q498470;SJ;;nom;3157150231;Q10432121;;;740001600;Bohus
+TNOSM3157150233;gare;Gamlestaden station;Gamlestaden;Gamlestaden;;;57.727351;12.004178;SE;Europe/Stockholm;Q25287;SJ;;nom;3157150233;Q10502511;;;740001590;Gamlestaden
+TNOSM3157150235;gare;Lödöse södra station;Lödöse södra;Lödöse södra;;;58.014983;12.163909;SE;Europe/Stockholm;Q511241;SJ;;nom;3157150235;Q10572801;;;740001591;Lödöse södra
+TNOSM3157150236;gare;Nol;Nol;Nol;;;57.917783;12.060717;SE;Europe/Stockholm;Q498470;SJ;;nom;3157150236;Q10601759;;;740000066;Nol
+TNOSM3157150237;gare;Surte station;Surte;Surte;;;57.82521;12.013273;SE;Europe/Stockholm;Q498470;SJ;;nom;3157150237;Q17485720;;;740001601;Surte
+TNOSM3157152558;gare;Älvängen;Älvängen;Älvängen;;;57.958142;12.115809;SE;Europe/Stockholm;Q498470;SJ;;nom;3157152558;Q10725798;;;740001564;Älvängen
+TNOSM3158586522;gare;Aspedalen station;Aspedalen;Aspedalen;;;57.762682;12.258699;SE;Europe/Stockholm;Q503188;SJ;;nom;3158586522;Q10419899;;;740001011;Aspedalen
+TNOSM3158586523;gare;Aspen station;Aspen;Aspen;;;57.754436;12.240725;SE;Europe/Stockholm;Q503188;SJ;;nom;3158586523;Q10419911;;;740001012;Aspen
+TNOSM3158586531;gare;Jonsered;Jonsered;Jonsered;;;57.749889;12.173741;SE;Europe/Stockholm;Q125222;SJ;;nom;3158586531;Q10540788;;;740015675;Jonsered
+TNOSM3158586534;gare;Lerum station;Lerum;Lerum;;;57.769087;12.27168;SE;Europe/Stockholm;Q503188;SJ;;nom;3158586534;Q10559631;;;740000540;Lerum
+TNOSM3158586536;gare;Norsesund;Norsesund;Norsesund;;;57.861711;12.439274;SE;Europe/Stockholm;Q503188;SJ;;nom;3158586536;Q10603008;;;740001261;Norsesund
+TNOSM3158586538;gare;Partille;Partille;Partille;;;57.740884;12.103335;SE;Europe/Stockholm;Q125222;SJ;;nom;3158586538;Q10621393;;;740000132;Partille
+TNOSM3158586539;gare;Stenkullen station;Stenkullen;Stenkullen;;;57.791469;12.314162;SE;Europe/Stockholm;Q503188;SJ;;nom;3158586539;Q7607586;;;740001315;Stenkullen
+TNOSM3158586541;gare;Sävenäs station;Sävenäs;Sävenäs;;;57.724785;12.025472;SE;Europe/Stockholm;Q25287;SJ;;nom;3158586541;Q17485725;;;740001330;Sävenäs
+TNOSM3161957252;gare;Dingtuna;Dingtuna;Dingtuna;;;59.571538;16.389716;SE;Europe/Stockholm;Q34550;SJ;;nom;3161957252;Q10473022;;;740001333;Dingtuna
+TNOSM3163095377;gare;Linghem;Linghem;Linghem;;;58.436383;15.785681;SE;Europe/Stockholm;Q499410;SJ;;nom;3163095377;Q107636529;;;740000849;Linghem
+TNOSM3163365050;gare;Boxholm;Boxholm;Boxholm;;;58.194233;15.054795;SE;Europe/Stockholm;Q509514;SJ;;nom;3163365050;Q10434048;;;740000015;Boxholm
+TNOSM3166461025;gare;Aneby;Aneby;Aneby;;;57.837696;14.812063;SE;Europe/Stockholm;Q503167;SJ;;nom;3166461025;Q115983213;;;740000379;Aneby
+TNOSM3166472474;gare;Sävsjö;Sävsjö;Sävsjö;;;57.40278;14.665481;SE;Europe/Stockholm;Q505239;SJ;;nom;3166472474;Q10688273;;;740000078;Sävsjö
+TNOSM3167240868;gare;Vislanda;Vislanda;Vislanda;;;56.786821;14.454607;SE;Europe/Stockholm;Q182007;SJ;;nom;3167240868;Q115983185;;;740000145;Vislanda
+TNOSM3167771279;gare;Örtofta;Örtofta;Örtofta;;;55.778814;13.243945;SE;Europe/Stockholm;Q1130264;SJ;;nom;3167771279;Q115984391;;;740000961;Örtofta
+TNOSM3168257161;gare;Anneberg station;Anneberg;Anneberg;;;57.5386;12.100758;SE;Europe/Stockholm;Q499380;SJ;;nom;3168257161;Q10412409;;;740000285;Anneberg
+TNOSM3168257165;gare;Hede station;Hede;Hede;;;57.513519;12.084009;SE;Europe/Stockholm;Q499380;SJ;;nom;3168257165;Q10519101;;;740001144;Hede
+TNOSM3168257166;gare;Kållered;Kållered;Kållered;;;57.610374;12.04851;SE;Europe/Stockholm;Q511270;SJ;;nom;3168257166;Q10552016;;;740000335;Kållered
+TNOSM3168368437;gare;Förslövs station;Förslöv;Förslöv;;;56.355143;12.80118;SE;Europe/Stockholm;Q499464;SJ;;nom;3168368437;Q26256671;;;740001612;Förslöv
+TNOSM3168442678;gare;Glumslöv;Glumslöv;Glumslöv;;;55.9442;12.813946;SE;Europe/Stockholm;Q502298;SJ;;nom;3168442678;Q115984433;;;740001558;Glumslöv
+TNOSM3168442679;gare;Gunnesbo;Gunnesbo;Gunnesbo;;;55.726955;13.167513;SE;Europe/Stockholm;Q2167;SJ;;nom;3168442679;Q10510895;;;740000941;Gunnesbo
+TNOSM3168442680;gare;Häljarp;Häljarp;Häljarp;;;55.860935;12.911743;SE;Europe/Stockholm;Q502298;SJ;;nom;3168442680;Q115984429;;;740001547;Häljarp
+TNOSM3168442683;gare;Rydebäck;Rydebäck;Rydebäck;;;55.965859;12.783496;SE;Europe/Stockholm;Q25411;SJ;;nom;3168442683;Q115984432;;;740001557;Rydebäck
+TNOSM3168462305;gare;Teckomatorp;Teckomatorp;Teckomatorp;;;55.870522;13.085783;SE;Europe/Stockholm;Q504227;SJ;;nom;3168462305;Q10691742;;;740000011;Teckomatorp
+TNOSM3170047172;gare;Billeberga;Billeberga;Billeberga;;;55.883817;12.995734;SE;Europe/Stockholm;Q504227;SJ;;nom;3170047172;Q115984226;;;740000934;Billeberga
+TNOSM3182791942;gare;Vaggeryd;Vaggeryd;Vaggeryd;;;57.498245;14.14557;SE;Europe/Stockholm;Q605329;SJ;;nom;3182791942;Q111749420;;;740000232;Vaggeryd
+TNOSM3183359730;gare;Grängesberg;Grängesberg;Grängesberg;;;60.075952;15.004823;SE;Europe/Stockholm;Q503184;SJ;;nom;3183359730;Q20670817;;;740000162;Grängesberg jvstn
+TNOSM318390630;gare;Hallstahammar;Hallstahammar;Hallstahammar;;;59.614653;16.220141;SE;Europe/Stockholm;Q47019;SJ;;nom;318390630;Q115983235;;;740000673;Hallstahammar
+TNOSM318398805;gare;Ramnäs;Ramnäs;Ramnäs;;;59.76969;16.207836;SE;Europe/Stockholm;Q34078;SJ;;nom;318398805;Q115983173;;;740000046;Ramnäs
+TNOSM318398832;gare;Fagersta Norra;Fagersta Norra;Fagersta Norra;;;60.00269;15.787217;SE;Europe/Stockholm;Q47018;SJ;;nom;318398832;Q110392860;;;740020094;Fagersta Norra
+TNOSM318398914;gare;Vad;Vad;Vad;;;60.032305;15.642201;SE;Europe/Stockholm;Q505046;SJ;;nom;318398914;Q115983239;;;740000683;Vad
+TNOSM318412946;gare;Virsbo;Virsbo;Virsbo;;;59.872229;16.084167;SE;Europe/Stockholm;Q34078;SJ;;nom;318412946;Q15624112;;;740000196;Virsbo
+TNOSM318413005;gare;Ängelsberg;Ängelsberg;Ängelsberg;;;59.957486;16.009092;SE;Europe/Stockholm;Q47018;SJ;;nom;318413005;Q115983183;;;740000135;Ängelsberg
+TNOSM318424506;gare;Söderbärke;Söderbärke;Söderbärke;;;60.072562;15.53706;SE;Europe/Stockholm;Q505046;SJ;;nom;318424506;Q115982667;;;740000024;Söderbärke
+TNOSM318424588;gare;Smedjebacken;Smedjebacken;Smedjebacken;;;60.13655;15.405385;SE;Europe/Stockholm;Q505046;SJ;;nom;318424588;Q30334959;;;740000062;Smedjebacken
+TNOSM32924765;gare;Ludvika;Ludvika;Ludvika;;;60.150609;15.183106;SE;Europe/Stockholm;Q503184;SJ;;nom;32924765;Q15605620;;;740000291;Ludvika
+TNOSM3317224789;gare;Jokkmokk;Jokkmokk;Jokkmokk;;;66.607089;19.840001;SE;Europe/Stockholm;Q512048;SJ;;nom;3317224789;Q10540707;;;740000447;Jokkmokk
+TNOSM33559806;gare;Djurås;Djurås;Djurås;;;60.560075;15.138614;SE;Europe/Stockholm;Q2642771;SJ;;nom;33559806;Q115983200;;;740000303;Djurås
+TNOSM33584598;gare;Gagnef;Gagnef;Gagnef;;;60.598974;15.080637;SE;Europe/Stockholm;Q2642771;SJ;;nom;33584598;Q115983205;;;740000322;Gagnef
+TNOSM33585687;gare;Morastrand;Morastrand;Morastrand;;;61.004902;14.542746;SE;Europe/Stockholm;Q504239;SJ;;nom;33585687;Q15882314;;;740020170;Morastrand
+TNOSM35155314;gare;Heby;Heby;Heby;;;59.940501;16.852323;SE;Europe/Stockholm;Q516308;SJ;;nom;35155314;Q115983236;;;740000674;Heby
+TNOSM3823051472;gare;Storvreta;Storvreta;Storvreta;;;59.956355;17.70627;SE;Europe/Stockholm;Q25286;SJ;;nom;3823051472;Q115983215;;;740000392;Storvreta
+TNOSM4561873398;gare;Fjälkinge station;Fjälkinge;Fjälkinge;;;56.043677;14.280556;SE;Europe/Stockholm;Q498857;SJ;;nom;4561873398;;;;740001607;Fjälkinge
+TNOSM4562245372;gare;Barkåkra;Barkåkra;Barkåkra;;;56.287871;12.827307;SE;Europe/Stockholm;Q255206;SJ;;nom;4562245372;Q22742900;;;740001613;Barkåkra
+TNOSM4740796250;gare;Mariestad;Mariestad;Mariestad;;;58.711254;13.825541;SE;Europe/Stockholm;Q427422;SJ;;nom;4740796250;Q24275984;;;740000216;Mariestad
+TNOSM4802537181;gare;Grythyttan;Grythyttan;Grythyttan;;;59.704656;14.530223;SE;Europe/Stockholm;Q220881;SJ;;nom;4802537181;Q35816557;;;740000482;Grythyttan
+TNOSM525185170;gare;Floda;Floda;Floda;;;57.810123;12.361628;SE;Europe/Stockholm;Q503188;SJ;;nom;525185170;Q10496892;;;740000203;Floda
+TNOSM531430457;gare;Lidköping resecentrum;Lidköping;Lidköping;;;58.50462;13.163934;SE;Europe/Stockholm;Q515358;SJ;;nom;531430457;;;;740000148;Lidköping
+TNOSM5526331858;gare;Søsterbekk holdeplass;Søsterbekk;Søsterbekk;;;68.4351;18.003286;NO;Europe/Oslo;Q1215658;SJ;;nom;5526331858;Q246299;;;760012405;Søsterbekk
+TNOSM5526331860;gare;Gol stasjon;Gol;Gol;;;60.699072;8.970919;NO;Europe/Oslo;Q493301;SJ;;nom;5526331860;;;;760002315;Gol
+TNOSM5526332037;gare;Hegra holdeplass;Hegra;Hegra;;;63.461032;11.103809;NO;Europe/Oslo;Q217802;SJ;;nom;5526332037;;;;760001210;Hegra
+TNOSM5526332052;gare;Gudå stasjon;Gudå;Gudå;;;63.44379;11.618278;NO;Europe/Oslo;Q48732;SJ;;nom;5526332052;;;;760001213;Gudå
+TNOSM5526332120;gare;Hommelvik stasjon;Hommelvik;Hommelvik;;;63.411588;10.79408;NO;Europe/Oslo;Q493988;SJ;;nom;5526332120;;;;760001207;Hommelvik
+TNOSM580815933;gare;Sandviken station;Sandviken station;Sandviken station;;;60.614331;16.778511;SE;Europe/Stockholm;Q149539;SJ;;nom;580815933;;;;740000195;Sandviken
+TNOSM60013972;gare;Älvho;Älvho;Älvho;;;61.498113;14.748021;SE;Europe/Stockholm;Q515235;SJ;;nom;60013972;;;;740004402;Älvho
+TNOSM60367488;gare;Ytterhogdal;Ytterhogdal;Ytterhogdal;;;62.197187;14.855631;SE;Europe/Stockholm;Q513421;SJ;;nom;60367488;;;;740000503;Ytterhogdal
+TNOSM60478889;gare;Fågelsjö;Fågelsjö;Fågelsjö;;;61.801827;14.681711;SE;Europe/Stockholm;Q515235;SJ;;nom;60478889;;;;740030012;Fågelsjö
+TNOSM689979010;gare;Skutskär;Skutskär;Skutskär;;;60.622956;17.405377;SE;Europe/Stockholm;Q59858;SJ;;nom;689979010;Q115921667;;;740021861;Skutskär
+TNOSM7078206403;gare;Motala C;Motala C;Motala C;;;58.537766;15.048729;SE;Europe/Stockholm;Q508108;SJ;;nom;7078206403;Q111640360;;;740000172;Motala
+TNOSM7078206404;gare;Skänninge;Skänninge;Skänninge;;;58.392717;15.092453;SE;Europe/Stockholm;Q267030;SJ;;nom;7078206404;Q99432899;;;740000545;Skänninge
+TNOSM7078311183;gare;Mantorp;Mantorp;Mantorp;;;58.347895;15.287861;SE;Europe/Stockholm;Q267030;SJ;;nom;7078311183;Q107636994;;;740000616;Mantorp
+TNOSM7110983080;gare;Vikingstad;Vikingstad;Vikingstad;;;58.383471;15.432891;SE;Europe/Stockholm;Q499410;SJ;;nom;7110983080;Q107636848;;;740000868;Vikingstad
+TNOSM7156929269;gare;Ystad;Ystad;Ystad;;;55.427393;13.825199;SE;Europe/Stockholm;Q505102;SJ;;nom;7156929269;Q4992337;;;740000028;Ystad
+TNOSM7541645333;gare;Persborg;Persborg;Persborg;;;55.58062;13.029337;SE;Europe/Stockholm;Q2211;SJ;;nom;7541645333;Q10624450;;;740001486;Malmö Persborg
+TNOSM7541645335;gare;Östervärn;Östervärn;Östervärn;;;55.607869;13.031502;SE;Europe/Stockholm;Q2211;SJ;;nom;7541645335;Q1945050;;;740001483;Malmö Östervärn
+TNOSM7541645336;gare;Oxie;Oxie;Oxie;;;55.541757;13.095676;SE;Europe/Stockholm;Q503361;SJ;;nom;7541645336;Q10613690;;;740020760;Oxie
+TNOSM75863919;gare;Kilafors;Kilafors;Kilafors;;;61.231175;16.570046;SE;Europe/Stockholm;Q62469;SJ;;nom;75863919;Q115983208;;;740000345;Kilafors
+TNOSM7673287717;gare;Älvkarleby;Älvkarleby;Älvkarleby;;;60.555348;17.428088;SE;Europe/Stockholm;Q59858;SJ;;nom;7673287717;Q115984437;;;740001578;Älvkarleby
+TNOSM7775547658;gare;Kisa;Kisa;Kisa;;;57.984954;15.633973;SE;Europe/Stockholm;Q515299;SJ;;nom;7775547658;Q108393152;;;740000344;Kisa
+TNOSM7776408812;gare;Södertälje hamn;Södertälje hamn;Södertälje hamn;;;59.178446;17.646925;SE;Europe/Stockholm;Q26518;SJ;;nom;7776408812;Q10688803;;;740000049;Södertälje hamn
+TNOSM7781230273;gare;Stockaryd;Stockaryd;Stockaryd;;;57.316422;14.591592;SE;Europe/Stockholm;Q505239;SJ;;nom;7781230273;Q26256862;;;740001318;Stockaryd
+TNOSM7781275780;gare;Diö;Diö;Diö;;;56.63329;14.214415;SE;Europe/Stockholm;Q254799;SJ;;nom;7781275780;Q115984448;;;740010243;Diö
+TNOSM7781374072;gare;Falerum;Falerum;Falerum;;;58.143927;16.20692;SE;Europe/Stockholm;Q271340;SJ;;nom;7781374072;Q115983222;;;740000496;Falerum
+TNOSM7781374074;gare;Gamleby;Gamleby;Gamleby;;;57.896786;16.410065;SE;Europe/Stockholm;Q515477;SJ;;nom;7781374074;Q115983217;;;740000404;Gamleby
+TNOSM7782239630;gare;Hälleforsnäs;Hälleforsnäs;Hälleforsnäs;;;59.161909;16.503051;SE;Europe/Stockholm;Q27982;SJ;;nom;7782239630;Q30623855;;;740000738;Hälleforsnäs
+TNOSM7787940361;gare;Nykvarn;Nykvarn;Nykvarn;;;59.178889;17.431821;SE;Europe/Stockholm;Q499460;SJ;;nom;7787940361;;;;740000149;Nykvarn
+TNOSM7787940364;gare;Kvicksund;Kvicksund;Kvicksund;;;59.450729;16.320616;SE;Europe/Stockholm;Q503144;SJ;;nom;7787940364;Q115983237;;;740000677;Kvicksund
+TNOSM7882181878;gare;Märsta;Märsta;Märsta;;;59.628085;17.86102;SE;Europe/Stockholm;Q216915;SJ;;nom;7882181878;Q15582030;;;740000027;Märsta
+TNOSM8149931877;gare;Hällefors;Hällefors;Hällefors;;;59.780719;14.518694;SE;Europe/Stockholm;Q220881;SJ;;nom;8149931877;Q29418824;;;740000419;Hällefors
+TNOSM8417596921;gare;Barkarby;Barkarby;Barkarby;;;59.405196;17.864351;SE;Europe/Stockholm;Q301259;SJ;;nom;8417596921;Q10426397;;;740000383;Barkarby
+TNOSM844104410;gare;Nödingen station;Nödinge;Nödinge;;;57.893155;12.043306;SE;Europe/Stockholm;Q498470;SJ;;nom;844104410;Q10605533;;;740000081;Nödinge
+TNOSM8448979993;gare;Lomma;Lomma;Lomma;;;55.673932;13.074943;SE;Europe/Stockholm;Q427991;SJ;;nom;8448979993;Q108328894;;;740013359;Lomma
+TNOSM8458145827;gare;Furulund;Furulund;Furulund;;;55.775213;13.097296;SE;Europe/Stockholm;Q513370;SJ;;nom;8458145827;Q105102016;;;740016624;Furulund
+TNOSM853265630;gare;Fagerås;Fagerås;Fagerås;;;59.519265;13.220583;SE;Europe/Stockholm;Q499393;SJ;;nom;853265630;;;;740000426;Fagerås
+TNOSM860047137;gare;Vallsta;Vallsta;Vallsta;;;61.518244;16.367505;SE;Europe/Stockholm;Q62469;SJ;;nom;860047137;;;;740000753;Vallsta
+TNOSM860047149;gare;Arbrå;Arbrå;Arbrå;;;61.470228;16.380022;SE;Europe/Stockholm;Q62469;SJ;;nom;860047149;Q115983231;;;740000615;Arbrå
+TNOSM868344690;gare;Önnestad station;Önnestad;Önnestad;;;56.060647;14.028905;SE;Europe/Stockholm;Q498857;SJ;;nom;868344690;;;;740001606;Önnestad
+TNOSM868534337;gare;Billesholm;Billesholm;Billesholm;;;56.056564;12.976816;SE;Europe/Stockholm;Q511310;SJ;;nom;868534337;Q115984228;;;740000935;Billesholm
+TNOSM868632786;gare;Västra Ingelstad;Västra Ingelstad;Västra Ingelstad;;;55.490257;13.10795;SE;Europe/Stockholm;Q511338;SJ;;nom;868632786;Q108323652;;;740001615;Västra Ingelstad
+TNOSM868749633;gare;Hästveda;Hästveda;Hästveda;;;56.287738;13.934305;SE;Europe/Stockholm;Q508125;SJ;;nom;868749633;Q17485497;;;740064282;Hästveda
+TNOSM868966388;gare;Bodafors;Bodafors;Bodafors;;;57.506092;14.69474;SE;Europe/Stockholm;Q505096;SJ;;nom;868966388;Q115984395;;;740000963;Bodafors
+TNOSM872119493;gare;Tolita;Tolita;Tolita;;;59.577569;13.240298;SE;Europe/Stockholm;Q499393;SJ;;nom;872119493;Q15882322;;;740000508;Tolita
+TNOSM872119566;gare;Öjervik;Öjervik;Öjervik;;;59.77416;13.123071;SE;Europe/Stockholm;Q501205;SJ;;nom;872119566;Q24188451;;;740001417;Öjervik
+TNOSM872119572;gare;Torsby;Torsby;Torsby;;;60.136281;13.001077;SE;Europe/Stockholm;Q510135;SJ;;nom;872119572;Q24188454;;;740000274;Torsby
+TNOSM872119583;gare;Kolsnäs;Kolsnäs;Kolsnäs;;;59.825849;13.1409;SE;Europe/Stockholm;Q501205;SJ;;nom;872119583;Q24188452;;;740001209;Kolsnäs
+TNOSM872119607;gare;Lysvik;Lysvik;Lysvik;;;60.015846;13.137735;SE;Europe/Stockholm;Q501205;SJ;;nom;872119607;;;;740000433;Lysvik
+TNOSM872119613;gare;Rottneros;Rottneros;Rottneros;;;59.795141;13.128724;SE;Europe/Stockholm;Q501205;SJ;;nom;872119613;Q15882319;;;740000501;Rottneros
+TNOSM872816765;gare;Avesta centrum;Avesta centrum;Avesta centrum;;;60.147296;16.170607;SE;Europe/Stockholm;Q500071;SJ;;nom;872816765;Q10423527;;;740001568;Avesta centrum
+TNOSM874512389;gare;Gnarp;Gnarp;Gnarp;;;62.055803;17.247557;SE;Europe/Stockholm;VSE-gnarps-distrikt;SJ;;nom;874512389;Q99239045;;;740000602;Gnarp
+TNOSM8930884279;gare;Kalix västra;Kalix västra;Kalix västra;;;65.8658;23.141592;SE;Europe/Stockholm;Q117091;SJ;;nom;8930884279;Q99772905;;;740001620;Kalix
+TNOSM89559193;gare;Bor;Bor;Bor;;;57.115757;14.169175;SE;Europe/Stockholm;Q280562;SJ;;nom;89559193;Q115984404;;;740001024;Bor
+TNOSM9340550520;gare;Svalöv;Svalöv;Svalöv;;;55.912278;13.110383;SE;Europe/Stockholm;Q504227;SJ;;nom;9340550520;Q115984450;;;740012207;Svalöv
+TNOSM9340550521;gare;Kågeröd;Kågeröd;Kågeröd;;;55.998318;13.083325;SE;Europe/Stockholm;Q504227;SJ;;nom;9340550521;Q124360963;;;740001480;Kågeröd
+TNOSM9467961969;gare;Strömstad station;Strömstad;Strömstad;;;58.936314;11.173337;SE;Europe/Stockholm;Q501424;SJ;;nom;9467961969;;;;740000095;Strömstad
+TNOSM9467961970;gare;Överby station;Överby;Överby;;;58.84321;11.259771;SE;Europe/Stockholm;Q501424;SJ;;nom;9467961970;;;;740000056;Överby
+TNOSM9467961972;gare;Rabbalshede station;Rabbalshede;Rabbalshede;;;58.610072;11.470923;SE;Europe/Stockholm;Q511228;SJ;;nom;9467961972;Q29540677;;;740000299;Rabbalshede
+TNOSM9467961973;gare;Hällevadsholm station;Hällevadsholm;Hällevadsholm;;;58.580033;11.535363;SE;Europe/Stockholm;Q389040;SJ;;nom;9467961973;Q25384042;;;740000054;Hällevadsholm
+TNOSM9467961975;gare;Munkedal station;Munkedal;Munkedal;;;58.464793;11.67792;SE;Europe/Stockholm;Q389040;SJ;;nom;9467961975;;;;740000087;Munkedal
+TNOSM9467961977;gare;Kode station;Kode;Kode;;;57.944621;11.850615;SE;Europe/Stockholm;Q511394;SJ;;nom;9467961977;Q115983220;;;740000456;Kode
+TNOSM9467961978;gare;Stenungsunds station;Stenungsund;Stenungsund;;;58.072236;11.824047;SE;Europe/Stockholm;Q511438;SJ;;nom;9467961978;Q10679336;;;740000014;Stenungsund
+TNOSM9467961979;gare;Svenshögens station;Svenshögen;Svenshögen;;;58.144553;11.936259;SE;Europe/Stockholm;Q511438;SJ;;nom;9467961979;Q115983203;;;740000320;Svenshögen
+TNOSM9467961980;gare;Ljungskile station;Ljungskile;Ljungskile;;;58.224474;11.921153;SE;Europe/Stockholm;VSE-ljungs-distrikt;SJ;;nom;9467961980;Q115983178;;;740000098;Ljungskile
+TNOSM9467961981;gare;Uddevalla Central;Uddevalla Central;Uddevalla Central;;;58.354075;11.923273;SE;Europe/Stockholm;VSE-uddevalla-distrikt;SJ;;nom;9467961981;;;;740000119;Uddevalla C
+TNOSM9626693741;gare;Fjällåsen;Fjällåsen;Fjällåsen;;;67.51847;20.093373;SE;Europe/Stockholm;Q493815;SJ;;nom;9626693741;;;;740000414;Fjällåsen
+TNOSM9894528865;gare;Hindås station;Hindås;Hindås;;;57.704407;12.45109;SE;Europe/Stockholm;Q500125;SJ;;nom;9894528865;;;;740000207;Hindås
+TNOSM9894532088;gare;Mölnlycke station;Mölnlycke;Mölnlycke;;;57.656832;12.117837;SE;Europe/Stockholm;Q500125;SJ;;nom;9894532088;Q31899920;;;740000205;Mölnlycke
+TNOSM9894543964;gare;Bollebygd station;Bollebygd;Bollebygd;;;57.667625;12.570583;SE;Europe/Stockholm;Q503102;SJ;;nom;9894543964;Q115983194;;;740000243;Bollebygd
+TNOSM9894556907;gare;Vedum station;Vedum;Vedum;;;58.169087;12.998645;SE;Europe/Stockholm;Q501428;SJ;;nom;9894556907;;;;740000386;Vedum
+TNOSM9894560475;gare;Borgstena station;Borgstena;Borgstena;;;57.883284;13.014977;SE;Europe/Stockholm;Q894327;SJ;;nom;9894560475;;;;740000143;Borgstena
+TNOSM9894575111;gare;Knalleland station;Knalleland;Knalleland;;;57.734101;12.942613;SE;Europe/Stockholm;Q26040;SJ;;nom;9894575111;;;;740001426;Knalleland
+TNOSM9894597587;gare;Ljung station;Ljung;Ljung;;;57.986552;13.053427;SE;Europe/Stockholm;Q503111;SJ;;nom;9894597587;;;;740000245;Ljung
+TNOSM9894598921;gare;Fristad station;Fristad;Fristad;;;57.827108;13.008553;SE;Europe/Stockholm;Q26040;SJ;;nom;9894598921;Q115983180;;;740000109;Fristad
+TNOSM9895074551;gare;Stora Höga station;Stora Höga;Stora Höga;;;58.019485;11.836234;SE;Europe/Stockholm;Q511438;SJ;;nom;9895074551;Q115984222;;;740000859;Stora Höga
+TNOSM9895616820;gare;Framnäs city station;Framnäs city;Framnäs city;;;58.507693;13.147041;SE;Europe/Stockholm;Q515358;SJ;;nom;9895616820;Q115984407;;;740001054;Framnäs City
+TNOSM9895624791;gare;Blomberg station;Blomberg;Blomberg;;;58.540206;13.320647;SE;Europe/Stockholm;Q511281;SJ;;nom;9895624791;;;;740001022;Blomberg
+TNOSM9895627995;gare;Filsbäck station;Filsbäck;Filsbäck;;;58.493184;13.246954;SE;Europe/Stockholm;Q515358;SJ;;nom;9895627995;Q115984405;;;740001048;Filsbäck
+TNOSM9895642767;gare;Äskekärr station;Äskekärr;Äskekärr;;;58.626053;13.608861;SE;Europe/Stockholm;Q511281;SJ;;nom;9895642767;;;;740001398;Äskekärr
+TNOSM9895642768;gare;Österäng station;Österäng;Österäng;;;58.63415;13.559862;SE;Europe/Stockholm;Q511281;SJ;;nom;9895642768;Q115984416;;;740001405;Österäng
+TNOSM9895665324;gare;Källby station;Källby;Källby;;;58.510632;13.301998;SE;Europe/Stockholm;Q511281;SJ;;nom;9895665324;;;;740000478;Källby
+TNOSM9895668691;gare;Trolmen station;Trolmen;Trolmen;;;58.594665;13.347772;SE;Europe/Stockholm;Q511281;SJ;;nom;9895668691;;;;740001352;Trolmen
+TNOSM9895673731;gare;Råbäck station;Råbäck;Råbäck;;;58.610506;13.376454;SE;Europe/Stockholm;Q511281;SJ;;nom;9895673731;;;;740001280;Råbäck
+TNOSM9895680676;gare;Hällekis station;Hällekis;Hällekis;;;58.63008;13.433151;SE;Europe/Stockholm;Q511281;SJ;;nom;9895680676;;;;740000427;Hällekis
+TNOSM9895682777;gare;Järpås station;Järpås;Järpås;;;58.379012;12.970092;SE;Europe/Stockholm;Q515358;SJ;;nom;9895682777;;;;740000442;Järpås
+TNOSM9895682778;gare;Lovene station;Lovene;Lovene;;;58.44111;13.047913;SE;Europe/Stockholm;Q515358;SJ;;nom;9895682778;;;;740001233;Lovene
+TNOSM9895683276;gare;Lugnås staion;Lugnås;Lugnås;;;58.644379;13.702201;SE;Europe/Stockholm;Q427422;SJ;;nom;9895683276;;;;740000466;Lugnås
+TNOSM9895693521;gare;Stora Levene station;Stora Levene;Stora Levene;;;58.326045;12.92588;SE;Europe/Stockholm;Q501428;SJ;;nom;9895693521;;;;740000813;Stora Levene
+TNOSM9896348731;gare;Uddevalla Östra;Uddevalla Östra;Uddevalla Östra;;;58.349905;11.945352;SE;Europe/Stockholm;VSE-uddevalla-distrikt;SJ;;nom;9896348731;;;;740020037;Uddevalla Östra
+TNOSM9896763634;gare;Sandared station;Sandared;Sandared;;;57.709865;12.791522;SE;Europe/Stockholm;Q26040;SJ;;nom;9896763634;Q25388129;;;740000272;Sandared
+TNOSM9896814036;gare;Liseberg;Liseberg;Liseberg;;;57.698382;11.995022;SE;Europe/Stockholm;Q25287;SJ;;nom;9896814036;Q6558743;;;740001230;Liseberg
+TNOSM9921106004;gare;Månsarp station;Månsarp;Månsarp;;;57.65411;14.070821;SE;Europe/Stockholm;Q25415;SJ;;nom;9921106004;Q99432625;;;740001254;Månsarp
+TNOSM9921106005;gare;Taberg station;Taberg;Taberg;;;57.678837;14.087231;SE;Europe/Stockholm;Q25415;SJ;;nom;9921106005;Q115983226;;;740000539;Taberg
+TNOSM9921106006;gare;Norrahammar station;Norrahammar;Norrahammar;;;57.704564;14.11606;SE;Europe/Stockholm;Q25415;SJ;;nom;9921106006;Q115983225;;;740000533;Norrahammar
+TNOSM9921106007;gare;Hovslätt station;Hovslätt;Hovslätt;;;57.734773;14.12374;SE;Europe/Stockholm;Q25415;SJ;;nom;9921106007;Q115984410;;;740001084;Hovslätt
+TNOSM9921106008;gare;Rocksjön station;Rocksjön;Rocksjön;;;57.775112;14.198296;SE;Europe/Stockholm;Q25415;SJ;;nom;9921106008;;;;740001277;Rocksjön
+TNOSM9921106010;gare;Bankeryd station;Bankeryd;Bankeryd;;;57.86029;14.12809;SE;Europe/Stockholm;Q25415;SJ;;nom;9921106010;Q115984399;;;740000977;Bankeryd
+TNOSM9921106011;gare;Habo;Habo;Habo;;;57.90651;14.076697;SE;Europe/Stockholm;Q503198;SJ;;nom;9921106011;Q115983192;;;740000231;Habo
+TNOSM9921106012;gare;Mullsjö;Mullsjö;Mullsjö;;;57.915131;13.882738;SE;Europe/Stockholm;Q505076;SJ;;nom;9921106012;Q110209738;;;740000215;Mullsjö
+TNOSM9921106013;gare;Sandhem station;Sandhem;Sandhem;;;57.988518;13.772371;SE;Europe/Stockholm;Q505076;SJ;;nom;9921106013;Q115984453;;;740024005;Sandhem
+TNOSM9921174984;gare;Vetlanda;Vetlanda;Vetlanda;;;57.425868;15.081849;SE;Europe/Stockholm;Q505052;SJ;;nom;9921174984;Q115983176;;;740000086;Vetlanda
+TNOSM9921174985;gare;Ekenässjön station;Ekenässjön;Ekenässjön;;;57.489385;15.019657;SE;Europe/Stockholm;Q505052;SJ;;nom;9921174985;;;;740000510;Ekenässjön
+TNOSM9921174987;gare;Björköby station;Björköby;Björköby;;;57.520972;14.910572;SE;Europe/Stockholm;Q505052;SJ;;nom;9921174987;;;;740000962;Björköby
+TNOSM9921174988;gare;Stensjön station;Stensjön;Stensjön;;;57.58257;14.823208;SE;Europe/Stockholm;Q505096;SJ;;nom;9921174988;;;;740000974;Stensjön
+TNOSM9921174989;gare;Nässjö Brinellskolan;Brinellskolan;Brinellskolan;;;57.669419;14.701088;SE;Europe/Stockholm;Q505096;SJ;;nom;9921174989;;;;740001443;Nässjö Brinellskolan
+TNOSM9921174991;gare;Tenhult;Tenhult;Tenhult;;;57.705151;14.326649;SE;Europe/Stockholm;Q504689;SJ;;nom;9921174991;Q115983189;;;740000171;Tenhult
+TNOSM9921174992;gare;Huskvarna;Huskvarna;Huskvarna;;;57.782103;14.26577;SE;Europe/Stockholm;Q25415;SJ;;nom;9921174992;Q56301023;;;740000620;Huskvarna
+TNOSM9949916105;gare;Hok station;Hok;Hok;;;57.514045;14.27519;SE;Europe/Stockholm;Q605329;SJ;;nom;9949916105;;;;740000252;Hok
+TNOSM9949920376;gare;Eksjö;Eksjö;Eksjö;;;57.663908;14.976805;SE;Europe/Stockholm;Q512035;SJ;;nom;9949920376;Q115983175;;;740000084;Eksjö
+TNOSM9949920377;gare;Ormaryd station;Ormaryd;Ormaryd;;;57.664921;14.83273;SE;Europe/Stockholm;Q505096;SJ;;nom;9949920377;Q115983228;;;740000547;Ormaryd
+TNOSM9949928089;gare;Basthagen station;Basthagen;Basthagen;;;58.205483;15.974101;SE;Europe/Stockholm;Q271340;SJ;;nom;9949928089;Q115984403;;;740001016;Basthagen
+TNOSM9949936537;gare;Skillingaryd;Skillingaryd;Skillingaryd;;;57.428258;14.090881;SE;Europe/Stockholm;Q605329;SJ;;nom;9949936537;Q111749306;;;740000164;Skillingaryd
+TNOSM9949953764;gare;Malmbäck;Malmbäck;Malmbäck;;;57.577785;14.459726;SE;Europe/Stockholm;Q505096;SJ;;nom;9949953764;Q111749444;;;740000311;Malmbäck
+TNOSM9950811838;gare;Tyringe;Tyringe;Tyringe;;;56.159579;13.598266;SE;Europe/Stockholm;Q508125;SJ;;nom;9950811838;Q115983199;;;740000290;Tyringe
+TNOSM9950811839;gare;Perstorp;Perstorp;Perstorp;;;56.136446;13.397363;SE;Europe/Stockholm;Q504249;SJ;;nom;9950811839;Q115794858;;;740000022;Perstorp
+TNOSM9950811840;gare;Åstorp;Åstorp;Åstorp;;;56.133886;12.949095;SE;Europe/Stockholm;Q201813;SJ;;nom;9950811840;Q115983186;;;740000155;Åstorp
+TNOSM9950811841;gare;Kvidinge;Kvidinge;Kvidinge;;;56.137293;13.044464;SE;Europe/Stockholm;Q201813;SJ;;nom;9950811841;Q115984442;;;740001610;Kvidinge
+TNOSM9950811842;gare;Klippan;Klippan;Klippan;;;56.130687;13.130375;SE;Europe/Stockholm;Q504614;SJ;;nom;9950811842;Q115983181;;;740000121;Klippan
+TNOSM9951326270;gare;Smålandsstenar;Smålandsstenar;Smålandsstenar;;;57.161366;13.414626;SE;Europe/Stockholm;Q505259;SJ;;nom;9951326270;Q111749182;;;740000289;Smålandsstenar
+TNOSM9951326271;gare;Reftele;Reftele;Reftele;;;57.176037;13.593022;SE;Europe/Stockholm;Q505259;SJ;;nom;9951326271;Q111749192;;;740000212;Reftele
+TNOSM9951326272;gare;Bredaryd station;Bredaryd;Bredaryd;;;57.176517;13.737698;SE;Europe/Stockholm;Q280562;SJ;;nom;9951326272;;;;740000465;Bredaryd
+TNOSM9951326283;gare;Forsheda station;Forsheda;Forsheda;;;57.163469;13.83231;SE;Europe/Stockholm;Q280562;SJ;;nom;9951326283;;;;740000439;Forsheda
+TNOSM9951326284;gare;Rörstorp station;Rörstorp;Rörstorp;;;57.172367;14.064044;SE;Europe/Stockholm;Q280562;SJ;;nom;9951326284;Q115984454;;;740024861;Rörstorp
+TNOSM9951342286;gare;Ödåkra;Ödåkra;Ödåkra;;;56.105611;12.746041;SE;Europe/Stockholm;Q25411;SJ;;nom;9951342286;Q115984426;;;740001543;Ödåkra
+TNOSM9951356762;gare;Smedby station;Smedby;Smedby;;;56.677649;16.233045;SE;Europe/Stockholm;Q26345;SJ;;nom;9951356762;Q108293304;;;740038527;Smedby
+TNOSM9951356763;gare;Trekanten station;Trekanten;Trekanten;;;56.702058;16.116879;SE;Europe/Stockholm;Q508153;SJ;;nom;9951356763;Q108293065;;;740038526;Trekanten
+TNOSM9951356780;gare;Örsjö station;Örsjö;Örsjö;;;56.696887;15.749929;SE;Europe/Stockholm;Q515318;SJ;;nom;9951356780;Q108293811;;;740038520;Örsjö
+TNOSM9951356784;gare;Gemla;Gemla;Gemla;;;56.870599;14.645143;SE;Europe/Stockholm;Q500217;SJ;;nom;9951356784;Q115983214;;;740000388;Gemla
+TNOSM9951356785;gare;Rydaholm station;Rydaholm;Rydaholm;;;56.98555;14.312605;SE;Europe/Stockholm;Q280562;SJ;;nom;9951356785;Q115983207;;;740000342;Rydaholm
+TNOSM9951356787;gare;Klevshult station;Klevshult;Klevshult;;;57.351907;14.09732;SE;Europe/Stockholm;Q605329;SJ;;nom;9951356787;;;;740000490;Klevshult
+TNOSM9951370836;gare;Kattarps station;Kattarp;Kattarp;;;56.144509;12.778138;SE;Europe/Stockholm;Q25411;SJ;;nom;9951370836;Q115984427;;;740001544;Kattarp
+TNOSM9951392018;gare;Påarp station;Påarp;Påarp;;;56.029351;12.817498;SE;Europe/Stockholm;Q25411;SJ;;nom;9951392018;Q115983224;;;740000520;Påarp
+TNOSM9951392524;gare;Bjuvs station;Bjuv;Bjuv;;;56.083181;12.912278;SE;Europe/Stockholm;Q511310;SJ;;nom;9951392524;Q115983179;;;740000102;Bjuv
+TNOSM9951399938;gare;Mörarp station;Mörarp;Mörarp;;;56.055676;12.873449;SE;Europe/Stockholm;Q487648;SJ;;nom;9951399938;Q115984412;;;740001255;Mörarp
+TNOSM9952736895;gare;Killeberg station;Killeberg;Killeberg;;;56.474687;14.09823;SE;Europe/Stockholm;Q504594;SJ;;nom;9952736895;Q115984439;;;740001605;Killeberg
+TNOSM9952736896;gare;Ballingslöv station;Ballingslöv;Ballingslöv;;;56.214565;13.848967;SE;Europe/Stockholm;Q508125;SJ;;nom;9952736896;Q115984420;;;740001441;Ballingslöv
+TNOSM9952736897;gare;Bjärnum station;Bjärnum;Bjärnum;;;56.291673;13.706598;SE;Europe/Stockholm;Q508125;SJ;;nom;9952736897;;;;740001608;Bjärnum
+TNOSM9952736898;gare;Vittsjö station;Vittsjö;Vittsjö;;;56.342345;13.663285;SE;Europe/Stockholm;Q508125;SJ;;nom;9952736898;Q115983218;;;740000432;Vittsjö
+TNOSM9952736899;gare;Markaryd station;Markaryd;Markaryd;;;56.459186;13.593816;SE;Europe/Stockholm;Q240574;SJ;;nom;9952736899;Q115983195;;;740000258;Markaryd
+TNOSM9952740460;gare;Marieholm station;Marieholm;Marieholm;;;55.864627;13.159066;SE;Europe/Stockholm;Q1130264;SJ;;nom;9952740460;Q115984445;;;740001616;Marieholm
+TNOSM9952740461;gare;Tågarp station;Tågarp;Tågarp;;;55.926647;12.95206;SE;Europe/Stockholm;Q504227;SJ;;nom;9952740461;Q124361030;;;740001556;Tågarp
+TNOSM9952740462;gare;Vallåkra station;Vallåkra;Vallåkra;;;55.963795;12.861848;SE;Europe/Stockholm;Q487648;SJ;;nom;9952740462;Q115984452;;;740016940;Vallåkra
+TNOSM9952749577;gare;Gantofta station;Gantofta;Gantofta;;;55.990426;12.805614;SE;Europe/Stockholm;Q25411;SJ;;nom;9952749577;Q10502837;;;740001555;Gantofta
+TNOSM9953037031;gare;Svedala station;Svedala;Svedala;;;55.506821;13.23289;SE;Europe/Stockholm;Q515706;SJ;;nom;9953037031;Q10684634;;;740000397;Svedala
+TNOSM9953049121;gare;Stångby station;Stångby;Stångby;;;55.750596;13.199912;SE;Europe/Stockholm;Q505018;SJ;;nom;9953049121;Q115984220;;;740000834;Stångby
+TNOSM9953049123;gare;Burlöv station;Burlöv;Burlöv;;;55.640545;13.079413;SE;Europe/Stockholm;Q2211;SJ;;nom;9953049123;Q92592470;;;740000937;Burlöv
+TNOSM9953057626;gare;Skurup station;Skurup;Skurup;;;55.480199;13.498032;SE;Europe/Stockholm;Q515266;SJ;;nom;9953057626;Q10670750;;;740000138;Skurup
+TNOSM9953057627;gare;Rydsgård station;Rydsgård;Rydsgård;;;55.47427;13.58773;SE;Europe/Stockholm;Q515266;SJ;;nom;9953057627;Q92586629;;;740000415;Rydsgård
+TNOSM9953057628;gare;Svarte station;Svarte;Svarte;;;55.428499;13.717412;SE;Europe/Stockholm;Q505102;SJ;;nom;9953057628;Q92587712;;;740020759;Svarte
+TNOSM9953057629;gare;Köpingebro station;Köpingebro;Köpingebro;;;55.456209;13.933309;SE;Europe/Stockholm;Q505102;SJ;;nom;9953057629;Q92588743;;;740000946;Köpingebro
+TNOSM9953057630;gare;Tomelilla station;Tomelilla;Tomelilla;;;55.54644;13.949362;SE;Europe/Stockholm;Q515519;SJ;;nom;9953057630;Q92589784;;;740000323;Tomelilla
+TNOSM9953057631;gare;Lunnarp station;Lunnarp;Lunnarp;;;55.541142;14.042594;SE;Europe/Stockholm;Q515519;SJ;;nom;9953057631;Q92590552;;;740001234;Lunnarp
+TNOSM9953057632;gare;Smedstorp station;Smedstorp;Smedstorp;;;55.54966;14.11737;SE;Europe/Stockholm;Q515519;SJ;;nom;9953057632;Q92591227;;;740001307;Smedstorp
+TNOSM9953057633;gare;Simrishamn station;Simrishamn;Simrishamn;;;55.55415;14.352865;SE;Europe/Stockholm;Q504626;SJ;;nom;9953057633;Q19832657;;;740000169;Simrishamn
+TNOSM9953057634;gare;Gärnsnäs station;Gärsnäs;Gärsnäs;;;55.546501;14.181348;SE;Europe/Stockholm;Q504626;SJ;;nom;9953057634;Q92592194;;;740000742;Gärsnäs
+TNOSM9953072000;gare;Vinslöv station;Vinslöv;Vinslöv;;;56.104836;13.916915;SE;Europe/Stockholm;Q508125;SJ;;nom;9953072000;Q115983190;;;740000179;Vinslöv
+TNOSM9953072001;gare;Sösdala station;Sösdala;Sösdala;;;56.036432;13.680666;SE;Europe/Stockholm;Q508125;SJ;;nom;9953072001;Q111835927;;;740001334;Sösdala
+TNOSM9953072002;gare;Tjörnarp station;Tjörnarp;Tjörnarp;;;56.000422;13.629967;SE;Europe/Stockholm;Q266401;SJ;;nom;9953072002;Q111835580;;;740001611;Tjörnarp
+TNOSM9953072003;gare;Stehag station;Stehag;Stehag;;;55.900272;13.393047;SE;Europe/Stockholm;Q1130264;SJ;;nom;9953072003;Q115984390;;;740000952;Stehag
+TNOSM9968543623;gare;Fritsla station;Fritsla;Fritsla;;;57.557814;12.789713;SE;Europe/Stockholm;Q500153;SJ;;nom;9968543623;Q115983210;;;740000353;Fritsla
+TNSJ-740000012;gare;Vargön;Vargön;Vargön;;;58.359222;12.392533;SE;Europe/Stockholm;Q511426;SJ;;gtfs;;;;;740000012;Vargön
+TNSJ-740000070;gare;Karlstad C;Karlstad C;Karlstad C;;;59.377798;13.499047;SE;Europe/Stockholm;Q25457;SJ;;gtfs;;;;;740000070;Karlstad C
+TNSJ-740000097;gare;Tällberg;Tällberg;Tällberg;;;60.81824;15.018401;SE;Europe/Stockholm;Q509651;SJ;;gtfs;;;;;740000097;Tällberg
+TNSJ-740000111;gare;Avesta Krylbo;Avesta Krylbo;Avesta Krylbo;;;60.12967;16.215929;SE;Europe/Stockholm;Q500071;SJ;;gtfs;;;;;740000111;Avesta Krylbo
+TNSJ-740000115;gare;Åre;Åre;Åre;;;63.398791;13.075921;SE;Europe/Stockholm;Q271153;SJ;;gtfs;;;;;740000115;Åre
+TNSJ-740000129;gare;Degerfors;Degerfors;Degerfors;;;59.22913;14.43984;SE;Europe/Stockholm;Q509469;SJ;;gtfs;;;;;740000129;Degerfors
+TNSJ-740000160;gare;Borlänge C;Borlänge C;Borlänge C;;;60.483536;15.42584;SE;Europe/Stockholm;Q503209;SJ;;gtfs;;;;;740000160;Borlänge C
+TNSJ-740000173;gare;Öxnered;Öxnered;Öxnered;;;58.35922;12.273695;SE;Europe/Stockholm;Q511426;SJ;;gtfs;;;;;740000173;Öxnered
+TNSJ-740000181;gare;Vännäs Resecentrum/Station;Vännäs Resecentrum/Station;Vännäs Resecentrum/Station;;;63.90869;19.749816;SE;Europe/Stockholm;Q500210;SJ;;gtfs;;;;;740000181;Vännäs Resecentrum/Station
+TNSJ-740000190;gare;Umeå C;Umeå C;Umeå C;;;63.830061;20.266813;SE;Europe/Stockholm;Q25579;SJ;;gtfs;;;;;740000190;Umeå C
+TNSJ-740000214;gare;Sala;Sala;Sala;;;59.924962;16.605446;SE;Europe/Stockholm;Q37399;SJ;;gtfs;;;;;740000214;Sala
+TNSJ-740000238;gare;Rävlanda;Rävlanda;Rävlanda;;;57.654589;12.500421;SE;Europe/Stockholm;Q500125;SJ;;gtfs;;;;;740000238;Rävlanda
+TNSJ-740000239;gare;Vindeln Resecentrum/Station;Vindeln Resecentrum/Station;Vindeln Resecentrum/Station;;;64.202882;19.712688;SE;Europe/Stockholm;Q504505;SJ;;gtfs;;;;;740000239;Vindeln Resecentrum/Station
+TNSJ-740000253;gare;Härnösand;Härnösand;Härnösand;;;62.635184;17.928637;SE;Europe/Stockholm;Q21721349;SJ;;gtfs;;;;;740000253;Härnösand
+TNSJ-740000254;gare;Gällivare C/Resecentrum;Gällivare C/Resecentrum;Gällivare C/Resecentrum;;;67.133537;20.651307;SE;Europe/Stockholm;Q493815;SJ;;gtfs;;;;;740000254;Gällivare C/Resecentrum
+TNSJ-740000265;gare;Nattavaara Järnvägsstation;Nattavaara Järnvägsstation;Nattavaara Järnvägsstation;;;66.754651;20.948678;SE;Europe/Stockholm;Q493815;SJ;;gtfs;;;;;740000265;Nattavaara Järnvägsstation
+TNSJ-740000280;gare;Kopparberg jvstn;Kopparberg jvstn;Kopparberg jvstn;;;59.872713;14.986853;SE;Europe/Stockholm;Q514739;SJ;;gtfs;;;;;740000280;Kopparberg jvstn
+TNSJ-740000301;gare;Tierp;Tierp;Tierp;;;60.345326;17.514373;SE;Europe/Stockholm;Q510198;SJ;;gtfs;;;;;740000301;Tierp
+TNSJ-740000307;gare;Åmotfors;Åmotfors;Åmotfors;;;59.76895;12.366328;SE;Europe/Stockholm;Q498447;SJ;;gtfs;;;;;740000307;Åmotfors
+TNSJ-740000312;gare;Torup Station;Torup Station;Torup Station;;;56.957575;13.079869;SE;Europe/Stockholm;Q498477;SJ;;gtfs;;;;;740000312;Torup Station
+TNSJ-740000492;gare;Arlanda Södra/ Arlanda Express;Arlanda Södra/ Arlanda Express;Arlanda Södra/ Arlanda Express;;;59.646172;17.92835;SE;Europe/Stockholm;Q216915;SJ;;gtfs;;;;;740000492;Arlanda Södra/ Arlanda Express
+TNSJ-740000556;gare;Arlanda C;Arlanda C;Arlanda C;;;59.649472;17.929197;SE;Europe/Stockholm;Q216915;SJ;;gtfs;;;;;740000556;Arlanda C
+TNSJ-740000569;gare;Vårgårda;Vårgårda;Vårgårda;;;58.031203;12.810288;SE;Europe/Stockholm;Q511297;SJ;;gtfs;;;;;740000569;Vårgårda
+TNSJ-740000638;gare;Ställdalen jvstn;Ställdalen jvstn;Ställdalen jvstn;;;59.933652;14.94321;SE;Europe/Stockholm;Q514739;SJ;;gtfs;;;;;740000638;Ställdalen jvstn
+TNSJ-740000708;gare;Arlanda Norra/ Arlanda Express;Arlanda Norra/ Arlanda Express;Arlanda Norra/ Arlanda Express;;;59.651568;17.930642;SE;Europe/Stockholm;Q216915;SJ;;gtfs;;;;;740000708;Arlanda Norra/ Arlanda Express
+TNSJ-740001387;gare;Västra Bodarne;Västra Bodarne;Västra Bodarne;;;57.887777;12.474506;SE;Europe/Stockholm;Q503162;SJ;;gtfs;;;;;740001387;Västra Bodarne
+TNSJ-740001542;gare;Maria;Maria;Maria;;;56.075927;12.711016;SE;Europe/Stockholm;Q25411;SJ;;gtfs;;;;;740001542;Maria
+TNSJ-740001545;gare;Kolmårdens;Kolmårdens;Kolmårdens;;;58.675429;16.362599;SE;Europe/Stockholm;Q504676;SJ;;gtfs;;;;;740001545;Kolmårdens
+TNSJ-740001546;gare;Malmö Svågertorp;Malmö Svågertorp;Malmö Svågertorp;;;55.5472;12.990485;SE;Europe/Stockholm;Q503361;SJ;;gtfs;;;;;740001546;Malmö Svågertorp
+TNSJ-740001570;gare;Örnsköldsvik C;Örnsköldsvik C;Örnsköldsvik C;;;63.289286;18.704304;SE;Europe/Stockholm;Q28327;SJ;;gtfs;;;;;740001570;Örnsköldsvik C
+TNSJ-740001582;gare;Hörnefors Resecentrum/Station;Hörnefors Resecentrum/Station;Hörnefors Resecentrum/Station;;;63.63266;19.908464;SE;Europe/Stockholm;Q507709;SJ;;gtfs;;;;;740001582;Hörnefors Resecentrum/Station
+TNSJ-740001583;gare;Nordmaling Resecentrum/Station;Nordmaling Resecentrum/Station;Nordmaling Resecentrum/Station;;;63.578306;19.486284;SE;Europe/Stockholm;VSE-nordmalings-distrikt;SJ;;gtfs;;;;;740001583;Nordmaling Resecentrum/Station
+TNSJ-740001586;gare;Malmö Hyllie;Malmö Hyllie;Malmö Hyllie;;;55.563152;12.976928;SE;Europe/Stockholm;Q2211;SJ;;gtfs;;;;;740001586;Malmö Hyllie
+TNSJ-740001587;gare;Malmö Triangeln;Malmö Triangeln;Malmö Triangeln;;;55.593207;13.00147;SE;Europe/Stockholm;Q2211;SJ;;gtfs;;;;;740001587;Malmö Triangeln
+TNSJ-740001589;gare;Västeraspby stn/Höga Kust flp;Västeraspby stn/Höga Kust flp;Västeraspby stn/Höga Kust flp;;;63.052711;17.744726;SE;Europe/Stockholm;Q21721384;SJ;;gtfs;;;;;740001589;Västeraspby stn/Höga Kust flp
+TNSJ-740001614;gare;Ö Grevie;Ö Grevie;Ö Grevie;;;55.467826;13.132636;SE;Europe/Stockholm;Q511338;SJ;;gtfs;;;;;740001614;Ö Grevie
+TNSJ-740001621;gare;Malmö Rosengård;Malmö Rosengård;Malmö Rosengård;;;55.589599;13.031239;SE;Europe/Stockholm;Q2211;SJ;;gtfs;;;;;740001621;Malmö Rosengård
+TNSJ-740002953;gare;Luleå Notviken;Luleå Notviken;Luleå Notviken;;;65.612013;22.114765;SE;Europe/Stockholm;Q26268;SJ;;gtfs;;;;;740002953;Luleå Notviken
+TNSJ-760001204;gare;Vikhammar;Vikhammar;Vikhammar;;;63.438794;10.623477;NO;Europe/Oslo;Q493988;SJ;;gtfs;;;;;760001204;Vikhammar
+TNSJ-760002404;gare;Rombak;Rombak;Rombak;;;68.403774;17.791042;NO;Europe/Oslo;Q1215658;SJ;;gtfs;;;;;760002404;Rombak
+TNSJ-760002406;gare;Björnfjell;Björnfjell;Björnfjell;;;68.43213;18.07183;NO;Europe/Oslo;Q1215658;SJ;;gtfs;;;;;760002406;Björnfjell
+TNSJ-800024643;gare;Neumuenster;Neumuenster;Neumuenster;;;54.076378;9.979936;DE;Europe/Berlin;Q3879;SJ;;gtfs;;;;;800024643;Neumuenster

@@ -13,7 +13,8 @@ du même nom pour le workflow gtfs-sweden.yml).
 Ce que fait le script :
   ✓ trains seuls (route_type 2 et 100 à 117) ; pendeltåg de Stockholm et Göteborg (109, banlieue) non repris,
     comme le S-tog de Copenhague
-  ✓ numéro du train dans trip_short_name quand le flux le donne (chiffres seuls)
+  ✓ numéro du train dans trip_short_name, sinon route_short_name (chiffres seuls)
+  ✓ pendeltåg de Stockholm (SL) et chemins de fer-musées (Lennakatten, TJF) écartés
   ✓ quai ramené à la gare (parent_station) pour le référentiel (referentiel/build_gares_sj.py) ; pas d'UIC
   ✓ type dans route_desc : « SJ Snabbtåg », « SJ Nattåg »..., sinon le nom de la compagnie
   ✓ stop_times lu par morceaux (flux national volumineux)
@@ -51,6 +52,13 @@ SOURCES = [("GTFS Sweden 3", "https://opendata.samtrafiken.se/gtfs-sweden/sweden
 RAIL_ROUTE_TYPES = {"2"} | {str(t) for t in range(100, 118)} - {"109"}
 # catégorie selon route_type (types étendus GTFS), pour SJ seulement
 SJ_CATEGORIES = {"101": "Snabbtåg", "102": "InterCity", "103": "InterCity", "105": "Nattåg", "106": "Regional"}
+# compagnies écartées : pendeltåg de Stockholm (classés 106 comme les trains régionaux, numérotés par ligne 40, 41,
+# 43...) et chemins de fer-musées (Lennakatten Uppsala - Faringe, TJF Hultsfred - Västervik)
+EXCLUDED_AGENCIES = {"Storstockholms Lokaltrafik", "Lennakatten", "TJF"}
+# agence (autorité organisatrice) -> marque des trains affichée
+BRANDS = {"Västtrafik": "Västtågen", "Skånetrafiken": "Pågatåg", "Östgötatrafiken": "Östgötapendeln",
+          "X-trafik": "X-tåget", "Jönköpings Länstrafik": "Krösatåg", "Krösatågen Öst": "Krösatåg",
+          "Krösatågen Syd": "Krösatåg", "Tågåkeriet i Bergslagen": "Tåg i Bergslagen"}
 
 
 def read(z: zipfile.ZipFile, name: str) -> pd.DataFrame:
@@ -68,6 +76,8 @@ def build(src: str, dst: str) -> dict:
             pd.DataFrame(columns=["service_id", "date", "exception_type"])
         stats["types_de_lignes"] = routes["route_type"].value_counts().to_dict()
         routes = routes[routes["route_type"].isin(RAIL_ROUTE_TYPES)].copy()
+        excluded = set(agency.loc[agency["agency_name"].isin(EXCLUDED_AGENCIES), "agency_id"])
+        routes = routes[~routes["agency_id"].isin(excluded)]
         active = set(cal.loc[cal["end_date"] >= since, "service_id"]) if "end_date" in cal else set()
         active |= set(cd.loc[(cd["date"] >= since) & (cd["exception_type"] == "1"), "service_id"])
         trips = trips[trips["route_id"].isin(set(routes["route_id"])) & trips["service_id"].isin(active)].copy()
@@ -81,11 +91,16 @@ def build(src: str, dst: str) -> dict:
     # compagnie et type
     names_by_id = dict(zip(agency["agency_id"], agency["agency_name"]))
     routes["agency_name"] = routes["agency_id"].map(names_by_id).fillna("")
-    routes["route_desc"] = [f"SJ {SJ_CATEGORIES.get(rt, 'Tåg')}" if a == "SJ" else (a or "Tåg")
+    routes["route_desc"] = [f"SJ {SJ_CATEGORIES.get(rt, 'Tåg')}" if a == "SJ" else BRANDS.get(a, a or "Tåg")
                             for a, rt in zip(routes["agency_name"], routes["route_type"])]
-    trips = trips.merge(routes[["route_id", "route_desc"]], on="route_id", how="left")
+    trips = trips.drop(columns=["route_desc"], errors="ignore")
+    trips = trips.merge(routes[["route_id", "route_desc", "route_short_name"]], on="route_id", how="left")
+    # numéro du train : trip_short_name, sinon route_short_name (GTFS Sverige 2 : une ligne par numéro de train,
+    # « 274 » = SJ 274 Stockholm - Ljusdal, « 383 » = Vy Göteborg - Oslo)
     short = trips["trip_short_name"] if "trip_short_name" in trips else pd.Series("", index=trips.index)
-    trips["trip_short_name"] = short.str.strip().map(lambda s: s.lstrip("0") if re.fullmatch(r"\d+", s) else "")
+    short = short.str.strip().where(short.str.strip().str.fullmatch(r"\d+"), trips["route_short_name"].str.strip())
+    trips["trip_short_name"] = short.map(lambda s: s.lstrip("0") if re.fullmatch(r"\d+", s) else "")
+    trips = trips.drop(columns="route_short_name")
 
     # quai -> gare
     parent = dict(zip(stops["stop_id"], stops["parent_station"])) if "parent_station" in stops else {}

@@ -331,9 +331,20 @@ HU_AGENCY_OPERATOR = {"GYSEV Zrt.": "GYSEV"}
 DK_AGENCY_OPERATOR = {"Skånetrafiken": "SKANETRAFIKEN", "Snälltåget AB": "SNALLTAGET"}
 # Flux norvégien (NORWAY/ingest_no_gtfs.py) : Vy reste dans le flux VY
 NO_AGENCY_OPERATOR = {"SJ Nord": "SJ_NORD", "Go-Ahead Norge AS": "GO_AHEAD_NORGE", "Flytoget": "FLYTOGET"}
+# Flux suédois (SWEDEN/ingest_se_gtfs.py) : SJ reste dans le flux SJ ; trains régionaux sous leur autorité organisatrice
+SE_AGENCY_OPERATOR = {
+    "Snälltåget": "SNALLTAGET", "Öresundståg": "SKANETRAFIKEN", "Skånetrafiken": "SKANETRAFIKEN",
+    "Vy Norge": "VY", "Vy Tåg": "VY", "SJ Nord": "SJ_NORD", "VR Snabbtåg": "VR_SNABBTAG",
+    "Mälartåg": "MALARTAG", "Västtrafik": "VASTTRAFIK", "Norrtåg": "NORRTAG", "Arlanda Express": "ARLANDA_EXPRESS",
+    "Tåg i Bergslagen": "TAG_I_BERGSLAGEN", "Tågåkeriet i Bergslagen": "TAG_I_BERGSLAGEN",
+    "Krösatåg": "KROSATAG", "Krösatågen Öst": "KROSATAG", "Krösatågen Syd": "KROSATAG",
+    "Jönköpings Länstrafik": "KROSATAG", "Värmlandstrafik": "VARMLANDSTRAFIK",
+    "Östgötatrafiken": "OSTGOTATRAFIKEN", "X-trafik": "X_TRAFIK", "Inlandsbanan": "INLANDSBANAN",
+}
 AGENCY_OPERATOR = {"DB": DE_AGENCY_OPERATOR, "DB_REGIO": DE_AGENCY_OPERATOR, "CD": CZ_AGENCY_OPERATOR,
                    "PKP": PL_AGENCY_OPERATOR, "ZSSK": SK_AGENCY_OPERATOR, "MAV": HU_AGENCY_OPERATOR,
-                   "DSB": DK_AGENCY_OPERATOR, "VY": NO_AGENCY_OPERATOR}
+                   "DSB": DK_AGENCY_OPERATOR, "VY": NO_AGENCY_OPERATOR,
+                   "SJ": SE_AGENCY_OPERATOR}
 # Opérateurs sans GTFS propre, ajoutés au réseau dès qu'un de leurs trains y entre (nom affiché par l'API)
 EXTRA_OPERATORS = {
     "OBB": "ÖBB", "PKP": "PKP", "CD": "ČD",
@@ -347,6 +358,10 @@ EXTRA_OPERATORS = {
     "GYSEV": "GYSEV",
     "SKANETRAFIKEN": "Skånetrafiken", "SNALLTAGET": "Snälltåget",
     "SJ_NORD": "SJ Nord", "GO_AHEAD_NORGE": "Go-Ahead Norge", "FLYTOGET": "Flytoget",
+    "VR_SNABBTAG": "VR Snabbtåg", "MALARTAG": "Mälartåg", "VASTTRAFIK": "Västtrafik", "NORRTAG": "Norrtåg",
+    "ARLANDA_EXPRESS": "Arlanda Express", "TAG_I_BERGSLAGEN": "Tåg i Bergslagen", "KROSATAG": "Krösatåg",
+    "VARMLANDSTRAFIK": "Värmlandstrafik", "OSTGOTATRAFIKEN": "Östgötatrafiken", "X_TRAFIK": "X-trafik",
+    "INLANDSBANAN": "Inlandsbanan",
 }
 # Marque affichée devant le type des trains régionaux allemands ("HLB Regionalbahn") : le logo en dépend.
 # Les autres compagnies gardent leur nom, sans forme juridique ("NordWestBahn", "metronom").

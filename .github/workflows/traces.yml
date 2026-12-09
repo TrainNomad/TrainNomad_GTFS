@@ -64,14 +64,26 @@ jobs:
         GITHUB_TOKEN: ${{ github.token }}
       run: python pipeline/gtfs_source.py placer --depuis-release
 
-    # Voies déjà téléchargées (un fichier par carreau de 1°). Enregistré même si le calcul échoue, pour
-    # qu'une relance ne redemande que les carreaux manquants.
+    # Voies déjà téléchargées (un fichier par carreau de 1°). Enregistré même si le calcul échoue ou dépasse
+    # le temps, pour qu'une relance ne redemande que les carreaux manquants. Le cache de GitHub est effacé après
+    # 7 jours sans usage : une copie durable est gardée dans la Release (voies-osm.tar.gz), reprise s'il est vide.
     - name: Reprendre le cache des voies OpenStreetMap
       uses: actions/cache/restore@v4
       with:
         path: traces/cache/osm
         key: traces-osm-${{ github.run_id }}
         restore-keys: traces-osm-
+
+    - name: Reprendre les voies gardées dans la Release
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        mkdir -p traces/cache/osm
+        if gh release download traces-latest --pattern voies-osm.tar.gz --dir . 2>/dev/null; then
+          tar -xzf voies-osm.tar.gz -C traces/cache --skip-old-files
+          rm voies-osm.tar.gz
+        fi
+        echo "carreaux de voies en cache : $(ls traces/cache/osm | wc -l)"
 
     - name: Reprendre les tracés déjà publiés
       env:
@@ -89,8 +101,12 @@ jobs:
           echo "repris : $op"
         done
 
+    # Arrêté au bout de 5 h pour laisser le temps d'enregistrer les voies et de publier les compagnies terminées :
+    # la relance suivante reprend là où celle-ci s'est arrêtée (paires déjà publiées, voies en cache).
     - name: Calculer les tracés
       id: calcul
+      timeout-minutes: 290
+      continue-on-error: true
       run: |
         set -o pipefail
         OP="${{ inputs.operateur || 'TOUS' }}"
@@ -109,6 +125,16 @@ jobs:
             || echo "::warning::$op : calcul des tracés en échec"
           echo "::endgroup::"
         done
+
+    - name: Bilan du calcul
+      id: bilan
+      if: ${{ !cancelled() }}
+      run: |
+        touch calcul.log
+        if [ "${{ steps.calcul.outcome }}" != "success" ]; then
+          echo "::warning::Calcul arrêté avant la fin (5 h) : les compagnies terminées sont publiées, relancer pour continuer."
+          echo "Calcul arrêté avant la fin : relancer le workflow pour continuer." >> "$GITHUB_STEP_SUMMARY"
+        fi
         if grep -q "carreaux indisponibles" calcul.log; then
           echo "incomplet=true" >> "$GITHUB_OUTPUT"
           echo "::warning::Des carreaux de voies n'ont pas pu être téléchargés : certains tracés manquent ou font un détour."
@@ -121,8 +147,19 @@ jobs:
         path: traces/cache/osm
         key: traces-osm-${{ github.run_id }}
 
+    - name: Garder les voies dans la Release
+      if: ${{ !cancelled() && hashFiles('traces/cache/osm/*.json.gz') != '' }}
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        tar -czf voies-osm.tar.gz -C traces/cache osm
+        if ! gh release view traces-latest >/dev/null 2>&1; then
+          gh release create traces-latest --title "Tracés sur les voies (dernière version)" --notes "Tracés des trains sur les voies." --latest=false
+        fi
+        gh release upload traces-latest voies-osm.tar.gz --clobber
+
     - name: Refuser un calcul incomplet
-      if: ${{ steps.calcul.outputs.incomplet == 'true' && !inputs.incomplet }}
+      if: ${{ steps.bilan.outputs.incomplet == 'true' && !inputs.incomplet }}
       run: |
         echo "::error::Calcul incomplet, rien n'est publié. Relancer plus tard (les carreaux obtenus sont en cache) ou cocher « publier quand même »."
         exit 1

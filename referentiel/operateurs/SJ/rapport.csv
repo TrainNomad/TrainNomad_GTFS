@@ -1,0 +1,94 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TN7403751;740000001;Stockholm C;Stockholm Central;nom;0.047;Stockholm Central;Stockholm;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400003;740000003;Malmö C;Malmö central;nom;0.039;Malmö central;Malmö;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400069;740000069;Ronneby Resecentrum;Ronneby resecentrum;nom;0.003;Ronneby;Ronneby;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400090;740000090;Jönköping C;Jönköping Centralstation;nom;;Jönköping Centralstation;Jönköping;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400099;740000099;Västerås C;Västerås Central;nom;0.046;Västerås Central;Västerås;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400120;740000120;Lund C;Lund centralstation;nom;;Lund centralstation;Lund;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400133;740000133;Örebro C;Örebro centralstation;nom;;Örebro centralstation;Örebro;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM7078206403;740000172;Motala;Motala C;nom;0.039;Motala C;Motala;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM580815933;740000195;Sandviken;Sandviken station;nom;;Sandviken station;Sandviken;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM2082685505;740000210;Gävle C;Gävle;nom;0.027;Gävle;Gävle;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM10059059406;740000759;Solna;Solna station;nom;;Solna station;Solna;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM9921174989;740001443;Nässjö Brinellskolan;Nässjö Brinellskolan;nom;0.08;Brinellskolan;Nässjö;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM7541645335;740001483;Malmö Östervärn;Östervärn;nom;0.087;Östervärn;Malmö;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM7541645333;740001486;Malmö Persborg;Persborg;nom;0.022;Persborg;Malmö;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM8930884279;740001620;Kalix;Kalix västra;nom;0.027;Kalix västra;Kalix;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM14257715766;740013519;Sikås;Jämtlands Sikås;nom;0.026;Jämtlands Sikås;Strömsund;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNOSM14257715769;740024250;Östersund Jamtli;Jamtli;nom;0.272;Jamtli;Östersund;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7600508;760000508;Ski stasjon;Ski stasjon;nom;0.032;Ski;Nordre Follo;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7600516;760000516;Moss stasjon;Moss stasjon;nom;0.012;Moss;Moss;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7600518;760000518;Rygge stasjon;Rygge stasjon;nom;0.027;Rygge;Moss;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7600519;760000519;Råde stasjon;Råde stasjon;nom;0.039;Råde;Råde;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7600522;760000522;Fredrikstad stasjon;Fredrikstad stasjon;nom;0.027;Fredrikstad;Fredrikstad;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7600527;760000527;Sarpsborg stasjon;Sarpsborg stasjon;nom;0.036;Sarpsborg;Sarpsborg;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7600546;760000546;Halden stasjon;Halden stasjon;nom;0.071;Halden;Halden;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN8603315;860000856;Örestad;Ørestad;nom;0.076;Ørestad;Copenhague;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400002;740000002;Göteborg C;Göteborg C;gtfs;;;Göteborg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN7400005;740000005;Uppsala C;Uppsala central;nom;0.044;Uppsala central;Uppsala;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400008;740000008;Skövde C;Skövde resecentrum;nom;0.153;Skövde;Skövde;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNSJ-740000012;740000012;Vargön;Vargön;gtfs;;;Vänersborg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN7400030;740000030;Falun C;Falun;nom;0.08;Falun;Falun;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400060;740000060;Falköping C;Falköping resecentrum;nom;0.076;Falköping;Falköping;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNSJ-740000070;740000070;Karlstad C;Karlstad C;gtfs;;;Karlstad;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN7400073;740000073;Karlshamn Resecentrum;Karlshamn;nom;0.046;Karlshamn;Karlshamn;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN7400079;740000079;Sölvesborg Resecentrum;Sölvesborg Resecentrum;gtfs;;;Sölvesborg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000097;740000097;Tällberg;Tällberg;gtfs;;;Leksand;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM9467961980;740000098;Ljungskile;Ljungskile station;nom;0.023;Ljungskile;Ljungs distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSJ-740000111;740000111;Avesta Krylbo;Avesta Krylbo;gtfs;;;Avesta;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000115;740000115;Åre;Åre;gtfs;;;Åre;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM9467961981;740000119;Uddevalla C;Uddevalla Central;nom;0.033;Uddevalla Central;Uddevalla distrikt;nominatim;"vérifier que la gare OSM est la bonne (nom différent) ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TNSJ-740000129;740000129;Degerfors;Degerfors;gtfs;;;Degerfors;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN7400150;740000150;Boden C/Resecentrum;Boden C;nom;0.058;Boden C;Boden;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNSJ-740000160;740000160;Borlänge C;Borlänge C;gtfs;;;Borlänge;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM3183359730;740000162;Grängesberg jvstn;Grängesberg;nom;0.061;Grängesberg;Ludvika;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNSJ-740000173;740000173;Öxnered;Öxnered;gtfs;;;Vänersborg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000181;740000181;Vännäs Resecentrum/Station;Vännäs Resecentrum/Station;gtfs;;;Vännäs;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000190;740000190;Umeå C;Umeå C;gtfs;;;Umeå;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN7400191;740000191;Trollhättan C;Trollhättan C;gtfs;;;Trollhättan;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000214;740000214;Sala;Sala;gtfs;;;Sala;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000238;740000238;Rävlanda;Rävlanda;gtfs;;;Härryda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000239;740000239;Vindeln Resecentrum/Station;Vindeln Resecentrum/Station;gtfs;;;Vindeln;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN7400242;740000242;Timrå;Timrå;nom;0.064;Timrå;Timrå distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSJ-740000253;740000253;Härnösand;Härnösand;gtfs;;;Härnösands domkyrkodistrikt;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000254;740000254;Gällivare C/Resecentrum;Gällivare C/Resecentrum;gtfs;;;Gällivare;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000265;740000265;Nattavaara Järnvägsstation;Nattavaara Järnvägsstation;gtfs;;;Gällivare;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000280;740000280;Kopparberg jvstn;Kopparberg jvstn;gtfs;;;Ljusnarsberg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000301;740000301;Tierp;Tierp;gtfs;;;Tierp;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000307;740000307;Åmotfors;Åmotfors;gtfs;;;Eda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000312;740000312;Torup Station;Torup Station;gtfs;;;Hylte;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN7400325;740000325;Ljungaverk;Ljungaverk;nom;0.013;Ljungaverk;Torps distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TN7400378;740000378;Fränsta;Fränsta;nom;0.034;Fränsta;Torps distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSJ-740000492;740000492;Arlanda Södra/ Arlanda Express;Arlanda Södra/ Arlanda Express;gtfs;;;commune de Sigtuna;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000556;740000556;Arlanda C;Arlanda C;gtfs;;;commune de Sigtuna;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740000569;740000569;Vårgårda;Vårgårda;gtfs;;;Vårgårda;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM874512389;740000602;Gnarp;Gnarp;nom;0.173;Gnarp;Gnarps distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSJ-740000638;740000638;Ställdalen jvstn;Ställdalen jvstn;gtfs;;;Ljusnarsberg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN7400688;740000688;Torpshammar;Torpshammar;nom;0.117;Torpshammar;Torps distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSJ-740000708;740000708;Arlanda Norra/ Arlanda Express;Arlanda Norra/ Arlanda Express;gtfs;;;commune de Sigtuna;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001387;740001387;Västra Bodarne;Västra Bodarne;gtfs;;;Alingsås;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001542;740001542;Maria;Maria;gtfs;;;Helsingborg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001545;740001545;Kolmårdens;Kolmårdens;gtfs;;;Norrköping;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001546;740001546;Malmö Svågertorp;Malmö Svågertorp;gtfs;;;Malmö;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001570;740001570;Örnsköldsvik C;Örnsköldsvik C;gtfs;;;Örnsköldsvik;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001582;740001582;Hörnefors Resecentrum/Station;Hörnefors Resecentrum/Station;gtfs;;;Umeå;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001583;740001583;Nordmaling Resecentrum/Station;Nordmaling Resecentrum/Station;gtfs;;;Nordmalings distrikt;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TN7401584;740001584;Husum;Husum;nom;0.012;Husum;Grundsunda distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSJ-740001586;740001586;Malmö Hyllie;Malmö Hyllie;gtfs;;;Malmö;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001587;740001587;Malmö Triangeln;Malmö Triangeln;gtfs;;;Malmö;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001589;740001589;Västeraspby stn/Höga Kust flp;Västeraspby stn/Höga Kust flp;gtfs;;;Torsåkers distrikt;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001614;740001614;Ö Grevie;Ö Grevie;gtfs;;;Vellinge;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740001621;740001621;Malmö Rosengård;Malmö Rosengård;gtfs;;;Malmö;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-740002953;740002953;Luleå Notviken;Luleå Notviken;gtfs;;;Luleå;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNOSM9896348731;740020037;Uddevalla Östra;Uddevalla Östra;nom;0.092;Uddevalla Östra;Uddevalla distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TN7601126;760001126;Trondheim Sentral;Trondheim Sentral;gtfs;;;Trondheim;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-760001204;760001204;Vikhammar;Vikhammar;gtfs;;;Malvik;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-760002404;760002404;Rombak;Rombak;gtfs;;;Narvik;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-760002406;760002406;Björnfjell;Björnfjell;gtfs;;;Narvik;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNSJ-800024643;800024643;Neumuenster;Neumuenster;gtfs;;;Neumünster;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN8600626;860000626;Köpenhamn H;Köpenhamn H;gtfs;;;Copenhague;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN8600646;860000646;Köpenhamn Nörreport;Köpenhamn Nörreport;gtfs;;;Copenhague;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN8600650;860000650;Köpenhamn Österport;Köpenhamn Österport;gtfs;;;Copenhague;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN8600783;860000783;Köpenhamn Syd;Köpenhamn Syd;gtfs;;;Copenhague;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN8600798;860000798;Höje Taastrup;Höje Taastrup;gtfs;;;Høje-Taastrup;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN8600858;860000858;Copenhagen Airport;Copenhagen Airport;gtfs;;;Tårnby;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
