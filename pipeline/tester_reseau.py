@@ -26,7 +26,8 @@ RELATIONS = [
     ("Milano", "Roma", "TRENITALIA"),
     ("Zürich", "Genève", "SWISS"),
     ("Bruxelles", "Liège", "SNCB"),
-    ("Berlin", "München", "DB"),
+    # « Munich » : « München » désigne d'abord la ville de Münchenbuchsee (Suisse) dans la recherche
+    ("Berlin", "Munich", "DB"),
     ("Lübeck", "Kiel", "DB_REGIO"),      # aucun train grandes lignes
     ("Amsterdam", "Utrecht", "NS"),
     ("Milano", "Tirano", "TRENORD"),
@@ -52,6 +53,17 @@ RELATIONS = [
 ]
 IN_CI = os.environ.get("GITHUB_ACTIONS") == "true"
 OPERATORS_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "operators.json")
+RECU_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "recu")  # GTFS publiés et leur fiche <OP>.json
+
+
+def feed_end(op: str) -> str:
+    """Dernier jour (AAAA-MM-JJ) de l'horaire publié de la compagnie, "" si inconnu (fiche absente : en local)."""
+    try:
+        with open(os.path.join(RECU_DIR, f"{op}.json"), encoding="utf-8") as f:
+            d = str(json.load(f).get("date_fin") or "")
+    except (OSError, ValueError):
+        return ""
+    return f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 else ""
 
 
 def disabled_operators() -> set:
@@ -86,7 +98,7 @@ def main() -> int:
 
     day = (datetime.date.today() + datetime.timedelta(days=3)).isoformat()
     rows = ["| Relation | Trajets |", "|---|---|"]
-    failures = []
+    failures, expired = [], []
     operators = {o["id"] if isinstance(o, dict) else o for o in health.get("operators") or []}
     disabled = disabled_operators()
     build = health.get("build") or {}  # statistiques de l'assemblage : trips_<OP> pour chaque GTFS chargé
@@ -102,6 +114,13 @@ def main() -> int:
             # ex. Croatie activée en semaine, publiée le dimanche) : seuls ses trains transfrontaliers venus d'un
             # autre flux sont dans le réseau, la relation intérieure ne peut pas répondre
             rows.append(f"| {a} → {b} | GTFS {op} pas encore publié, non testé |")
+            continue
+        end = feed_end(op)
+        if end and end < day:
+            # horaire publié terminé avant le jour du test (changement d'horaire de décembre, nouvel horaire pas
+            # encore publié par la source) : pas un pays cassé, le nouvel horaire arrivera avec le flux suivant
+            rows.append(f"| {a} → {b} | ⚠️ horaire {op} publié jusqu'au {end} seulement, non testé |")
+            expired.append(f"{op} ({end})")
             continue
         q = urllib.parse.urlencode({"from": a, "to": b, "date": day, "time": "08:00"})
         try:
@@ -122,6 +141,10 @@ def main() -> int:
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(text)
 
+    if expired:
+        msg = (f"horaires terminés avant le {day}, à republier (workflow « GTFS · … » de la compagnie) : "
+               f"{', '.join(expired)}")
+        print(f"::warning::{msg}" if IN_CI else msg)
     if failures:
         level = "warning" if forcer else "error"
         msg = f"aucun trajet trouvé pour : {', '.join(failures)}"
