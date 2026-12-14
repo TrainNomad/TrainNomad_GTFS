@@ -135,6 +135,7 @@ Bechhofen (Lkr. AN) Kirche;49.165;10.560;2026-11-22;;;;;;;
 Bechhofen (Lkr. AN) Marktplatz;49.158;10.549;2026-11-22;;;;;;;
 Bechhofen (Lkr. AN) Schule;49.164;10.554;2026-11-22;;;;;;;
 Bechhofen (Lkr. AN) Schule;49.165;10.553;2026-12-05;;;;;;;
+Bechhofen (Lkr. AN) Schule;49.165;10.552;2026-12-14;;;;;;;
 Beeskow, Oegeln Bhf;52.173;14.271;2026-12-08;;;;;;;
 Beeskow, Schneeberg Bhf;52.165;14.330;2026-12-08;;;;;;;
 Beifang, Bahnhof;51.694;7.455;2026-10-06;289235814;Selm-Beifang;8005526;51.693496;7.454715;halt;0.038
@@ -148,7 +149,7 @@ Benndorf (Mansfelder Land) (Bus);51.573;11.493;2026-10-06;3365550082;Benndorf;;5
 Benneckenstein Benneckenstein Gleis 1;51.674;10.715;2026-10-06;9945157006;Benneckenstein;;51.673681;10.714741;station;0.014
 Benneckenstein Benneckenstein Gleis 2;51.674;10.715;2026-10-06;9945157006;Benneckenstein;;51.673681;10.714741;station;0.011
 Bereich Gl.1/2;53.605;10.154;2026-12-08;;;;;;;
-Bereich Gl.2/3;53.404;10.066;2026-11-01;;;;;;;
+Bereich Gl.2/3;53.404;10.066;2026-12-14;;;;;;;
 Bereich Gleis 1+2;53.830;10.495;2026-12-08;;;;;;;
 Bereich Lauenburg Gl.1+2;53.370;10.568;2026-12-08;;;;;;;
 Berg(CH);47.582;9.174;2026-12-08;;;;;;;
@@ -356,6 +357,7 @@ Chribska;50.868;14.524;2026-10-06;13016266022;Chřibská;5456749;50.867842;14.52
 Chrudim zastávka;49.959;15.781;2026-10-29;246568031;Chrudim zastávka;;49.959255;15.781184;halt;0.008
 Chvaletice;50.037;15.419;2026-10-29;1712593877;Chvaletice;;50.037502;15.418424;halt;0.015
 Chvalkovice na Hané;49.321;17.111;2026-10-29;3305512297;Chvalkovice na Hané;;49.321282;17.111379;halt;0.012
+Cidlina;50.501;15.336;2026-12-14;306564000;Cidlina;;50.500769;15.336546;halt;0.005
 Coswig Bahnhof;51.123;13.579;2026-10-06;1055406062;Coswig (b Dresden);8006226;51.122823;13.579460;station;0.023
 Cronheim;49.089;10.662;2026-10-06;10579869142;Cronheim;;49.089336;10.661510;station;0.009
 Ctiněves;50.378;14.306;2026-10-29;293753841;Ctiněves;;50.378475;14.306551;halt;0.014
@@ -839,6 +841,7 @@ Hradec Králové-Kukleny;50.202;15.798;2026-10-29;25284021;Hradec Králové-Kukl
 Hradec u Kadaně;50.359;13.308;2026-10-29;5932353461;Hradec u Kadaně;;50.359006;13.308134;halt;0.029
 Hradec-Nová Ves;50.286;17.274;2026-10-29;278877490;Hradec-Nová Ves;;50.286578;17.274857;halt;0.070
 Hradčany;49.335;16.437;2026-10-29;5238381695;Hradčany;;49.334567;16.437301;halt;0.017
+Hrdonovice;50.490;15.264;2026-12-14;295687824;Hrdoňovice;;50.490398;15.264357;halt;0.001
 Hrebeny;50.222;12.581;2026-10-06;2431832269;Hřebeny;5476495;50.221845;12.580856;halt;0.016
 Hronov zastávka;50.490;16.186;2026-10-29;25284112;Hronov zastávka;;50.490230;16.186240;halt;0.006
 Hruba Skala;50.550;15.213;2026-10-06;1841499138;Hrubá Skála;;50.550431;15.212898;station;0.015
@@ -872,6 +875,7 @@ Illenschwang;49.056;10.417;2026-11-22;;;;;;;
 Immelborn (Bushaltestelle);50.794;10.279;2026-10-06;3061947222;Immelborn;8016131;50.793282;10.280492;station;0.172
 Immenhausen Bahnhof, Bereich Gleis 1;51.427;9.464;2026-10-06;260715786;Immenhausen;;51.427092;9.464355;halt;0.006
 Innsbruck Messe Bahnhof;47.273;11.407;2026-10-23;8680111884;Innsbruck Messe;;47.272791;11.407017;halt;0.006
+Inselstadt Malchow;53.482;12.424;2026-12-14;5817770743;Inselstadt Malchow;8012296;53.482008;12.423985;halt;0.007
 Irmelshausen;50.364;10.471;2026-11-22;;;;;;;
 Irsingen;49.040;10.498;2026-11-22;;;;;;;
 Irsingen;49.040;10.499;2026-12-12;;;;;;;
@@ -926,6 +930,7 @@ Johnsbach Bahnhof;47.582;14.596;2026-10-23;566341602;Johnsbach im Nationalpark;8
 Josefuv Dul;50.779;15.240;2026-10-06;340280167;Josefův Důl;5455032;50.779443;15.240358;station;0.019
 Junkershausen;50.357;10.343;2026-11-22;;;;;;;
 Jívová;49.710;17.442;2026-10-29;948837716;Jívová;;49.710185;17.442185;halt;0.004
+Jöhstadt Ausstellungs- und Fahrzeughalle;50.514;13.104;2026-12-14;;;;;;;
 K'furt Bahnhof;48.529;9.139;2026-12-08;;;;;;;
 KA Durlacher Tor/KIT-Campus Süd;49.009;8.418;2026-12-08;;;;;;;
 KA Durlacher Tor/KIT-Campus Süd (U);49.009;8.417;2026-12-08;;;;;;;
@@ -977,6 +982,7 @@ Karlsruhe Gottesauer Platz/BGV;49.007;8.425;2026-12-08;;;;;;;
 Karlsruhe Hauptfriedhof;49.014;8.430;2026-10-06;;;;;;;
 Karlsruhe Haus Bethlehem;49.033;8.377;2026-12-08;;;;;;;
 Karlsruhe Händelstraße;49.011;8.369;2026-12-08;;;;;;;
+Karlsruhe Kongresszentrum;49.004;8.404;2026-12-14;;;;;;;
 Karlsruhe Kongresszentrum (U);49.003;8.403;2026-12-08;;;;;;;
 Karlsruhe Konzerthaus;49.004;8.400;2026-12-08;;;;;;;
 Karlsruhe Kurt-Schumacher-Str.;49.030;8.376;2026-12-08;;;;;;;
@@ -1053,6 +1059,7 @@ Kirchen (Sieg) Bahnhof;50.807;7.880;2026-10-06;267722697;Kirchen (Sieg);8000427;
 Kirchen Bahnhof;47.905;8.674;2026-10-06;1618730556;Geisingen-Kirchen;;47.905109;8.674396;halt;0.010
 Kirchhain-Anzefahr Bahnhof;50.845;8.860;2026-12-08;;;;;;;
 Kirchheimbol., Schlossg. Bf.;49.669;8.016;2026-10-06;;;;;;;
+Kirchheimbol.,Bf/Schlossg.;49.669;8.016;2026-12-14;;;;;;;
 Kirchlinteln;52.945;9.314;2026-11-22;;;;;;;
 Kladno-Rozdělov;50.132;14.067;2026-10-29;13168613323;Kladno-Rozdělov;;50.131811;14.067038;halt;0.008
 Kladno-Vrapice;50.166;14.154;2026-10-29;3904059274;Kladno-Vrapice;;50.166267;14.153910;halt;0.004
@@ -1071,6 +1078,7 @@ Klingnau;47.582;8.250;2026-10-06;2095964520;Klingnau;8516176;47.581643;8.250067;
 Klokočov;49.738;17.770;2026-10-29;311809812;Klokočov;;49.737557;17.769543;halt;0.020
 Klučov;50.094;14.904;2026-10-29;9186927;Klučov;;50.094289;14.903757;halt;0.060
 Kmetiněves;50.305;14.161;2026-10-29;;;;;;;
+Kneznice;50.493;15.320;2026-12-14;306573006;Kněžnice;;50.492833;15.320154;halt;0.001
 Knielingen Herweghstraße;49.030;8.341;2026-10-06;269735124;Karlsruhe-Knielingen;8014081;49.026652;8.341195;station;0.415
 Knielingen Siemens;49.025;8.346;2026-10-06;269735124;Karlsruhe-Knielingen;8014081;49.026652;8.341195;station;0.400
 Knittelsbach;49.047;10.354;2026-11-22;7494496065;Knittelsbach;;49.043429;10.357997;halt;0.466
@@ -1150,6 +1158,7 @@ Kuchl S-Bahn;47.626;13.142;2026-11-22;;;;;;;
 Kuks;50.396;15.885;2026-10-06;958755221;Kuks;;50.395913;15.884647;halt;0.007
 Kumpfmühl;48.270;13.620;2026-10-06;423384342;Kumpfmühl;;48.269687;13.620240;halt;0.003
 Kurzrickenbach Seepark;47.643;9.196;2026-10-06;2510438892;Kurzrickenbach Seepark;8506119;47.643091;9.196068;halt;0.022
+Kyje u Jicina;50.500;15.376;2026-12-14;3670017818;Kyje u Jičína;;50.499968;15.376142;halt;0.026
 Kylešovice;49.925;17.909;2026-10-29;992505875;Kylešovice;;49.925077;17.908953;halt;0.006
 Kytlice;50.815;14.533;2026-10-06;249610624;Kytlice;5456429;50.814819;14.533634;halt;0.023
 Köfering, Abzw. Bahnhof;48.930;12.206;2026-10-06;10080595900;Köfering;8003357;48.932066;12.208495;station;0.300
@@ -1336,6 +1345,7 @@ Malý Újezd;50.333;14.526;2026-10-29;14066046688;Malý Újezd;;50.333260;14.525
 Mankovice;49.636;17.876;2026-10-29;311318337;Mankovice;;49.635793;17.875648;halt;0.017
 Mannholz Ortsmitte;49.117;11.069;2026-11-22;;;;;;;
 Mansfeld Schleife;51.601;11.416;2026-10-06;1679559685;Mansfeld Schleife;;51.601335;11.415795;station;0.003
+Manzell, Bahnhof;47.664;9.429;2026-12-14;3992212958;Friedrichshafen-Manzell;8029165;47.664337;9.429129;station;0.001
 Marbach Bahnhof;48.384;9.422;2026-10-06;6502715652;Marbach;;48.383753;9.422214;station;0.010
 Marbach Ost;48.034;8.476;2026-10-06;4517386687;Marbach Ost;8072023;48.033834;8.475839;halt;0.006
 Marbach West;48.031;8.469;2026-10-06;296999770;Marbach West;8080297;48.031354;8.469159;halt;0.011
@@ -1378,6 +1388,7 @@ Menden, Lendringsen Bahnhof;51.410;7.827;2026-12-12;;;;;;;
 Mergelstetten Bahnhof;48.653;10.161;2026-10-06;1323505156;Heidenheim-Mergelstetten;8029703;48.653213;10.160925;station;0.009
 Merkendorf Hauptstr.;49.201;10.700;2026-11-22;;;;;;;
 Merkendorf Schule;49.207;10.702;2026-11-22;;;;;;;
+Merklingen Bahnhof;48.521;9.741;2026-12-14;4549139114;Merklingen – Schwäbische Alb;;48.521132;9.741003;station;0.039
 Mesice u Prahy;50.204;14.514;2026-10-06;7833572781;Měšice u Prahy;;50.204651;14.513532;station;0.076
 Mesum, Bahnhof;52.223;7.486;2026-12-12;4147508391;Rheine-Mesum;8004000;52.223181;7.485547;halt;0.007
 Mesum, Bahnhof;52.224;7.485;2026-10-06;4147508391;Rheine-Mesum;8004000;52.223181;7.485547;halt;0.111
@@ -1674,6 +1685,7 @@ Petrov u Strážnice;48.879;17.274;2026-10-29;5287727672;Petrov u Strážnice;;4
 Petrovice nad Orlicí;50.174;16.046;2026-10-29;958685341;Petrovice nad Orlicí;;50.173723;16.046107;halt;0.013
 Petrovice nad Uhlavo;49.321;13.179;2026-10-06;49910338;Petrovice nad Úhlavou;;49.320790;13.179392;halt;0.033
 Pfalzel, Bahnhof Hafenstr.;49.792;6.690;2026-12-01;;;;;;;
+Pfalzel, Bahnhof Hafenstr.;49.793;6.683;2026-12-14;;;;;;;
 Pfalzel, Hafenstraße;49.792;6.690;2026-10-06;;;;;;;
 Pfennigbach Bahnhof;47.796;15.924;2026-10-23;319346822;Pfennigbach;8101349;47.795708;15.923888;halt;0.013
 Pfraunfeld;49.060;11.093;2026-11-22;;;;;;;
@@ -1693,6 +1705,7 @@ Pleszew;51.892;17.733;2026-10-06;2002363570;Pleszew;;51.892587;17.732217;station
 Plett., Bahnhof;51.232;7.869;2026-12-08;;;;;;;
 Ploskovice;50.550;14.206;2026-10-06;280709491;Ploskovice;;50.549894;14.205726;halt;0.008
 Plotiste nad Labem;50.235;15.792;2026-10-06;272506981;Plotiště nad Labem;;50.235419;15.792016;halt;0.007
+Plouznice;50.514;15.387;2026-12-14;306564165;Ploužnice;;50.514199;15.386792;halt;0.002
 Plzen zast.;49.737;13.375;2026-10-06;339416214;Plzeň zastávka;5475295;49.736794;13.374883;halt;0.000
 Plzen-Doudlevce;49.722;13.383;2026-10-06;1893915972;Plzeň-Doudlevce;5475305;49.721547;13.382984;halt;0.019
 Pocheň z;50.075;17.448;2026-10-29;;;;;;;
@@ -1829,6 +1842,7 @@ Rosenberg (b. Rügland);49.404;10.598;2026-11-22;;;;;;;
 Rosenberg (b. Rügland);49.404;10.597;2026-12-12;;;;;;;
 Rosice u Brna;49.179;16.383;2026-10-29;4370686610;Rosice u Brna;;49.178716;16.383859;halt;0.045
 Rotava;50.287;12.536;2026-10-06;10294164369;Rotava;5476515;50.287047;12.535481;station;0.026
+Rothenburg(Lausitz);51.333;14.965;2026-12-14;;;;;;;
 Rottenbach (b. Königsee), Bahnhof;50.689;11.169;2026-10-06;1601694830;Rottenbach;8016288;50.689506;11.170681;station;0.118
 Roudnice nad Labem-Bezděkov;50.429;14.282;2026-10-29;24579172;Roudnice nad Labem-Bezděkov;;50.428599;14.282063;halt;0.006
 Roudnice nad Labem-Hracholusky;50.417;14.253;2026-10-29;293732543;Roudnice nad Labem-Hracholusky;;50.417046;14.253071;halt;0.015
@@ -1891,6 +1905,7 @@ Sammenheim;49.054;10.751;2026-11-22;;;;;;;
 San Candido, Stazione di San Candido;46.733;12.272;2026-11-22;;;;;;;
 Sande(Kr Friesland);53.490;8.032;2026-12-08;;;;;;;
 Sandhagen (Kr LRO);54.053;11.740;2026-10-06;5260051854;Sandhagen (b Bad Doberan);8027120;54.052653;11.740363;halt;0.014
+Sandkrug(Hatten) Bahnhof;53.054;8.256;2026-12-14;;;;;;;
 Sankt Augustin Menden Bf;50.780;7.150;2026-11-15;;;;;;;
 Sankt Ulrich (b. Feuchtwangen);49.157;10.354;2026-11-22;;;;;;;
 Sarovcova Lhota;50.408;15.561;2026-10-06;306045541;Šárovcova Lhota;;50.407851;15.560800;halt;0.013

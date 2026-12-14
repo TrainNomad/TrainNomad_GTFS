@@ -232,6 +232,7 @@ OSM2931031135;Helmbach (Pfalz);;49.341611;7.988577;DE;Europe/Berlin;f;openstreet
 OSM295135592;Jivany;;50.513705;15.298864;CZ;Europe/Prague;f;openstreetmap
 OSM295687692;Malechovice;;50.493430;15.187401;CZ;Europe/Prague;f;openstreetmap
 OSM295687741;Mladějov v Čechách;;50.481037;15.226230;CZ;Europe/Prague;f;openstreetmap
+OSM295687824;Hrdoňovice;;50.490398;15.264357;CZ;Europe/Prague;f;openstreetmap
 OSM2986313292;Silz;8100586;47.270172;10.936900;AT;Europe/Vienna;f;openstreetmap
 OSM299276328;Welzheim-Tannwald;;48.867657;9.632290;DE;Europe/Berlin;f;openstreetmap
 OSM3003146659;Spöck Hochhaus;;49.111486;8.500432;DE;Europe/Berlin;f;openstreetmap
@@ -258,9 +259,12 @@ OSM306513536;Ostašov;5455162;50.763425;15.012067;CZ;Europe/Prague;f;openstreetm
 OSM306539998;Poniklá zastávka;;50.666702;15.450959;CZ;Europe/Prague;f;openstreetmap
 OSM306540401;Jablonec nad Jizerou-Hradsko;;50.680708;15.451202;CZ;Europe/Prague;f;openstreetmap
 OSM306541404;Jablonec nad Jizerou;;50.700402;15.435133;CZ;Europe/Prague;f;openstreetmap
+OSM306564000;Cidlina;;50.500769;15.336546;CZ;Europe/Prague;f;openstreetmap
+OSM306564165;Ploužnice;;50.514199;15.386792;CZ;Europe/Prague;f;openstreetmap
 OSM306565615;Nová Ves nad Popelkou;;50.518943;15.407631;CZ;Europe/Prague;f;openstreetmap
 OSM306565673;Syřenov;;50.513441;15.436732;CZ;Europe/Prague;f;openstreetmap
 OSM306565715;Ústí u Staré Paky;;50.516135;15.457567;CZ;Europe/Prague;f;openstreetmap
+OSM306573006;Kněžnice;;50.492833;15.320154;CZ;Europe/Prague;f;openstreetmap
 OSM307396448;Přeštice-Zastávka;5475345;49.600760;13.299071;CZ;Europe/Prague;f;openstreetmap
 OSM307397654;Borovy;;49.527229;13.299955;CZ;Europe/Prague;f;openstreetmap
 OSM307400251;Točník;;49.429440;13.309356;CZ;Europe/Prague;f;openstreetmap
@@ -356,6 +360,7 @@ OSM359821935;Pilawa;;51.954851;21.534023;PL;Europe/Warsaw;f;openstreetmap
 OSM36268816;Jinolice;;50.479008;15.335033;CZ;Europe/Prague;f;openstreetmap
 OSM36268991;Libuň zastávka;;50.500151;15.300543;CZ;Europe/Prague;f;openstreetmap
 OSM363576641;Wronki;;52.705034;16.386189;PL;Europe/Warsaw;f;openstreetmap
+OSM3670017818;Kyje u Jičína;;50.499968;15.376142;CZ;Europe/Prague;f;openstreetmap
 OSM3670056810;Železnice;;50.462290;15.375890;CZ;Europe/Prague;f;openstreetmap
 OSM367583485;Mšeno;;50.435721;14.640816;CZ;Europe/Prague;f;openstreetmap
 OSM367583491;Sudoměř u Mladé Boleslavi;;50.438028;14.744723;CZ;Europe/Prague;f;openstreetmap
