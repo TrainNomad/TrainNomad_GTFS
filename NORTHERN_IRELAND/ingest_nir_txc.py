@@ -206,6 +206,12 @@ def build(src: str, dst: str) -> dict:
                                "drop_off_type": 1 if act == "pickUp" or i == 1 else 0})
     if unknown:
         logging.warning(f"   ⚠️ éléments TransXChange non gérés (jours peut-être faux) : {sorted(unknown)}")
+    if not trips:
+        # fichier publié sans aucun train à venir : horaire terminé, le nouveau n'est pas encore en ligne
+        fin = max((s["end"] for s in services.values()), default=None)
+        raise RuntimeError(f"horaires expirés (dernier jour de circulation : {fin:%Y%m%d}) — aucun train à venir dans "
+                           f"le fichier publié par OpenDataNI, nouvel horaire pas encore en ligne" if fin else
+                           "aucun train à venir dans le fichier publié par OpenDataNI")
 
     used = {s["stop_id"] for s in stop_times}
     stops = pd.DataFrame([{"stop_id": c, "stop_name": names[c],

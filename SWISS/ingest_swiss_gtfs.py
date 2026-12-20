@@ -156,7 +156,10 @@ def filter_gtfs_by_operators(input_zip: str, output_zip: str):
         # Etape 1: Charger toutes les donnees
         print("  [1] Chargement donnees...")
         agency = pd.read_csv(z_in.open("agency.txt"), dtype=str, low_memory=False)
-        trips = pd.read_csv(z_in.open("trips.txt"), dtype={"trip_id": str, "route_id": str}, low_memory=False)
+        # service_id en texte : geOps numérote les services avec des zéros en tête (« 000123 ») ; lus comme
+        # nombres, ils ne correspondent plus à calendar_dates et la plupart des trains disparaissent
+        trips = pd.read_csv(z_in.open("trips.txt"), dtype={"trip_id": str, "route_id": str, "service_id": str},
+                            low_memory=False)
         routes = pd.read_csv(z_in.open("routes.txt"), dtype={"route_id": str}, low_memory=False)
         stops = pd.read_csv(z_in.open("stops.txt"), dtype={"stop_id": str}, low_memory=False)
         stop_times = pd.read_csv(z_in.open("stop_times.txt"), dtype={"stop_id": str, "trip_id": str}, low_memory=False)
