@@ -460,6 +460,16 @@ def cmd_placer(dossier: str, depuis_release: bool) -> int:
 # verifier-reseau : garde-fou avant de publier network.bin.gz
 # ---------------------------------------------------------------------------
 
+def published_end(op: str) -> str:
+    """Dernier jour (AAAAMMJJ) de l'horaire publié de la compagnie (fiche <OP>.json placée), "" si inconnu."""
+    try:
+        with open(os.path.join(RECU_DIR, f"{op}.json"), encoding="utf-8") as f:
+            d = str(json.load(f).get("date_fin") or "")
+    except (OSError, ValueError):
+        return ""
+    return d if len(d) == 8 and d.isdigit() else ""
+
+
 def cmd_verifier(ancien: str, nouveau: str, forcer: bool) -> int:
     with open(nouveau, encoding="utf-8") as f:
         new = json.load(f)
@@ -484,7 +494,14 @@ def cmd_verifier(ancien: str, nouveau: str, forcer: bool) -> int:
         # ils varient avec les flux voisins (ÖBB ajouté : la DB perd les trains qu'ÖBB publie). Leur
         # disparition est signalée, seule celle d'une compagnie bloque la publication.
         counter = "_to_" in op or op.islower() or op not in known_ops
-        if a and not b and not counter and a >= DISPARITION_MIN:
+        end = published_end(op)
+        if a and not b and not counter and end and end < date.today().strftime("%Y%m%d"):
+            # horaire publié terminé (changement d'horaire de décembre, nouvel horaire pas encore publié par la
+            # source) : la compagnie revient d'elle-même avec le flux suivant, la publication n'est pas bloquée
+            warn(f"{op} : horaire publié jusqu'au {end[6:]}/{end[4:6]}/{end[:4]} seulement, absent du réseau "
+                 f"en attendant le nouvel horaire ({a} trajets auparavant)")
+            evo = "⚠️ horaire expiré"
+        elif a and not b and not counter and a >= DISPARITION_MIN:
             problems.append(f"{op} a disparu du réseau ({a} trajets auparavant)")
             evo = "❌ disparu"
         elif a and not b:
