@@ -1,93 +1,93 @@
 gtfs_name;gtfs_lat;gtfs_lon;checked;osm_id;osm_name;uic_ref;lat;lon;railway;km
 Aalen, West;48.827;10.063;2026-11-22;;;;;;;
 Aalen, West;48.827;10.062;2026-12-12;;;;;;;
-Aberzhausen;49.110;11.162;2026-11-22;;;;;;;
-Abz. Reichenbach (Wassertrüd);49.033;10.550;2026-11-22;;;;;;;
+Aberzhausen;49.110;11.162;2026-12-22;;;;;;;
+Abz. Reichenbach (Wassertrüd);49.033;10.550;2026-12-22;;;;;;;
 Abzw. Adelmannssitz;49.334;10.696;2026-11-22;;;;;;;
 Abzw. Adelmannssitz;49.335;10.696;2026-12-12;;;;;;;
-Abzw. Aich (b. Neuendettelsau);49.310;10.796;2026-11-22;;;;;;;
-Abzw. Botzenweiler;49.064;10.362;2026-11-22;;;;;;;
-Abzw. Bubenheim;48.991;10.889;2026-11-22;;;;;;;
-Abzw. Buschhof;49.188;10.432;2026-11-22;;;;;;;
-Abzw. Eybburg;49.105;10.634;2026-11-22;;;;;;;
-Abzw. Gebersdorf/Weihenzell;49.332;10.641;2026-11-22;;;;;;;
-Abzw. Goldbühl;49.123;10.630;2026-11-22;;;;;;;
+Abzw. Aich (b. Neuendettelsau);49.310;10.796;2026-12-22;;;;;;;
+Abzw. Botzenweiler;49.064;10.362;2026-12-22;;;;;;;
+Abzw. Bubenheim;48.991;10.889;2026-12-22;;;;;;;
+Abzw. Buschhof;49.188;10.432;2026-12-22;;;;;;;
+Abzw. Eybburg;49.105;10.634;2026-12-22;;;;;;;
+Abzw. Gebersdorf/Weihenzell;49.332;10.641;2026-12-22;;;;;;;
+Abzw. Goldbühl;49.123;10.630;2026-12-22;;;;;;;
 Abzw. Gugelmühle;49.042;10.561;2026-11-22;;;;;;;
 Abzw. Gugelmühle;49.042;10.562;2026-12-12;;;;;;;
-Abzw. Haasgang;49.394;10.609;2026-11-22;;;;;;;
+Abzw. Haasgang;49.394;10.609;2026-12-22;;;;;;;
 Abzw. Haunoldshofen;49.390;10.695;2026-11-22;;;;;;;
 Abzw. Haunoldshofen;49.390;10.696;2026-12-12;;;;;;;
-Abzw. Herpersdorf (b.Dietenh.);49.398;10.722;2026-11-22;;;;;;;
-Abzw. Hirschbach (b. Dürrw.);49.100;10.391;2026-11-22;;;;;;;
-Abzw. Koppenschallbach;49.151;10.352;2026-11-22;;;;;;;
-Abzw. Lichtenau (b.Feuchtwang);49.165;10.377;2026-11-22;;;;;;;
-Abzw. Oberkemmathen;49.099;10.439;2026-11-22;;;;;;;
-Abzw. Obermichelb. (Wittelsh.);49.057;10.435;2026-11-22;;;;;;;
+Abzw. Herpersdorf (b.Dietenh.);49.398;10.722;2026-12-22;;;;;;;
+Abzw. Hirschbach (b. Dürrw.);49.100;10.391;2026-12-22;;;;;;;
+Abzw. Koppenschallbach;49.151;10.352;2026-12-22;;;;;;;
+Abzw. Lichtenau (b.Feuchtwang);49.165;10.377;2026-12-22;;;;;;;
+Abzw. Oberkemmathen;49.099;10.439;2026-12-22;;;;;;;
+Abzw. Obermichelb. (Wittelsh.);49.057;10.435;2026-12-22;;;;;;;
 Abzw. Ruffenhofen;49.058;10.473;2026-11-22;;;;;;;
 Abzw. Ruffenhofen;49.058;10.474;2026-12-12;;;;;;;
-Abzw. Schmalzmühle;49.041;10.549;2026-11-22;;;;;;;
+Abzw. Schmalzmühle;49.041;10.549;2026-12-22;;;;;;;
 Abzw. Schwaighausen (b. Großh.);49.395;10.780;2026-12-12;;;;;;;
 Abzw. Schwaighausen (b. Großh.);49.396;10.780;2026-11-22;;;;;;;
 Abzw. Schwaighausen (b.Dentl.);49.123;10.418;2026-12-12;;;;;;;
 Abzw. Schwaighausen (b.Dentl.);49.124;10.418;2026-11-22;;;;;;;
 Abzw. Volkertsweiler;49.147;10.354;2026-12-12;;;;;;;
 Abzw. Volkertsweiler;49.148;10.354;2026-11-22;;;;;;;
-Abzw. Walkmühle (b.Wilburgst.);49.043;10.360;2026-11-22;;;;;;;
-Abzw. Wengenstadt;49.322;10.594;2026-11-22;;;;;;;
+Abzw. Walkmühle (b.Wilburgst.);49.043;10.360;2026-12-22;;;;;;;
+Abzw. Wengenstadt;49.322;10.594;2026-12-22;;;;;;;
 Achim(b Bremen) (Zug);53.016;9.030;2026-12-08;;;;;;;
 Adamov zastávka;49.302;16.648;2026-10-29;4716850170;Adamov zastávka;;49.300700;16.650593;halt;0.231
-Adelmannssitz;49.330;10.696;2026-11-22;;;;;;;
+Adelmannssitz;49.330;10.696;2026-12-22;;;;;;;
 Adendorf;53.282;10.454;2026-10-06;4612558920;Adendorf;;53.282453;10.454363;station;0.003
 Adorf, Bahnhof;50.324;12.262;2026-10-06;229660055;Adorf (Vogtl);8006725;50.323858;12.260958;station;0.044
 Adorf, Haltepunkt;50.764;12.875;2026-10-06;12974540012;Adorf (Erzgeb);;50.763851;12.873725;halt;0.071
 Aha (Schluchsee) Bahnhof;47.833;8.134;2026-10-06;;;;;;;
 Ahlen, Bahnhof;51.761;7.895;2026-10-06;4009966506;Ahlen (Westf);8000441;51.761155;7.895437;station;0.049
-Aichau;49.186;10.423;2026-11-22;;;;;;;
-Alesheim Ortsmitte;49.047;10.866;2026-11-22;;;;;;;
+Aichau;49.186;10.423;2026-12-22;;;;;;;
+Alesheim Ortsmitte;49.047;10.866;2026-12-22;;;;;;;
 Alexandermühle;49.359;10.584;2026-12-12;;;;;;;
 Alexandermühle;49.360;10.584;2026-11-22;;;;;;;
-Alfershausen Mitte;49.107;11.186;2026-11-22;;;;;;;
-Alfershausen Siedlung;49.105;11.184;2026-11-22;;;;;;;
+Alfershausen Mitte;49.107;11.186;2026-12-22;;;;;;;
+Alfershausen Siedlung;49.105;11.184;2026-12-22;;;;;;;
 Alfons-Auer-Straße;49.006;12.108;2026-12-08;;;;;;;
 Alfons-Auer-Straße;49.006;12.109;2026-12-12;;;;;;;
-Alsdorf-Businesspark;50.885;6.211;2026-11-22;;;;;;;
-Alsdorf-Mariagrube;50.866;6.185;2026-11-22;;;;;;;
+Alsdorf-Businesspark;50.885;6.211;2026-12-22;14405886991;Alsdorf-Businesspark;;50.884549;6.210761;halt;0.003
+Alsdorf-Mariagrube;50.866;6.185;2026-12-22;14405886992;Alsdorf-Mariagrube;;50.865857;6.184219;halt;0.099
 Altach;47.352;9.661;2026-10-06;3015483004;Altach;8100630;47.352373;9.661687;halt;0.054
 Altenberg Bahnhof;50.766;13.754;2026-10-06;3653234191;Kurort Altenberg (Erzgeb.);8006044;50.766483;13.753919;station;0.050
 Altenstadt Bahnhof;47.256;9.615;2026-10-23;274890610;Altenstadt (Feldkirch);8100635;47.256448;9.615209;halt;0.030
-Altentrüdingen Hauptstr.;49.064;10.614;2026-11-22;;;;;;;
+Altentrüdingen Hauptstr.;49.064;10.614;2026-12-22;;;;;;;
 Althengstett, Bahnhof;48.727;8.798;2026-10-06;13483546435;Althengstett;;48.726885;8.797432;halt;0.008
 Althengstett, Bahnhof;48.727;8.797;2026-10-22;13483546435;Althengstett;;48.726885;8.797432;halt;0.002
 Amalín;50.216;17.664;2026-10-29;311849726;Amalín;;50.216236;17.663542;halt;0.021
-Ammonschönbronn;49.172;10.464;2026-11-22;;;;;;;
+Ammonschönbronn;49.172;10.464;2026-12-22;;;;;;;
 Amselgrund;50.935;12.853;2026-10-06;1766621328;Amselgrund;;50.934864;12.852750;halt;0.003
 Ancona, Stazione di Ancona;43.608;13.497;2026-11-01;;;;;;;
 Andernach Miesenheim Bahnhof;50.404;7.408;2026-12-08;;;;;;;
 Andernach Namedy Bahnhof;50.457;7.362;2026-12-08;;;;;;;
 Anenská Studánka;49.855;16.557;2026-10-29;660464059;Anenská Studánka;;49.854567;16.556552;halt;0.000
-Ansbach Brauhausstr.;49.305;10.573;2026-11-22;;;;;;;
-Ansbach Kammerforst;49.310;10.586;2026-11-22;;;;;;;
+Ansbach Brauhausstr.;49.305;10.573;2026-12-22;;;;;;;
+Ansbach Kammerforst;49.310;10.586;2026-12-22;;;;;;;
 Ansbach Krankenhaus;49.322;10.562;2026-11-22;;;;;;;
 Ansbach Krankenhaus;49.322;10.561;2026-12-12;;;;;;;
-Ansbach Retti-Palais;49.302;10.577;2026-11-22;;;;;;;
+Ansbach Retti-Palais;49.302;10.577;2026-12-22;;;;;;;
 Ansbach Rügländer Str.;49.312;10.567;2026-11-22;;;;;;;
 Ansbach Rügländer Str.;49.313;10.566;2026-12-12;;;;;;;
-Ansbach Schloßplatz;49.302;10.577;2026-11-22;;;;;;;
-Ansbach Weinbergschule;49.313;10.566;2026-11-22;;;;;;;
+Ansbach Schloßplatz;49.302;10.577;2026-12-22;;;;;;;
+Ansbach Weinbergschule;49.313;10.566;2026-12-22;;;;;;;
 Antoninov;50.772;15.250;2026-10-06;340280165;Antonínov;;50.771576;15.249393;halt;0.016
 Apach(Moselle);49.459;6.372;2026-12-08;;;;;;;
 Appelhülsen, Bahnhof;51.892;7.426;2026-12-12;4227486342;Nottuln-Appelhülsen;8021007;51.892112;7.426254;station;0.006
 Appelhülsen, Bahnhof;51.893;7.427;2026-10-06;4227486342;Nottuln-Appelhülsen;8021007;51.892112;7.426254;station;0.055
-Arberg Feldweg;49.146;10.613;2026-11-22;;;;;;;
-Arberg Kriegerdenkmal;49.145;10.617;2026-11-22;;;;;;;
+Arberg Feldweg;49.146;10.613;2026-12-22;;;;;;;
+Arberg Kriegerdenkmal;49.145;10.617;2026-12-22;;;;;;;
 As mesto;50.219;12.183;2026-10-06;35309792;Aš město;5473015;50.218998;12.183420;station;0.020
 Aschendorf, Bahnhof/Große Str.;53.052;7.337;2026-11-28;289689769;Aschendorf;;53.052339;7.337150;station;0.041
-Aubstadt;50.333;10.436;2026-11-22;;;;;;;
-Aubstadt Am Ruhstein;50.325;10.451;2026-11-22;;;;;;;
+Aubstadt;50.333;10.436;2026-12-22;;;;;;;
+Aubstadt Am Ruhstein;50.325;10.451;2026-12-22;;;;;;;
 Aue, Stadion;50.596;12.707;2026-12-08;;;;;;;
 Auerbach, Bahnhof;49.702;8.613;2026-10-06;17658624;Bensheim-Auerbach;8000877;49.701602;8.613249;station;0.017
-Aufkirchen Am Dorfgemeinschaftshaus;49.047;10.501;2026-11-22;;;;;;;
-Aufkirchen Kirche;49.050;10.502;2026-11-22;;;;;;;
+Aufkirchen Am Dorfgemeinschaftshaus;49.047;10.501;2026-12-22;;;;;;;
+Aufkirchen Kirche;49.050;10.502;2026-12-22;;;;;;;
 Auhausen;49.006;10.624;2026-10-06;5133061674;Auhausen;;49.006722;10.623431;halt;0.043
 Aulfingen Bahnhof;47.887;8.662;2026-10-06;7448377513;Geisingen-Aulfingen;;47.886540;8.661918;halt;0.011
 Aßlar-Werdorf Bahnhof;50.593;8.419;2026-12-08;;;;;;;
@@ -103,8 +103,8 @@ Babice nad Svitavou;49.277;16.673;2026-10-29;5644258112;Babice nad Svitavou;;49.
 Babice u Šternberka;49.741;17.269;2026-10-29;10878475562;Babice u Šternberka;;49.741134;17.268607;halt;0.024
 Bad Herrenalb Kullenmühle;48.809;8.444;2026-10-06;3109265532;Bad Herrenalb Kullenmühle;;48.808964;8.444026;halt;0.002
 Bad Honnef Rhöndorf Bf;50.658;7.210;2026-12-15;;;;;;;
-Bad Königshofen Schulzentrum;50.303;10.468;2026-11-22;;;;;;;
-Bad Königshofen ZOB;50.297;10.464;2026-11-22;;;;;;;
+Bad Königshofen Schulzentrum;50.303;10.468;2026-12-22;;;;;;;
+Bad Königshofen ZOB;50.297;10.464;2026-12-22;;;;;;;
 Bad Laasphe-Feudingen Bf;50.941;8.329;2026-12-08;;;;;;;
 Bad Laasphe-Oberndorf Bf;50.952;8.300;2026-12-08;;;;;;;
 Bad Muskau;51.538;14.723;2026-10-06;6061420585;Bad Muskau;;51.537828;14.722813;station;0.011
@@ -128,11 +128,11 @@ Balingen Bahnhof/Busbf;48.279;8.851;2026-10-06;267109563;Balingen;8029345;48.278
 Bartoňov;49.969;16.876;2026-10-29;249487290;Bartoňov;;49.968580;16.875263;halt;0.037
 Basdorf (BAR), Bahnhof;52.715;13.434;2026-10-06;272437296;Basdorf;8003593;52.715416;13.433889;station;0.005
 Baumgarten-Schattendorf Bahnhof;47.728;16.518;2026-10-23;310507988;Baumgarten-Schattendorf;8133216;47.727810;16.517666;station;0.006
-Bechhofen (Lkr AN) Fettingers.;49.161;10.556;2026-11-22;;;;;;;
+Bechhofen (Lkr AN) Fettingers.;49.161;10.556;2026-12-22;;;;;;;
 Bechhofen (Lkr AN) Post;49.159;10.551;2026-11-22;;;;;;;
 Bechhofen (Lkr AN) Post;49.159;10.550;2026-12-12;;;;;;;
-Bechhofen (Lkr. AN) Kirche;49.165;10.560;2026-11-22;;;;;;;
-Bechhofen (Lkr. AN) Marktplatz;49.158;10.549;2026-11-22;;;;;;;
+Bechhofen (Lkr. AN) Kirche;49.165;10.560;2026-12-22;;;;;;;
+Bechhofen (Lkr. AN) Marktplatz;49.158;10.549;2026-12-22;;;;;;;
 Bechhofen (Lkr. AN) Schule;49.164;10.554;2026-11-22;;;;;;;
 Bechhofen (Lkr. AN) Schule;49.165;10.553;2026-12-05;;;;;;;
 Bechhofen (Lkr. AN) Schule;49.165;10.552;2026-12-14;;;;;;;
@@ -158,7 +158,7 @@ Bergen;49.073;11.114;2026-11-22;;;;;;;
 Bergen;49.074;11.114;2026-12-12;;;;;;;
 Bergheim Glesch Bf;50.971;6.590;2026-12-08;;;;;;;
 Bergisch Gladbach Duckterath (S);50.985;7.103;2026-10-06;;;;;;;
-Bernau;49.142;10.367;2026-11-22;;;;;;;
+Bernau;49.142;10.367;2026-12-22;;;;;;;
 Bernburg (Saale) Keßlerturm;51.792;11.717;2026-11-01;;;;;;;
 Bernburg (Saale) Keßlerturm (Parkeisenbahn);51.792;11.717;2026-10-06;;;;;;;
 Bernburg (Saale) Paradies;51.791;11.712;2026-11-01;;;;;;;
@@ -171,9 +171,9 @@ Bernburg (Saale) Tiergarten;51.796;11.727;2026-11-01;;;;;;;
 Bernburg (Saale) Tiergarten (Parkeisenbahn);51.796;11.727;2026-10-06;;;;;;;
 Berndorf Stadt Bahnhof;47.945;16.108;2026-10-23;1494078429;Berndorf Stadt;8100652;47.944825;16.108696;halt;0.020
 Berndorf Stadt Bahnhof;47.945;16.109;2026-11-01;1494078429;Berndorf Stadt;8100652;47.944825;16.108696;halt;0.007
-Bernhardswend;49.076;10.416;2026-11-22;;;;;;;
+Bernhardswend;49.076;10.416;2026-12-22;;;;;;;
 Bestenheid, Bahnhof Glashütte;49.786;9.500;2026-10-06;268365634;Wertheim-Bestenheid;;49.786136;9.500437;halt;0.021
-Betzendorf;49.375;10.762;2026-11-22;;;;;;;
+Betzendorf;49.375;10.762;2026-12-22;;;;;;;
 Betzingen Bahnhof;48.496;9.175;2026-10-06;308013044;Reutlingen-Betzingen;8029313;48.496278;9.175275;halt;0.005
 Bev.-Wehrden, Bahnhof;51.709;9.384;2026-12-08;;;;;;;
 Bev.-Wehrden, Bahnhof;51.710;9.383;2026-12-12;;;;;;;
@@ -193,7 +193,7 @@ Bielefeld, Quelle Bahnhof;52.000;8.462;2026-12-08;;;;;;;
 Bielefeld, Quelle Bahnhof;52.000;8.461;2026-12-12;;;;;;;
 Bila Tremesna;50.452;15.733;2026-10-06;769030570;Bílá Třemešná;;50.451910;15.733078;station;0.040
 Bily Potok p.Smrkem;50.876;15.206;2026-12-08;;;;;;;
-Birkach (b. Bechhofen);49.140;10.562;2026-11-22;;;;;;;
+Birkach (b. Bechhofen);49.140;10.562;2026-12-22;;;;;;;
 Blankenloch Kirche;49.065;8.471;2026-10-06;3112467810;Blankenloch Kirche;;49.064543;8.471343;tram_stop;0.030
 Blankenloch Mühlenweg;49.069;8.475;2026-10-06;3112467811;Blankenloch Mühlenweg;;49.068655;8.474508;tram_stop;0.009
 Blankenloch Nord;49.073;8.468;2026-10-06;3219421511;Blankenloch Nord;;49.073264;8.467713;tram_stop;0.001
@@ -204,7 +204,7 @@ Blizevedly;50.614;14.395;2026-10-06;537028502;Blíževedly;;50.613597;14.395341;
 Bludenz Brunnenfeld;47.136;9.839;2026-10-06;618875938;Bludenz Brunnenfeld;;47.136376;9.838768;halt;0.012
 Bludenz-Moos;47.142;9.831;2026-10-06;618875940;Bludenz Moos;;47.142403;9.830819;halt;0.045
 Bochnia;49.977;20.431;2026-10-06;48267476;Bochnia;5100227;49.977339;20.430973;station;0.015
-Bocholt-Mussum;51.808;6.607;2026-11-22;;;;;;;
+Bocholt-Mussum;51.808;6.607;2026-12-22;14489852103;Bocholt-Mussum;8049539;51.807969;6.606987;station;0.036
 Bochum Höntrop;51.460;7.155;2026-10-06;2751655137;Wattenscheid-Höntrop;8006227;51.459840;7.153388;halt;0.098
 Bocksthal;51.579;11.505;2026-10-06;3901345077;Bocksthal;;51.579237;11.504745;station;0.017
 Bohosudov zastávka;50.686;13.874;2026-10-29;244130649;Bohosudov zastávka;5454429;50.686188;13.873752;halt;0.030
@@ -216,7 +216,7 @@ Bohuslavice nad Metují zastávka;50.312;16.080;2026-10-29;280292034;Bohuslavice
 Bohusovice nad Ohri;50.491;14.149;2026-10-06;24700200;Bohušovice nad Ohří;;50.491291;14.149433;station;0.002
 Bohušice;49.086;15.853;2026-10-29;1774011216;Bohušice;;49.086237;15.852734;halt;0.004
 Bondorf;48.523;8.828;2026-10-06;4457836359;Bondorf;8029396;48.523513;8.827835;station;0.027
-Bonnhof Mitte;49.359;10.791;2026-11-22;;;;;;;
+Bonnhof Mitte;49.359;10.791;2026-12-22;;;;;;;
 Bonnhof Süd;49.354;10.793;2026-11-22;;;;;;;
 Bonnhof Süd;49.355;10.793;2026-12-12;;;;;;;
 Borek p.Troskami;50.536;15.232;2026-10-06;1841625088;Borek pod Troskami;;50.535507;15.232227;halt;0.002
@@ -231,7 +231,7 @@ Bornheim Sechtem Bf;50.796;6.957;2026-12-08;;;;;;;
 Borovnice;50.509;15.604;2026-10-06;958755214;Borovnice;;50.509160;15.604938;halt;0.065
 Borovnicka;50.500;15.659;2026-10-06;958755227;Borovnička;;50.500051;15.658761;halt;0.012
 Borovy;49.527;13.299;2026-10-06;307397654;Borovy;;49.527229;13.299955;halt;0.056
-Botzenweiler Ort;49.066;10.363;2026-11-22;;;;;;;
+Botzenweiler Ort;49.066;10.363;2026-12-22;;;;;;;
 Bozikov;50.679;14.650;2026-10-06;280900285;Zákupy-Božíkov;5457139;50.678722;14.649861;halt;0.017
 Bořetice;48.916;16.850;2026-10-29;5288073799;Bořetice;;48.916303;16.850099;halt;0.007
 Brahlstorf b Hagenow Bahnhof;53.365;10.953;2026-10-06;1104185426;Brahlstorf;8027334;53.364017;10.953624;station;0.109
@@ -271,14 +271,14 @@ Brozánky;50.608;13.936;2026-10-29;5664606058;Brozánky;5454719;50.608529;13.936
 Brtniky;50.952;14.439;2026-10-06;13016279966;Brtníky;5456469;50.951752;14.438830;halt;0.017
 Bruck (b. Burk);49.157;10.512;2026-11-22;;;;;;;
 Bruck (b. Burk);49.158;10.512;2026-12-12;;;;;;;
-Bruckberg Abzw. Steinbach;49.367;10.705;2026-11-22;;;;;;;
-Bruckberg Ortsmitte;49.359;10.698;2026-11-22;;;;;;;
-Bruckberg Sägewerk;49.362;10.702;2026-11-22;;;;;;;
+Bruckberg Abzw. Steinbach;49.367;10.705;2026-12-22;;;;;;;
+Bruckberg Ortsmitte;49.359;10.698;2026-12-22;;;;;;;
+Bruckberg Sägewerk;49.362;10.702;2026-12-22;;;;;;;
 Brumov střed;49.085;18.026;2026-10-29;282578408;Brumov střed;;49.085124;18.025671;halt;0.007
 Brumovice;48.947;16.906;2026-10-29;5288073797;Brumovice;;48.947208;16.905699;halt;0.011
 Brunn an der Schneebergbahn Bhf.;47.826;16.157;2026-10-23;639103739;Brunn an der Schneebergbahn;8100706;47.825601;16.157258;halt;0.014
 Brunn an der Schneebergbahn Bhf.;47.826;16.158;2026-11-01;639103739;Brunn an der Schneebergbahn;8100706;47.825601;16.157258;halt;0.039
-Brunn/ Ehingen Ab. Ehrenschwin;49.114;10.556;2026-11-22;;;;;;;
+Brunn/ Ehingen Ab. Ehrenschwin;49.114;10.556;2026-12-22;;;;;;;
 Brzeg Dolny;51.266;16.727;2026-10-06;1005966746;Brzeg Dolny;;51.266963;16.725033;station;0.148
 Brzesko Okocim;49.986;20.610;2026-10-06;2197689089;Brzesko Okocim;;49.986763;20.609341;station;0.080
 Brünst (b. Lehrberg);49.358;10.551;2026-11-22;;;;;;;
@@ -289,13 +289,13 @@ Buda;50.479;14.987;2026-10-29;289189830;Buda;;50.478802;14.986626;halt;0.005
 Bukovno;50.443;14.833;2026-10-06;6373086304;Bukovno;;50.443309;14.833357;halt;0.004
 Burbach Bf;50.749;8.078;2026-10-06;529022111;Burbach (Kr Siegen);8001268;50.749021;8.077712;station;0.025
 Burgau, Bahnhof;48.425;10.427;2026-10-06;11420198;Burgau (Schwab);8001276;48.425124;10.426816;station;0.014
-Burglauer Am Ortgraben;50.279;10.178;2026-11-22;;;;;;;
+Burglauer Am Ortgraben;50.279;10.178;2026-12-22;;;;;;;
 Burgsteinfurt, Bahnhof;52.147;7.331;2026-10-06;4173507266;Steinfurt-Burgsteinfurt;8000062;52.147275;7.329569;station;0.090
 Burgsteinfurt, Bahnhof;52.147;7.329;2026-12-12;4173507266;Steinfurt-Burgsteinfurt;8000062;52.147275;7.329569;station;0.020
-Burk (Lkr. AN) Baumgartenstr.;49.133;10.477;2026-11-22;;;;;;;
-Burk (Lkr. AN) Wiesether Str.;49.133;10.479;2026-11-22;;;;;;;
-Burk (Lkr.AN) Bechhofener Str.;49.133;10.481;2026-11-22;;;;;;;
-Burk(Lk.AN) Pfarrer-Braun-Str.;49.134;10.475;2026-11-22;;;;;;;
+Burk (Lkr. AN) Baumgartenstr.;49.133;10.477;2026-12-22;;;;;;;
+Burk (Lkr. AN) Wiesether Str.;49.133;10.479;2026-12-22;;;;;;;
+Burk (Lkr.AN) Bechhofener Str.;49.133;10.481;2026-12-22;;;;;;;
+Burk(Lk.AN) Pfarrer-Braun-Str.;49.134;10.475;2026-12-22;;;;;;;
 Busenberg, Bahnhof;49.139;7.800;2026-10-06;5583897961;Busenberg-Schindhard;8079118;49.138862;7.799686;station;0.011
 Butoves;50.388;15.425;2026-10-06;273042027;Butoves;;50.388111;15.424905;station;0.000
 Bysice;50.306;14.604;2026-10-06;30579108;Byšice;;50.305723;14.603930;station;0.020
@@ -304,16 +304,16 @@ Bzenec-Olšovec;48.970;17.294;2026-10-29;5287631807;Bzenec-Olšovec;;48.970441;1
 Bílina-Chudeřice;50.572;13.787;2026-10-29;78901067;Bílina-Chudeřice;5454799;50.571965;13.786462;halt;0.004
 Bílovice nad Svitavou;49.243;16.673;2026-10-29;5644258111;Bílovice nad Svitavou;;49.242751;16.673700;halt;0.034
 Bítovčice;49.363;15.735;2026-10-29;525532756;Bítovčice;;49.362984;15.734760;halt;0.002
-Böckau;49.192;10.448;2026-11-22;;;;;;;
+Böckau;49.192;10.448;2026-12-22;;;;;;;
 Böhlerwerk an der Ybbs Bahnhof;47.983;14.754;2026-11-22;;;;;;;
 Böhmhof, Hotel Böhmhof;49.053;13.110;2026-11-01;;;;;;;
 Böllingsdorf;49.372;10.789;2026-11-22;;;;;;;
 Böllingsdorf;49.373;10.789;2026-12-12;;;;;;;
-Büchelberg/Gun. Durchgangsstr.;49.155;10.753;2026-11-22;;;;;;;
+Büchelberg/Gun. Durchgangsstr.;49.155;10.753;2026-12-22;;;;;;;
 Büchig;49.048;8.461;2026-10-06;3112467813;Büchig;;49.047929;8.461068;tram_stop;0.000
 Bünde, Bahnhof/ZOB;52.202;8.575;2026-10-06;21303996;Bünde (Westf);8000059;52.202246;8.574333;station;0.032
 Bünde, Bahnhof/ZOB;52.202;8.574;2026-12-12;21303996;Bünde (Westf);8000059;52.202246;8.574333;station;0.037
-Bürglein;49.375;10.792;2026-11-22;;;;;;;
+Bürglein;49.375;10.792;2026-12-22;;;;;;;
 Břevnice;49.632;15.616;2026-10-29;246519180;Břevnice;;49.632300;15.616173;halt;0.001
 Březina nad Jizerou;50.546;15.036;2026-10-29;3267208307;Březina nad Jizerou;;50.545598;15.036065;halt;0.008
 Březová nad Svitavou-Dlouhá;49.655;16.508;2026-10-29;5298253356;Březová nad Svitavou-Dlouhá;;49.655550;16.508194;halt;0.022
@@ -388,30 +388,30 @@ Decin-Prostredni Zleb;50.793;14.230;2026-10-06;5662733287;Děčín-Prostřední 
 Deffersdorf;49.176;10.496;2026-12-12;;;;;;;
 Deffersdorf;49.177;10.496;2026-11-22;;;;;;;
 Dehtin;49.451;13.286;2026-10-06;213423855;Dehtín;;49.449971;13.286824;halt;0.094
-Dennenlohe (b.Unterschwaning.);49.096;10.610;2026-11-22;;;;;;;
-Dentlein am Forst Eichelberg;49.144;10.419;2026-11-22;;;;;;;
-Dentlein am Forst Fetschendorf;49.154;10.437;2026-11-22;;;;;;;
-Dentlein am Forst Kriegerdenkmal;49.148;10.424;2026-11-22;;;;;;;
-Dentlein am Forst Siedlung;49.149;10.415;2026-11-22;;;;;;;
+Dennenlohe (b.Unterschwaning.);49.096;10.610;2026-12-22;;;;;;;
+Dentlein am Forst Eichelberg;49.144;10.419;2026-12-22;;;;;;;
+Dentlein am Forst Fetschendorf;49.154;10.437;2026-12-22;;;;;;;
+Dentlein am Forst Kriegerdenkmal;49.148;10.424;2026-12-22;;;;;;;
+Dentlein am Forst Siedlung;49.149;10.415;2026-12-22;;;;;;;
 Desenice;49.278;13.175;2026-10-06;888864652;Dešenice;;49.277560;13.174778;halt;0.016
 Desna;50.754;15.309;2026-10-06;289746912;Desná;5400799;50.753486;15.308896;station;0.025
 Desna-Pustinska;50.764;15.336;2026-10-06;885461709;Desná-Pustinská;5454974;50.764226;15.335612;halt;0.013
 Desna-Riedlova vila;50.759;15.314;2026-10-06;289746939;Desná-Riedlova vila;5454973;50.759280;15.313903;halt;0.029
 Deštnice;50.226;13.606;2026-10-29;12857227222;Deštnice;;50.225658;13.606264;halt;0.018
-Diederstetten;49.037;10.359;2026-11-22;;;;;;;
+Diederstetten;49.037;10.359;2026-12-22;;;;;;;
 Diessenhofen;47.685;8.752;2026-10-06;3080372084;Diessenhofen;8503428;47.685495;8.752319;station;0.003
-Dietenh. Nürnb./A.-Dürer-Str.;49.399;10.694;2026-11-22;;;;;;;
-Dietenhofen Ansbacher Str.;49.396;10.694;2026-11-22;;;;;;;
-Dietenhofen Fa. Brandst.;49.405;10.685;2026-11-22;;;;;;;
-Dietenhofen Rathaus;49.400;10.690;2026-11-22;;;;;;;
-Dietenhofen Stieglitzweg;49.398;10.679;2026-11-22;;;;;;;
+Dietenh. Nürnb./A.-Dürer-Str.;49.399;10.694;2026-12-22;;;;;;;
+Dietenhofen Ansbacher Str.;49.396;10.694;2026-12-22;;;;;;;
+Dietenhofen Fa. Brandst.;49.405;10.685;2026-12-22;;;;;;;
+Dietenhofen Rathaus;49.400;10.690;2026-12-22;;;;;;;
+Dietenhofen Stieglitzweg;49.398;10.679;2026-12-22;;;;;;;
 Dietzhausen (Bushaltestelle);50.601;10.598;2026-10-06;11426103699;Dietzhausen;8016193;50.599462;10.597194;halt;0.125
 Dillenburg-Niederscheld-Süd Bahnhof;50.718;8.303;2026-12-08;;;;;;;
-Dinkelsb. Wassertrüdinger Str.;49.066;10.333;2026-11-22;;;;;;;
-Dinkelsbühl Am Weißen Kreuz;49.065;10.339;2026-11-22;;;;;;;
-Dinkelsbühl Bechhofener Str.;49.073;10.330;2026-11-22;;;;;;;
-Dinkelsbühl Gymnasium;49.064;10.317;2026-11-22;;;;;;;
-Dittenheim Am Hilpert;49.057;10.786;2026-11-22;;;;;;;
+Dinkelsb. Wassertrüdinger Str.;49.066;10.333;2026-12-22;;;;;;;
+Dinkelsbühl Am Weißen Kreuz;49.065;10.339;2026-12-22;;;;;;;
+Dinkelsbühl Bechhofener Str.;49.073;10.330;2026-12-22;;;;;;;
+Dinkelsbühl Gymnasium;49.064;10.317;2026-12-22;;;;;;;
+Dittenheim Am Hilpert;49.057;10.786;2026-12-22;;;;;;;
 Dittenheim Mitte;49.055;10.792;2026-11-22;;;;;;;
 Dittenheim Mitte;49.055;10.793;2026-12-12;;;;;;;
 Divnice;49.098;17.915;2026-10-29;282266722;Divnice;;49.097970;17.915059;halt;0.047
@@ -453,11 +453,11 @@ Dolík;49.586;15.564;2026-10-29;272428112;Dolík;;49.586098;15.564416;halt;0.009
 Domazlice mesto;49.436;12.925;2026-10-06;257729597;Domažlice město;;49.435729;12.925021;halt;0.023
 Domina;50.479;13.352;2026-10-06;12857426661;Domina;5453829;50.479455;13.351597;halt;0.005
 Donautal Haltepunkt (Bahn);48.366;9.940;2026-10-06;7398040431;Ulm-Donautal;8029109;48.366392;9.940423;halt;0.005
-Dorfkemmathen;49.084;10.444;2026-11-22;;;;;;;
+Dorfkemmathen;49.084;10.444;2026-12-22;;;;;;;
 Dornbirn Schoren;47.413;9.727;2026-10-06;279108102;Dornbirn Schoren;8100728;47.413202;9.726743;halt;0.002
 Dornburg-Frickhofen Bahnhof;50.505;8.031;2026-12-08;;;;;;;
 Dornburg-Wilsenroth Bahnhof;50.531;8.032;2026-12-08;;;;;;;
-Dornhausen (b.Theilenh) Kirche;49.087;10.820;2026-11-22;;;;;;;
+Dornhausen (b.Theilenh) Kirche;49.087;10.820;2026-12-22;;;;;;;
 Dornhausen/Theilenh Sonnenstr.;49.086;10.817;2026-11-22;;;;;;;
 Dornhausen/Theilenh Sonnenstr.;49.087;10.817;2026-12-12;;;;;;;
 Dorsbrunn Ortsmitte;49.095;10.908;2026-11-22;;;;;;;
@@ -481,7 +481,7 @@ Döberitz (bei Premnitz), Bahnhof;52.524;12.368;2026-10-06;12956212174;Döberitz
 Dürrnhof;50.317;10.255;2026-11-28;;;;;;;
 Dürrwangen Am alten Friedhof;49.108;10.386;2026-11-22;;;;;;;
 Dürrwangen Am alten Friedhof;49.109;10.386;2026-12-12;;;;;;;
-Dürrwangen Schopflocher Str.;49.106;10.380;2026-11-22;;;;;;;
+Dürrwangen Schopflocher Str.;49.106;10.380;2026-12-22;;;;;;;
 Dědov;50.562;16.188;2026-10-29;324526652;Dědov;;50.561794;16.187943;halt;0.021
 Děčín-Bynov;50.780;14.154;2026-10-29;244130663;Děčín-Bynov;5454319;50.779921;14.153870;halt;0.007
 Děčín-Oldřichov;50.779;14.171;2026-10-29;5903396744;Děčín-Oldřichov;5454329;50.779071;14.171134;halt;0.002
@@ -502,36 +502,36 @@ Egling a.d.Paar;48.191;10.977;2026-10-06;635775997;Egling;8001683;48.190835;10.9
 Egling a.d.Paar;48.191;10.976;2026-12-15;;;;;;;
 Ehingen Brunner Weg;49.090;10.542;2026-11-22;;;;;;;
 Ehingen Brunner Weg;49.090;10.541;2026-12-12;;;;;;;
-Ehingen Dambacher Weg;49.087;10.544;2026-11-22;;;;;;;
-Ehingen Hauptstr.;49.088;10.539;2026-11-22;;;;;;;
+Ehingen Dambacher Weg;49.087;10.544;2026-12-22;;;;;;;
+Ehingen Hauptstr.;49.088;10.539;2026-12-22;;;;;;;
 Ehningen;48.663;8.944;2026-10-06;301469901;Ehningen (bei Böblingen);8029391;48.662346;8.943506;halt;0.075
 Ehringshausen-Katzenfurt Bahnhof;50.616;8.343;2026-12-08;;;;;;;
 Eibsee;47.457;10.991;2026-10-06;7809398546;Eibsee;;47.456368;10.993871;station;0.231
-Eichenberg;49.166;10.777;2026-11-22;;;;;;;
+Eichenberg;49.166;10.777;2026-12-22;;;;;;;
 Eichenhausen Neustädter Str.;50.324;10.307;2026-11-28;;;;;;;
 Eichenzell-Lütter Bahnhof;50.481;9.767;2026-12-08;;;;;;;
 Eichenzell-Welkers Bahnhof;50.481;9.722;2026-12-08;;;;;;;
 Eitorf Merten Bf;50.770;7.386;2026-10-06;;;;;;;
 Elend Elend Gleis 1;51.746;10.690;2026-10-06;3326701925;Elend;;51.745968;10.690148;station;0.026
 Elend Elend Gleis 2;51.746;10.690;2026-10-06;3326701925;Elend;;51.745968;10.690148;station;0.026
-Ellingen Am Rennfeld;49.065;10.980;2026-11-22;;;;;;;
-Ellingen Hausner Gasse;49.061;10.969;2026-11-22;;;;;;;
-Ellingen Schloß;49.061;10.966;2026-11-22;;;;;;;
-Ellingen Schule;49.062;10.974;2026-11-22;;;;;;;
+Ellingen Am Rennfeld;49.065;10.980;2026-12-22;;;;;;;
+Ellingen Hausner Gasse;49.061;10.969;2026-12-22;;;;;;;
+Ellingen Schloß;49.061;10.966;2026-12-22;;;;;;;
+Ellingen Schule;49.062;10.974;2026-12-22;;;;;;;
 Ellingen Siedlung;49.060;10.979;2026-11-22;;;;;;;
 Ellingen Siedlung;49.061;10.979;2026-12-12;;;;;;;
-Ellingen Weißenburger Str.;49.060;10.968;2026-11-22;;;;;;;
+Ellingen Weißenburger Str.;49.060;10.968;2026-12-22;;;;;;;
 Elmstein, Bahnhof;49.350;7.943;2026-10-06;274847402;Elmstein;;49.349633;7.943053;station;0.032
-Eltville (Rhein) Bahnhof;50.028;8.121;2026-11-22;;;;;;;
-Eltville (Rhein)-Erbach Bahnhof;50.023;8.095;2026-11-22;;;;;;;
-Eltville (Rhein)-Hattenheim Bahnhof;50.014;8.056;2026-11-22;;;;;;;
+Eltville (Rhein) Bahnhof;50.028;8.121;2026-12-22;;;;;;;
+Eltville (Rhein)-Erbach Bahnhof;50.023;8.095;2026-12-22;;;;;;;
+Eltville (Rhein)-Hattenheim Bahnhof;50.014;8.056;2026-12-22;;;;;;;
 Elxleben (An der Gera);51.044;10.948;2026-10-06;7997941866;Elxleben;8016685;51.043230;10.946667;halt;0.165
 Elz Bahnhof;50.414;8.038;2026-10-06;296564305;Elz;8001764;50.414437;8.038605;halt;0.015
 Elz Süd;50.409;8.032;2026-10-06;256395400;Elz Süd;8001765;50.408635;8.032205;halt;0.010
-Emetzheim;49.016;10.935;2026-11-22;;;;;;;
+Emetzheim;49.016;10.935;2026-12-22;;;;;;;
 Emlichheim;52.609;6.851;2026-11-22;13931642035;Emlichheim;;52.609588;6.848007;station;0.228
 Emmerich Praest Bahnhof;51.822;6.344;2026-12-08;;;;;;;
-Engelreuth;49.094;11.074;2026-11-22;;;;;;;
+Engelreuth;49.094;11.074;2026-12-22;;;;;;;
 Engelskirchen Ründeroth Bf;50.995;7.465;2026-12-08;;;;;;;
 Enhofen;49.083;11.062;2026-11-22;;;;;;;
 Enhofen;49.083;11.063;2026-12-12;;;;;;;
@@ -539,16 +539,16 @@ Ennepetal (Gevelsberg) Bf.;51.305;7.344;2026-10-06;2639836027;Ennepetal (Gevelsb
 Epe, Bahnhof;52.183;7.030;2026-10-06;4172254774;Epe (Westf);8001808;52.183963;7.030191;station;0.074
 Erbach Bahnhof;48.326;9.894;2026-10-06;7398040432;Erbach;8029112;48.325609;9.894766;station;0.032
 Erfenstein, Haltepunkt;49.353;8.018;2026-10-06;2419341555;Erfenstein;;49.352961;8.017108;station;0.033
-Erlmühle Flurstr.;49.132;10.424;2026-11-22;;;;;;;
+Erlmühle Flurstr.;49.132;10.424;2026-12-22;;;;;;;
 Erlmühle Hauptstr.;49.130;10.420;2026-11-22;;;;;;;
 Erlmühle Hauptstr.;49.130;10.419;2026-12-12;;;;;;;
 Ermatingen;47.670;9.086;2026-10-06;2486375605;Ermatingen;8506133;47.669956;9.085664;station;0.005
 Erndtebrück-Leimstruth Bf;50.991;8.313;2026-12-08;;;;;;;
 Erndtebrück-Schameder Bf;50.998;8.293;2026-12-08;;;;;;;
-Eschenlach;49.110;10.402;2026-11-22;;;;;;;
+Eschenlach;49.110;10.402;2026-12-22;;;;;;;
 Eschenz;47.645;8.877;2026-10-06;2479971948;Eschenz;8506138;47.645405;8.876442;station;0.009
 Essel;53.490;9.273;2026-10-06;1811444785;Essel (Kr Stade);;53.489752;9.271678;halt;0.077
-Ettenstatt;49.078;11.055;2026-11-22;;;;;;;
+Ettenstatt;49.078;11.055;2026-12-22;;;;;;;
 Ettlingen Albgaubad;48.937;8.416;2026-10-06;3109464772;Ettlingen Albgaubad;;48.936862;8.415203;halt;0.025
 Ettlingen Erbprinz / Schloss;48.941;8.405;2026-10-06;3109464774;Ettlingen Erbprinz;;48.941000;8.404053;halt;0.049
 Ettlingen Neuwiesenreben;48.953;8.401;2026-10-06;3109389306;Ettlingen Neuwiesenreben;;48.953091;8.400606;halt;0.013
@@ -556,22 +556,22 @@ Ettlingen Spinnerei;48.935;8.442;2026-10-06;8442697173;Ettlingen Spinnerei;;48.9
 Ettlingen Wasen;48.945;8.399;2026-10-06;3109464776;Ettlingen Wasen;;48.945244;8.398751;halt;0.001
 Europaplatz/Postgalerie, Karlsruhe;49.010;8.394;2026-12-05;2930680344;Europaplatz (Kaiserstraße);;49.010041;8.394184;tram_stop;0.022
 Euskirchen Kuchenheim Bf;50.656;6.834;2026-10-06;3237973064;Euskirchen-Kuchenheim;8003462;50.655460;6.833751;station;0.051
-Eysölden Marktplatz;49.131;11.213;2026-11-22;;;;;;;
-Eysölden Mittelsteig;49.131;11.203;2026-11-22;;;;;;;
+Eysölden Marktplatz;49.131;11.213;2026-12-22;;;;;;;
+Eysölden Mittelsteig;49.131;11.203;2026-12-22;;;;;;;
 FN Fischbach, Bahnhof;47.672;9.417;2026-12-08;;;;;;;
 FN Löwental Bahnhof;47.661;9.499;2026-12-08;;;;;;;
 FN Manzell, Bahnhof;47.664;9.429;2026-12-08;;;;;;;
 FN-Kluftern Bahnhof;47.688;9.409;2026-12-08;;;;;;;
 Fangschleuse;52.408;13.794;2026-10-06;265328692;Fangschleuse;8003161;52.408014;13.793268;station;0.060
 Feldkirch Amberg;47.255;9.621;2026-10-06;280345077;Feldkirch Amberg;8100791;47.255728;9.621711;halt;0.069
-Fernabrünst Feuerwehrhaus;49.394;10.825;2026-11-22;;;;;;;
-Feuchtwangen Jugendherberge;49.164;10.341;2026-11-22;;;;;;;
-Feuchtwangen Mooswiese;49.166;10.330;2026-11-22;;;;;;;
+Fernabrünst Feuerwehrhaus;49.394;10.825;2026-12-22;;;;;;;
+Feuchtwangen Jugendherberge;49.164;10.341;2026-12-22;;;;;;;
+Feuchtwangen Mooswiese;49.166;10.330;2026-12-22;;;;;;;
 Feuchtwangen Schulzentrum;49.167;10.340;2026-11-28;;;;;;;
 Feuerthalen;47.692;8.646;2026-10-06;2475026135;Feuerthalen;8503425;47.692149;8.645937;station;0.003
 Feuerturmteich;51.532;14.704;2026-10-06;804890502;Bad Muskau Feuerturmteich;;51.531957;14.703554;halt;0.020
-Feßmühle;49.344;10.654;2026-11-22;;;;;;;
-Fiegenstall Ortsmitte;49.075;11.021;2026-11-22;;;;;;;
+Feßmühle;49.344;10.654;2026-12-22;;;;;;;
+Fiegenstall Ortsmitte;49.075;11.021;2026-12-22;;;;;;;
 Filipovka;50.990;15.025;2026-10-06;249073502;Filipovka;;50.989805;15.025015;halt;0.013
 Fischweier;48.888;8.451;2026-10-06;3109265538;Fischweier;;48.888049;8.451322;station;0.020
 Flinsberg;49.112;10.357;2026-11-22;;;;;;;
@@ -583,10 +583,10 @@ Forchheim Leichtsandstr./Messe KA;48.982;8.323;2026-10-06;3111136800;Forchheim M
 Forchheim Nord;49.732;11.064;2026-10-06;10068399223;Forchheim Nord;;49.733485;11.063936;halt;0.147
 Forchheim Nord;49.733;11.064;2026-12-12;10068399223;Forchheim Nord;;49.733485;11.063936;halt;0.099
 Forchheim Oberfeldstraße;48.970;8.308;2026-10-06;3111136801;Forchheim Oberfeldstraße;;48.970252;8.307849;tram_stop;0.000
-Forndorf;49.163;10.504;2026-11-22;;;;;;;
+Forndorf;49.163;10.504;2026-12-22;;;;;;;
 Forst, Bahnhof;51.739;14.637;2026-10-06;5546585675;Forst (Lausitz) / Baršć (Łužyca);8004044;51.738935;14.637064;station;0.024
 Fortezza, Stazione di Fortezza;46.789;11.610;2026-11-22;;;;;;;
-Frankendorf (b. Weihenzell);49.344;10.664;2026-11-22;;;;;;;
+Frankendorf (b. Weihenzell);49.344;10.664;2026-12-22;;;;;;;
 Frankeneck, Bahnhof;49.376;8.051;2026-10-06;11681855136;Frankeneck;;49.375021;8.049993;halt;0.096
 Frankenhofen;49.032;10.475;2026-12-12;;;;;;;
 Frankenhofen;49.033;10.475;2026-11-22;;;;;;;
@@ -595,7 +595,7 @@ Frankfurt (Oder), Helenesee Bhf;52.280;14.479;2026-10-06;;;;;;;
 Frantiskov nad Ploucnici;50.724;14.332;2026-10-06;264509093;Františkov nad Ploučnicí;5456239;50.723947;14.331888;station;0.004
 Frantiskovy Lazne Aquaforum;50.117;12.359;2026-10-06;13016020277;Františkovy Lázně-Aquaforum;5474010;50.117021;12.359017;halt;0.032
 Frenštát p.R. město;49.544;18.208;2026-10-29;;;;;;;
-Frickendorf (b. Dietenhofen);49.416;10.608;2026-11-22;;;;;;;
+Frickendorf (b. Dietenhofen);49.416;10.608;2026-12-22;;;;;;;
 Friedberg;47.435;16.054;2026-11-01;6844641416;Friedberg;8100185;47.434712;16.053922;station;0.033
 Friedberg (Hessen)-Bruchenbrücken Bahnhof;50.302;8.788;2026-11-08;;;;;;;
 Friedberg (Hessen)-Dorheim Bahnhof;50.353;8.790;2026-12-08;;;;;;;
@@ -607,7 +607,7 @@ Friedrichsdorf-Seulberg Bahnhof;50.242;8.646;2026-12-08;;;;;;;
 Friedrichsh. Bodensee-Airport;47.672;9.524;2026-12-08;;;;;;;
 Friedrichstal Mitte;49.104;8.475;2026-10-06;4131379990;Friedrichstal Mitte;;49.104105;8.475203;tram_stop;0.029
 Friedrichstal St-Riquier-Platz;49.101;8.474;2026-10-06;3112425590;Friedrichstal (Baden) Saint-Riquier-Platz;;49.100857;8.474367;tram_stop;0.000
-Friedrichsthal;49.118;10.530;2026-11-22;;;;;;;
+Friedrichsthal;49.118;10.530;2026-12-22;;;;;;;
 Frydlant v Cechach;50.919;15.073;2026-10-06;140498785;Frýdlant v Čechách;;50.919022;15.072830;station;0.036
 Frydlant v Cechach predm.;50.927;15.077;2026-10-06;500637107;Frýdlant v Čechách předměstí;;50.926822;15.076495;halt;0.011
 Fröschau (b. Bechhofen);49.161;10.573;2026-11-22;;;;;;;
@@ -615,7 +615,7 @@ Fröschau (b. Bechhofen);49.161;10.574;2026-12-12;;;;;;;
 Frýdlant nad Ostravicí zastávka;49.585;18.361;2026-10-29;3514159892;Frýdlant nad Ostravicí zastávka;;49.585091;18.360574;halt;0.004
 Frýdlant nad Ostravicí-Nová Dědina;49.570;18.361;2026-10-29;3277300872;Frýdlant nad Ostravicí-Nová Dědina;;49.569922;18.360644;halt;0.022
 Furth;48.035;11.593;2026-10-06;2478865164;Furth;8002161;48.035905;11.593741;halt;0.144
-Fürnheim;49.021;10.526;2026-11-22;;;;;;;
+Fürnheim;49.021;10.526;2026-12-22;;;;;;;
 Fürth Klinikum;49.482;10.968;2026-10-06;9609025074;Fürth Klinikum;8002154;49.482403;10.967560;halt;0.000
 Fürth, Bahnhof;49.649;8.781;2026-10-06;339362300;Fürth (Odenw);8002150;49.648401;8.780458;halt;0.018
 GD, Bahnhof;48.800;9.787;2026-12-08;;;;;;;
@@ -623,55 +623,55 @@ Gablenz/Gora;51.529;14.682;2026-10-06;526799164;Gablenz / Gora;;51.529095;14.681
 Gaishorn Bahnhof;47.489;14.547;2026-10-23;3529804083;Gaishorn;8100819;47.488965;14.546090;station;0.065
 Gdansk Oliwa;54.410;18.572;2026-10-06;3786011913;Gdańsk Oliwa;;54.409488;18.571977;halt;0.048
 Gdansk Wrzeszcz;54.382;18.605;2026-10-06;3785967847;Gdańsk Wrzeszcz;;54.381770;18.605511;station;0.011
-Geilsheim Aussiedlerhof;49.030;10.638;2026-11-22;;;;;;;
-Geilsheim Lagerhaus;49.033;10.644;2026-11-22;;;;;;;
+Geilsheim Aussiedlerhof;49.030;10.638;2026-12-22;;;;;;;
+Geilsheim Lagerhaus;49.033;10.644;2026-12-22;;;;;;;
 Geinberg;48.266;13.292;2026-10-06;387625076;Geinberg;8100830;48.266286;13.290793;halt;0.054
 Gelnhausen-Hailer Bahnhof;50.189;9.151;2026-12-08;;;;;;;
 Gemünden (Felda)-Ehringshausen (Felda) Bahnhof;50.709;9.102;2026-12-08;;;;;;;
 Gerasdorf Bahnhof;48.293;16.484;2026-10-23;4140102487;Gerasdorf;8100869;48.293723;16.483937;station;0.048
 Gern;49.167;10.661;2026-11-22;;;;;;;
 Gern;49.168;10.659;2026-12-12;;;;;;;
-Gerolfingen Gh. Rötter;49.054;10.505;2026-11-22;;;;;;;
-Gerolfingen Lagerhaus;49.053;10.511;2026-11-22;;;;;;;
+Gerolfingen Gh. Rötter;49.054;10.505;2026-12-22;;;;;;;
+Gerolfingen Lagerhaus;49.053;10.511;2026-12-22;;;;;;;
 Gersbronn;49.082;10.345;2026-11-22;;;;;;;
 Gersbronn;49.083;10.345;2026-12-12;;;;;;;
 Gersfeld (Rhön)-Hettenhausen Bahnhof;50.448;9.815;2026-12-08;;;;;;;
-Geyern Bergener Str.;49.071;11.087;2026-11-22;;;;;;;
+Geyern Bergener Str.;49.071;11.087;2026-12-22;;;;;;;
 Gifhorn, Bahnhof (Süd);52.456;10.546;2026-10-06;3123334793;Gifhorn;8013020;52.455948;10.546143;station;0.003
-Gleizendorf;49.325;10.714;2026-11-22;;;;;;;
+Gleizendorf;49.325;10.714;2026-12-22;;;;;;;
 Gmund;47.750;11.735;2026-10-06;4512194964;Gmund;8007631;47.749608;11.734996;station;0.014
 Gmund;47.750;11.736;2026-10-22;4512194964;Gmund;8007631;47.749608;11.734996;station;0.086
-Gnotzheim Marktplatz;49.060;10.714;2026-11-22;;;;;;;
+Gnotzheim Marktplatz;49.060;10.714;2026-12-22;;;;;;;
 Goleniow;53.559;14.840;2026-10-06;6348562377;Goleniów;5100105;53.559462;14.839589;station;0.020
 Gollmitz, Bahnhof;51.705;13.887;2026-10-06;5272794042;Gollmitz (Niederlausitz) - Chańc (Dolna Łužyca);8004336;51.704689;13.886909;halt;0.005
-Gollmuthhausen;50.358;10.426;2026-11-22;;;;;;;
+Gollmuthhausen;50.358;10.426;2026-12-22;;;;;;;
 Golzow (BAR), Bahnhof;52.914;13.827;2026-10-06;12245850873;Golzow (bei Eberswalde);8028250;52.914031;13.826797;halt;0.008
 Golzow (MOL), Bahnhof;52.563;14.512;2026-10-06;388631832;Golzow (Oderbruch);8003277;52.562568;14.512272;halt;0.048
 Golßen, Bahnhof;51.974;13.575;2026-10-06;5865963763;Golßen (Niederlausitz);8004359;51.973932;13.574861;station;0.028
 Grafendorf Bahnhof;47.347;16.003;2026-10-23;8138745249;Grafendorf bei Hartberg;;47.346681;16.003609;station;0.012
 Grainau;47.472;11.025;2026-10-06;6928038102;Grainau;;47.471821;11.023778;station;0.125
-Grebenstein Bahnhof, Bereich Gleis 2/3;51.448;9.420;2026-11-22;;;;;;;
-Greding Hallenbad;49.044;11.354;2026-11-22;;;;;;;
-Greding Zur Achmühle;49.043;11.350;2026-11-22;;;;;;;
+Grebenstein Bahnhof, Bereich Gleis 2/3;51.448;9.420;2026-12-22;;;;;;;
+Greding Hallenbad;49.044;11.354;2026-12-22;;;;;;;
+Greding Zur Achmühle;49.043;11.350;2026-12-22;;;;;;;
 Grevenbroich Gustorf Bf;51.068;6.570;2026-12-08;;;;;;;
 Gries Bahnhof;47.288;12.891;2026-10-23;3508434065;Gries im Pinzgau;;47.288040;12.890676;halt;0.058
 Grimmenthal (Bushaltestelle);50.534;10.456;2026-10-06;3059296467;Grimmenthal;8016216;50.532771;10.450668;station;0.443
 Großeibstadt;50.301;10.413;2026-11-28;;;;;;;
 Großenlüder-Oberbimbach Bahnhof;50.578;9.564;2026-12-08;;;;;;;
-Großhabersdorf Ansbacher Str.;49.402;10.788;2026-11-22;;;;;;;
-Großhabersdorf Bachstr.;49.405;10.790;2026-11-22;;;;;;;
-Großhabersdorf Blumenstr.;49.405;10.793;2026-11-22;;;;;;;
-Großhaslach Bergstr.;49.331;10.728;2026-11-22;;;;;;;
-Großhaslach Dorfplatz;49.336;10.729;2026-11-22;;;;;;;
-Großlellenfeld Mitte;49.115;10.635;2026-11-22;;;;;;;
-Großohrenbronn Burker Str.;49.136;10.443;2026-11-22;;;;;;;
+Großhabersdorf Ansbacher Str.;49.402;10.788;2026-12-22;;;;;;;
+Großhabersdorf Bachstr.;49.405;10.790;2026-12-22;;;;;;;
+Großhabersdorf Blumenstr.;49.405;10.793;2026-12-22;;;;;;;
+Großhaslach Bergstr.;49.331;10.728;2026-12-22;;;;;;;
+Großhaslach Dorfplatz;49.336;10.729;2026-12-22;;;;;;;
+Großlellenfeld Mitte;49.115;10.635;2026-12-22;;;;;;;
+Großohrenbronn Burker Str.;49.136;10.443;2026-12-22;;;;;;;
 Großohrenbronn Raphaelstr.;49.134;10.435;2026-11-22;;;;;;;
 Großohrenbronn Raphaelstr.;49.134;10.436;2026-12-12;;;;;;;
 Grub;48.164;11.782;2026-10-06;2488296604;Grub;8002435;48.164486;11.782446;halt;0.017
 Grunow (LOS), Bahnhof;52.165;14.379;2026-10-06;1399518633;Grunow (Niederlausitz);8003188;52.165131;14.378711;station;0.013
 Gryfino;53.254;14.493;2026-10-06;283566646;Gryfino;;53.254119;14.492962;station;0.011
 Grävenwiesbach-Hundstadt Bahnhof;50.371;8.468;2026-12-08;;;;;;;
-Grüb (b. Weihenzell);49.339;10.605;2026-11-22;;;;;;;
+Grüb (b. Weihenzell);49.339;10.605;2026-12-22;;;;;;;
 Grünbach/Schneeberg Kohlenwerk;47.798;15.972;2026-10-23;319346866;Grünbach Kohlenwerk;8100847;47.798156;15.971858;halt;0.012
 Grünbach/Schneeberg Schule;47.802;15.982;2026-10-23;319346880;Grünbach Schule;8101837;47.801415;15.981489;halt;0.028
 Grünberg-Göbelnrod Bahnhof;50.598;8.921;2026-12-08;;;;;;;
@@ -681,22 +681,22 @@ Gstatterboden Bahnhof;47.591;14.634;2026-11-01;5844935445;Gstatterboden im Natio
 Gstatterboden Bahnhof;47.592;14.634;2026-10-23;5844935445;Gstatterboden im Nationalpark;8100159;47.591472;14.633603;station;0.004
 Gt-Avenw/Bhf, Bahnhof;51.939;8.438;2026-12-08;;;;;;;
 Gt-Avenw/Bhf, Bahnhof;51.940;8.439;2026-12-12;;;;;;;
-Gundelsheim a.d.Altmühl Mitte;49.060;10.829;2026-11-22;;;;;;;
+Gundelsheim a.d.Altmühl Mitte;49.060;10.829;2026-12-22;;;;;;;
 Gunzen;50.351;12.333;2026-11-22;13015712995;Gunzen;;50.351456;12.333211;halt;0.011
-Gunzenhausen Bühringerstr.;49.114;10.757;2026-11-22;;;;;;;
-Gunzenhausen Gymnasium;49.116;10.760;2026-11-22;;;;;;;
-Gunzenhausen Schützenstr.;49.109;10.758;2026-11-22;;;;;;;
-Gunzenhausen Steingaß;49.116;10.753;2026-11-22;;;;;;;
-Gunzenhausen Theod.-Heuss-Str.;49.106;10.761;2026-11-22;;;;;;;
-Gunzenhausen Weißenburger Str.;49.111;10.756;2026-11-22;;;;;;;
+Gunzenhausen Bühringerstr.;49.114;10.757;2026-12-22;;;;;;;
+Gunzenhausen Gymnasium;49.116;10.760;2026-12-22;;;;;;;
+Gunzenhausen Schützenstr.;49.109;10.758;2026-12-22;;;;;;;
+Gunzenhausen Steingaß;49.116;10.753;2026-12-22;;;;;;;
+Gunzenhausen Theod.-Heuss-Str.;49.106;10.761;2026-12-22;;;;;;;
+Gunzenhausen Weißenburger Str.;49.111;10.756;2026-12-22;;;;;;;
 Gurten OÖ;48.243;13.335;2026-10-06;369224763;Gurten;8100263;48.243317;13.335000;station;0.010
 Győr pályaudvar;47.682;17.634;2026-10-23;;;;;;;
-Gänswirthshaus;49.038;11.015;2026-11-22;;;;;;;
+Gänswirthshaus;49.038;11.015;2026-12-22;;;;;;;
 Gödersklingen;49.377;10.561;2026-11-22;;;;;;;
 Gödersklingen;49.378;10.561;2026-12-12;;;;;;;
 Göggingen(Baden);48.008;9.198;2026-10-06;12724226973;Göggingen(Baden);;48.008044;9.197855;halt;0.025
 Göpfritz;48.730;15.395;2026-11-01;3964948506;Göpfritz;8102442;48.729738;15.394349;station;0.070
-Göppersdorf;49.086;11.025;2026-11-22;;;;;;;
+Göppersdorf;49.086;11.025;2026-12-22;;;;;;;
 H-BM-Horn, Bahnhof;51.881;8.955;2026-12-08;;;;;;;
 H-BM-Horn, Bahnhof;51.882;8.955;2026-12-12;;;;;;;
 HC-Clarholz, Bahnhof;51.898;8.201;2026-12-12;;;;;;;
@@ -741,13 +741,13 @@ Haren, Bahnhof;52.785;7.301;2026-10-06;319785121;Haren (Ems);8002598;52.785035;7
 Harrachov;50.772;15.393;2026-10-06;264407406;Harrachov;5401014;50.771361;15.393855;station;0.051
 Hartenstein, Bahnhof / Burg Stein;50.652;12.661;2026-10-06;227195678;Hartenstein;;50.651774;12.658238;halt;0.167
 Haselstauden (Dornbirn);47.433;9.749;2026-10-06;279108103;Haselstauden (Dornbirn);8100981;47.432779;9.749261;halt;0.020
-Haslach (b. Dürrwangen);49.097;10.415;2026-11-22;;;;;;;
+Haslach (b. Dürrwangen);49.097;10.415;2026-12-22;;;;;;;
 Haslach, Bahnhalt;47.629;10.460;2026-10-06;10282771768;Wertach-Haslach;;47.628687;10.460419;station;0.004
 Hasselroth-Niedermittlau Bahnhof;50.178;9.110;2026-12-08;;;;;;;
 Hatlerdorf(Dornbirn);47.398;9.725;2026-10-06;;;;;;;
-Hattenhof Am Weißenhof;49.033;10.944;2026-11-22;;;;;;;
+Hattenhof Am Weißenhof;49.033;10.944;2026-12-22;;;;;;;
 Hattersheim (Main)-Eddersheim Bahnhof;50.039;8.457;2026-10-06;;;;;;;
-Haundorf (Lkr.Weißenburg-G.);49.174;10.772;2026-11-22;;;;;;;
+Haundorf (Lkr.Weißenburg-G.);49.174;10.772;2026-12-22;;;;;;;
 Hauptbahnhof;48.785;9.183;2026-12-01;;;;;;;
 Hauptbahnhof (U, Tram);48.140;11.561;2026-10-06;344321466;Hauptbahnhof;;48.139954;11.561094;tram_stop;0.008
 Haus Bahnhof;47.417;13.800;2026-11-29;;;;;;;
@@ -760,14 +760,14 @@ Havířov-Suchá;49.791;18.460;2026-10-29;3261711038;Havířov-Suchá;;49.790791
 Havřice;49.033;17.620;2026-10-29;265872405;Havřice;;49.032623;17.620044;halt;0.004
 Hazlov;50.162;12.279;2026-10-06;10570056290;Hazlov;5473595;50.161923;12.279228;station;0.017
 Hegyeshalom(Gr);47.938;17.096;2026-11-08;;;;;;;
-Heideck Bahnhofstr.;49.137;11.139;2026-11-22;;;;;;;
-Heideck Marktplatz;49.133;11.126;2026-11-22;;;;;;;
-Heilbronn;49.167;10.361;2026-11-22;;;;;;;
-Heilbronn Feuerwehrhaus;49.168;10.363;2026-11-22;;;;;;;
-Heilsbronn Am Freibad;49.339;10.787;2026-11-22;;;;;;;
-Heilsbronn Gasthof Schönau;49.333;10.792;2026-11-22;;;;;;;
-Heilsbronn Kath. Kirche;49.335;10.787;2026-11-22;;;;;;;
-Heilsbronn Schulzentrum;49.335;10.788;2026-11-22;;;;;;;
+Heideck Bahnhofstr.;49.137;11.139;2026-12-22;;;;;;;
+Heideck Marktplatz;49.133;11.126;2026-12-22;;;;;;;
+Heilbronn;49.167;10.361;2026-12-22;;;;;;;
+Heilbronn Feuerwehrhaus;49.168;10.363;2026-12-22;;;;;;;
+Heilsbronn Am Freibad;49.339;10.787;2026-12-22;;;;;;;
+Heilsbronn Gasthof Schönau;49.333;10.792;2026-12-22;;;;;;;
+Heilsbronn Kath. Kirche;49.335;10.787;2026-12-22;;;;;;;
+Heilsbronn Schulzentrum;49.335;10.788;2026-12-22;;;;;;;
 Hejnice;50.879;15.185;2026-10-06;5681065258;Hejnice;;50.879588;15.184935;station;0.014
 Helmbach, Bahnhof;49.343;7.986;2026-10-06;2931031135;Helmbach (Pfalz);;49.341611;7.988577;station;0.276
 Helmhof, Bahnhof;49.279;8.995;2026-11-22;1885290830;Helmhof;;49.278743;8.995375;halt;0.012
@@ -781,7 +781,7 @@ Herten(Westf);51.598;7.139;2026-10-06;10170080201;Herten (Westf);;51.597452;7.13
 Hesedorf(Bremervörde);53.473;9.195;2026-12-08;;;;;;;
 Hessental Bahnhof;49.097;9.767;2026-10-06;29502822;Schwäbisch Hall-Hessental;8029678;49.096684;9.767246;station;0.036
 Heumaden (Calw), Bahnhof;48.709;8.762;2026-10-06;13483546436;Calw-Heumaden;;48.709248;8.762230;halt;0.017
-Hilpoltstein Heidecker Str.;49.185;11.190;2026-11-22;;;;;;;
+Hilpoltstein Heidecker Str.;49.185;11.190;2026-12-22;;;;;;;
 Himberg Bahnhof;48.082;16.445;2026-11-01;3975407778;Himberg;8100950;48.081982;16.445093;station;0.000
 Hittfeld Bereich Gleis1+2;53.404;9.975;2026-12-15;;;;;;;
 Hladké Životice místní nádraží;49.680;17.951;2026-10-29;3286013253;Hladké Životice místní nádraží;;49.679783;17.950972;halt;0.016
@@ -800,11 +800,11 @@ Hohenecken, Bahnhof;49.415;7.699;2026-10-06;2019759225;Kaiserslautern-Hohenecken
 Hojsova Straz-Brcalnik;49.192;13.223;2026-10-06;2670573837;Hojsova Stráž-Brčálník;;49.191572;13.222712;halt;0.056
 Holasovice;50.000;17.804;2026-10-29;4428280702;Holasovice;;50.000461;17.803774;halt;0.018
 Holedeček;50.285;13.559;2026-10-29;12857227228;Holedeček;;50.284972;13.558654;halt;0.039
-Hollstadt Kirche;50.353;10.290;2026-11-22;;;;;;;
+Hollstadt Kirche;50.353;10.290;2026-12-22;;;;;;;
 Holthusen b Schwerin Bahnhof;53.555;11.366;2026-10-06;3607507615;Holthusen;8027352;53.556497;11.365891;station;0.145
-Holzingen;49.023;10.922;2026-11-22;;;;;;;
+Holzingen;49.023;10.922;2026-12-22;;;;;;;
 Hoogstede;52.576;6.947;2026-11-22;14361788239;Hoogstede;;52.575903;6.946407;station;0.012
-Hopfengarten (b. Dürrwangen);49.095;10.355;2026-11-22;;;;;;;
+Hopfengarten (b. Dürrwangen);49.095;10.355;2026-12-22;;;;;;;
 Hoppetenzell;47.895;9.008;2026-12-05;13301358676;Hoppetenzell;;47.894426;9.007691;halt;0.025
 Horka (OL) Bahnhof;51.304;14.902;2026-10-06;2805153632;Horka Pbf;8047969;51.303904;14.902085;station;0.020
 Horka u Chrudimi;49.882;15.912;2026-10-29;246566864;Horka u Chrudimi;;49.882269;15.911689;halt;0.004
@@ -857,28 +857,28 @@ Hynčice;50.624;16.288;2026-10-29;252666454;Hynčice;;50.624283;16.288701;halt;0
 Háj u Duchcova;50.619;13.725;2026-10-29;214215411;Háj u Duchcova;5454129;50.619537;13.725501;halt;0.013
 Häuslingen;49.185;10.484;2026-12-05;;;;;;;
 Häuslingen;49.186;10.484;2026-11-22;;;;;;;
-Höchheim;50.363;10.450;2026-11-22;;;;;;;
-Höfstetten (b. Heilsbronn);49.361;10.753;2026-11-22;;;;;;;
-Höfstetten (b. Wieseth);49.160;10.462;2026-11-22;;;;;;;
-Höhberg;49.138;10.677;2026-11-22;;;;;;;
+Höchheim;50.363;10.450;2026-12-22;;;;;;;
+Höfstetten (b. Heilsbronn);49.361;10.753;2026-12-22;;;;;;;
+Höfstetten (b. Wieseth);49.160;10.462;2026-12-22;;;;;;;
+Höhberg;49.138;10.677;2026-12-22;;;;;;;
 Höpfingen, Heidlein;49.606;9.437;2026-11-28;;;;;;;
 Höpfingen, Rathaus;49.602;9.429;2026-11-28;;;;;;;
 Höpfingen, Ziegelei;49.608;9.442;2026-11-28;;;;;;;
-Hörlbach;49.075;10.937;2026-11-22;;;;;;;
+Hörlbach;49.075;10.937;2026-12-22;;;;;;;
 Hörleinsdorf;49.383;10.751;2026-12-12;;;;;;;
 Hörleinsdorf;49.384;10.751;2026-11-22;;;;;;;
-Höttingen Am Galgenfeld;49.061;11.002;2026-11-22;;;;;;;
-Höttingen Ortsmitte;49.063;11.005;2026-11-22;;;;;;;
+Höttingen Am Galgenfeld;49.061;11.002;2026-12-22;;;;;;;
+Höttingen Ortsmitte;49.063;11.005;2026-12-22;;;;;;;
 Hürtgenwald, Zerkall (Ort);50.692;6.451;2026-12-08;;;;;;;
 Hüsten, Bahnhof;51.438;7.970;2026-10-06;304833979;Arnsberg-Neheim-Hüsten;8004228;51.437964;7.970411;station;0.054
 Hüttau Bahnhof;47.414;13.309;2026-10-23;12395717629;Hüttau;;47.414806;13.308201;station;0.055
 Idstein-Wörsdorf Bahnhof;50.245;8.249;2026-12-08;;;;;;;
-Illenschwang;49.056;10.417;2026-11-22;;;;;;;
+Illenschwang;49.056;10.417;2026-12-22;;;;;;;
 Immelborn (Bushaltestelle);50.794;10.279;2026-10-06;3061947222;Immelborn;8016131;50.793282;10.280492;station;0.172
 Immenhausen Bahnhof, Bereich Gleis 1;51.427;9.464;2026-10-06;260715786;Immenhausen;;51.427092;9.464355;halt;0.006
 Innsbruck Messe Bahnhof;47.273;11.407;2026-10-23;8680111884;Innsbruck Messe;;47.272791;11.407017;halt;0.006
 Inselstadt Malchow;53.482;12.424;2026-12-14;5817770743;Inselstadt Malchow;8012296;53.482008;12.423985;halt;0.007
-Irmelshausen;50.364;10.471;2026-11-22;;;;;;;
+Irmelshausen;50.364;10.471;2026-12-22;;;;;;;
 Irsingen;49.040;10.498;2026-11-22;;;;;;;
 Irsingen;49.040;10.499;2026-12-12;;;;;;;
 Isenbüttel;52.439;10.565;2026-12-12;;;;;;;
@@ -930,7 +930,7 @@ Jivany;50.514;15.299;2026-10-06;295135592;Jivany;;50.513705;15.298864;halt;0.009
 Jiřice;50.239;14.547;2026-10-29;9500661692;Jiřice;;50.238860;14.546758;halt;0.001
 Johnsbach Bahnhof;47.582;14.596;2026-10-23;566341602;Johnsbach im Nationalpark;8101014;47.582406;14.595876;halt;0.012
 Josefuv Dul;50.779;15.240;2026-10-06;340280167;Josefův Důl;5455032;50.779443;15.240358;station;0.019
-Junkershausen;50.357;10.343;2026-11-22;;;;;;;
+Junkershausen;50.357;10.343;2026-12-22;;;;;;;
 Jívová;49.710;17.442;2026-10-29;948837716;Jívová;;49.710185;17.442185;halt;0.004
 Jöhstadt Ausstellungs- und Fahrzeughalle;50.514;13.104;2026-12-14;;;;;;;
 K'furt Bahnhof;48.529;9.139;2026-12-08;;;;;;;
@@ -948,11 +948,11 @@ KA Moltkestr./Städt. Klinikum;49.015;8.375;2026-12-08;;;;;;;
 KA Tullastraße/Alter Schlachthof;49.006;8.432;2026-12-08;;;;;;;
 KIT-Campus Nord Bahnhof, Eggenstein-Leopoldshafen;49.097;8.430;2026-10-06;3112467814;KIT-Campus Nord;;49.097071;8.430361;station;0.002
 Kadaň-Bystřice;50.396;13.276;2026-10-29;9603781977;Kadaň-Bystřice;;50.396078;13.275757;halt;0.027
-Kaierberg;49.165;10.420;2026-11-22;;;;;;;
+Kaierberg;49.165;10.420;2026-12-22;;;;;;;
 Kall Urft Bf;50.512;6.580;2026-12-08;;;;;;;
 Kaltenbrunnen im Montafon;47.085;9.888;2026-10-06;333221728;Kaltenbrunnen;;47.085535;9.887915;halt;0.023
-Kaltenbuch Ortseingang;49.065;11.068;2026-11-22;;;;;;;
-Kaltenbuch Ortsmitte;49.064;11.065;2026-11-22;;;;;;;
+Kaltenbuch Ortseingang;49.065;11.068;2026-12-22;;;;;;;
+Kaltenbuch Ortsmitte;49.064;11.065;2026-12-22;;;;;;;
 Kaltenkirchen, dodenhof;53.844;9.940;2026-12-08;;;;;;;
 Kaltenkirchen, dodenhof;53.845;9.939;2026-12-12;;;;;;;
 Kaltenweide Bahnhof;52.480;9.736;2026-10-06;265704446;Langenhagen-Kaltenweide;8003165;52.479881;9.736391;station;0.022
@@ -1039,12 +1039,12 @@ Kattenhochstatt;49.025;10.904;2026-11-22;;;;;;;
 Kattenhochstatt;49.025;10.905;2026-12-12;;;;;;;
 Katusice;50.443;14.777;2026-10-06;367550044;Katusice;;50.443097;14.777512;station;0.041
 Katzelsdorf Bahnhof;47.793;16.267;2026-10-23;1676761568;Katzelsdorf a.d. Leitha;8100284;47.792438;16.262767;station;0.297
-Kehl;49.030;11.014;2026-11-22;;;;;;;
+Kehl;49.030;11.014;2026-12-22;;;;;;;
 Kehlhof;47.572;9.170;2026-10-06;2507443665;Kehlhof;8506193;47.572330;9.169732;halt;0.008
-Kehlmünz;49.386;10.725;2026-11-22;;;;;;;
+Kehlmünz;49.386;10.725;2026-12-22;;;;;;;
 Kelkheim (Taunus) Bahnhof;50.137;8.448;2026-10-06;3230528172;Kelkheim;;50.137185;8.447726;station;0.001
 Kematen/Krems-Piberbach Bahnhof;48.113;14.203;2026-10-23;29056690;Kematen-Piberbach;8101607;48.113033;14.203133;station;0.020
-Kemmathen (b. Arberg);49.135;10.616;2026-11-22;;;;;;;
+Kemmathen (b. Arberg);49.135;10.616;2026-12-22;;;;;;;
 Kempen Bahnhof;51.368;6.425;2026-10-06;3528602039;Kempen (Niederrhein);8000409;51.367808;6.425359;station;0.056
 Kempenich Engeln Bf;50.425;7.157;2026-10-06;;;;;;;
 Kempten, Bahnhof St. Mang;47.708;10.326;2026-12-08;;;;;;;
@@ -1052,7 +1052,7 @@ Kerken Aldekerk Bahnhof;51.435;6.413;2026-12-08;;;;;;;
 Kerken Nieukerk Bahnhof;51.457;6.377;2026-12-08;;;;;;;
 Kerpen Buir Bf;50.862;6.574;2026-10-06;;;;;;;
 Kerpen Horrem Bf;50.916;6.713;2026-12-08;;;;;;;
-Ketteldorf;49.352;10.761;2026-11-22;;;;;;;
+Ketteldorf;49.352;10.761;2026-12-22;;;;;;;
 Kierspe, Bahnhof / ZOB;51.130;7.616;2026-10-06;7022421387;Kierspe;;51.130539;7.616307;station;0.076
 Kimpling;48.267;13.671;2026-10-06;423384343;Kimpling;;48.266643;13.670960;halt;0.002
 Kinheim-Ürzig, Bahnhof;49.996;7.004;2026-12-08;;;;;;;
@@ -1062,7 +1062,7 @@ Kirchen Bahnhof;47.905;8.674;2026-10-06;1618730556;Geisingen-Kirchen;;47.905109;
 Kirchhain-Anzefahr Bahnhof;50.845;8.860;2026-12-08;;;;;;;
 Kirchheimbol., Schlossg. Bf.;49.669;8.016;2026-10-06;;;;;;;
 Kirchheimbol.,Bf/Schlossg.;49.669;8.016;2026-12-14;;;;;;;
-Kirchlinteln;52.945;9.314;2026-11-22;;;;;;;
+Kirchlinteln;52.945;9.314;2026-12-22;14475711583;Kirchlinteln;8013655;52.943722;9.321637;halt;0.521
 Kladno-Rozdělov;50.132;14.067;2026-10-29;13168613323;Kladno-Rozdělov;;50.131811;14.067038;halt;0.008
 Kladno-Vrapice;50.166;14.154;2026-10-29;3904059274;Kladno-Vrapice;;50.166267;14.153910;halt;0.004
 Kladno-Švermov;50.161;14.115;2026-10-29;59662706;Kladno-Švermov;;50.161559;14.114923;halt;0.012
@@ -1070,11 +1070,11 @@ Klasterska Lhota;50.559;15.661;2026-10-06;243779555;Klášterská Lhota;;50.5585
 Klaus Bahnhof;47.308;9.625;2026-10-23;281519683;Klaus in Vorarlberg;8101100;47.308593;9.624467;halt;0.095
 Klaus in Vorarlberg;47.309;9.624;2026-10-06;281519683;Klaus in Vorarlberg;8101100;47.308593;9.624467;halt;0.042
 Kleineibstadt;50.296;10.373;2026-11-28;;;;;;;
-Kleinhabersdorf;49.368;10.678;2026-11-22;;;;;;;
-Kleinhaslach;49.378;10.710;2026-11-22;;;;;;;
+Kleinhabersdorf;49.368;10.678;2026-12-22;;;;;;;
+Kleinhaslach;49.378;10.710;2026-12-22;;;;;;;
 Kleinkötz, Bahnhof/Fa. AL-KO;48.412;10.288;2026-10-06;4703292072;Kleinkötz;;48.411845;10.288457;halt;0.003
-Kleinlellenfeld;49.110;10.638;2026-11-22;;;;;;;
-Kleinohrenbronn;49.143;10.431;2026-11-22;;;;;;;
+Kleinlellenfeld;49.110;10.638;2026-12-22;;;;;;;
+Kleinohrenbronn;49.143;10.431;2026-12-22;;;;;;;
 Kleneč;50.394;14.247;2026-10-29;293731390;Kleneč;;50.394222;14.246823;halt;0.014
 Klingnau;47.582;8.250;2026-10-06;2095964520;Klingnau;8516176;47.581643;8.250067;station;0.019
 Klokočov;49.738;17.770;2026-10-29;311809812;Klokočov;;49.737557;17.769543;halt;0.020
@@ -1086,7 +1086,7 @@ Knielingen Siemens;49.025;8.346;2026-10-06;269735124;Karlsruhe-Knielingen;801408
 Knittelsbach;49.047;10.354;2026-11-22;7494496065;Knittelsbach;;49.043429;10.357997;halt;0.466
 Koberno;50.228;17.699;2026-10-29;311850813;Koberno;;50.228021;17.699012;halt;0.006
 Kobylá nad Vidnavkou;50.338;17.125;2026-10-29;278989135;Kobylá nad Vidnavkou;;50.338262;17.125194;halt;0.007
-Koebenhavn Syd;55.652;12.516;2026-11-22;;;;;;;
+Koebenhavn Syd;55.652;12.516;2026-12-22;;;;;;;
 Koenigsmacker Metrich;49.403;6.295;2026-11-28;;;;;;;
 Kojatín;49.244;16.025;2026-10-29;249169998;Kojatín;;49.243920;16.024933;halt;0.017
 Kojetice u Prahy;50.237;14.499;2026-10-06;24684183;Kojetice u Prahy;;50.237318;14.499186;halt;0.013
@@ -1118,8 +1118,8 @@ Kožušany;49.540;17.250;2026-10-29;981698608;Kožušany;;49.540318;17.249994;ha
 Kraftsdorf;50.896;11.947;2026-11-28;;;;;;;
 Kraličky;49.486;17.181;2026-10-29;981698600;Kraličky;;49.486400;17.180951;halt;0.001
 Kralupy nad Vltavou-Minice;50.224;14.298;2026-10-29;4069828084;Kralupy nad Vltavou-Minice;;50.224481;14.297947;halt;0.005
-Krapfenau Aussiedlerh. Sindel;49.131;10.367;2026-11-22;;;;;;;
-Krapfenau Mitte;49.135;10.363;2026-11-22;;;;;;;
+Krapfenau Aussiedlerh. Sindel;49.131;10.367;2026-12-22;;;;;;;
+Krapfenau Mitte;49.135;10.363;2026-12-22;;;;;;;
 Kraslice;50.330;12.503;2026-10-06;6532116689;Kraslice;5476535;50.330631;12.502793;station;0.040
 Kraslice predmesti;50.312;12.519;2026-10-06;10294164368;Kraslice předměstí;5476525;50.311769;12.518842;station;0.009
 Kraslice-Pod vlekem;50.341;12.497;2026-10-06;13015944666;Kraslice-Pod vlekem;5476534;50.340181;12.497081;halt;0.050
@@ -1154,7 +1154,7 @@ Krzeszowice;50.131;19.633;2026-10-06;1661872853;Krzeszowice;5101863;50.130831;19
 Královice u Zlonic;50.260;14.068;2026-10-29;289754162;Královice u Zlonic;;50.259740;14.067925;halt;0.002
 Králíky zastávka;50.087;16.749;2026-10-29;276021543;Králíky zastávka;;50.086731;16.748672;halt;0.015
 Krásný Les bažantnice;50.931;15.109;2026-10-29;500637103;Krásný Les bažantnice;5454642;50.930811;15.108979;halt;0.004
-Kröttenbach;49.077;10.643;2026-11-22;;;;;;;
+Kröttenbach;49.077;10.643;2026-12-22;;;;;;;
 Ktova;50.528;15.248;2026-10-06;1841489532;Ktová;;50.527946;15.247682;halt;0.001
 Kuchl S-Bahn;47.626;13.142;2026-11-22;;;;;;;
 Kuks;50.396;15.885;2026-10-06;958755221;Kuks;;50.395913;15.884647;halt;0.007
@@ -1169,8 +1169,8 @@ Köln Gremberghoven Steinstr. S-Bahn;50.896;7.057;2026-10-06;;;;;;;
 Köln Lövenich Bf Lövenich;50.943;6.834;2026-10-06;;;;;;;
 Köln Porz Bf Porz;50.883;7.065;2026-12-08;;;;;;;
 Köln Wahn S-Bahn;50.858;7.079;2026-10-06;;;;;;;
-Königshofen (Heide) Dorfstr.;49.147;10.539;2026-11-22;;;;;;;
-Königshofen (Heide) Kirche;49.145;10.538;2026-11-22;;;;;;;
+Königshofen (Heide) Dorfstr.;49.147;10.539;2026-12-22;;;;;;;
+Königshofen (Heide) Kirche;49.145;10.538;2026-12-22;;;;;;;
 Königstein (Taunus)-Schneidhain Bahnhof;50.173;8.452;2026-12-08;;;;;;;
 Köstendorf Weng;47.937;13.175;2026-10-06;5514301261;Köstendorf Weng;8101108;47.936408;13.175100;halt;0.042
 Köstendorf Weng S-Bahn;47.936;13.175;2026-12-20;;;;;;;
@@ -1185,12 +1185,12 @@ Laarwald;52.625;6.758;2026-11-22;6757759997;Laarwald;;52.624978;6.757970;station
 Lage, Bahnhof;51.992;8.801;2026-10-06;2015926135;Lage (Lippe);8000215;51.991616;8.801330;station;0.031
 Laggenbeck, Bahnhof;52.265;7.782;2026-10-06;4147508389;Ibbenbüren-Laggenbeck;8003491;52.264787;7.781259;halt;0.027
 Laggenbeck, Bahnhof;52.265;7.781;2026-12-12;4147508389;Ibbenbüren-Laggenbeck;8003491;52.264787;7.781259;halt;0.022
-Lahnstein Oberlahnstein Bahnhof;50.300;7.604;2026-11-22;;;;;;;
+Lahnstein Oberlahnstein Bahnhof;50.300;7.604;2026-12-22;;;;;;;
 Lahntal-Caldern Bahnhof;50.853;8.670;2026-12-08;;;;;;;
 Lahntal-Goßfelden Bahnhof;50.868;8.738;2026-12-08;;;;;;;
 Lahntal-Sarnau Bahnhof;50.871;8.756;2026-10-06;3624025150;Lahntal-Sarnau;8005291;50.871099;8.755700;halt;0.038
 Lahntal-Sterzhausen Bahnhof;50.862;8.709;2026-12-08;;;;;;;
-Laibstadt Nord;49.101;11.133;2026-11-22;;;;;;;
+Laibstadt Nord;49.101;11.133;2026-12-22;;;;;;;
 Laibstadt Nord;49.102;11.133;2026-12-05;;;;;;;
 Laim;48.144;11.503;2026-10-06;2468901141;Laim;8020345;48.144497;11.502966;station;0.069
 Lambach Markt;48.094;13.870;2026-10-06;2500106749;Lambach Markt;8101223;48.094345;13.870113;halt;0.018
@@ -1201,13 +1201,13 @@ Lancken-Granitz Jagdschloß;54.376;13.620;2026-12-08;;;;;;;
 Lancut;50.081;22.228;2026-10-06;3535835440;Łańcut;5101932;50.081750;22.226396;station;0.087
 Langensteinbach Schießhüttenäcker;48.920;8.499;2026-10-06;3104169333;Langensteinbach Schießhüttenäcker;;48.920053;8.499402;halt;0.003
 Langensteinbach St. Barbara;48.910;8.500;2026-10-06;3104169335;Langensteinbach St. Barbara;;48.909699;8.499536;halt;0.004
-Langfurth Friedhof;49.106;10.455;2026-11-22;;;;;;;
-Langfurth Oberkemmather Str.;49.098;10.452;2026-11-22;;;;;;;
+Langfurth Friedhof;49.106;10.455;2026-12-22;;;;;;;
+Langfurth Oberkemmather Str.;49.098;10.452;2026-12-22;;;;;;;
 Langwiesen;47.683;8.662;2026-10-06;2351925301;Langwiesen;8503426;47.683468;8.662129;halt;0.014
 Lask;51.604;19.112;2026-10-06;1509858521;Łask;5101931;51.603743;19.111788;station;0.006
 Laubenheim, Bahnhof;49.961;8.314;2026-10-06;310093825;Mainz-Laubenheim;8003819;49.961155;8.314141;halt;0.002
-Laubenzedel Altes FWH;49.142;10.749;2026-11-22;;;;;;;
-Lauf a.d.Pegnitz Bahnhof links der Pegnitz;49.507;11.286;2026-11-22;;;;;;;
+Laubenzedel Altes FWH;49.142;10.749;2026-12-22;;;;;;;
+Lauf a.d.Pegnitz Bahnhof links der Pegnitz;49.507;11.286;2026-12-22;;;;;;;
 Laufen Bahnhof;48.223;8.918;2026-10-06;262387689;Albstadt-Laufen Ort;8029664;48.222631;8.917716;halt;0.009
 Lauterach;47.477;9.724;2026-10-06;3011462709;Lauterach;8100302;47.477670;9.724327;halt;0.029
 Lauterach Unterfeld;47.481;9.715;2026-10-06;10002117439;Lauterach Unterfeld;;47.480809;9.715720;halt;0.073
@@ -1220,10 +1220,10 @@ Leipzig Werkstättenstraße;51.341;12.456;2026-10-06;1741830094;Leipzig Werkstä
 Leithen Bahnhof;47.291;11.222;2026-10-23;32854154;Leithen;8100554;47.290781;11.222000;halt;0.014
 Lend;47.298;13.056;2026-10-06;3508434066;Lend;8100045;47.297514;13.055341;station;0.021
 Lend Bahnhof;47.298;13.054;2026-10-23;3508434066;Lend;8100045;47.297514;13.055341;station;0.077
-Lengenfeld b. Alesheim;49.006;10.872;2026-11-22;;;;;;;
+Lengenfeld b. Alesheim;49.006;10.872;2026-12-22;;;;;;;
 Lengwil;47.626;9.190;2026-10-06;263825561;Lengwil;8506196;47.626326;9.189651;station;0.094
-Lentersdorf;49.394;10.733;2026-11-22;;;;;;;
-Lentersheim;49.079;10.580;2026-11-22;;;;;;;
+Lentersdorf;49.394;10.733;2026-12-22;;;;;;;
+Lentersheim;49.079;10.580;2026-12-22;;;;;;;
 Leoben Lerchenfeld Bahnhof;47.385;15.114;2026-10-23;8435021931;Leoben Lerchenfeld;;47.385395;15.114165;halt;0.016
 Leonding;48.274;14.254;2026-10-06;3393246606;Leonding;8101075;48.274032;14.253854;halt;0.007
 Leonding Bahnhst;48.274;14.254;2026-12-20;;;;;;;
@@ -1265,7 +1265,7 @@ Linhartice;49.752;16.713;2026-10-29;660472461;Linhartice;;49.751929;16.712828;ha
 Linhartovy;50.136;17.614;2026-10-29;266913081;Linhartovy;;50.136434;17.614007;halt;0.004
 Linkenheim Schulzentrum;49.127;8.413;2026-10-06;3112635530;Linkenheim Schulzentrum;;49.127596;8.413560;tram_stop;0.017
 Linkenheim Süd;49.117;8.412;2026-10-06;3112635531;Linkenheim Süd;;49.116891;8.411561;station;0.033
-Linsenmühle;50.345;10.413;2026-11-22;;;;;;;
+Linsenmühle;50.345;10.413;2026-12-22;;;;;;;
 Lipova u Sluknova;50.995;14.358;2026-10-06;13016249682;Lipová u Šluknova;5456599;50.994666;14.358252;halt;0.010
 Lipová Lázně jeskyně;50.245;17.143;2026-10-29;277675904;Lipová Lázně jeskyně;;50.244637;17.143340;halt;0.003
 Lippstadt, Bustreff Bahnhof;51.671;8.350;2026-10-06;4310127539;Lippstadt;8000571;51.670688;8.348317;station;0.093
@@ -1324,8 +1324,8 @@ Lölldorf;49.172;10.443;2026-12-12;;;;;;;
 Lübben, Bahnhof;51.940;13.877;2026-10-06;2319615682;Lübben (Spreewald) / Lubin (Błota);8004010;51.940029;13.876531;station;0.062
 Lübbenau, Bahnhof;51.862;13.962;2026-10-06;2319624842;Lübbenau (Spreewald) / Lubnjow (Błota);8004012;51.862053;13.961166;station;0.070
 Lübeck-Moisling;53.837;10.630;2026-10-06;11396300884;Lübeck-Moisling;;53.837029;10.632079;halt;0.171
-Lüblow (Meckl) Gl. 1;53.418;11.461;2026-11-22;;;;;;;
-Lüblow (Meckl) Gl. 2;53.419;11.460;2026-11-22;;;;;;;
+Lüblow (Meckl) Gl. 1;53.418;11.461;2026-12-22;;;;;;;
+Lüblow (Meckl) Gl. 2;53.419;11.460;2026-12-22;;;;;;;
 Lüd., Bahnhof;51.220;7.629;2026-12-08;;;;;;;
 Lüd., Brügge Bahnhof;51.208;7.571;2026-12-08;;;;;;;
 MA-Käfertal, DB-Bahnhof;49.502;8.503;2026-10-06;;;;;;;
@@ -1346,7 +1346,7 @@ Malé Hoštice;49.932;17.946;2026-10-29;672597057;Malé Hoštice;;49.932196;17.9
 Malý Beranov;49.402;15.632;2026-10-29;427601188;Malý Beranov;;49.402325;15.631541;halt;0.008
 Malý Újezd;50.333;14.526;2026-10-29;14066046688;Malý Újezd;;50.333260;14.525980;halt;0.021
 Mankovice;49.636;17.876;2026-10-29;311318337;Mankovice;;49.635793;17.875648;halt;0.017
-Mannholz Ortsmitte;49.117;11.069;2026-11-22;;;;;;;
+Mannholz Ortsmitte;49.117;11.069;2026-12-22;;;;;;;
 Mansfeld Schleife;51.601;11.416;2026-10-06;1679559685;Mansfeld Schleife;;51.601335;11.415795;station;0.003
 Manzell, Bahnhof;47.664;9.429;2026-12-14;3992212958;Friedrichshafen-Manzell;8029165;47.664337;9.429129;station;0.001
 Marbach Bahnhof;48.384;9.422;2026-10-06;6502715652;Marbach;;48.383753;9.422214;station;0.010
@@ -1358,19 +1358,19 @@ Marienau Bahnhof;52.105;9.572;2026-10-06;11602943955;Marienau (Coppenbrügge);80
 Markersdorf Alte Mühle / Schreckenstein;50.930;12.851;2026-10-06;1766621320;Alte Mühle / Schreckenstein;;50.929803;12.850831;halt;0.001
 Markersdorf-Taura;50.927;12.854;2026-10-06;8394435453;Markersdorf-Taura;;50.926814;12.854261;station;0.001
 Markkleeberg-Gaschwitz;51.250;12.379;2026-10-06;1834231118;Markkleeberg-Gaschwitz;8011598;51.249706;12.379174;station;0.022
-Markt Berolzheim Friedhof;49.008;10.848;2026-11-22;;;;;;;
-Markt Berolzheim Kirchplatz;49.010;10.847;2026-11-22;;;;;;;
+Markt Berolzheim Friedhof;49.008;10.848;2026-12-22;;;;;;;
+Markt Berolzheim Kirchplatz;49.010;10.847;2026-12-22;;;;;;;
 Markt Berolzheim Schule;49.013;10.842;2026-11-28;;;;;;;
 Marktl Bahnhof;48.022;15.601;2026-10-23;1309470996;Marktl;8100576;48.021614;15.600499;halt;0.006
 Marktl Bahnhof;48.022;15.600;2026-11-01;1309470996;Marktl;8100576;48.021614;15.600499;halt;0.033
 Marktoberdorf Nord;47.790;10.616;2026-10-06;13523719977;Marktoberdorf Nord;8001622;47.789488;10.615531;halt;0.018
-Markttriebendorf;49.376;10.744;2026-11-22;;;;;;;
+Markttriebendorf;49.376;10.744;2026-12-22;;;;;;;
 Markvartice;50.772;14.346;2026-10-06;248088554;Markvartice;5456279;50.772229;14.346187;station;0.025
 Martinice u Velkého Meziříčí;49.370;16.044;2026-10-29;249235359;Martinice u Velkého Meziříčí;;49.370204;16.044044;halt;0.018
 Martiněves u Děčína;50.770;14.124;2026-10-29;5903396746;Martiněves u Děčína;5454339;50.770427;14.123769;halt;0.013
 Martiněves u Libochovic;50.380;14.141;2026-10-29;;;;;;;
-Massenbach B 13;49.063;10.936;2026-11-22;;;;;;;
-Matzmannsdorf Mitte;49.120;10.466;2026-11-22;;;;;;;
+Massenbach B 13;49.063;10.936;2026-12-22;;;;;;;
+Matzmannsdorf Mitte;49.120;10.466;2026-12-22;;;;;;;
 Mauer, Bahnhof;49.336;8.796;2026-10-06;1617569991;Mauer (bei Heidelberg);8014171;49.335792;8.795561;halt;0.005
 Mautern Bahnhof;47.397;14.836;2026-10-23;3549104176;Mautern im Liesingtal;8100125;47.396806;14.835748;station;0.019
 Mechernich Satzvey Bf;50.623;6.713;2026-12-08;;;;;;;
@@ -1379,8 +1379,8 @@ Meckenbeuren Kehlen, Bahnhof;47.683;9.548;2026-12-08;;;;;;;
 Meckenheim Lüftelberg Kottenforst Bf;50.662;7.023;2026-10-06;2588832663;Meckenheim Kottenforst;8003414;50.661889;7.022888;halt;0.059
 Medenec;50.429;13.130;2026-10-06;12857426649;Měděnec;;50.428540;13.129915;halt;0.027
 Medenec zastavka;50.427;13.108;2026-10-06;12857426648;Měděnec zastávka;;50.427210;13.107482;halt;0.013
-Meierndorf;49.145;10.502;2026-11-22;;;;;;;
-Meinheim Dorfplatz;49.029;10.813;2026-11-22;;;;;;;
+Meierndorf;49.145;10.502;2026-12-22;;;;;;;
+Meinheim Dorfplatz;49.029;10.813;2026-12-22;;;;;;;
 Meinheim Obere Brücke;49.028;10.810;2026-12-12;;;;;;;
 Meinheim Obere Brücke;49.029;10.810;2026-11-22;;;;;;;
 Mellenbach, Verkehrszentrale;50.604;11.135;2026-10-06;;;;;;;
@@ -1389,8 +1389,8 @@ Melsungen-Schwarzenberg;51.146;9.561;2026-10-06;11265330138;Melsungen-Schwarzenb
 Menden, Lendringsen Bahnhof;51.410;7.826;2026-12-08;;;;;;;
 Menden, Lendringsen Bahnhof;51.410;7.827;2026-12-12;;;;;;;
 Mergelstetten Bahnhof;48.653;10.161;2026-10-06;1323505156;Heidenheim-Mergelstetten;8029703;48.653213;10.160925;station;0.009
-Merkendorf Hauptstr.;49.201;10.700;2026-11-22;;;;;;;
-Merkendorf Schule;49.207;10.702;2026-11-22;;;;;;;
+Merkendorf Hauptstr.;49.201;10.700;2026-12-22;;;;;;;
+Merkendorf Schule;49.207;10.702;2026-12-22;;;;;;;
 Merklingen Bahnhof;48.521;9.741;2026-12-14;4549139114;Merklingen – Schwäbische Alb;;48.521132;9.741003;station;0.039
 Mesice u Prahy;50.204;14.514;2026-10-06;7833572781;Měšice u Prahy;;50.204651;14.513532;station;0.076
 Mesum, Bahnhof;52.223;7.486;2026-12-12;4147508391;Rheine-Mesum;8004000;52.223181;7.485547;halt;0.007
@@ -1398,7 +1398,7 @@ Mesum, Bahnhof;52.224;7.485;2026-10-06;4147508391;Rheine-Mesum;8004000;52.223181
 Methler, Bahnhof;51.567;7.613;2026-12-12;671695550;Kamen-Methler;8003169;51.567469;7.613231;halt;0.016
 Methler, Bahnhof;51.568;7.613;2026-10-06;671695550;Kamen-Methler;8003169;51.567469;7.613231;halt;0.016
 Metz Ville;49.109;6.178;2026-12-08;;;;;;;
-Metzlesberg;49.156;10.365;2026-11-22;;;;;;;
+Metzlesberg;49.156;10.365;2026-12-22;;;;;;;
 Mezihoří;49.703;16.742;2026-10-29;302107252;Mezihoří;;49.703304;16.742034;halt;0.003
 Meßkirch Bahnhof;47.995;9.116;2026-10-06;8533658425;Meßkirch;;47.995199;9.116113;halt;0.047
 Miedzyzdroje;53.924;14.455;2026-10-06;1316021439;Międzyzdroje;5100252;53.924126;14.454579;halt;0.016
@@ -1441,20 +1441,20 @@ Mudersbach Niederschelderhütte Bahnhof Niederschelden;50.839;7.965;2026-12-08;;
 Mukačevo;48.429;22.712;2026-10-23;9697526203;Мукачево;2218070;48.429324;22.711974;station;0.015
 Mulsum, Bahnhof;53.499;9.305;2026-10-06;1811438339;Mulsum-Essel;;53.498885;9.307804;halt;0.195
 Museumsbf. Anlage Mitte;51.512;14.648;2026-10-06;;;;;;;
-Mutschach;49.079;10.347;2026-11-22;;;;;;;
+Mutschach;49.079;10.347;2026-12-22;;;;;;;
 Mutějovice zastávka;50.187;13.703;2026-10-29;12857227218;Mutějovice zastávka;;50.187497;13.702530;halt;0.007
 Mutěnice zastávka;48.912;17.027;2026-10-29;5288073795;Mutěnice zastávka;;48.912076;17.026713;halt;0.006
 Myslechovice;49.677;17.049;2026-10-29;256086426;Myslechovice;;49.676977;17.048800;halt;0.023
-Mägdesprung (Harzgerode) (Bus);51.670;11.132;2026-11-22;;;;;;;
+Mägdesprung (Harzgerode) (Bus);51.670;11.132;2026-12-22;;;;;;;
 Mírovka;49.579;15.619;2026-10-29;445574935;Mírovka;;49.579429;15.618490;halt;0.002
 Möhlin;47.562;7.834;2026-10-06;3080746021;Möhlin;8500302;47.561690;7.833337;station;0.044
 Mönchengladbach Herrath Bf;51.104;6.369;2026-12-08;;;;;;;
 Mönchengladbach Wickrath Bf;51.132;6.410;2026-12-08;;;;;;;
-Mönchsroth Kirche;49.020;10.358;2026-11-22;;;;;;;
-Mönchsroth Siedlung;49.023;10.362;2026-11-22;;;;;;;
+Mönchsroth Kirche;49.020;10.358;2026-12-22;;;;;;;
+Mönchsroth Siedlung;49.023;10.362;2026-12-22;;;;;;;
 Mörfelden-Walldorf-Mörfelden Bahnhof;49.979;8.566;2026-12-08;;;;;;;
 Mörfelden-Walldorf-Walldorf Bahnhof;50.001;8.581;2026-12-08;;;;;;;
-Mörsach;49.147;10.675;2026-11-22;;;;;;;
+Mörsach;49.147;10.675;2026-12-22;;;;;;;
 Mörsch Am Hang;48.957;8.285;2026-10-06;3111110599;Mörsch Am Hang;;48.956535;8.285483;tram_stop;0.001
 Mörsch Bach-West;48.959;8.284;2026-10-06;3111110600;Mörsch Bach West;;48.958944;8.283985;tram_stop;0.001
 Mörsch Merkurstraße;48.953;8.291;2026-10-06;3111110601;Mörsch Merkurstraße;;48.953156;8.291302;tram_stop;0.001
@@ -1511,17 +1511,17 @@ Nettetal Breyell Bf;51.294;6.243;2026-12-08;;;;;;;
 Netřeba;50.260;14.422;2026-10-29;60301326;Netřeba;;50.260081;14.422252;halt;0.012
 Neu-Anspach-Hausen-Arnsbach Hausen (Ts) Bf;50.308;8.507;2026-12-08;;;;;;;
 Neu-Isenburg-Zeppelinheim Bahnhof;50.036;8.605;2026-12-08;;;;;;;
-Neu-Ulm S-Bahnhalt Finn. Str.;48.390;10.026;2026-11-22;;;;;;;
-Neu-Ulm S-Bahnhalt Gerlenhofen;48.351;10.037;2026-11-22;;;;;;;
+Neu-Ulm S-Bahnhalt Finn. Str.;48.390;10.026;2026-12-22;;;;;;;
+Neu-Ulm S-Bahnhalt Gerlenhofen;48.351;10.037;2026-12-22;;;;;;;
 Neubruck;49.343;10.682;2026-11-22;;;;;;;
 Neubruck;49.344;10.682;2026-12-12;;;;;;;
 Neudorf;48.009;16.938;2026-11-01;410869590;Neudorf / Novo Selo;8100388;48.008846;16.938264;halt;0.034
 Neudorf (Erzgeb), Vierenstr;50.467;12.968;2026-12-08;;;;;;;
-Neudorf (b. Dietenhofen);49.417;10.675;2026-11-22;;;;;;;
+Neudorf (b. Dietenhofen);49.417;10.675;2026-12-22;;;;;;;
 Neudorf, Kretscham;50.468;12.986;2026-12-08;;;;;;;
 Neudörfl Bahnhof;47.794;16.301;2026-10-23;5054207269;Neudörfl;;47.793742;16.300696;station;0.001
-Neuendettelsau Krankenhaus;49.294;10.791;2026-11-22;;;;;;;
-Neuendettelsau Schulzentrum;49.291;10.782;2026-11-22;;;;;;;
+Neuendettelsau Krankenhaus;49.294;10.791;2026-12-22;;;;;;;
+Neuendettelsau Schulzentrum;49.291;10.782;2026-12-22;;;;;;;
 Neuenhaus;52.502;6.970;2026-10-06;1983651284;Neuenhaus;;52.501894;6.970007;station;0.002
 Neuenrade, Küntrop Bf.;51.293;7.814;2026-10-06;662856514;Neuenrade-Küntrop;8003470;51.293475;7.815368;halt;0.064
 Neuenrade, Küntrop Bf.;51.293;7.815;2026-12-12;662856514;Neuenrade-Küntrop;8003470;51.293475;7.815368;halt;0.041
@@ -1533,7 +1533,7 @@ Neuhof Bahnhof;50.454;9.620;2026-10-06;444344279;Neuhof (Kreis Fulda);;50.453576
 Neukirchen b.Lambach;48.095;13.832;2026-10-06;29056884;Neukirchen bei Lambach;8101088;48.095220;13.832957;halt;0.064
 Neumarkt Bahnhof;47.073;14.415;2026-12-20;;;;;;;
 Neumarkt Bahnhof;47.074;14.415;2026-11-29;;;;;;;
-Neumühle (Weihenz.) Sägewerk;49.355;10.619;2026-11-22;;;;;;;
+Neumühle (Weihenz.) Sägewerk;49.355;10.619;2026-12-22;;;;;;;
 Neumünster-Einfeld;54.130;9.998;2026-12-08;;;;;;;
 Neuměřice;50.241;14.218;2026-10-29;886671499;Neuměřice;;50.240557;14.217932;halt;0.002
 Neuratting;48.227;13.374;2026-10-06;369222078;Neuratting;8101288;48.227222;13.373663;halt;0.020
@@ -1541,23 +1541,23 @@ Neureut Adolf-Ehrmann-Bad;49.051;8.385;2026-10-06;3112374785;Neureut Kirchfeld;;
 Neureut Bärenweg;49.047;8.379;2026-12-08;;;;;;;
 Neureut Welschneureuter Straße;49.045;8.374;2026-12-08;;;;;;;
 Neuschweizerthal;50.937;12.848;2026-10-06;1015563613;Neuschweizerthal;;50.937089;12.848401;halt;0.001
-Neuses (b. Dürrwangen);49.105;10.351;2026-11-22;;;;;;;
+Neuses (b. Dürrwangen);49.105;10.351;2026-12-22;;;;;;;
 Neuss Norf Bf;51.161;6.731;2026-10-06;;;;;;;
 Neustadt (Hessen) Bahnhof;50.850;9.121;2026-12-08;;;;;;;
-Neustädtlein;49.056;10.345;2026-11-22;;;;;;;
+Neustädtlein;49.056;10.345;2026-12-22;;;;;;;
 Neuwied Engers Bahnhof;50.426;7.547;2026-12-15;;;;;;;
-Nidda-Borsdorf Bahnhof;50.429;8.975;2026-11-22;;;;;;;
+Nidda-Borsdorf Bahnhof;50.429;8.975;2026-12-22;;;;;;;
 Nidda-Ober-Widdersheim Häuserhof Bahnhof;50.419;8.939;2026-12-08;;;;;;;
 Niddatal-Assenheim Bahnhof;50.305;8.813;2026-12-08;;;;;;;
 Nidderau-Heldenbergen Nidderau Bahnhof;50.231;8.880;2026-12-08;;;;;;;
 Nidderau-Ostheim Bahnhof;50.220;8.903;2026-12-08;;;;;;;
 Niebüll Autoverladung;54.785;8.836;2026-10-06;779724927;Niebüll;8004343;54.789282;8.834669;station;0.530
 Niederglatt ZH;47.487;8.503;2026-10-06;1329658757;Niederglatt ZH;8503313;47.487477;8.503190;station;0.009
-Niederhofen (WUG) Mitte;49.040;11.028;2026-11-22;;;;;;;
-Niederhofen (WUG) Sportplatz;49.041;11.026;2026-11-22;;;;;;;
-Niederlauer Industriestraße;50.294;10.186;2026-11-22;;;;;;;
-Niederlauer Obertorstraße;50.293;10.179;2026-11-22;;;;;;;
-Niederlauer Rathaus;50.296;10.179;2026-11-22;;;;;;;
+Niederhofen (WUG) Mitte;49.040;11.028;2026-12-22;;;;;;;
+Niederhofen (WUG) Sportplatz;49.041;11.026;2026-12-22;;;;;;;
+Niederlauer Industriestraße;50.294;10.186;2026-12-22;;;;;;;
+Niederlauer Obertorstraße;50.293;10.179;2026-12-22;;;;;;;
+Niederlauer Rathaus;50.296;10.179;2026-12-22;;;;;;;
 Niedermendig Mendig Bahnhof;50.370;7.290;2026-12-08;;;;;;;
 Niederwillingen (Bushaltestelle);50.772;11.034;2026-10-06;13533230900;Niederwillingen;8016284;50.775445;11.038552;halt;0.490
 Niederzier, Selhausen (Ort);50.864;6.436;2026-12-08;;;;;;;
@@ -1593,23 +1593,23 @@ Náměšť na Hané;49.598;17.070;2026-10-29;256207631;Náměšť na Hané;;49.5
 Níhov;49.337;16.271;2026-10-29;5252531506;Níhov;;49.336581;16.270570;halt;0.022
 Nötsch Bahnhof;46.589;13.626;2026-10-23;4549640199;Nötsch;8101284;46.588643;13.625570;station;0.018
 Nüziders;47.171;9.794;2026-10-06;890494632;Nüziders;;47.170905;9.794010;halt;0.040
-Oberahorn Aussiedlerhof;49.180;10.392;2026-11-22;;;;;;;
-Oberahorn Ort;49.179;10.403;2026-11-22;;;;;;;
+Oberahorn Aussiedlerhof;49.180;10.392;2026-12-22;;;;;;;
+Oberahorn Ort;49.179;10.403;2026-12-22;;;;;;;
 Obererbach (b. Altenkirchen) Obererbach Bahnhof;50.720;7.659;2026-10-06;298646976;Obererbach;8004527;50.719681;7.659504;halt;0.026
 Oberglatt ZH;47.470;8.511;2026-10-06;1327631013;Oberglatt;8503312;47.470417;8.510537;station;0.025
 Oberhochstatt Unteres Dorf;49.032;11.044;2026-11-22;;;;;;;
 Oberhochstatt Unteres Dorf;49.033;11.044;2026-12-12;;;;;;;
 Oberhofen-Zell am Moos;47.959;13.301;2026-10-06;6422856002;Oberhofen-Zell am Moos;8101103;47.959067;13.301961;halt;0.044
-Oberkemmathen Mitte;49.103;10.434;2026-11-22;;;;;;;
-Oberkönigshofen;49.136;10.525;2026-11-22;;;;;;;
+Oberkemmathen Mitte;49.103;10.434;2026-12-22;;;;;;;
+Oberkönigshofen;49.136;10.525;2026-12-22;;;;;;;
 Obermichelbach/Wittelshof. Ort;49.062;10.436;2026-11-22;;;;;;;
 Obermichelbach/Wittelshof. Ort;49.062;10.437;2026-12-12;;;;;;;
-Obermögersheim Kirche;49.060;10.658;2026-11-22;;;;;;;
-Obermögersheim Sigelgasse;49.056;10.658;2026-11-22;;;;;;;
-Obermühle (b. Ornbau);49.163;10.645;2026-11-22;;;;;;;
-Oberschwaningen Ortsmitte;49.093;10.627;2026-11-22;;;;;;;
+Obermögersheim Kirche;49.060;10.658;2026-12-22;;;;;;;
+Obermögersheim Sigelgasse;49.056;10.658;2026-12-22;;;;;;;
+Obermühle (b. Ornbau);49.163;10.645;2026-12-22;;;;;;;
+Oberschwaningen Ortsmitte;49.093;10.627;2026-12-22;;;;;;;
 Oberschöna, Bf Frankenstein;50.903;13.228;2026-12-08;;;;;;;
-Oberschönbronn;49.187;10.460;2026-11-22;;;;;;;
+Oberschönbronn;49.187;10.460;2026-12-22;;;;;;;
 Obersdorf Bahnhof;48.362;16.517;2026-10-23;4140103589;Obersdorf;8101317;48.362357;16.516701;halt;0.000
 Obertrattnach-Markt Hofkirchen;48.246;13.767;2026-10-06;385487769;Obertrattnach-Markt Hofkirchen;;48.246069;13.766839;halt;0.014
 Oberzent-Kailbach Bahnhof;49.539;9.078;2026-10-06;14143268487;Oberzent-Kailbach;8003144;49.539591;9.077720;halt;0.020
@@ -1643,7 +1643,7 @@ Opfenried;49.049;10.573;2026-11-22;;;;;;;
 Opfenried;49.049;10.574;2026-12-12;;;;;;;
 Opoczno Poludnie;51.359;20.232;2026-10-06;3138262522;Opoczno Południe;;51.359183;20.232438;station;0.090
 Orel;49.915;15.842;2026-10-29;11245507836;Orel;;49.914524;15.842153;halt;0.018
-Ornbau Ortsmitte;49.177;10.657;2026-11-22;;;;;;;
+Ornbau Ortsmitte;49.177;10.657;2026-12-22;;;;;;;
 Ortenberg-Effolderbach Bahnhof;50.338;9.008;2026-12-08;;;;;;;
 Oslavička;49.319;15.967;2026-10-29;249168576;Oslavička;;49.319000;15.966793;halt;0.003
 Osová Bítýška;49.330;16.169;2026-10-29;5294424890;Osová Bítýška;;49.329753;16.168124;halt;0.049
@@ -1655,7 +1655,7 @@ Ostrava-Kunčičky;49.809;18.297;2026-10-29;3259758512;Ostrava-Kunčičky;;49.80
 Ostravice zastávka;49.551;18.380;2026-10-29;3277300873;Ostravice zastávka;;49.550411;18.380449;halt;0.017
 Otradovice;50.206;14.746;2026-10-29;3123196720;Otradovice;;50.206060;14.746132;halt;0.009
 Otrokovice-Trávníky;49.200;17.547;2026-10-29;12485035679;Otrokovice-Trávníky;;49.200397;17.546335;halt;0.020
-Ottelmannshausen;50.333;10.478;2026-11-22;;;;;;;
+Ottelmannshausen;50.333;10.478;2026-12-22;;;;;;;
 Otterbach, Bahnhof;49.484;7.729;2026-10-06;311371489;Lampertsmühle-Otterbach;8003504;49.483618;7.729423;station;0.028
 Ottersberg(b Bremen) Bahnhof (Nord);53.097;9.132;2026-12-08;;;;;;;
 Ovčáry;50.254;14.614;2026-10-29;5685838372;Ovčáry;;50.253651;14.614411;halt;0.022
@@ -1666,7 +1666,7 @@ PW-Hausberge, Porta Bahnhof;52.244;8.921;2026-12-08;;;;;;;
 Pabianice;51.661;19.325;2026-10-06;7164421348;Pabianice;5100188;51.660930;19.324976;station;0.009
 Pallien, Bahnhof Pallien;49.764;6.630;2026-12-01;;;;;;;
 Pansky;50.948;14.464;2026-10-06;3203687679;Panský;5456489;50.948363;14.463032;station;0.055
-Papiermühle (b. Weihenzell);49.351;10.631;2026-11-22;;;;;;;
+Papiermühle (b. Weihenzell);49.351;10.631;2026-12-22;;;;;;;
 Paradies (Hettstedt);51.623;11.532;2026-10-06;1931184083;Paradies;;51.623240;11.531587;halt;0.006
 Pardubice centrum;50.032;15.773;2026-10-06;11688526513;Pardubice centrum;;50.031591;15.772637;halt;0.022
 Pardubice závodiště;50.024;15.751;2026-10-29;246568072;Pardubice závodiště;;50.024322;15.751015;halt;0.003
@@ -1681,7 +1681,7 @@ Peklo nad Zdobnicí;50.122;16.306;2026-10-29;308721581;Peklo nad Zdobnicí;;50.1
 Pernitz Ortmann Bahnhof;47.893;15.980;2026-11-22;;;;;;;
 Pertoltice pod Ralskem;50.678;14.718;2026-10-06;306513533;Pertoltice pod Ralskem;5457179;50.677333;14.718275;halt;0.030
 Pesnica;46.609;15.680;2026-11-08;5682631227;Pesnica;;46.609439;15.680572;station;0.009
-Petersdorf;49.360;10.652;2026-11-22;;;;;;;
+Petersdorf;49.360;10.652;2026-12-22;;;;;;;
 Peterskirchen;48.234;13.549;2026-10-06;2653810951;Peterskirchen;8101399;48.233868;13.549391;halt;0.026
 Petrkov;49.576;15.553;2026-10-29;272428111;Petrkov;;49.576175;15.552752;halt;0.020
 Petrov n.Des.zast. z;50.005;17.043;2026-10-29;;;;;;;
@@ -1717,7 +1717,7 @@ Podhradní Lhota;49.432;17.797;2026-10-29;13075122297;Podhradní Lhota;;49.43188
 Podnart;46.294;14.258;2026-12-12;834660508;Podnart;7900049;46.294056;14.258344;station;0.022
 Pohledští Dvořáci;49.610;15.614;2026-10-29;5294283901;Pohledští Dvořáci;;49.610023;15.614067;halt;0.013
 Pohleď;49.651;15.456;2026-10-29;5299058688;Pohleď;;49.651087;15.456210;halt;0.003
-Pohlheim-Garbenteich Bahnhof;50.540;8.745;2026-11-22;;;;;;;
+Pohlheim-Garbenteich Bahnhof;50.540;8.745;2026-12-22;;;;;;;
 Pohoří;50.292;16.079;2026-10-29;280292079;Pohoří;;50.291575;16.078812;halt;0.023
 Polanka nad Odrou;49.779;18.190;2026-10-29;3268545283;Polanka nad Odrou;;49.778984;18.189991;halt;0.022
 Polerady nad Labem;50.205;14.610;2026-10-29;9500661690;Polerady nad Labem;;50.204749;14.609982;halt;0.017
@@ -1766,7 +1766,7 @@ Puch bei Hallein;47.713;13.091;2026-10-06;2647508857;Puch bei Hallein;8101406;47
 Pulawy Miasto;51.427;21.985;2026-10-06;3457368094;Puławy Miasto;;51.427785;21.984232;halt;0.115
 Pulheim Stommeln Bf;51.018;6.752;2026-12-08;;;;;;;
 Pulling;48.365;11.704;2026-10-06;2499425075;Pulling (bei Freising);8004900;48.363352;11.707112;halt;0.299
-Pyras Mitte;49.148;11.218;2026-11-22;;;;;;;
+Pyras Mitte;49.148;11.218;2026-12-22;;;;;;;
 Páleček;50.291;14.030;2026-10-29;292545445;Páleček;;50.290908;14.029441;halt;0.029
 Pöndorf;47.987;13.356;2026-10-06;206113985;Pöndorf;8101101;47.986606;13.355921;halt;0.020
 Püsselbüren, Esch Bahnhof;52.300;7.657;2026-12-08;;;;;;;
@@ -1805,22 +1805,22 @@ Ravensburg Weißenau, Bahnhof;47.766;9.595;2026-12-08;;;;;;;
 Ravensburg Weißenau, Bahnhof;47.766;9.594;2026-12-12;;;;;;;
 Rawicz;51.609;16.840;2026-10-06;1773651785;Rawicz;;51.609250;16.839439;station;0.079
 Raškov;50.040;16.913;2026-10-29;249487173;Raškov;;50.040295;16.912667;halt;0.006
-Reckersdorf;49.348;10.684;2026-11-22;;;;;;;
+Reckersdorf;49.348;10.684;2026-12-22;;;;;;;
 Rees Haldern Bahnhof;51.772;6.456;2026-12-08;;;;;;;
 Rees Millingen Bf/Hauptstraße;51.809;6.398;2026-12-08;;;;;;;
 Rehfeld (EE), Bahnhof;51.580;13.153;2026-10-06;364673115;Rehfeld (b Falkenberg/Elster);8023411;51.579745;13.153866;station;0.036
 Reichelsheim (Wetterau)-Beienheim Bahnhof;50.359;8.821;2026-12-08;;;;;;;
 Reichelsheim (Wetterau)-Weckesheim Bahnhof;50.360;8.843;2026-12-08;;;;;;;
-Reichenau;49.192;10.507;2026-11-22;;;;;;;
+Reichenau;49.192;10.507;2026-12-22;;;;;;;
 Reichenbach Kurpark;48.919;8.473;2026-10-06;3104169336;Reichenbach Kurpark;;48.918808;8.473066;halt;0.019
-Reisach (b. Höttingen);49.093;11.039;2026-11-22;;;;;;;
+Reisach (b. Höttingen);49.093;11.039;2026-12-22;;;;;;;
 Reiskirchen-Saasen Bahnhof;50.594;8.882;2026-12-08;;;;;;;
 Reith b. S. Bahnhof;47.301;11.201;2026-11-22;;;;;;;
 Rejowiec;51.118;23.239;2026-10-06;2172404544;Rejowiec;;51.117695;23.238344;station;0.065
 Remagen Oberwinter Bahnhof;50.611;7.208;2026-12-08;;;;;;;
 Repov;50.407;14.956;2026-10-06;980578973;Řepov;;50.406894;14.955557;halt;0.005
-Reuth (b.Neuendettelsau) Mitte;49.285;10.817;2026-11-22;;;;;;;
-Reuth unter Neuhaus;49.087;11.095;2026-11-22;;;;;;;
+Reuth (b.Neuendettelsau) Mitte;49.285;10.817;2026-12-22;;;;;;;
+Reuth unter Neuhaus;49.087;11.095;2026-12-22;;;;;;;
 Rheinberg Millingen Bahnhof;51.560;6.556;2026-12-08;;;;;;;
 Ried im Traunkreis Wiesmühle Bahnhst;48.022;14.044;2026-11-22;;;;;;;
 Riem;48.143;11.679;2026-10-06;2472241431;Riem;8004160;48.143969;11.677772;station;0.113
@@ -1858,8 +1858,8 @@ Rozstání;49.728;16.731;2026-10-29;302105708;Rozstání;;49.728385;16.730816;ha
 Roztoky u Jilemnice;50.555;15.490;2026-10-06;306080499;Roztoky u Jilemnice;;50.554540;15.490065;station;0.009
 Roztoky-Žalov;50.168;14.365;2026-10-29;5678344754;Roztoky-Žalov;;50.167991;14.364761;halt;0.019
 Rtyně nad Bílinou;50.602;13.913;2026-10-29;4006336531;Rtyně nad Bílinou;5454739;50.601637;13.912446;halt;0.027
-Ruffenhofen Limeseum;49.045;10.488;2026-11-22;;;;;;;
-Ruffenhofen Ort;49.050;10.469;2026-11-22;;;;;;;
+Ruffenhofen Limeseum;49.045;10.488;2026-12-22;;;;;;;
+Ruffenhofen Ort;49.050;10.469;2026-12-22;;;;;;;
 Runkel-Kerkerbach Bahnhof;50.402;8.136;2026-12-08;;;;;;;
 Ruprechtice;50.625;16.268;2026-10-29;25284046;Ruprechtice;;50.624785;16.268817;halt;0.052
 Rusova;50.450;13.169;2026-10-06;12857426650;Rusová;5453889;50.450258;13.168725;halt;0.034
@@ -1868,15 +1868,15 @@ Rybná nad Zdobnicí;50.127;16.343;2026-10-29;359094827;Rybná nad Zdobnicí;;50
 Rybník;48.649;14.432;2026-11-01;4616899143;Rybník;5475232;48.649566;14.431679;station;0.017
 Rychnov n.K. zast.;50.166;16.271;2026-10-29;;;;;;;
 Rynoltice;50.787;14.827;2026-10-06;280900379;Rynoltice;5455222;50.787001;14.826685;station;0.019
-Röckingen Am Binsenbuck;49.055;10.565;2026-11-22;;;;;;;
-Röckingen Mitte;49.056;10.558;2026-11-22;;;;;;;
+Röckingen Am Binsenbuck;49.055;10.565;2026-12-22;;;;;;;
+Röckingen Mitte;49.056;10.558;2026-12-22;;;;;;;
 Rödelmaier Burgstr. 17;50.320;10.274;2026-11-28;;;;;;;
 Rödelmaier Rheinfeldsh. Str.;50.320;10.277;2026-11-28;;;;;;;
-Röshof;49.347;10.567;2026-11-22;;;;;;;
-Röttenbach (b. Bechhofen);49.136;10.576;2026-11-22;;;;;;;
-Rüdesheim (Rhein)-Assmannshausen Bahnhof;49.985;7.867;2026-11-22;;;;;;;
-Rügland Gemeindeverwaltung;49.400;10.593;2026-11-22;;;;;;;
-Rügland Kirche;49.400;10.586;2026-11-22;;;;;;;
+Röshof;49.347;10.567;2026-12-22;;;;;;;
+Röttenbach (b. Bechhofen);49.136;10.576;2026-12-22;;;;;;;
+Rüdesheim (Rhein)-Assmannshausen Bahnhof;49.985;7.867;2026-12-22;;;;;;;
+Rügland Gemeindeverwaltung;49.400;10.593;2026-12-22;;;;;;;
+Rügland Kirche;49.400;10.586;2026-12-22;;;;;;;
 Rümlang;47.454;8.533;2026-10-06;1321840643;Rümlang;8503311;47.454068;8.532678;station;0.007
 Rüppurr Battstraße;48.965;8.405;2026-10-06;3109314615;Rüppurr Battstraße;;48.965176;8.404822;station;0.008
 Rüppurr Ostendorfplatz, Karlsruhe;48.976;8.407;2026-10-06;;;;;;;
@@ -1895,24 +1895,24 @@ S-Sw-Schieder, Bf/SchiederSee;51.922;9.150;2026-10-06;;;;;;;
 SZ-Bad, Bahnhof;52.050;10.372;2026-12-08;;;;;;;
 SZ-Thiede, Bahnhof;52.180;10.494;2026-12-08;;;;;;;
 Saal (Saale) Marienstraße;50.315;10.357;2026-11-28;;;;;;;
-Sachsbach;49.182;10.524;2026-11-22;;;;;;;
+Sachsbach;49.182;10.524;2026-12-22;;;;;;;
 Sadova;50.296;15.694;2026-10-06;272580664;Sadová;;50.295382;15.693775;station;0.026
-Salz Blauten;50.304;10.210;2026-11-22;;;;;;;
-Salz Grasbergstraße;50.308;10.214;2026-11-22;;;;;;;
-Salz Hangstraße;50.305;10.212;2026-11-22;;;;;;;
-Salz Mühlbacher Str.;50.311;10.214;2026-11-22;;;;;;;
-Salz Saaleblick;50.309;10.213;2026-11-22;;;;;;;
-Salz VR-Bank;50.310;10.210;2026-11-22;;;;;;;
+Salz Blauten;50.304;10.210;2026-12-22;;;;;;;
+Salz Grasbergstraße;50.308;10.214;2026-12-22;;;;;;;
+Salz Hangstraße;50.305;10.212;2026-12-22;;;;;;;
+Salz Mühlbacher Str.;50.311;10.214;2026-12-22;;;;;;;
+Salz Saaleblick;50.309;10.213;2026-12-22;;;;;;;
+Salz VR-Bank;50.310;10.210;2026-12-22;;;;;;;
 Salzburg Kasern;47.839;13.065;2026-10-06;6863284028;Salzburg Kasern;8101113;47.839015;13.065283;halt;0.016
 Salzburg Liefering S-Bahn;47.824;13.001;2026-11-22;;;;;;;
 Salzburg Parsch;47.799;13.073;2026-10-06;2647493743;Salzburg Parsch;8101481;47.799194;13.073066;halt;0.001
-Sammenheim;49.054;10.751;2026-11-22;;;;;;;
+Sammenheim;49.054;10.751;2026-12-22;;;;;;;
 San Candido, Stazione di San Candido;46.733;12.272;2026-11-22;;;;;;;
 Sande(Kr Friesland);53.490;8.032;2026-12-08;;;;;;;
 Sandhagen (Kr LRO);54.053;11.740;2026-10-06;5260051854;Sandhagen (b Bad Doberan);8027120;54.052653;11.740363;halt;0.014
 Sandkrug(Hatten) Bahnhof;53.054;8.256;2026-12-14;;;;;;;
 Sankt Augustin Menden Bf;50.780;7.150;2026-12-15;1840058461;Sankt Augustin - Menden;8003966;50.779685;7.149583;station;0.026
-Sankt Ulrich (b. Feuchtwangen);49.157;10.354;2026-11-22;;;;;;;
+Sankt Ulrich (b. Feuchtwangen);49.157;10.354;2026-12-22;;;;;;;
 Sarovcova Lhota;50.408;15.561;2026-10-06;306045541;Šárovcova Lhota;;50.407851;15.560800;halt;0.013
 Satu Mare;47.795;22.893;2026-11-01;9555790979;Satu Mare;5345452;47.795223;22.893128;station;0.015
 Sauldorf;47.944;9.095;2026-10-06;8806695283;Sauldorf;;47.944482;9.094652;halt;0.012
@@ -1931,17 +1931,17 @@ Schierke Schierke Gleis 2;51.765;10.678;2026-10-06;2076074987;Schierke;8059822;5
 Schlattingen;47.667;8.770;2026-10-06;2475106740;Schlattingen;8503429;47.666845;8.770277;station;0.027
 Schlins Bahnhof;47.195;9.690;2026-10-23;3009852418;Schlins-Beschling;8101543;47.194859;9.690610;halt;0.066
 Schlins-Beschling;47.195;9.691;2026-10-06;3009852418;Schlins-Beschling;8101543;47.194859;9.690610;halt;0.008
-Schlungenhof Laubenzedler Str.;49.128;10.750;2026-11-22;;;;;;;
-Schmalach;49.362;10.555;2026-11-22;;;;;;;
+Schlungenhof Laubenzedler Str.;49.128;10.750;2026-12-22;;;;;;;
+Schmalach;49.362;10.555;2026-12-22;;;;;;;
 Schmalwiesen;49.046;10.952;2026-11-28;;;;;;;
-Schmalzmühle;49.036;10.550;2026-11-22;;;;;;;
+Schmalzmühle;49.036;10.550;2026-12-22;;;;;;;
 Schnaitheim Bahnhof;48.708;10.159;2026-10-06;8081821405;Heidenheim-Schnaitheim;8029701;48.708280;10.158772;station;0.001
-Schwandmühle;49.084;10.575;2026-11-22;;;;;;;
+Schwandmühle;49.084;10.575;2026-12-22;;;;;;;
 Schwarzach Bahnhof;47.446;9.755;2026-10-23;3011405305;Schwarzach in Vorarlberg;8101634;47.446072;9.754422;halt;0.027
 Schwarzach i Vorarl.;47.446;9.754;2026-10-06;3011405305;Schwarzach in Vorarlberg;8101634;47.446072;9.754422;halt;0.007
 Schwarzenau Bahnhof;48.746;15.267;2026-10-23;3964915344;Schwarzenau;8102444;48.746272;15.267214;station;0.054
 Schwarzenau Bahnhof;48.747;15.268;2026-11-01;3964915344;Schwarzenau;8102444;48.746272;15.267214;station;0.121
-Schweina;49.128;10.711;2026-11-22;;;;;;;
+Schweina;49.128;10.711;2026-12-22;;;;;;;
 Schweinberg, Ost;49.619;9.525;2026-11-28;;;;;;;
 Schweinberg, Rathaus;49.620;9.519;2026-11-28;;;;;;;
 Schweizerthal-Diethensdorf;50.939;12.841;2026-10-06;1015563615;Schweizerthal-Diethensdorf;;50.938762;12.841317;halt;0.001
@@ -2045,26 +2045,26 @@ Staré Jesenčany;50.000;15.757;2026-10-29;987473711;Staré Jesenčany;;50.00006
 Staré Krecany;50.948;14.492;2026-10-06;13016279965;Staré Křečany;5456519;50.947804;14.491731;halt;0.003
 Staré Krecany, Brtníky;50.952;14.439;2026-11-28;;;;;;;
 Staré Krecany, Panský;50.948;14.463;2026-11-28;;;;;;;
-Stauf (b. Thalmässing);49.117;11.212;2026-11-22;;;;;;;
+Stauf (b. Thalmässing);49.117;11.212;2026-12-22;;;;;;;
 Staufen (Brsg) Bahnhof;47.885;7.728;2026-10-06;4448437606;Staufen;;47.885411;7.728127;station;0.002
 Stein an der Enns Bahnhof;47.437;13.942;2026-10-23;3528096048;Stein an der Enns;;47.437437;13.941943;halt;0.017
-Steinbach (b. Petersaurach);49.358;10.718;2026-11-22;;;;;;;
-Steindl;49.124;11.192;2026-11-22;;;;;;;
+Steinbach (b. Petersaurach);49.358;10.718;2026-12-22;;;;;;;
+Steindl;49.124;11.192;2026-12-22;;;;;;;
 Steinhaus Bahnhof;47.621;15.784;2026-10-23;3596129299;Steinhaus am Semmering;8101520;47.620816;15.783750;halt;0.025
 Steinheim-Sandebeck, Bahnhof;51.818;8.987;2026-12-12;29282389;Steinheim-Sandebeck;8005283;51.818383;8.987042;halt;0.006
 Steinheim-Sandebeck, Bahnhof;51.819;8.987;2026-10-06;29282389;Steinheim-Sandebeck;8005283;51.818383;8.987042;halt;0.020
-Steinmühle (b. Weihenzell);49.348;10.635;2026-11-22;;;;;;;
+Steinmühle (b. Weihenzell);49.348;10.635;2026-12-22;;;;;;;
 Stettbach;47.397;8.596;2026-10-06;1239941343;Stettbach;8503147;47.397152;8.596107;station;0.008
 Stetten b. Thalmässing Mitte;49.106;11.217;2026-11-22;;;;;;;
 Stetten b. Thalmässing Mitte;49.106;11.216;2026-12-12;;;;;;;
 Stobäusplatz;49.014;12.108;2026-12-08;;;;;;;
 Stock Hafen Bahnhof, Prien a. Chiemsee;47.861;12.365;2026-10-06;2471048059;Prien-Stock;;47.860852;12.365460;halt;0.022
 Stockerau Bahnhof;48.382;16.213;2026-10-23;3394643718;Stockerau;8100534;48.382297;16.213282;station;0.020
-Stockheim (b. Rügland);49.412;10.572;2026-11-22;;;;;;;
-Stopfenheim Alesheimer Str.;49.072;10.889;2026-11-22;;;;;;;
-Strahlungen Günter-Burger-Halle;50.284;10.233;2026-11-22;;;;;;;
-Strahlungen Mönchsbergstr.;50.286;10.231;2026-11-22;;;;;;;
-Strahlungen Rathaus;50.283;10.230;2026-11-22;;;;;;;
+Stockheim (b. Rügland);49.412;10.572;2026-12-22;;;;;;;
+Stopfenheim Alesheimer Str.;49.072;10.889;2026-12-22;;;;;;;
+Strahlungen Günter-Burger-Halle;50.284;10.233;2026-12-22;;;;;;;
+Strahlungen Mönchsbergstr.;50.286;10.231;2026-12-22;;;;;;;
+Strahlungen Rathaus;50.283;10.230;2026-12-22;;;;;;;
 Straubing Hafen;48.892;12.663;2026-11-22;11061976096;Straubing Hafen;;48.891506;12.662168;halt;0.041
 Straz n.Nisou;50.789;15.025;2026-10-06;345359490;Stráž nad Nisou;;50.788560;15.025596;halt;0.018
 Straßberg Bahnhof;48.179;9.088;2026-10-06;255122288;Straßberg-Winterlingen;8029351;48.178852;9.087821;halt;0.005
@@ -2077,7 +2077,7 @@ Stubben(b Bremerhaven);53.406;8.781;2026-10-06;;;;;;;
 Studénka město;49.716;18.065;2026-10-29;3280084954;Studénka město;;49.716334;18.065119;halt;0.006
 Sturovo;47.800;18.680;2026-10-06;1078549756;Štúrovo;5613526;47.799903;18.679110;station;0.065
 Stvolinky;50.630;14.438;2026-10-06;987482379;Stvolínky;;50.629816;14.437646;halt;0.010
-Störzelbach Ortsplatz;49.053;10.888;2026-11-22;;;;;;;
+Störzelbach Ortsplatz;49.053;10.888;2026-12-22;;;;;;;
 Střelice dolní;49.157;16.506;2026-10-29;5191669547;Střelice dolní;;49.156528;16.506185;halt;0.007
 Střelná v Krušných horách;50.670;13.740;2026-10-29;215461757;Střelná v Krušných horách;5454199;50.670485;13.740592;halt;0.029
 Střeň;49.698;17.156;2026-10-29;256124760;Střeň;;49.697222;17.156930;halt;0.071
@@ -2086,7 +2086,7 @@ Střítež u Českého Těšína;49.679;18.569;2026-10-29;3277232296;Střítež 
 Subzin-Liessow;53.893;12.347;2026-10-06;1918692233;Subzin-Liessow;8013072;53.891930;12.347621;station;0.079
 Sudoměř u Mladé Boleslavi;50.438;14.745;2026-10-06;367583491;Sudoměř u Mladé Boleslavi;;50.438028;14.744723;halt;0.031
 Sulz-Röthis;47.294;9.635;2026-10-06;416563423;Sulz-Röthis;8101585;47.294345;9.634551;halt;0.055
-Sulzach;49.121;10.369;2026-11-22;;;;;;;
+Sulzach;49.121;10.369;2026-12-22;;;;;;;
 Sulzbach, Bahnhof;49.576;8.656;2026-10-06;8265471201;Weinheim-Sulzbach;;49.576410;8.655983;station;0.025
 Sulzbachtal, Bahnhof;49.523;7.664;2026-10-06;342905230;Sulzbachtal;8006019;49.522572;7.663745;halt;0.005
 Svatava;50.191;12.624;2026-10-06;10294164376;Svatava;5476465;50.190204;12.624776;station;0.061
@@ -2117,17 +2117,17 @@ Taubachsmühle;50.331;10.318;2026-11-28;;;;;;;
 Telce;50.312;13.972;2026-10-29;225074417;Telce;;50.311846;13.971952;halt;0.020
 Teplice nad Bečvou;49.530;17.748;2026-10-29;3296532471;Teplice nad Bečvou;;49.530057;17.748513;halt;0.006
 Teschow (b Neubukow);53.994;11.638;2026-10-06;5260051856;Teschow;8027118;53.994196;11.637649;halt;0.009
-Thalmässing Marktplatz;49.088;11.221;2026-11-22;;;;;;;
-Thalmässing Nürnberger Str.;49.088;11.218;2026-11-22;;;;;;;
-Thalmässing Ohlangener Str.;49.085;11.213;2026-11-22;;;;;;;
-Thalmässing Rathaus;49.091;11.222;2026-11-22;;;;;;;
+Thalmässing Marktplatz;49.088;11.221;2026-12-22;;;;;;;
+Thalmässing Nürnberger Str.;49.088;11.218;2026-12-22;;;;;;;
+Thalmässing Ohlangener Str.;49.085;11.213;2026-12-22;;;;;;;
+Thalmässing Rathaus;49.091;11.222;2026-12-22;;;;;;;
 Theilenhofen;49.083;10.852;2026-11-22;;;;;;;
 Theilenhofen;49.083;10.851;2026-12-12;;;;;;;
 Thionville;49.333;6.152;2026-12-08;;;;;;;
 Thondorf (Siersleben), Schenkplatz (virt.);51.599;11.530;2026-10-06;566443659;Thondorf;;51.597599;11.533778;halt;0.297
-Thürnhofen Mitte;49.166;10.396;2026-11-22;;;;;;;
-Tiefenbach (b.Ellingen);49.082;10.920;2026-11-22;;;;;;;
-Tiefenbach (b.Thalmässing) Ort;49.128;11.178;2026-11-22;;;;;;;
+Thürnhofen Mitte;49.166;10.396;2026-12-22;;;;;;;
+Tiefenbach (b.Ellingen);49.082;10.920;2026-12-22;;;;;;;
+Tiefenbach (b.Thalmässing) Ort;49.128;11.178;2026-12-22;;;;;;;
 Tisice;50.268;14.557;2026-10-06;30579003;Tišice;;50.267468;14.556655;halt;0.048
 Tocnik;49.429;13.309;2026-10-06;307400251;Točník;;49.429440;13.309356;halt;0.019
 Tomíkovice;50.323;17.108;2026-10-29;278989050;Tomíkovice;;50.322740;17.107734;halt;0.008
@@ -2139,11 +2139,11 @@ Trier-Euren;49.738;6.612;2026-10-06;11816904219;Trier-Euren;;49.738069;6.612271;
 Trier-Pallien;49.764;6.630;2026-10-06;5096600089;Trier-Pallien;;49.763913;6.629860;halt;0.008
 Trier-West, Westbahnhof;49.752;6.624;2026-10-06;5096600087;Trier West;;49.751398;6.623585;station;0.088
 Trier-Zewen;49.720;6.581;2026-10-06;5096600085;Trier-Zewen;;49.720045;6.580967;halt;0.007
-Triesdorf/Weidenb. Markgr.str.;49.202;10.651;2026-11-22;;;;;;;
+Triesdorf/Weidenb. Markgr.str.;49.202;10.651;2026-12-22;;;;;;;
 Trnovany u Litomeric;50.543;14.176;2026-10-06;477231267;Trnovany u Litoměřic;;50.543518;14.176555;halt;0.041
 Trnová;50.445;14.718;2026-10-06;318450658;Trnová;;50.444649;14.718719;halt;0.030
 Troisdorf Spich Bf;50.827;7.115;2026-10-06;;;;;;;
-Trommetsheim;49.028;10.867;2026-11-22;;;;;;;
+Trommetsheim;49.028;10.867;2026-12-22;;;;;;;
 Troubelice střed;49.813;17.076;2026-10-29;10276926489;Troubelice střed;;49.813250;17.076300;halt;0.010
 Troubelice zastávka;49.826;17.067;2026-10-29;260560921;Troubelice zastávka;;49.825414;17.066906;halt;0.020
 Troubsko;49.164;16.527;2026-10-29;8036964925;Troubsko;;49.163968;16.526460;halt;0.060
@@ -2162,23 +2162,23 @@ Udine stazione;46.056;13.242;2026-11-22;;;;;;;
 Uhyst (Spree) Bahnhof;51.363;14.509;2026-10-06;269300990;Uhyst / Delni Wujězd;;51.362858;14.508910;halt;0.015
 Undorf Tankstelle;49.027;11.939;2026-12-12;;;;;;;
 Uničov zastávka;49.778;17.145;2026-10-29;252445963;Uničov zastávka;;49.777545;17.144830;halt;0.015
-Unterahorn;49.177;10.412;2026-11-22;;;;;;;
-Unterahorn, Unterahorn-11-;49.184;10.418;2026-11-22;;;;;;;
+Unterahorn;49.177;10.412;2026-12-22;;;;;;;
+Unterahorn, Unterahorn-11-;49.184;10.418;2026-12-22;;;;;;;
 Unterasbach (b. Gunzenhausen);49.091;10.787;2026-11-22;;;;;;;
 Unterasbach (b. Gunzenhausen);49.092;10.787;2026-12-12;;;;;;;
-Untermichelbach (b. Wittelsh.) Gemeindeh.;49.066;10.467;2026-11-22;;;;;;;
-Untermosbach;49.156;10.465;2026-11-22;;;;;;;
-Unternbibert Alte Schule;49.422;10.591;2026-11-22;;;;;;;
+Untermichelbach (b. Wittelsh.) Gemeindeh.;49.066;10.467;2026-12-22;;;;;;;
+Untermosbach;49.156;10.465;2026-12-22;;;;;;;
+Unternbibert Alte Schule;49.422;10.591;2026-12-22;;;;;;;
 Unternbibert Bahnhof;49.418;10.613;2026-11-22;;;;;;;
 Unternbibert Bahnhof;49.418;10.612;2026-12-12;;;;;;;
-Unternbibert Fa. Meier;49.422;10.585;2026-11-22;;;;;;;
+Unternbibert Fa. Meier;49.422;10.585;2026-12-22;;;;;;;
 Unterretzbach z;0.000;0.000;2026-10-29;;;;;;;
-Unterrödel Schleife;49.158;11.173;2026-11-22;;;;;;;
+Unterrödel Schleife;49.158;11.173;2026-12-22;;;;;;;
 Unterschwaningen;49.072;10.632;2026-10-06;5133061695;Unterschwaningen;;49.071682;10.631758;halt;0.018
 Unterschwaningen Hauptstr.;49.078;10.622;2026-11-22;;;;;;;
 Unterschwaningen Hauptstr.;49.079;10.622;2026-12-12;;;;;;;
-Unterschwaningen Schloss;49.082;10.619;2026-11-22;;;;;;;
-Unterschwaningen Sportplatz;49.077;10.624;2026-11-22;;;;;;;
+Unterschwaningen Schloss;49.082;10.619;2026-12-22;;;;;;;
+Unterschwaningen Sportplatz;49.077;10.624;2026-12-22;;;;;;;
 Unterwurmbach;49.106;10.731;2026-10-06;1224447264;Unterwurmbach;8006025;49.106202;10.731383;halt;0.042
 Unčín;50.691;13.897;2026-10-29;244130651;Unčín;5454409;50.690904;13.897166;halt;0.004
 Urbach;48.805;9.574;2026-10-06;4966834367;Urbach (b. Schorndorf);8029536;48.805030;9.573655;halt;0.044
@@ -2230,17 +2230,17 @@ Vesec u Liberce;50.743;15.081;2026-10-06;3995579063;Vesec u Liberce;;50.743540;1
 Vesele pod Rabstejnem;50.794;14.363;2026-10-06;2525183898;Veselé pod Rabštejnem;5456319;50.794422;14.362867;halt;0.002
 Veselí nad Moravou-Milokošť;48.967;17.399;2026-10-29;7461699884;Veselí nad Moravou-Milokošť;;48.967021;17.398869;halt;0.007
 Veselí nad Moravou-Zarazice;48.937;17.361;2026-10-29;5287727667;Veselí nad Moravou-Zarazice;;48.937246;17.361455;halt;0.013
-Vestenberg Kreuzung;49.328;10.691;2026-11-22;;;;;;;
+Vestenberg Kreuzung;49.328;10.691;2026-12-22;;;;;;;
 Vichova n.Jizerou;50.627;15.484;2026-10-06;566197119;Víchová nad Jizerou;;50.627152;15.484132;halt;0.004
 Viersen Boisheim Bf;51.276;6.272;2026-12-08;;;;;;;
 Vikýřovice u penz. z;49.967;17.004;2026-10-29;;;;;;;
 Vikýřovice-Lesní z;49.985;17.020;2026-10-29;;;;;;;
 Vilemov u Sluknova;50.992;14.321;2026-10-06;13016249680;Vilémov u Šluknova;5456579;50.992356;14.321010;halt;0.020
-Villersbronn;49.052;10.396;2026-11-22;;;;;;;
+Villersbronn;49.052;10.396;2026-12-22;;;;;;;
 Villmar-Aumenau Bahnhof;50.400;8.250;2026-12-08;;;;;;;
 Vils Stadt;47.550;10.632;2026-10-06;4332253181;Vils Stadt;8100116;47.549653;10.631946;halt;0.029
 Vilémov u Kadaně město;50.304;13.311;2026-10-29;5932353464;Vilémov u Kadaně město;;50.304069;13.311120;halt;0.007
-Vincenzenbronn Fernabr. Str.;49.413;10.820;2026-11-22;;;;;;;
+Vincenzenbronn Fernabr. Str.;49.413;10.820;2026-12-22;;;;;;;
 Vise(fr);50.759;5.703;2026-11-08;;;;;;;
 Visnova;50.973;15.029;2026-10-06;249073484;Višňová;;50.973291;15.028598;station;0.007
 Vitineves;50.399;15.381;2026-10-06;273049795;Vitiněves;;50.399307;15.380720;halt;0.001
@@ -2252,7 +2252,7 @@ Vlcice;50.547;15.835;2026-10-06;243779351;Vlčice;;50.546632;15.834193;halt;0.02
 Vlčatín;49.305;15.951;2026-10-29;296569495;Vlčatín;;49.305494;15.950574;halt;0.006
 Voerde Am Industriepark;51.622;6.652;2026-12-08;;;;;;;
 Voerde Bahnhof;51.597;6.689;2026-10-06;1047743116;Voerde (Niederrhein);8006098;51.597019;6.689678;halt;0.048
-Voggendorf (b. Bechhofen);49.164;10.591;2026-11-22;;;;;;;
+Voggendorf (b. Bechhofen);49.164;10.591;2026-12-22;;;;;;;
 Vohburg-Rockolding;48.739;11.609;2026-10-06;9983594679;Vohburg-Rockolding;;48.739324;11.608283;station;0.048
 Vojice;50.384;15.498;2026-10-06;273036551;Vojice;;50.384434;15.497949;halt;0.001
 Vojkovice nad Svratkou;49.057;16.598;2026-10-29;5301128318;Vojkovice nad Svratkou;;49.056595;16.597657;halt;0.003
@@ -2274,62 +2274,62 @@ Vysoké Třebušice;50.260;13.392;2026-10-29;208486834;Vysoké Třebušice;;50.2
 Vysoké Žibřidovice;50.116;16.938;2026-10-29;276063425;Vysoké Žibřidovice;;50.116506;16.937651;halt;0.014
 Vávrovice;49.975;17.858;2026-10-29;669478522;Vávrovice;;49.974926;17.858585;halt;0.036
 Věžná;49.452;16.270;2026-10-29;22327723;Věžná;;49.451896;16.270202;halt;0.022
-Wachenhofen Kreisstr.;49.055;10.845;2026-11-22;;;;;;;
-Wachstein Ort;49.076;10.831;2026-11-22;;;;;;;
+Wachenhofen Kreisstr.;49.055;10.845;2026-12-22;;;;;;;
+Wachstein Ort;49.076;10.831;2026-12-22;;;;;;;
 Wackershofen Bahnhof (Freilandmuseum);49.137;9.697;2026-10-06;1166325564;Wackershofen Freilandmuseum;8063534;49.137271;9.696990;halt;0.026
-Waffenmühle;49.158;10.623;2026-11-22;;;;;;;
-Waizendorf (b. Bechhofen);49.158;10.533;2026-11-22;;;;;;;
-Wald Seezentrum;49.126;10.716;2026-11-22;;;;;;;
-Wald West;49.130;10.704;2026-11-22;;;;;;;
+Waffenmühle;49.158;10.623;2026-12-22;;;;;;;
+Waizendorf (b. Bechhofen);49.158;10.533;2026-12-22;;;;;;;
+Wald Seezentrum;49.126;10.716;2026-12-22;;;;;;;
+Wald West;49.130;10.704;2026-12-22;;;;;;;
 Waldegg Bahnhof;47.869;16.059;2026-10-23;6844644619;Waldegg;8101745;47.868913;16.058427;station;0.043
 Waldegg Bahnhof;47.869;16.058;2026-11-01;6844644619;Waldegg;8101745;47.868913;16.058427;station;0.012
 Waldhof, Bahnhof;49.526;8.482;2026-10-06;659491374;Waldhof Bahnhof;;49.524866;8.482035;tram_stop;0.108
 Waldkirch (Brsg) Bahnhof;48.096;7.957;2026-10-06;799193164;Waldkirch;8014338;48.095699;7.957260;station;0.004
 Walldürn, Schlachthof;49.581;9.374;2026-11-28;;;;;;;
-Waltershausen Linde;50.339;10.386;2026-11-22;;;;;;;
-Walting;49.102;11.059;2026-11-22;;;;;;;
+Waltershausen Linde;50.339;10.386;2026-12-22;;;;;;;
+Walting;49.102;11.059;2026-12-22;;;;;;;
 Wangen Bahnhof;47.689;9.831;2026-10-06;6695488246;Wangen(Allgäu);8029207;47.689175;9.830586;station;0.001
 Wangen, Bahnhof;47.689;9.831;2026-11-01;6695488246;Wangen(Allgäu);8029207;47.689175;9.830586;station;0.001
-Wargolshausen;50.362;10.357;2026-11-22;;;;;;;
+Wargolshausen;50.362;10.357;2026-12-22;;;;;;;
 Warnitz, Bahnhof;53.184;13.877;2026-10-06;2967255953;Warnitz (Uckermark);8028329;53.183452;13.877171;halt;0.054
 Warszawa Ulrychow;52.241;20.925;2026-12-20;;;;;;;
 Wartberg Bahnhof;47.527;15.484;2026-10-23;5849549855;Wartberg im Mürztal;8100383;47.527368;15.484727;station;0.040
 Wartenberg-Angersbach Bahnhof;50.631;9.447;2026-12-08;;;;;;;
 Wassertrüd. Dinkelsbühler Str.;49.042;10.595;2026-11-22;;;;;;;
 Wassertrüd. Dinkelsbühler Str.;49.042;10.594;2026-12-12;;;;;;;
-Wassertrüd. Opfenrieder Str.;49.045;10.588;2026-11-22;;;;;;;
-Wassertrüdingen Oettinger Str.;49.037;10.602;2026-11-22;;;;;;;
-Wassertrüdingen Realschule;49.042;10.601;2026-11-22;;;;;;;
-Wassertrüdingen Volksschule;49.045;10.597;2026-11-22;;;;;;;
+Wassertrüd. Opfenrieder Str.;49.045;10.588;2026-12-22;;;;;;;
+Wassertrüdingen Oettinger Str.;49.037;10.602;2026-12-22;;;;;;;
+Wassertrüdingen Realschule;49.042;10.601;2026-12-22;;;;;;;
+Wassertrüdingen Volksschule;49.045;10.597;2026-12-22;;;;;;;
 Wehdel(Schiffdorf);53.512;8.807;2026-12-08;;;;;;;
-Wehlmäusel;49.132;10.390;2026-11-22;;;;;;;
-Wehlmäusel Raffelshof;49.127;10.390;2026-11-22;;;;;;;
+Wehlmäusel;49.132;10.390;2026-12-22;;;;;;;
+Wehlmäusel Raffelshof;49.127;10.390;2026-12-22;;;;;;;
 Wehr, Bahnhof;49.586;6.377;2026-10-06;5070454376;Wehr (Mosel);;49.586347;6.376857;halt;0.000
 Wehrheim Saalburg/Lochmühle Bahnhof;50.283;8.587;2026-12-08;;;;;;;
-Weiboldshausen;49.055;10.997;2026-11-22;;;;;;;
-Weidenbach Schule;49.200;10.646;2026-11-22;;;;;;;
-Weidenbach Wannenweg;49.196;10.651;2026-11-22;;;;;;;
-Weihenzell Am Gesundheitszentrum;49.350;10.624;2026-11-22;;;;;;;
-Weihenzell Ortsmitte;49.355;10.628;2026-11-22;;;;;;;
-Weihenzell Zellrüglinger Str.;49.358;10.627;2026-11-22;;;;;;;
-Weikersdorf;49.120;10.380;2026-11-22;;;;;;;
+Weiboldshausen;49.055;10.997;2026-12-22;;;;;;;
+Weidenbach Schule;49.200;10.646;2026-12-22;;;;;;;
+Weidenbach Wannenweg;49.196;10.651;2026-12-22;;;;;;;
+Weihenzell Am Gesundheitszentrum;49.350;10.624;2026-12-22;;;;;;;
+Weihenzell Ortsmitte;49.355;10.628;2026-12-22;;;;;;;
+Weihenzell Zellrüglinger Str.;49.358;10.627;2026-12-22;;;;;;;
+Weikersdorf;49.120;10.380;2026-12-22;;;;;;;
 Weilerswist Derkum Bf;50.705;6.817;2026-10-06;3027980569;Weilerswist-Derkum;8001416;50.706961;6.816832;station;0.223
-Weiltingen Schule;49.036;10.454;2026-11-22;;;;;;;
-Weiltingen Wilburgstet. Str.;49.036;10.447;2026-11-22;;;;;;;
+Weiltingen Schule;49.036;10.454;2026-12-22;;;;;;;
+Weiltingen Wilburgstet. Str.;49.036;10.447;2026-12-22;;;;;;;
 Weimar, BBZ Weimar;50.999;11.312;2026-12-05;;;;;;;
 Weimar, Ettersburger Straße;50.993;11.321;2026-12-05;;;;;;;
 Weimar, Heldrunger Straße;50.996;11.319;2026-12-05;;;;;;;
 Weimar, Lützendorf;50.998;11.306;2026-12-05;;;;;;;
 Weimar, Stauffenbergstraße;50.995;11.309;2026-12-05;;;;;;;
-Weimersh. b.WUG Alesheimer Str;49.039;10.922;2026-11-22;;;;;;;
+Weimersh. b.WUG Alesheimer Str;49.039;10.922;2026-12-22;;;;;;;
 Weinbach-Fürfurt Bahnhof;50.431;8.253;2026-12-08;;;;;;;
 Weinbach-Gräveneck Bahnhof;50.452;8.251;2026-12-08;;;;;;;
-Weißenb. Gunzenhausener Str.;49.029;10.963;2026-11-22;;;;;;;
-Weißenburg Niederhofener Str.;49.031;10.984;2026-11-22;;;;;;;
-Weißenburg Nürnb. Str. Mitte;49.036;10.971;2026-11-22;;;;;;;
-Weißenburg Plerrer;49.031;10.976;2026-11-22;;;;;;;
-Weißenburg Plerrer/ AOK;49.031;10.977;2026-11-22;;;;;;;
-Weißenburg Rohrwalk;49.034;11.000;2026-11-22;;;;;;;
+Weißenb. Gunzenhausener Str.;49.029;10.963;2026-12-22;;;;;;;
+Weißenburg Niederhofener Str.;49.031;10.984;2026-12-22;;;;;;;
+Weißenburg Nürnb. Str. Mitte;49.036;10.971;2026-12-22;;;;;;;
+Weißenburg Plerrer;49.031;10.976;2026-12-22;;;;;;;
+Weißenburg Plerrer/ AOK;49.031;10.977;2026-12-22;;;;;;;
+Weißenburg Rohrwalk;49.034;11.000;2026-12-22;;;;;;;
 Weißenburg Röm. Therme;49.029;10.958;2026-11-22;;;;;;;
 Weißenburg Röm. Therme;49.030;10.958;2026-12-12;;;;;;;
 Weißenburg Schulzentrum;49.023;10.976;2026-11-22;;;;;;;
@@ -2341,11 +2341,11 @@ Welzheim Busbahnhof;48.874;9.631;2026-10-06;286529675;Welzheim;;48.873561;9.6303
 Welzheim Laufenmühle;48.882;9.606;2026-12-08;;;;;;;
 Welzheim Tannwald;48.868;9.632;2026-11-01;299276328;Welzheim-Tannwald;;48.867657;9.632290;halt;0.015
 Wendling b.Haag;48.247;13.650;2026-10-06;2425645167;Wendling bei Haag;8101785;48.246526;13.650297;halt;0.019
-Wendsdorf;49.382;10.809;2026-11-22;;;;;;;
+Wendsdorf;49.382;10.809;2026-12-22;;;;;;;
 Wennigsen Bahnhof;52.279;9.572;2026-10-06;48172337;Wennigsen (Deister);8006336;52.279466;9.572572;station;0.025
 Werbig (MOL), Bahnhof;52.565;14.405;2026-10-06;6189996203;Werbig;8003211;52.564881;14.405038;station;0.023
 Werne, Bahnhof;51.669;7.623;2026-10-06;325107873;Werne a d Lippe;8006348;51.669750;7.622899;station;0.067
-Wernsbach (b. Weihenzell);49.354;10.589;2026-11-22;;;;;;;
+Wernsbach (b. Weihenzell);49.354;10.589;2026-12-22;;;;;;;
 Wesenberg, Weißer See;53.281;12.959;2026-12-08;;;;;;;
 Westbevern-Vadrup, Bahnhof;52.030;7.743;2026-12-08;;;;;;;
 Westbevern-Vadrup, Bahnhof;52.031;7.744;2026-12-12;;;;;;;
@@ -2357,16 +2357,16 @@ Westtünnen, Bahnhof;51.650;7.859;2026-10-06;11897258068;Hamm-Westtünnen;;51.65
 Wettelsheim Bahnhofstr.;48.985;10.886;2026-11-22;;;;;;;
 Wettelsheim Bahnhofstr.;48.985;10.887;2026-12-12;;;;;;;
 Wetter, Wetter Bf.;51.386;7.386;2026-10-06;1410447176;Wetter (Ruhr);8006386;51.386379;7.385931;halt;0.039
-Wicklesgreuth Ansbacher Str.;49.318;10.703;2026-11-22;;;;;;;
+Wicklesgreuth Ansbacher Str.;49.318;10.703;2026-12-22;;;;;;;
 Wien Handelskai;48.242;16.385;2026-10-23;3324474926;Wien Handelskai;8101934;48.241945;16.385231;halt;0.016
 Wiener Neustadt Anemonensee;47.812;16.210;2026-11-22;;;;;;;
 Wiener Neustadt Nord;47.835;16.239;2026-10-23;2644603892;Wiener Neustadt Nord;8101791;47.834861;16.238779;halt;0.038
 Wiesa, Bahnhof;50.611;13.024;2026-10-06;359667071;Wiesa;;50.610549;13.023464;halt;0.019
 Wieselburg Bahnhof;48.132;15.142;2026-10-23;4116313089;Wieselburg;;48.132221;15.142512;station;0.034
 Wieselburg Bahnhof;48.132;15.143;2026-11-01;4116313089;Wieselburg;;48.132221;15.142512;station;0.006
-Wieseth Brücke;49.162;10.483;2026-11-22;;;;;;;
-Wieseth Pflattermühle;49.160;10.473;2026-11-22;;;;;;;
-Wiesethbruck;49.160;10.607;2026-11-22;;;;;;;
+Wieseth Brücke;49.162;10.483;2026-12-22;;;;;;;
+Wieseth Pflattermühle;49.160;10.473;2026-12-22;;;;;;;
+Wiesethbruck;49.160;10.607;2026-12-22;;;;;;;
 Wilburgstet. Mönchsrother Str.;49.025;10.389;2026-11-22;;;;;;;
 Wilburgstet. Mönchsrother Str.;49.025;10.388;2026-12-12;;;;;;;
 Willendorf Bahnhof;47.789;16.060;2026-10-23;6844644612;Willendorf;;47.789247;16.060617;station;0.060
@@ -2376,14 +2376,14 @@ Windau Bahnhof;47.439;12.187;2026-12-20;3020642525;Windau im Brixental;8101776;4
 Windeck Herchen Bf;50.771;7.521;2026-12-08;;;;;;;
 Windeck Rosbach Bf;50.797;7.609;2026-10-06;;;;;;;
 Windeck Schladern Bf;50.807;7.592;2026-12-08;;;;;;;
-Windsbach Gymnasium;49.251;10.835;2026-11-22;;;;;;;
-Windsbach Spalter Str.;49.245;10.823;2026-11-22;;;;;;;
+Windsbach Gymnasium;49.251;10.835;2026-12-22;;;;;;;
+Windsbach Spalter Str.;49.245;10.823;2026-12-22;;;;;;;
 Winzendorf Bahnhof;47.811;16.112;2026-10-23;6844644613;Winzendorf;;47.811071;16.111542;station;0.040
 Winzendorf Bahnhof;47.811;16.111;2026-11-01;6844644613;Winzendorf;;47.811071;16.111542;station;0.032
 Wissen Bahnhof;50.783;7.740;2026-10-06;4084081648;Wissen (Sieg);8006501;50.783065;7.739067;station;0.055
-Wittelshofen;49.061;10.483;2026-11-22;;;;;;;
-Wittenbach Ort;49.010;10.388;2026-11-22;;;;;;;
-Witzmannsmühle Ortsrand;49.105;10.416;2026-11-22;;;;;;;
+Wittelshofen;49.061;10.483;2026-12-22;;;;;;;
+Wittenbach Ort;49.010;10.388;2026-12-22;;;;;;;
+Witzmannsmühle Ortsrand;49.105;10.416;2026-12-22;;;;;;;
 Wolfegg Alttann, Bahnhof;47.841;9.793;2026-11-15;;;;;;;
 Wolfershof;49.149;10.493;2026-11-28;;;;;;;
 Wolfhagen-Altenhasungen Bahnhof;51.344;9.226;2026-10-06;3985235797;Altenhasungen;8000530;51.343604;9.225886;halt;0.010
@@ -2393,14 +2393,14 @@ Wolfurt;47.457;9.741;2026-10-06;281519668;Wolfurt;8100389;47.457086;9.741120;sta
 Wolow;51.333;16.634;2026-10-06;2562003930;Wołów;;51.333927;16.632884;station;0.118
 Wronki;52.705;16.386;2026-10-06;363576641;Wronki;;52.705034;16.386189;station;0.008
 Wulkaprodersdorf Rathausgasse;47.799;16.497;2026-10-23;3958211992;Wulkaprodersdorf Rathausgasse / Vulkaprodrštof Rathausgasse;8101810;47.799079;16.496476;halt;0.002
-Wustendorf;49.339;10.683;2026-11-22;;;;;;;
+Wustendorf;49.339;10.683;2026-12-22;;;;;;;
 Wölfersheim-Melbach Bahnhof;50.379;8.812;2026-12-08;;;;;;;
 Wöllersdorf Marchgraben Bf;47.865;16.165;2026-10-23;42863458;Wöllersdorf Marchgraben;8102058;47.865147;16.164577;halt;0.048
 Wülfershausen Am Spielplatz;50.331;10.339;2026-11-28;;;;;;;
 Wülfershausen Lagerhaus;50.328;10.337;2026-11-28;;;;;;;
-Wülzburg Parkplatz;49.024;11.004;2026-11-22;;;;;;;
+Wülzburg Parkplatz;49.024;11.004;2026-12-22;;;;;;;
 Würselen-Merzbrück;50.824;6.193;2026-10-06;12213652138;Forschungsflugplatz Würselen-Merzbrück;;50.823859;6.192700;halt;0.000
-Wüstendorf;49.366;10.570;2026-11-22;;;;;;;
+Wüstendorf;49.366;10.570;2026-12-22;;;;;;;
 Wüstenfelde b Grimmen Bahnhof;54.230;13.143;2026-10-06;5273777899;Wüstenfelde;8028704;54.230053;13.139663;halt;0.190
 Zachrastany;50.214;15.490;2026-10-06;306033891;Zachrašťany;;50.214462;15.489809;halt;0.008
 Zahradky u Ceske Lipy;50.637;14.506;2026-10-06;280709741;Zahrádky u České Lípy;;50.637294;14.506201;halt;0.023
@@ -2423,16 +2423,16 @@ Zelezna Ruda centrum;49.136;13.237;2026-10-06;304677946;Železná Ruda centrum;;
 Zeleznice;50.462;15.376;2026-10-06;3670056810;Železnice;;50.462290;15.375890;halt;0.016
 Zell;48.724;9.360;2026-10-06;2516586345;Esslingen-Zell;8029057;48.724460;9.359399;halt;0.027
 Zell i.W. Bahnhof;47.705;7.849;2026-10-06;;;;;;;
-Zellrüglingen;49.362;10.617;2026-11-22;;;;;;;
+Zellrüglingen;49.362;10.617;2026-12-22;;;;;;;
 Zeměchy;50.233;14.267;2026-10-29;264573294;Zeměchy;;50.233325;14.266932;halt;0.014
 Zeutsch (Bushaltestelle);50.753;11.504;2026-10-06;1832202004;Zeutsch;8016325;50.754835;11.508200;halt;0.368
 Zierenberg-Oberelsungen Bahnhof;51.377;9.252;2026-10-06;301458087;Oberelsungen;8004526;51.376714;9.251759;halt;0.014
 Zimmern, Bahnhof;49.595;9.791;2026-10-06;2856802339;Zimmern (Main-Tauber);8029758;49.595308;9.790697;halt;0.002
 Zimmersdorf;49.155;10.487;2026-11-28;;;;;;;
 Zimmersdorf;49.155;10.486;2026-12-12;;;;;;;
-Zinselhof;49.142;10.437;2026-11-22;;;;;;;
+Zinselhof;49.142;10.437;2026-12-22;;;;;;;
 Zirkelschacht;51.583;11.526;2026-10-06;3901345079;Zirkelschacht;;51.582800;11.526152;station;0.007
-Zirndorf (b. Wieseth);49.193;10.473;2026-11-22;;;;;;;
+Zirndorf (b. Wieseth);49.193;10.473;2026-12-22;;;;;;;
 Zirovice-Seniky;50.148;12.336;2026-10-06;13016020276;Žírovice-Seníky;5474015;50.148126;12.335506;halt;0.019
 Zivonin;50.394;14.613;2026-10-06;291680836;Živonín;;50.394230;14.613120;halt;0.025
 Zizenhausen;47.880;8.999;2026-10-06;12915148728;Zizenhausen;;47.879403;8.998992;halt;0.032
@@ -2449,7 +2449,7 @@ Zollhaus (b. Wassertrüdingen);49.030;10.612;2026-12-12;;;;;;;
 Zollhaus (b. Wassertrüdingen);49.031;10.612;2026-11-22;;;;;;;
 Zug(CH);47.174;8.515;2026-12-08;;;;;;;
 Zugspitzplatt;47.414;10.980;2026-10-06;8915507446;Zugspitzplatt;;47.413746;10.980627;station;0.035
-Zumberg;49.172;10.373;2026-11-22;;;;;;;
+Zumberg;49.172;10.373;2026-12-22;;;;;;;
 Zyrardow;52.052;20.448;2026-10-06;3455528913;Żyrardów;;52.052463;20.448980;station;0.058
 Zábřeh na Moravě zastávka;49.885;16.889;2026-10-29;249489404;Zábřeh na Moravě zastávka;;49.884514;16.888687;halt;0.045
 Zádveřice;49.216;17.809;2026-10-29;3311646197;Zádveřice;;49.215880;17.808616;halt;0.010
