@@ -1,0 +1,263 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNLUX_EXPRESS-10102;arret_car;Reisisadama D-terminal;Reisisadama D-terminal;Reisisadama D-terminal;;;59.44283;24.764937;EE;;Q1770;;Lux Express;gtfs;;;;;10102;Reisisadama D-terminal
+TNLUX_EXPRESS-1031;arret_car;Risti;Risti;Risti;;;59.39259;24.723779;EE;;Q1770;;Lux Express;gtfs;;;;;1031;Risti
+TNLUX_EXPRESS-1054;arret_car;Virve;Virve;Virve;;;59.397688;24.72596;EE;;Q1770;;Lux Express;gtfs;;;;;1054;Virve
+TNLUX_EXPRESS-123903;arret_car;Fama;Fama;Fama;;;59.379024;28.187255;EE;;Q23890604;;Lux Express;gtfs;;;;;123903;Fama
+TNLUX_EXPRESS-128372;arret_car;Jalaka;Jalaka;Jalaka;;;58.343154;26.723528;EE;;Q42307965;;Lux Express;gtfs;;;;;128372;Jalaka
+TNLUX_EXPRESS-128373;arret_car;Jalaka;Jalaka;Jalaka;;;58.342843;26.723816;EE;;Q42307965;;Lux Express;gtfs;;;;;128373;Jalaka
+TNLUX_EXPRESS-129607;arret_car;Kuivajõe 1;Kuivajõe 1;Kuivajõe 1;;;59.181766;25.115948;EE;;Q992983;;Lux Express;gtfs;;;;;129607;Kuivajõe 1
+TNLUX_EXPRESS-138870;arret_car;Lennujaam (airport);Lennujaam (airport);Lennujaam (airport);;;59.418203;24.799563;EE;;Q1770;;Lux Express;gtfs;;;;;138870;Lennujaam (airport)
+TNLUX_EXPRESS-139821;arret_car;Rohuküla sadam;Rohuküla sadam;Rohuküla sadam;;;58.906342;23.424583;EE;;Q43281004;;Lux Express;gtfs;;;;;139821;Rohuküla sadam
+TNLUX_EXPRESS-139823;arret_car;Rohuküla sadam;Rohuküla sadam;Rohuküla sadam;;;58.906382;23.424538;EE;;Q43281004;;Lux Express;gtfs;;;;;139823;Rohuküla sadam
+TNLUX_EXPRESS-142789;arret_car;Orgita ristmik;Orgita ristmik;Orgita ristmik;;;58.923934;24.459541;EE;;Q44848112;;Lux Express;gtfs;;;;;142789;Orgita ristmik
+TNLUX_EXPRESS-142790;arret_car;Orgita ristmik;Orgita ristmik;Orgita ristmik;;;58.922587;24.458574;EE;;Q44848112;;Lux Express;gtfs;;;;;142790;Orgita ristmik
+TNLUX_EXPRESS-145677;arret_car;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;;;58.607443;24.512058;EE;;Q42329911;;Lux Express;gtfs;;;;;145677;Pärnu-Jaagupi tee
+TNLUX_EXPRESS-145678;arret_car;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;;;58.608625;24.512474;EE;;Q42329911;;Lux Express;gtfs;;;;;145678;Pärnu-Jaagupi tee
+TNLUX_EXPRESS-1472;arret_car;Mustakivi;Mustakivi;Mustakivi;;;59.443163;24.871912;EE;;Q1770;;Lux Express;gtfs;;;;;1472;Mustakivi
+TNLUX_EXPRESS-147995;arret_car;Vana-Pääsküla;Vana-Pääsküla;Vana-Pääsküla;;;59.355208;24.630468;EE;;Q1770;;Lux Express;gtfs;;;;;147995;Vana-Pääsküla
+TNLUX_EXPRESS-148530;arret_car;Puurmani rist;Puurmani rist;Puurmani rist;;;58.57622;26.274326;EE;;Q44854656;;Lux Express;gtfs;;;;;148530;Puurmani rist
+TNLUX_EXPRESS-148531;arret_car;Puurmani rist;Puurmani rist;Puurmani rist;;;58.577129;26.273181;EE;;Q44854656;;Lux Express;gtfs;;;;;148531;Puurmani rist
+TNLUX_EXPRESS-149540;arret_car;Ardu rist;Ardu rist;Ardu rist;;;59.106457;25.314903;EE;;Q992983;;Lux Express;gtfs;;;;;149540;Ardu rist
+TNLUX_EXPRESS-149541;arret_car;Ardu rist;Ardu rist;Ardu rist;;;59.104298;25.313509;EE;;Q992983;;Lux Express;gtfs;;;;;149541;Ardu rist
+TNLUX_EXPRESS-150012;arret_car;Fra Mare;Fra Mare;Fra Mare;;;58.939589;23.516442;EE;;Q43281004;;Lux Express;gtfs;;;;;150012;Fra Mare
+TNLUX_EXPRESS-150703;arret_car;Mustakivi;Mustakivi;Mustakivi;;;59.442795;24.87427;EE;;Q1770;;Lux Express;gtfs;;;;;150703;Mustakivi
+TNLUX_EXPRESS-152062;arret_car;Tindimäe parkla;Tindimäe parkla;Tindimäe parkla;;;59.182832;25.127685;EE;;Q992983;;Lux Express;gtfs;;;;;152062;Tindimäe parkla
+TNLUX_EXPRESS-152318;arret_car;Tuuletorni;Tuuletorni;Tuuletorni;;;58.830527;22.772277;EE;;Q31277892;;Lux Express;gtfs;;;;;152318;Tuuletorni
+TNLUX_EXPRESS-153188;arret_car;Raudteejaam;Raudteejaam;Raudteejaam;;;59.357355;26.363754;EE;;Q23890468;;Lux Express;gtfs;;;;;153188;Raudteejaam
+TNLUX_EXPRESS-153558;arret_car;Tuuletorni;Tuuletorni;Tuuletorni;;;58.830341;22.772626;EE;;Q31277892;;Lux Express;gtfs;;;;;153558;Tuuletorni
+TNLUX_EXPRESS-156452;arret_car;Annaristi;Annaristi;Annaristi;;;58.993605;25.589973;EE;;Q44792192;;Lux Express;gtfs;;;;;156452;Annaristi
+TNLUX_EXPRESS-156453;arret_car;Annaristi;Annaristi;Annaristi;;;58.993239;25.587446;EE;;Q44792192;;Lux Express;gtfs;;;;;156453;Annaristi
+TNLUX_EXPRESS-159419;arret_car;Kuivastu kaugliinid;Kuivastu kaugliinid;Kuivastu kaugliinid;;;58.57347;23.392416;EE;;Q634654;;Lux Express;gtfs;;;;;159419;Kuivastu kaugliinid
+TNLUX_EXPRESS-20024;arret_car;Koigi;Koigi;Koigi;;;58.83047;25.74339;EE;;Q42808650;;Lux Express;gtfs;;;;;20024;Koigi
+TNLUX_EXPRESS-20047;arret_car;Kärdla keskväljak;Kärdla keskväljak;Kärdla keskväljak;;;58.997131;22.746399;EE;;Q31277892;;Lux Express;gtfs;;;;;20047;Kärdla keskväljak
+TNLUX_EXPRESS-20081;arret_car;Mäeküla;Mäeküla;Mäeküla;;;58.88033;25.69109;EE;;Q44792192;;Lux Express;gtfs;;;;;20081;Mäeküla
+TNLUX_EXPRESS-20282;arret_car;Priguldi;Priguldi;Priguldi;;;58.956063;23.774755;EE;;Q43281154;;Lux Express;gtfs;;;;;20282;Priguldi
+TNLUX_EXPRESS-20347;arret_car;Rannu;Rannu;Rannu;;;59.440116;26.841413;EE;;Q44492600;;Lux Express;gtfs;;;;;20347;Rannu
+TNLUX_EXPRESS-20348;arret_car;Rannu;Rannu;Rannu;;;59.440012;26.846043;EE;;Q44492600;;Lux Express;gtfs;;;;;20348;Rannu
+TNLUX_EXPRESS-20385;arret_car;Ülenurme;Ülenurme;Ülenurme;;;58.315803;26.718786;EE;;Q44625992;;Lux Express;gtfs;;;;;20385;Ülenurme
+TNLUX_EXPRESS-20431;arret_car;Säästu;Säästu;Säästu;;;58.26181;22.505713;EE;;Q31273165;;Lux Express;gtfs;;;;;20431;Säästu
+TNLUX_EXPRESS-20499;arret_car;Ülenurme;Ülenurme;Ülenurme;;;58.315651;26.719364;EE;;Q44625992;;Lux Express;gtfs;;;;;20499;Ülenurme
+TNLUX_EXPRESS-20518;arret_car;Kullamaa;Kullamaa;Kullamaa;;;58.88382;24.08905;EE;;Q43281154;;Lux Express;gtfs;;;;;20518;Kullamaa
+TNLUX_EXPRESS-20611;arret_car;Herjava;Herjava;Herjava;;;58.94906;23.637105;EE;;Q43281004;;Lux Express;gtfs;;;;;20611;Herjava
+TNLUX_EXPRESS-20612;arret_car;Herjava;Herjava;Herjava;;;58.949048;23.640058;EE;;Q43281004;;Lux Express;gtfs;;;;;20612;Herjava
+TNLUX_EXPRESS-20633;arret_car;Ristimäe;Ristimäe;Ristimäe;;;58.335198;26.306475;EE;;Q42811297;;Lux Express;gtfs;;;;;20633;Ristimäe
+TNLUX_EXPRESS-20665;arret_car;Kauksi;Kauksi;Kauksi;;;58.997746;27.224583;EE;;Q42892510;;Lux Express;gtfs;;;;;20665;Kauksi
+TNLUX_EXPRESS-20704;arret_car;Kasevälja;Kasevälja;Kasevälja;;;59.085686;27.316608;EE;;Q42892510;;Lux Express;gtfs;;;;;20704;Kasevälja
+TNLUX_EXPRESS-20705;arret_car;Kasevälja;Kasevälja;Kasevälja;;;59.085802;27.316963;EE;;Q42892510;;Lux Express;gtfs;;;;;20705;Kasevälja
+TNLUX_EXPRESS-20706;arret_car;Iisaku;Iisaku;Iisaku;;;59.100392;27.310392;EE;;Q42892510;;Lux Express;gtfs;;;;;20706;Iisaku
+TNLUX_EXPRESS-20707;arret_car;Iisaku;Iisaku;Iisaku;;;59.100635;27.310508;EE;;Q42892510;;Lux Express;gtfs;;;;;20707;Iisaku
+TNLUX_EXPRESS-21136;arret_car;Liiva;Liiva;Liiva;;;58.605661;23.230308;EE;;Q634654;;Lux Express;gtfs;;;;;21136;Liiva
+TNLUX_EXPRESS-21146;arret_car;Kõpu;Kõpu;Kõpu;;;58.326727;25.3068;EE;;Q31273591;;Lux Express;gtfs;;;;;21146;Kõpu
+TNLUX_EXPRESS-21147;arret_car;Kõpu;Kõpu;Kõpu;;;58.326829;25.307146;EE;;Q31273591;;Lux Express;gtfs;;;;;21147;Kõpu
+TNLUX_EXPRESS-21188;arret_car;Kalmetu;Kalmetu;Kalmetu;;;58.39202;25.816439;EE;;Q15100022;;Lux Express;gtfs;;;;;21188;Kalmetu
+TNLUX_EXPRESS-21196;arret_car;Kalmetu;Kalmetu;Kalmetu;;;58.392209;25.815724;EE;;Q15100022;;Lux Express;gtfs;;;;;21196;Kalmetu
+TNLUX_EXPRESS-21239;arret_car;Märja;Märja;Märja;;;58.361786;26.657246;EE;;Q44625992;;Lux Express;gtfs;;;;;21239;Märja
+TNLUX_EXPRESS-21240;arret_car;Märja;Märja;Märja;;;58.362099;26.659273;EE;;Q44625992;;Lux Express;gtfs;;;;;21240;Märja
+TNLUX_EXPRESS-21263;arret_car;Vana-Võidu teerist;Vana-Võidu teerist;Vana-Võidu teerist;;;58.384035;25.674366;EE;;Q15100022;;Lux Express;gtfs;;;;;21263;Vana-Võidu teerist
+TNLUX_EXPRESS-21264;arret_car;Vana-Võidu teerist;Vana-Võidu teerist;Vana-Võidu teerist;;;58.382788;25.671973;EE;;Q15100022;;Lux Express;gtfs;;;;;21264;Vana-Võidu teerist
+TNLUX_EXPRESS-21323;arret_car;Liiva;Liiva;Liiva;;;58.605315;23.229573;EE;;Q634654;;Lux Express;gtfs;;;;;21323;Liiva
+TNLUX_EXPRESS-21357;arret_car;Mäeküla;Mäeküla;Mäeküla;;;58.88099;25.69014;EE;;Q44792192;;Lux Express;gtfs;;;;;21357;Mäeküla
+TNLUX_EXPRESS-21360;arret_car;Jõhvi bussijaam;Jõhvi bussijaam;Jõhvi bussijaam;;;59.357877;27.416954;EE;;Q136536093;;Lux Express;gtfs;;;;;21360;Jõhvi bussijaam
+TNLUX_EXPRESS-21474;arret_car;Postkontor;Postkontor;Postkontor;;;59.358097;27.409764;EE;;Q136536093;;Lux Express;gtfs;;;;;21474;Postkontor
+TNLUX_EXPRESS-21737;arret_car;Lottemaa;Lottemaa;Lottemaa;;;58.308792;24.6065;EE;;Q44511402;;Lux Express;gtfs;;;;;21737;Lottemaa
+TNLUX_EXPRESS-21750;arret_car;Otepää;Otepää;Otepää;;;58.059329;26.496905;EE;;Q44509132;;Lux Express;gtfs;;;;;21750;Otepää
+TNLUX_EXPRESS-21761;arret_car;Vahtrepa teerist;Vahtrepa teerist;Vahtrepa teerist;;;58.871626;22.960402;EE;;Q31277892;;Lux Express;gtfs;;;;;21761;Vahtrepa teerist
+TNLUX_EXPRESS-21767;arret_car;Kullamaa;Kullamaa;Kullamaa;;;58.88405;24.08957;EE;;Q43281154;;Lux Express;gtfs;;;;;21767;Kullamaa
+TNLUX_EXPRESS-21879;arret_car;Ristimäe;Ristimäe;Ristimäe;;;58.334692;26.305674;EE;;Q42811297;;Lux Express;gtfs;;;;;21879;Ristimäe
+TNLUX_EXPRESS-21915;arret_car;Kilingi-Nõmme;Kilingi-Nõmme;Kilingi-Nõmme;;;58.14892;24.951385;EE;;Q44856630;;Lux Express;gtfs;;;;;21915;Kilingi-Nõmme
+TNLUX_EXPRESS-21945;arret_car;Haapsalu bussijaam;Haapsalu bussijaam;Haapsalu bussijaam;;;58.938423;23.533169;EE;;Q43281004;;Lux Express;gtfs;;;;;21945;Haapsalu bussijaam
+TNLUX_EXPRESS-21984;arret_car;Härma;Härma;Härma;;;58.403269;24.492724;EE;;Q23890603;;Lux Express;gtfs;;;;;21984;Härma
+TNLUX_EXPRESS-22007;arret_car;Lottemaa;Lottemaa;Lottemaa;;;58.307615;24.606242;EE;;Q44511402;;Lux Express;gtfs;;;;;22007;Lottemaa
+TNLUX_EXPRESS-22019;arret_car;Jänesselja;Jänesselja;Jänesselja;;;58.428261;24.497935;EE;;Q44492102;;Lux Express;gtfs;;;;;22019;Jänesselja
+TNLUX_EXPRESS-22035;arret_car;Kanaküla;Kanaküla;Kanaküla;;;58.244564;25.137405;EE;;Q44856630;;Lux Express;gtfs;;;;;22035;Kanaküla
+TNLUX_EXPRESS-22073;arret_car;Roonimäe;Roonimäe;Roonimäe;;;58.26347;22.509047;EE;;Q31273165;;Lux Express;gtfs;;;;;22073;Roonimäe
+TNLUX_EXPRESS-22143;arret_car;Tallinna maantee;Tallinna maantee;Tallinna maantee;;;58.390619;24.495313;EE;;Q23890603;;Lux Express;gtfs;;;;;22143;Tallinna maantee
+TNLUX_EXPRESS-22144;arret_car;Tallinna maantee;Tallinna maantee;Tallinna maantee;;;58.390853;24.495578;EE;;Q23890603;;Lux Express;gtfs;;;;;22144;Tallinna maantee
+TNLUX_EXPRESS-22188;arret_car;Koltsina;Koltsina;Koltsina;;;59.227913;27.338956;EE;;Q42892510;;Lux Express;gtfs;;;;;22188;Koltsina
+TNLUX_EXPRESS-22189;arret_car;Koltsina;Koltsina;Koltsina;;;59.227916;27.339296;EE;;Q42892510;;Lux Express;gtfs;;;;;22189;Koltsina
+TNLUX_EXPRESS-22209;arret_car;Papiniidu;Papiniidu;Papiniidu;;;58.370675;24.546663;EE;;Q23890603;;Lux Express;gtfs;;;;;22209;Papiniidu
+TNLUX_EXPRESS-22250;arret_car;Raeküla;Raeküla;Raeküla;;;58.36053;24.566757;EE;;Q23890603;;Lux Express;gtfs;;;;;22250;Raeküla
+TNLUX_EXPRESS-22275;arret_car;Kambja;Kambja;Kambja;;;58.234841;26.693418;EE;;Q44625992;;Lux Express;gtfs;;;;;22275;Kambja
+TNLUX_EXPRESS-22718;arret_car;Taebla;Taebla;Taebla;;;58.956608;23.743402;EE;;Q43281154;;Lux Express;gtfs;;;;;22718;Taebla
+TNLUX_EXPRESS-23608;arret_car;Kaasiku;Kaasiku;Kaasiku;;;59.352646;27.409979;EE;;Q136536093;;Lux Express;gtfs;;;;;23608;Kaasiku
+TNLUX_EXPRESS-23631;arret_car;Ilmajaama;Ilmajaama;Ilmajaama;;;59.32909;27.401258;EE;;Q136536093;;Lux Express;gtfs;;;;;23631;Ilmajaama
+TNLUX_EXPRESS-23632;arret_car;Ilmajaam;Ilmajaam;Ilmajaam;;;59.33067;27.402764;EE;;Q201391;;Lux Express;gtfs;;;;;23632;Ilmajaam
+TNLUX_EXPRESS-23911;arret_car;Nautse;Nautse;Nautse;;;58.582245;23.16437;EE;;Q634654;;Lux Express;gtfs;;;;;23911;Nautse
+TNLUX_EXPRESS-23970;arret_car;Heimtali;Heimtali;Heimtali;;;57.915592;26.816053;EE;;Q44827469;;Lux Express;gtfs;;;;;23970;Heimtali
+TNLUX_EXPRESS-23971;arret_car;Heimtali;Heimtali;Heimtali;;;57.915546;26.816524;EE;;Q44827469;;Lux Express;gtfs;;;;;23971;Heimtali
+TNLUX_EXPRESS-24049;arret_car;Laagna;Laagna;Laagna;;;59.390239;27.982716;EE;;Q43266354;;Lux Express;gtfs;;;;;24049;Laagna
+TNLUX_EXPRESS-24476;arret_car;Sinimäe;Sinimäe;Sinimäe;;;59.378148;27.877373;EE;;Q43266354;;Lux Express;gtfs;;;;;24476;Sinimäe
+TNLUX_EXPRESS-24477;arret_car;Sinimäe;Sinimäe;Sinimäe;;;59.377856;27.878291;EE;;Q43266354;;Lux Express;gtfs;;;;;24477;Sinimäe
+TNLUX_EXPRESS-24506;arret_car;Laagna;Laagna;Laagna;;;59.390214;27.981939;EE;;Q43266354;;Lux Express;gtfs;;;;;24506;Laagna
+TNLUX_EXPRESS-24700;arret_car;Käina;Käina;Käina;;;58.826989;22.776032;EE;;Q31277892;;Lux Express;gtfs;;;;;24700;Käina
+TNLUX_EXPRESS-24703;arret_car;Suuremõisa;Suuremõisa;Suuremõisa;;;58.871413;22.943909;EE;;Q31277892;;Lux Express;gtfs;;;;;24703;Suuremõisa
+TNLUX_EXPRESS-24708;arret_car;Arhitekti;Arhitekti;Arhitekti;;;58.368187;26.683278;EE;;Q42307965;;Lux Express;gtfs;;;;;24708;Arhitekti
+TNLUX_EXPRESS-24734;arret_car;Kesklinn VI;Kesklinn VI;Kesklinn VI;;;58.37691;26.72651;EE;;Q42307965;;Lux Express;gtfs;;;;;24734;Kesklinn VI
+TNLUX_EXPRESS-24835;arret_car;Väimela;Väimela;Väimela;;;57.89139;27.010163;EE;;Q44827469;;Lux Express;gtfs;;;;;24835;Väimela
+TNLUX_EXPRESS-24836;arret_car;Väimela;Väimela;Väimela;;;57.891436;27.011035;EE;;Q44827469;;Lux Express;gtfs;;;;;24836;Väimela
+TNLUX_EXPRESS-24898;arret_car;Ilmatsalu;Ilmatsalu;Ilmatsalu;;;58.377134;26.688899;EE;;Q42307965;;Lux Express;gtfs;;;;;24898;Ilmatsalu
+TNLUX_EXPRESS-24931;arret_car;Haljala tee;Haljala tee;Haljala tee;;;59.422363;26.273975;EE;;Q44518517;;Lux Express;gtfs;;;;;24931;Haljala tee
+TNLUX_EXPRESS-24984;arret_car;Padu;Padu;Padu;;;58.991729;22.753451;EE;;Q31277892;;Lux Express;gtfs;;;;;24984;Padu
+TNLUX_EXPRESS-24987;arret_car;Priguldi;Priguldi;Priguldi;;;58.956078;23.771652;EE;;Q43281154;;Lux Express;gtfs;;;;;24987;Priguldi
+TNLUX_EXPRESS-25256;arret_car;Leie;Leie;Leie;;;58.419348;26.032377;EE;;Q15100022;;Lux Express;gtfs;;;;;25256;Leie
+TNLUX_EXPRESS-25257;arret_car;Leie;Leie;Leie;;;58.41953;26.036154;EE;;Q15100022;;Lux Express;gtfs;;;;;25257;Leie
+TNLUX_EXPRESS-25291;arret_car;Rannaküla;Rannaküla;Rannaküla;;;58.957133;23.667255;EE;;Q43281154;;Lux Express;gtfs;;;;;25291;Rannaküla
+TNLUX_EXPRESS-25292;arret_car;Rannaküla;Rannaküla;Rannaküla;;;58.956442;23.665235;EE;;Q43281154;;Lux Express;gtfs;;;;;25292;Rannaküla
+TNLUX_EXPRESS-25305;arret_car;Linavabrik;Linavabrik;Linavabrik;;;57.858783;26.974071;EE;;Q23890457;;Lux Express;gtfs;;;;;25305;Linavabrik
+TNLUX_EXPRESS-25371;arret_car;Kambja;Kambja;Kambja;;;58.23636;26.692353;EE;;Q44625992;;Lux Express;gtfs;;;;;25371;Kambja
+TNLUX_EXPRESS-25469;arret_car;Risti;Risti;Risti;;;58.998702;24.058795;EE;;Q43281154;;Lux Express;gtfs;;;;;25469;Risti
+TNLUX_EXPRESS-25470;arret_car;Risti;Risti;Risti;;;58.9985;24.058858;EE;;Q43281154;;Lux Express;gtfs;;;;;25470;Risti
+TNLUX_EXPRESS-25481;arret_car;Lai;Lai;Lai;;;59.351089;26.3573;EE;;Q23890468;;Lux Express;gtfs;;;;;25481;Lai
+TNLUX_EXPRESS-25561;arret_car;Hellamaa;Hellamaa;Hellamaa;;;58.600038;23.319004;EE;;Q634654;;Lux Express;gtfs;;;;;25561;Hellamaa
+TNLUX_EXPRESS-25562;arret_car;Hellamaa;Hellamaa;Hellamaa;;;58.600079;23.318403;EE;;Q634654;;Lux Express;gtfs;;;;;25562;Hellamaa
+TNLUX_EXPRESS-25615;arret_car;Raiste tee;Raiste tee;Raiste tee;;;57.890707;26.850117;EE;;Q44827469;;Lux Express;gtfs;;;;;25615;Raiste tee
+TNLUX_EXPRESS-25623;arret_car;Raiste tee;Raiste tee;Raiste tee;;;57.892201;26.848605;EE;;Q44827469;;Lux Express;gtfs;;;;;25623;Raiste tee
+TNLUX_EXPRESS-25804;arret_car;Linavabrik;Linavabrik;Linavabrik;;;57.857926;26.974996;EE;;Q23890457;;Lux Express;gtfs;;;;;25804;Linavabrik
+TNLUX_EXPRESS-25845;arret_car;Kaitseväe;Kaitseväe;Kaitseväe;;;57.824936;27.016017;EE;;Q23890457;;Lux Express;gtfs;;;;;25845;Kaitseväe
+TNLUX_EXPRESS-25847;arret_car;Kaitseväe;Kaitseväe;Kaitseväe;;;57.823575;27.017261;EE;;Q23890457;;Lux Express;gtfs;;;;;25847;Kaitseväe
+TNLUX_EXPRESS-25864;arret_car;Are;Are;Are;;;58.523668;24.559725;EE;;Q44492102;;Lux Express;gtfs;;;;;25864;Are
+TNLUX_EXPRESS-25956;arret_car;Papiniidu;Papiniidu;Papiniidu;;;58.369358;24.548826;EE;;Q23890603;;Lux Express;gtfs;;;;;25956;Papiniidu
+TNLUX_EXPRESS-26074;arret_car;Hurda;Hurda;Hurda;;;58.383737;26.708584;EE;;Q42307965;;Lux Express;gtfs;;;;;26074;Hurda
+TNLUX_EXPRESS-26094;arret_car;Vaemla;Vaemla;Vaemla;;;58.832298;22.821984;EE;;Q31277892;;Lux Express;gtfs;;;;;26094;Vaemla
+TNLUX_EXPRESS-26095;arret_car;Vaemla;Vaemla;Vaemla;;;58.832388;22.821823;EE;;Q31277892;;Lux Express;gtfs;;;;;26095;Vaemla
+TNLUX_EXPRESS-26096;arret_car;Putkaste;Putkaste;Putkaste;;;58.835267;22.796515;EE;;Q31277892;;Lux Express;gtfs;;;;;26096;Putkaste
+TNLUX_EXPRESS-26107;arret_car;Tarmeko;Tarmeko;Tarmeko;;;58.36521;26.740492;EE;;Q42307965;;Lux Express;gtfs;;;;;26107;Tarmeko
+TNLUX_EXPRESS-26111;arret_car;Tartu Näitused;Tartu Näitused;Tartu Näitused;;;58.389139;26.694429;EE;;Q42307965;;Lux Express;gtfs;;;;;26111;Tartu Näitused
+TNLUX_EXPRESS-26113;arret_car;Tartu Näitused;Tartu Näitused;Tartu Näitused;;;58.388853;26.694386;EE;;Q42307965;;Lux Express;gtfs;;;;;26113;Tartu Näitused
+TNLUX_EXPRESS-26227;arret_car;Maarjamõisa;Maarjamõisa;Maarjamõisa;;;58.369602;26.701729;EE;;Q42307965;;Lux Express;gtfs;;;;;26227;Maarjamõisa
+TNLUX_EXPRESS-26228;arret_car;Maarjamõisa;Maarjamõisa;Maarjamõisa;;;58.36995;26.70165;EE;;Q42307965;;Lux Express;gtfs;;;;;26228;Maarjamõisa
+TNLUX_EXPRESS-26229;arret_car;Maarjamõisa haigla;Maarjamõisa haigla;Maarjamõisa haigla;;;58.369367;26.69824;EE;;Q42307965;;Lux Express;gtfs;;;;;26229;Maarjamõisa haigla
+TNLUX_EXPRESS-26231;arret_car;Lõuna;Lõuna;Lõuna;;;58.374866;26.697074;EE;;Q42307965;;Lux Express;gtfs;;;;;26231;Lõuna
+TNLUX_EXPRESS-26237;arret_car;Pauluse;Pauluse;Pauluse;;;58.371076;26.715624;EE;;Q42307965;;Lux Express;gtfs;;;;;26237;Pauluse
+TNLUX_EXPRESS-26255;arret_car;Rakvere bussijaam;Rakvere bussijaam;Rakvere bussijaam;;;59.346528;26.364784;EE;;Q23890468;;Lux Express;gtfs;;;;;26255;Rakvere bussijaam
+TNLUX_EXPRESS-26260;arret_car;Vene;Vene;Vene;;;58.385787;26.726394;EE;;Q42307965;;Lux Express;gtfs;;;;;26260;Vene
+TNLUX_EXPRESS-26266;arret_car;Koluvere;Koluvere;Koluvere;;;58.90239;24.10954;EE;;Q43281154;;Lux Express;gtfs;;;;;26266;Koluvere
+TNLUX_EXPRESS-26267;arret_car;Koluvere;Koluvere;Koluvere;;;58.902366;24.10918;EE;;Q43281154;;Lux Express;gtfs;;;;;26267;Koluvere
+TNLUX_EXPRESS-26284;arret_car;Päide;Päide;Päide;;;59.381636;26.32063;EE;;Q44857261;;Lux Express;gtfs;;;;;26284;Päide
+TNLUX_EXPRESS-26372;arret_car;Prählamäe;Prählamäe;Prählamäe;;;58.977767;22.760732;EE;;Q31277892;;Lux Express;gtfs;;;;;26372;Prählamäe
+TNLUX_EXPRESS-26378;arret_car;Raeplats;Raeplats;Raeplats;;;58.379748;26.72577;EE;;Q42307965;;Lux Express;gtfs;;;;;26378;Raeplats
+TNLUX_EXPRESS-26495;arret_car;Paia;Paia;Paia;;;58.745482;25.771463;EE;;Q42808650;;Lux Express;gtfs;;;;;26495;Paia
+TNLUX_EXPRESS-26518;arret_car;Sepa turg;Sepa turg;Sepa turg;;;58.349794;26.741138;EE;;Q42307965;;Lux Express;gtfs;;;;;26518;Sepa turg
+TNLUX_EXPRESS-26523;arret_car;Maarjamõisa haigla;Maarjamõisa haigla;Maarjamõisa haigla;;;58.369982;26.698056;EE;;Q42307965;;Lux Express;gtfs;;;;;26523;Maarjamõisa haigla
+TNLUX_EXPRESS-26562;arret_car;Tapa teerist;Tapa teerist;Tapa teerist;;;59.455;25.94351;EE;;Q1013773;;Lux Express;gtfs;;;;;26562;Tapa teerist
+TNLUX_EXPRESS-26569;arret_car;Viitna;Viitna;Viitna;;;59.456413;26.007707;EE;;Q1013773;;Lux Express;gtfs;;;;;26569;Viitna
+TNLUX_EXPRESS-26648;arret_car;Padu;Padu;Padu;;;58.990626;22.756538;EE;;Q31277892;;Lux Express;gtfs;;;;;26648;Padu
+TNLUX_EXPRESS-26674;arret_car;Prählamäe;Prählamäe;Prählamäe;;;58.977516;22.760687;EE;;Q31277892;;Lux Express;gtfs;;;;;26674;Prählamäe
+TNLUX_EXPRESS-26694;arret_car;Tubala;Tubala;Tubala;;;58.955517;22.773049;EE;;Q31277892;;Lux Express;gtfs;;;;;26694;Tubala
+TNLUX_EXPRESS-26695;arret_car;Tubala;Tubala;Tubala;;;58.954754;22.773103;EE;;Q31277892;;Lux Express;gtfs;;;;;26695;Tubala
+TNLUX_EXPRESS-26698;arret_car;Nõmba;Nõmba;Nõmba;;;58.91968;22.79448;EE;;Q31277892;;Lux Express;gtfs;;;;;26698;Nõmba
+TNLUX_EXPRESS-26699;arret_car;Nõmba;Nõmba;Nõmba;;;58.919065;22.794291;EE;;Q31277892;;Lux Express;gtfs;;;;;26699;Nõmba
+TNLUX_EXPRESS-26820;arret_car;Käina kool;Käina kool;Käina kool;;;58.831911;22.784568;EE;;Q31277892;;Lux Express;gtfs;;;;;26820;Käina kool
+TNLUX_EXPRESS-26892;arret_car;Aaspere;Aaspere;Aaspere;;;59.43751;26.14042;EE;;Q44518517;;Lux Express;gtfs;;;;;26892;Aaspere
+TNLUX_EXPRESS-27031;arret_car;Viljandi bussijaam;Viljandi bussijaam;Viljandi bussijaam;;;58.369336;25.599137;EE;;Q23890459;;Lux Express;gtfs;;;;;27031;Viljandi bussijaam
+TNLUX_EXPRESS-27142;arret_car;Kärdla keskväljak;Kärdla keskväljak;Kärdla keskväljak;;;58.997278;22.746608;EE;;Q31277892;;Lux Express;gtfs;;;;;27142;Kärdla keskväljak
+TNLUX_EXPRESS-27213;arret_car;Suuremõisa;Suuremõisa;Suuremõisa;;;58.871483;22.943873;EE;;Q31277892;;Lux Express;gtfs;;;;;27213;Suuremõisa
+TNLUX_EXPRESS-27215;arret_car;Heltermaa;Heltermaa;Heltermaa;;;58.865919;23.046956;EE;;Q31277892;;Lux Express;gtfs;;;;;27215;Heltermaa
+TNLUX_EXPRESS-27406;arret_car;Tagavere;Tagavere;Tagavere;;;58.518287;22.888614;EE;;Q31273165;;Lux Express;gtfs;;;;;27406;Tagavere
+TNLUX_EXPRESS-27852;arret_car;Maaritsa;Maaritsa;Maaritsa;;;58.147085;26.699749;EE;;Q44627721;;Lux Express;gtfs;;;;;27852;Maaritsa
+TNLUX_EXPRESS-27853;arret_car;Maaritsa;Maaritsa;Maaritsa;;;58.146784;26.699717;EE;;Q44627721;;Lux Express;gtfs;;;;;27853;Maaritsa
+TNLUX_EXPRESS-27878;arret_car;Palivere;Palivere;Palivere;;;58.970362;23.887017;EE;;Q43281154;;Lux Express;gtfs;;;;;27878;Palivere
+TNLUX_EXPRESS-27880;arret_car;Palivere;Palivere;Palivere;;;58.970317;23.886848;EE;;Q43281154;;Lux Express;gtfs;;;;;27880;Palivere
+TNLUX_EXPRESS-27886;arret_car;Vahtrepa teerist;Vahtrepa teerist;Vahtrepa teerist;;;58.871539;22.960427;EE;;Q31277892;;Lux Express;gtfs;;;;;27886;Vahtrepa teerist
+TNLUX_EXPRESS-27948;arret_car;Kiviõli teerist;Kiviõli teerist;Kiviõli teerist;;;59.403598;27.071443;EE;;Q44826366;;Lux Express;gtfs;;;;;27948;Kiviõli teerist
+TNLUX_EXPRESS-27987;arret_car;Võru bussijaam;Võru bussijaam;Võru bussijaam;;;57.850692;27.003303;EE;;Q23890457;;Lux Express;gtfs;;;;;27987;Võru bussijaam
+TNLUX_EXPRESS-28107;arret_car;Saikla;Saikla;Saikla;;;58.534891;23.009333;EE;;Q31273165;;Lux Express;gtfs;;;;;28107;Saikla
+TNLUX_EXPRESS-28108;arret_car;Saikla;Saikla;Saikla;;;58.535033;23.009227;EE;;Q31273165;;Lux Express;gtfs;;;;;28108;Saikla
+TNLUX_EXPRESS-28150;arret_car;Kärdla bussijaam;Kärdla bussijaam;Kärdla bussijaam;;;59.001652;22.747031;EE;;Q31277892;;Lux Express;gtfs;;;;;28150;Kärdla bussijaam
+TNLUX_EXPRESS-28292;arret_car;Lohusuu;Lohusuu;Lohusuu;;;58.944941;27.052039;EE;;Q42802743;;Lux Express;gtfs;;;;;28292;Lohusuu
+TNLUX_EXPRESS-28293;arret_car;Lohusuu;Lohusuu;Lohusuu;;;58.94404;27.05038;EE;;Q42802743;;Lux Express;gtfs;;;;;28293;Lohusuu
+TNLUX_EXPRESS-28381;arret_car;Orissaare;Orissaare;Orissaare;;;58.559357;23.082167;EE;;Q31273165;;Lux Express;gtfs;;;;;28381;Orissaare
+TNLUX_EXPRESS-28382;arret_car;Orissaare;Orissaare;Orissaare;;;58.559339;23.081413;EE;;Q31273165;;Lux Express;gtfs;;;;;28382;Orissaare
+TNLUX_EXPRESS-28612;arret_car;Ratla;Ratla;Ratla;;;58.477932;22.830076;EE;;Q31273165;;Lux Express;gtfs;;;;;28612;Ratla
+TNLUX_EXPRESS-28614;arret_car;Ratla;Ratla;Ratla;;;58.47801;22.830829;EE;;Q31273165;;Lux Express;gtfs;;;;;28614;Ratla
+TNLUX_EXPRESS-28675;arret_car;Kesklinna kool;Kesklinna kool;Kesklinna kool;;;58.367281;25.60906;EE;;Q23890459;;Lux Express;gtfs;;;;;28675;Kesklinna kool
+TNLUX_EXPRESS-28682;arret_car;Kanaküla;Kanaküla;Kanaküla;;;58.244263;25.136818;EE;;Q44856630;;Lux Express;gtfs;;;;;28682;Kanaküla
+TNLUX_EXPRESS-28684;arret_car;Putkaste;Putkaste;Putkaste;;;58.835113;22.79861;EE;;Q31277892;;Lux Express;gtfs;;;;;28684;Putkaste
+TNLUX_EXPRESS-28752;arret_car;Valjala (kommertsliin);Valjala (kommertsliin);Valjala (kommertsliin);;;58.409493;22.778761;EE;;Q31273165;;Lux Express;gtfs;;;;;28752;Valjala (kommertsliin)
+TNLUX_EXPRESS-28764;arret_car;Valjala (kommertsliin);Valjala (kommertsliin);Valjala (kommertsliin);;;58.409631;22.77915;EE;;Q31273165;;Lux Express;gtfs;;;;;28764;Valjala (kommertsliin)
+TNLUX_EXPRESS-28927;arret_car;Käina;Käina;Käina;;;58.827003;22.775608;EE;;Q31277892;;Lux Express;gtfs;;;;;28927;Käina
+TNLUX_EXPRESS-28928;arret_car;Käina kool;Käina kool;Käina kool;;;58.832377;22.786069;EE;;Q31277892;;Lux Express;gtfs;;;;;28928;Käina kool
+TNLUX_EXPRESS-29022;arret_car;Paia;Paia;Paia;;;58.74637;25.7687;EE;;Q42808650;;Lux Express;gtfs;;;;;29022;Paia
+TNLUX_EXPRESS-29065;arret_car;Koigi;Koigi;Koigi;;;58.83134;25.74319;EE;;Q42808650;;Lux Express;gtfs;;;;;29065;Koigi
+TNLUX_EXPRESS-29098;arret_car;Kooli;Kooli;Kooli;;;58.281726;22.541527;EE;;Q31273165;;Lux Express;gtfs;;;;;29098;Kooli
+TNLUX_EXPRESS-29099;arret_car;Kooli;Kooli;Kooli;;;58.281464;22.541329;EE;;Q31273165;;Lux Express;gtfs;;;;;29099;Kooli
+TNLUX_EXPRESS-29145;arret_car;Varja;Varja;Varja;;;59.404133;27.095096;EE;;Q44826366;;Lux Express;gtfs;;;;;29145;Varja
+TNLUX_EXPRESS-29147;arret_car;Varja;Varja;Varja;;;59.404353;27.095551;EE;;Q44826366;;Lux Express;gtfs;;;;;29147;Varja
+TNLUX_EXPRESS-29225;arret_car;Kauksi;Kauksi;Kauksi;;;58.998644;27.226419;EE;;Q42892510;;Lux Express;gtfs;;;;;29225;Kauksi
+TNLUX_EXPRESS-29236;arret_car;Kuivastu;Kuivastu;Kuivastu;;;58.572744;23.389012;EE;;Q634654;;Lux Express;gtfs;;;;;29236;Kuivastu
+TNLUX_EXPRESS-29424;arret_car;Kunstide kool;Kunstide kool;Kunstide kool;;;59.407583;27.281206;EE;;Q201391;;Lux Express;gtfs;;;;;29424;Kunstide kool
+TNLUX_EXPRESS-29425;arret_car;Apteek;Apteek;Apteek;;;59.408295;27.280753;EE;;Q201391;;Lux Express;gtfs;;;;;29425;Apteek
+TNLUX_EXPRESS-29426;arret_car;Virumaa kolledž;Virumaa kolledž;Virumaa kolledž;;;59.401568;27.292194;EE;;Q201391;;Lux Express;gtfs;;;;;29426;Virumaa kolledž
+TNLUX_EXPRESS-29427;arret_car;Virumaa kolledž;Virumaa kolledž;Virumaa kolledž;;;59.401238;27.292527;EE;;Q201391;;Lux Express;gtfs;;;;;29427;Virumaa kolledž
+TNLUX_EXPRESS-29441;arret_car;Tagavere;Tagavere;Tagavere;;;58.518282;22.889267;EE;;Q31273165;;Lux Express;gtfs;;;;;29441;Tagavere
+TNLUX_EXPRESS-29445;arret_car;Vabaduse plats;Vabaduse plats;Vabaduse plats;;;58.363403;25.594888;EE;;Q23890459;;Lux Express;gtfs;;;;;29445;Vabaduse plats
+TNLUX_EXPRESS-29570;arret_car;Are;Are;Are;;;58.524281;24.559286;EE;;Q44492102;;Lux Express;gtfs;;;;;29570;Are
+TNLUX_EXPRESS-29712;arret_car;Mustvee;Mustvee;Mustvee;;;58.84766;26.944505;EE;;Q42802743;;Lux Express;gtfs;;;;;29712;Mustvee
+TNLUX_EXPRESS-30020;arret_car;Adavere;Adavere;Adavere;;;58.708917;25.896618;EE;;Q44854656;;Lux Express;gtfs;;;;;30020;Adavere
+TNLUX_EXPRESS-30021;arret_car;Adavere;Adavere;Adavere;;;58.708112;25.897588;EE;;Q44854656;;Lux Express;gtfs;;;;;30021;Adavere
+TNLUX_EXPRESS-30129;arret_car;Haljala tee;Haljala tee;Haljala tee;;;59.422042;26.275739;EE;;Q44518517;;Lux Express;gtfs;;;;;30129;Haljala tee
+TNLUX_EXPRESS-30452;arret_car;Aaspere;Aaspere;Aaspere;;;59.43877;26.14068;EE;;Q44518517;;Lux Express;gtfs;;;;;30452;Aaspere
+TNLUX_EXPRESS-30457;arret_car;Aiand;Aiand;Aiand;;;59.361187;26.334805;EE;;Q44857261;;Lux Express;gtfs;;;;;30457;Aiand
+TNLUX_EXPRESS-30458;arret_car;Aiand;Aiand;Aiand;;;59.360262;26.334407;EE;;Q44857261;;Lux Express;gtfs;;;;;30458;Aiand
+TNLUX_EXPRESS-30876;arret_car;Sika teerist;Sika teerist;Sika teerist;;;57.980018;27.059853;EE;;Q44489788;;Lux Express;gtfs;;;;;30876;Sika teerist
+TNLUX_EXPRESS-30877;arret_car;Sika teerist;Sika teerist;Sika teerist;;;57.980082;27.059562;EE;;Q44489788;;Lux Express;gtfs;;;;;30877;Sika teerist
+TNLUX_EXPRESS-30888;arret_car;Kanepi;Kanepi;Kanepi;;;57.986019;26.758866;EE;;Q44627721;;Lux Express;gtfs;;;;;30888;Kanepi
+TNLUX_EXPRESS-30995;arret_car;Puhu rist;Puhu rist;Puhu rist;;;58.663531;25.988647;EE;;Q44854656;;Lux Express;gtfs;;;;;30995;Puhu rist
+TNLUX_EXPRESS-30996;arret_car;Puhu rist;Puhu rist;Puhu rist;;;58.662245;25.991945;EE;;Q44854656;;Lux Express;gtfs;;;;;30996;Puhu rist
+TNLUX_EXPRESS-31241;arret_car;Lihula;Lihula;Lihula;;;58.68914;23.83522;EE;;Q31273628;;Lux Express;gtfs;;;;;31241;Lihula
+TNLUX_EXPRESS-31479;arret_car;Saverna;Saverna;Saverna;;;58.068066;26.732268;EE;;Q44627721;;Lux Express;gtfs;;;;;31479;Saverna
+TNLUX_EXPRESS-31480;arret_car;Saverna;Saverna;Saverna;;;58.067236;26.731579;EE;;Q44627721;;Lux Express;gtfs;;;;;31480;Saverna
+TNLUX_EXPRESS-31876;arret_car;Koti;Koti;Koti;;;58.62713;23.679917;EE;;Q31273628;;Lux Express;gtfs;;;;;31876;Koti
+TNLUX_EXPRESS-31896;arret_car;Lihula;Lihula;Lihula;;;58.688749;23.835221;EE;;Q31273628;;Lux Express;gtfs;;;;;31896;Lihula
+TNLUX_EXPRESS-31947;arret_car;Kirbla;Kirbla;Kirbla;;;58.72618;23.94508;EE;;Q31273628;;Lux Express;gtfs;;;;;31947;Kirbla
+TNLUX_EXPRESS-31960;arret_car;Uuemõisa;Uuemõisa;Uuemõisa;;;58.940078;23.579673;EE;;Q43281004;;Lux Express;gtfs;;;;;31960;Uuemõisa
+TNLUX_EXPRESS-31961;arret_car;Virtsu sadam;Virtsu sadam;Virtsu sadam;;;58.57287;23.51194;EE;;Q31273628;;Lux Express;gtfs;;;;;31961;Virtsu sadam
+TNLUX_EXPRESS-31969;arret_car;Kõmsi;Kõmsi;Kõmsi;;;58.621635;23.634035;EE;;Q31273628;;Lux Express;gtfs;;;;;31969;Kõmsi
+TNLUX_EXPRESS-31970;arret_car;Kõmsi;Kõmsi;Kõmsi;;;58.621905;23.635694;EE;;Q31273628;;Lux Express;gtfs;;;;;31970;Kõmsi
+TNLUX_EXPRESS-31986;arret_car;Niine;Niine;Niine;;;58.93928;23.544825;EE;;Q43281004;;Lux Express;gtfs;;;;;31986;Niine
+TNLUX_EXPRESS-31987;arret_car;Niine;Niine;Niine;;;58.938799;23.546139;EE;;Q43281004;;Lux Express;gtfs;;;;;31987;Niine
+TNLUX_EXPRESS-31995;arret_car;Koti;Koti;Koti;;;58.628195;23.681913;EE;;Q31273628;;Lux Express;gtfs;;;;;31995;Koti
+TNLUX_EXPRESS-32001;arret_car;Kirbla;Kirbla;Kirbla;;;58.726055;23.946889;EE;;Q31273628;;Lux Express;gtfs;;;;;32001;Kirbla
+TNLUX_EXPRESS-32062;arret_car;Rannapungerja;Rannapungerja;Rannapungerja;;;58.984386;27.17024;EE;;Q42892510;;Lux Express;gtfs;;;;;32062;Rannapungerja
+TNLUX_EXPRESS-32063;arret_car;Rannapungerja;Rannapungerja;Rannapungerja;;;58.985706;27.17205;EE;;Q42892510;;Lux Express;gtfs;;;;;32063;Rannapungerja
+TNLUX_EXPRESS-32137;arret_car;Virtsu sadam;Virtsu sadam;Virtsu sadam;;;58.574389;23.509112;EE;;Q31273628;;Lux Express;gtfs;;;;;32137;Virtsu sadam
+TNLUX_EXPRESS-32148;arret_car;Tuudi;Tuudi;Tuudi;;;58.66344;23.73358;EE;;Q31273628;;Lux Express;gtfs;;;;;32148;Tuudi
+TNLUX_EXPRESS-32149;arret_car;Tuudi;Tuudi;Tuudi;;;58.663362;23.73294;EE;;Q31273628;;Lux Express;gtfs;;;;;32149;Tuudi
+TNLUX_EXPRESS-32205;arret_car;Vahtra rist;Vahtra rist;Vahtra rist;;;58.937588;23.557755;EE;;Q43281004;;Lux Express;gtfs;;;;;32205;Vahtra rist
+TNLUX_EXPRESS-32206;arret_car;Vahtra rist;Vahtra rist;Vahtra rist;;;58.93763;23.558208;EE;;Q43281004;;Lux Express;gtfs;;;;;32206;Vahtra rist
+TNLUX_EXPRESS-32211;arret_car;Uuemõisa;Uuemõisa;Uuemõisa;;;58.93943;23.577153;EE;;Q43281004;;Lux Express;gtfs;;;;;32211;Uuemõisa
+TNLUX_EXPRESS-32278;arret_car;Sõmeru rist;Sõmeru rist;Sõmeru rist;;;59.36491;26.43595;EE;;Q44857261;;Lux Express;gtfs;;;;;32278;Sõmeru rist
+TNLUX_EXPRESS-32304;arret_car;Tempo;Tempo;Tempo;;;59.383595;28.162182;EE;;Q23890604;;Lux Express;gtfs;;;;;32304;Tempo
+TNLUX_EXPRESS-32305;arret_car;Tempo;Tempo;Tempo;;;59.383061;28.163993;EE;;Q23890604;;Lux Express;gtfs;;;;;32305;Tempo
+TNLUX_EXPRESS-32335;arret_car;Teater;Teater;Teater;;;59.349968;26.346837;EE;;Q23890468;;Lux Express;gtfs;;;;;32335;Teater
+TNLUX_EXPRESS-32372;arret_car;Peetri plats;Peetri plats;Peetri plats;;;59.374808;28.19437;EE;;Q23890604;;Lux Express;gtfs;;;;;32372;Peetri plats
+TNLUX_EXPRESS-32480;arret_car;Sillamäe bussijaam;Sillamäe bussijaam;Sillamäe bussijaam;;;59.39115;27.773385;EE;;Q23890602;;Lux Express;gtfs;;;;;32480;Sillamäe bussijaam
+TNLUX_EXPRESS-32631;arret_car;Päide;Päide;Päide;;;59.381256;26.320812;EE;;Q44857261;;Lux Express;gtfs;;;;;32631;Päide
+TNLUX_EXPRESS-32642;arret_car;Raudteejaam;Raudteejaam;Raudteejaam;;;59.357348;26.363629;EE;;Q23890468;;Lux Express;gtfs;;;;;32642;Raudteejaam
+TNLUX_EXPRESS-32682;arret_car;Teater;Teater;Teater;;;59.350127;26.34683;EE;;Q23890468;;Lux Express;gtfs;;;;;32682;Teater
+TNLUX_EXPRESS-33164;arret_car;Narva;Narva;Narva;;;59.368963;28.198741;EE;;Q23890604;;Lux Express;gtfs;;;;;33164;Narva
+TNLUX_EXPRESS-33165;arret_car;Narva jaam;Narva jaam;Narva jaam;;;59.369368;28.197465;EE;;Q23890604;;Lux Express;gtfs;;;;;33165;Narva jaam
+TNLUX_EXPRESS-33183;arret_car;Tallinna bussijaam;Tallinna bussijaam;Tallinna bussijaam;;;59.427119;24.773742;EE;;Q1770;;Lux Express;gtfs;;;;;33183;Tallinna bussijaam
+TNLUX_EXPRESS-33385;arret_car;Tartu bussijaam;Tartu bussijaam;Tartu bussijaam;;;58.377955;26.732142;EE;;Q42307965;;Lux Express;gtfs;;;;;33385;Tartu bussijaam
+TNLUX_EXPRESS-4097;arret_car;Reisisadama D-terminal;Reisisadama D-terminal;Reisisadama D-terminal;;;59.442656;24.765453;EE;;Q1770;;Lux Express;gtfs;;;;;4097;Reisisadama D-terminal
+TNLUX_EXPRESS-4430;arret_car;Mõigu;Mõigu;Mõigu;;;59.404335;24.810626;EE;;Q1770;;Lux Express;gtfs;;;;;4430;Mõigu
+TNLUX_EXPRESS-4431;arret_car;Mõigu;Mõigu;Mõigu;;;59.404894;24.810516;EE;;Q1770;;Lux Express;gtfs;;;;;4431;Mõigu
+TNLUX_EXPRESS-4858;arret_car;Ellamaa;Ellamaa;Ellamaa;;;59.047503;24.174184;EE;;Q44822024;;Lux Express;gtfs;;;;;4858;Ellamaa
+TNLUX_EXPRESS-4859;arret_car;Ellamaa;Ellamaa;Ellamaa;;;59.047583;24.17448;EE;;Q44822024;;Lux Express;gtfs;;;;;4859;Ellamaa
+TNLUX_EXPRESS-51900361;arret_car;Mäoristi;Mäoristi;Mäoristi;;;58.91823;25.61757;EE;;Q44792192;;Lux Express;gtfs;;;;;51900361;Mäoristi
+TNLUX_EXPRESS-51900371;arret_car;Mäoristi;Mäoristi;Mäoristi;;;58.91923;25.61935;EE;;Q44792192;;Lux Express;gtfs;;;;;51900371;Mäoristi
+TNLUX_EXPRESS-5427;arret_car;Kuusalu tee;Kuusalu tee;Kuusalu tee;;;59.450052;25.431083;EE;;Q990542;;Lux Express;gtfs;;;;;5427;Kuusalu tee
+TNLUX_EXPRESS-5430;arret_car;Kuusalu tee;Kuusalu tee;Kuusalu tee;;;59.447473;25.432069;EE;;Q990542;;Lux Express;gtfs;;;;;5430;Kuusalu tee
+TNLUX_EXPRESS-6591001;arret_car;Põlva bussijaam;Põlva bussijaam;Põlva bussijaam;;;58.05204;27.04344;EE;;Q44489788;;Lux Express;gtfs;;;;;6591001;Põlva bussijaam
+TNLUX_EXPRESS-740089611;arret_car;KURESSAARE;KURESSAARE;KURESSAARE;;;58.25495;22.49405;EE;;Q31273165;;Lux Express;gtfs;;;;;740089611;KURESSAARE
+TNLUX_EXPRESS-78015101;arret_car;Raadikeskuse;Raadikeskuse;Raadikeskuse;;;58.40812;26.74851;EE;;Q44843864;;Lux Express;gtfs;;;;;78015101;Raadikeskuse
+TNLUX_EXPRESS-80261;arret_car;Pärnu bussijaam;Pärnu bussijaam;Pärnu bussijaam;;;58.38567;24.504986;EE;;Q23890603;;Lux Express;gtfs;;;;;80261;Pärnu bussijaam
+TNLUX_EXPRESS-80622;arret_car;Kärdla bussijaam;Kärdla bussijaam;Kärdla bussijaam;;;59.001609;22.746913;EE;;Q31277892;;Lux Express;gtfs;;;;;80622;Kärdla bussijaam
+TNLUX_EXPRESS-91396;arret_car;Katariina;Katariina;Katariina;;;57.847758;26.995195;EE;;Q23890457;;Lux Express;gtfs;;;;;91396;Katariina
+TNLUX_EXPRESS-9172;arret_car;Turba;Turba;Turba;;;59.082414;24.233032;EE;;Q44822024;;Lux Express;gtfs;;;;;9172;Turba
+TNLUX_EXPRESS-9173;arret_car;Turba;Turba;Turba;;;59.082334;24.232631;EE;;Q44822024;;Lux Express;gtfs;;;;;9173;Turba
+TNLUX_EXPRESS-952;arret_car;Vana-Pääsküla;Vana-Pääsküla;Vana-Pääsküla;;;59.356081;24.631162;EE;;Q1770;;Lux Express;gtfs;;;;;952;Vana-Pääsküla
+TNLUX_EXPRESS-9562;arret_car;Viru raba;Viru raba;Viru raba;;;59.462161;25.640076;EE;;Q990542;;Lux Express;gtfs;;;;;9562;Viru raba
+TNLUX_EXPRESS-9563;arret_car;Viru raba;Viru raba;Viru raba;;;59.46254;25.63829;EE;;Q990542;;Lux Express;gtfs;;;;;9563;Viru raba
+TNLUX_EXPRESS-9686;arret_car;Harutee;Harutee;Harutee;;;59.243336;24.490452;EE;;Q44822024;;Lux Express;gtfs;;;;;9686;Harutee
+TNLUX_EXPRESS-9752;arret_car;Harutee;Harutee;Harutee;;;59.242888;24.495194;EE;;Q44822024;;Lux Express;gtfs;;;;;9752;Harutee

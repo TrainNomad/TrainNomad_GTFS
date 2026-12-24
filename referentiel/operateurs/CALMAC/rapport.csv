@@ -1,0 +1,6 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNCALMAC-9300fib;9300FIB;Fishnish (port);Fishnish (port);gtfs;;;Fishnish;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNCALMAC-9300klh;9300KLH;Rum (port);Rum (port);gtfs;;;Rum;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNCALMAC-9300eri;9300ERI;Eriskay (port);Eriskay (port);gtfs;;;Am Baile;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNCALMAC-9300bny;9300BNY;Berneray (port);Berneray (port);gtfs;;;Berneray;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNCALMAC-9300can;9300CAN;Canna (port);Canna (port);gtfs;;;Canna;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

@@ -1,0 +1,80 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TN8025146;gare;Kreuz Konz;Kreuz Konz;Kreuz Konz;8025146;;49.703852;6.576595;DE;Europe/Berlin;Q503185;CFL;;nom;700940389;Q16059438;;SKK;000500000028;Kreuz-Konz
+TN8025181;gare;Trier Hbf;Trier Hbf;Trier Hbf;8025181;;49.756966;6.652;DE;Europe/Berlin;Q3138;CFL;;nom;745097775;Q543921;;STR;000500000079;Trier Hbf
+TN8025183;gare;Trier Süd;Trier Süd;Trier Süd;8025183;;49.744407;6.636466;DE;Europe/Berlin;Q3138;CFL;;nom;4999323919;Q56717006;;STRS;000500000084;Trier Süd
+TN8200101;gare;Dommeldange;Dommeldange;Dommeldange;8200101;;49.633799;6.136814;LU;Europe/Luxembourg;Q1842;CFL;;nom;3730497336;Q2241478;;XLDM;000200409015;Dommeldange
+TN8200106;gare;Walferdange;Walferdange;Walferdange;8200106;;49.661947;6.136385;LU;Europe/Luxembourg;Q917508;CFL;;nom;3730496871;Q2351570;;XLWF;000201004001;Walferdange
+TN8200107;gare;Lorentzweiler;Lorentzweiler;Lorentzweiler;8200107;;49.698349;6.140297;LU;Europe/Luxembourg;Q256978;CFL;;nom;3730496691;Q2236555;;XLLR;000160807006;Lorentzweiler
+TN8200108;gare;Lintgen;Lintgen;Lintgen;8200108;;49.721582;6.122804;LU;Europe/Luxembourg;Q985395;CFL;;nom;3730497337;Q2335272;;XLLI;000160702002;Lintgen
+TN8200111;gare;Schieren;Schieren;Schieren;8200111;;49.829753;6.095329;LU;Europe/Luxembourg;Q371757;CFL;;nom;3730496870;Q2609318;;XLSR;000141301003;Schieren
+TN8200116;gare;Cruchten;Cruchten;Cruchten;8200116;;49.796192;6.12;LU;Europe/Luxembourg;Q985393;CFL;;nom;3730496689;Q2131747;;XLCT;000161001008;Cruchten
+TN8200118;gare;Colmar-Berg;Colmar-Berg;Colmar-Berg;8200118;;49.8151;6.100953;LU;Europe/Luxembourg;Q371757;CFL;;nom;3730497335;Q2550691;;XLCB;000141302004;Colmar-Berg
+TN8200128;gare;Michelau;Michelau;Michelau;8200128;;49.896651;6.092218;LU;Europe/Luxembourg;Q641381;CFL;;nom;3728214590;Q2912368;;XLMC;000140307001;Michelau
+TN8200129;gare;Goebelsmühle;Goebelsmühle;Goebelsmühle;8200129;;49.921056;6.053479;LU;Europe/Luxembourg;Q641381;CFL;;nom;3728214639;Q2009897;;XLGB;000140304002;Goebelsmühle
+TN8200130;gare;Kautenbach;Kautenbach;Kautenbach;8200130;;49.948413;6.022355;LU;Europe/Luxembourg;Q1143742;CFL;;nom;3728214640;Q3067847;;XLKT;000120603003;Kautenbach
+TN8200132;gare;Wilwerwiltz;Wilwerwiltz;Wilwerwiltz;8200132;;49.988302;6.000732;LU;Europe/Luxembourg;Q1143742;CFL;;nom;3727997833;Q2298354;;XLWW;000120606005;Wilwerwiltz
+TN8200141;gare;Merkholtz;Merkholtz;Merkholtz;8200141;;49.956832;5.981563;LU;Europe/Luxembourg;Q1143742;CFL;;nom;3730912912;Q1969484;;XLMK;000120604001;Merkholtz
+TN8200143;gare;Paradiso;Paradiso;Paradiso;8200143;;49.965403;5.953124;LU;Europe/Luxembourg;Q741589;CFL;;nom;5833068677;Q2790914;;;000120913002;Paradiso
+TN8200191;gare;Noertzange;Noertzange;Noertzange;8200191;;49.508034;6.050847;LU;Europe/Luxembourg;Q832342;CFL;;nom;25923526;Q2455195;;XLNZ;000220105006;Noertzange
+TN8200208;gare;Sandweiler-Contern;Sandweiler-Contern;Sandweiler-Contern;8200208;;49.599091;6.211748;LU;Europe/Luxembourg;Q596040;CFL;;nom;1411691251;Q2689477;;XLSC;000200601016;Sandweiler-Contern
+TN8200251;gare;Cents-Hamm;Cents-Hamm;Cents-Hamm;8200251;;49.615013;6.165978;LU;Europe/Luxembourg;Q1842;CFL;;nom;25609667;Q2042597;;XLCS;000200406025;Cents-Hamm
+TN8200300;gare;Dudelange-Usines;Dudelange-Usines;Dudelange-Usines;8200300;;49.472695;6.079379;LU;Europe/Luxembourg;Q16014;CFL;;nom;3733361647;Q1899959;;XLDU;000220301041;Dudelange (Usines)
+TN8200312;gare;Oetrange;Oetrange;Oetrange;8200312;;49.60273;6.25802;LU;Europe/Luxembourg;Q596040;CFL;;nom;3725816023;Q2649913;;XLOE;000200204007;Oetrange
+TN8200314;gare;Munsbach;Munsbach;Munsbach;8200314;;49.630549;6.268525;LU;Europe/Luxembourg;Q956489;CFL;;nom;2361763091;Q430254;;XLMB;000200701001;Munsbach
+TN8200318;gare;Betzdorf;Betzdorf;Betzdorf;8200318;;49.688882;6.34868;LU;Europe/Luxembourg;Q850734;CFL;;nom;3725242150;Q2147597;;XLBZ;000180103002;Betzdorf
+TN8200328;gare;Manternach;Manternach;Manternach;8200328;;49.706454;6.423297;LU;Europe/Luxembourg;Q985479;CFL;;nom;3725242151;Q2263027;;XLMN;000180603002;Manternach
+TN8200330;gare;Mertert;Mertert;Mertert;8200330;;49.703222;6.479306;LU;Europe/Luxembourg;Q985387;CFL;;nom;3725242152;Q2322636;;;000180701004;Mertert
+TN8200341;gare;Wasserbillig;Wasserbillig;Wasserbillig;8200341;;49.712903;6.499405;LU;Europe/Luxembourg;Q985387;CFL;;nom;3728754132;Q801581;;XLW;000180703009;Wasserbillig
+TN8200510;gare;Bertrange;Bertrange-Strassen;Bertrange-Strassen;8200510;;49.61292;6.060426;LU;Europe/Luxembourg;Q809603;CFL;;nom;3734674986;Q2299753;;XLBG;000200101024;Bertrange
+TN8200516;gare;Mamer;Mamer;Mamer;8200516;;49.625713;6.020172;LU;Europe/Luxembourg;Q921291;CFL;;nom;3734422882;Q2596197;;XLMR;000190903008;Mamer
+TN8200518;gare;Capellen;Capellen;Capellen;8200518;;49.638507;5.982382;LU;Europe/Luxembourg;Q921291;CFL;;nom;3734423238;Q2093199;;XLCP;000190901001;Capellen
+TN8200601;gare;Berchem;Berchem;Berchem;8200601;;49.542767;6.133811;LU;Europe/Luxembourg;Q683922;CFL;;nom;3730323383;Q3095966;;XLBC;000221101001;Berchem
+TN8200614;gare;Dudelange-Centre;Dudelange-Centre;Dudelange-Centre;8200614;;49.478693;6.082138;LU;Europe/Luxembourg;Q16014;CFL;;nom;3733361648;Q2134921;;XLDC;000220301015;Dudelange (Centre)
+TN8200622;gare;Kayl;Kayl;Kayl;8200622;;49.485744;6.035397;LU;Europe/Luxembourg;Q939625;CFL;;nom;269302083;Q2600448;;XLKA;000220601015;Kayl
+TN8200624;gare;Tétange;Tétange;Tétange;8200624;;49.477395;6.034983;LU;Europe/Luxembourg;Q939625;CFL;;nom;3724529698;Q2581507;;;000220602002;Tétange
+TN8200626;gare;Rumelange;Rumelange;Rumelange;8200626;;49.46031;6.032671;LU;Europe/Luxembourg;Q914847;CFL;;nom;5107379363;Q2063434;;XLRU;000221201014;Rumelange
+TN8200630;gare;Schifflange;Schifflange;Schifflange;8200630;;49.506392;6.009726;LU;Europe/Luxembourg;Q669155;CFL;;nom;3719863646;Q2900883;;XLSL;000221401002;Schifflange
+TN8200710;gare;Hollerich;Hollerich;Hollerich;8200710;;49.59568;6.120118;LU;Europe/Luxembourg;Q1842;CFL;;nom;10773674667;Q3079945;;XLLH;000200415014;Hollerich
+TN8200911;gare;Belval Lycée;Belval Lycée;Belval Lycée;8200911;;49.501499;5.934505;LU;Europe/Luxembourg;Q677804;CFL;;nom;1676979795;Q18785560;;XLBUL;000221301023;Belval (Lycée)
+TN8200935;gare;Lamadelaine;Lamadelaine;Lamadelaine;8200935;;49.553416;5.860875;LU;Europe/Luxembourg;Q602441;CFL;;nom;3719706037;Q3096843;;XLLM;000220901011;Lamadelaine
+TN8270340;gare;Dippach-Reckange;Dippach-Reckange;Dippach-Reckange;8270340;;49.57254;5.995144;LU;Europe/Luxembourg;Q426998;CFL;;nom;3721698137;Q3096376;;XLDR;000190301004;Dippach-Reckange
+TN8270650;gare;Leudelange;Leudelange;Leudelange;8270650;;49.58703;6.059017;LU;Europe/Luxembourg;Q985382;CFL;;nom;3721698138;Q3096880;;XLLD;000220701021;Leudelange
+TN8270790;gare;Niederkorn;Niederkorn;Niederkorn;8270790;;49.536905;5.894081;LU;Europe/Luxembourg;Q16012;CFL;;nom;2361763094;Q7031139;;XLNK;000220203006;Niederkorn
+TN8270820;gare;Oberkorn;Oberkorn;Oberkorn;8270820;;49.510734;5.89092;LU;Europe/Luxembourg;Q16012;CFL;;nom;3737370912;Q7074748;;XLOK;000220201032;Oberkorn
+TN8719100;gare;Thionville;Thionville;Thionville;8719100;;49.354002;6.169967;FR;Europe/Paris;Q22640;CFL;;nom;4290854876;Q84007;;XFTHV;000400000098;Thionville
+TN8719116;gare;Hettange-Grande;Hettange-Grande;Hettange-Grande;8719116;;49.40776;6.156776;FR;Europe/Paris;Q22739;CFL;;nom;3869262562;Q2487372;;;000400000024;Hettange-Grande
+TN8719400;gare;Longwy;Longwy;Longwy;8719400;;49.512832;5.769124;FR;Europe/Paris;Q318535;CFL;;nom;5117268365;Q2847945;;;000400000070;Longwy
+TN8719455;gare;Audun-le-Tiche;Audun-le-Tiche;Audun-le-Tiche;8719455;;49.478626;5.958737;FR;Europe/Paris;Q21917;CFL;;nom;12261193483;Q2586904;;;000400000002;Audun-le-Tiche
+TN8845005;gare;Gouvy;Gouvy;Gouvy;8845005;;50.189619;5.954019;BE;Europe/Brussels;Q713319;CFL;;nom;5450310126;Q3096564;;;000300000035;Gouvy
+TN8866001;gare;Arlon;Arlon;Arlon;8866001;;49.680415;5.809531;BE;Europe/Brussels;Q675960;CFL;;nom;5875951223;Q2043244;;;000300000015;Arlon
+TN8866605;gare;Athus;Athus;Athus;8866605;;49.563857;5.829253;BE;Europe/Brussels;Q713088;CFL;;nom;5117245255;Q2194045;;;000300000017;Athus
+TNCFL-000180106009;gare;Roodt-sur-Syre;Roodt-sur-Syre;Roodt-sur-Syre;;;49.66654;6.302918;LU;Europe/Luxembourg;Q850734;CFL;;gtfs;;;;;000180106009;Roodt-sur-Syre
+TNCFL-000180210005;gare;Wecker-Gare;Wecker-Gare;Wecker-Gare;;;49.69989;6.386509;LU;Europe/Luxembourg;Q376454;CFL;;gtfs;;;;;000180210005;Wecker-Gare
+TNCFL-000190101027;gare;Bascharage/Sanem;Bascharage/Sanem;Bascharage/Sanem;;;49.558417;5.924589;LU;Europe/Luxembourg;Q776642;CFL;;gtfs;;;;;000190101027;Bascharage/Sanem
+TNCFL-000220301012;gare;Dudelange, Gare-Burange;Dudelange, Gare-Burange;Dudelange, Gare-Burange;;;49.492411;6.086196;LU;Europe/Luxembourg;Q16014;CFL;;gtfs;;;;;000220301012;Dudelange, Gare-Burange
+TNCFL-000500000150;gare;Konz Karthaus;Konz Karthaus;Konz Karthaus;;;49.710624;6.596642;DE;Europe/Berlin;Q503185;CFL;;gtfs;;;;;000500000150;Konz Karthaus
+TNOSM10773674666;gare;Bettembourg;Bettembourg;Bettembourg;;;49.516539;6.101553;LU;Europe/Luxembourg;Q832342;CFL;;nom;10773674666;Q2533716;;XLB;000220102018;Bettembourg
+TNOSM12261164840;gare;Volmerange-les-Mines;Volmerange-les-Mines;Volmerange-les-Mines;;;49.456334;6.079044;FR;Europe/Paris;Q22429;CFL;;nom;12261164840;Q3098039;;;000400000106;Volmerange-les-Mines
+TNOSM1573735853;gare;Diekirch;Diekirch;Diekirch;;;49.864802;6.154013;LU;Europe/Luxembourg;Q16050;CFL;;nom;1573735853;Q2017284;;XLDK;000140401018;Diekirch
+TNOSM3721698933;gare;Pétange;Pétange;Pétange;;;49.554378;5.879223;LU;Europe/Luxembourg;Q602441;CFL;;nom;3721698933;Q801342;;;000220902007;Pétange
+TNOSM3721698934;gare;Schouweiler;Schouweiler;Schouweiler;;;49.573584;5.960253;LU;Europe/Luxembourg;Q426998;CFL;;nom;3721698934;Q3097712;;XLSW;000190303002;Schouweiler
+TNOSM3727231072;gare;Wiltz;Wiltz;Wiltz;;;49.966364;5.927083;LU;Europe/Luxembourg;Q741589;CFL;;nom;3727231072;Q2317700;;XLWZ;000120903020;Wiltz
+TNOSM3727342905;gare;Differdange;Differdange;Differdange;;;49.52253;5.89159;LU;Europe/Luxembourg;Q16012;CFL;;nom;3727342905;Q5275268;;XLDI;000220201021;Differdange
+TNOSM3727608556;gare;Belval-Rédange;Belval-Rédange;Belval-Rédange;;;49.503098;5.92367;LU;Europe/Luxembourg;Q677804;CFL;;nom;3727608556;Q4884846;;XLBR;000221301002;Belval-Rédange
+TNOSM3727995454;gare;Troisvierges;Troisvierges;Troisvierges;;;50.119351;5.991014;LU;Europe/Luxembourg;Q24454;CFL;;nom;3727995454;Q3097920;;XLTV;000110606008;Troisvierges
+TNOSM3730496690;gare;Heisdorf;Heisdorf;Heisdorf;;;49.675126;6.139413;LU;Europe/Luxembourg;Q985149;CFL;;nom;3730496690;Q2609517;;XLHD;000200802003;Heisdorf
+TNOSM3730912911;gare;Clervaux;Clervaux;Clervaux;;;50.061561;6.024674;LU;Europe/Luxembourg;Q836075;CFL;;nom;3730912911;Q2542828;;XLCV;000110101016;Clervaux
+TNOSM3732003472;gare;Mersch;Mersch;Mersch;;;49.751828;6.110394;LU;Europe/Luxembourg;Q284855;CFL;;nom;3732003472;Q801177;;XLM;000160904011;Mersch
+TNOSM3733227187;gare;Belval-Université;Belval-Université;Belval-Université;;;49.499531;5.94629;LU;Europe/Luxembourg;Q16010;CFL;;nom;3733227187;Q4884848;;;000220401002;Belval (Université)
+TNOSM3733227188;gare;Belvaux-Soleuvre;Belvaux-Soleuvre;Belvaux-Soleuvre;;;49.515157;5.9259;LU;Europe/Luxembourg;Q677804;CFL;;nom;3733227188;Q4884852;;XLBS;000221301010;Belvaux-Soleuvre
+TNOSM3733360829;gare;Dudelange-Ville;Dudelange-Ville;Dudelange-Ville;;;49.483421;6.083096;LU;Europe/Luxembourg;Q16014;CFL;;nom;3733360829;Q3073750;;XLDV;000220301082;Dudelange (Ville)
+TNOSM3734399406;gare;Kleinbettingen;Kleinbettingen;Kleinbettingen;;;49.643804;5.917139;LU;Europe/Luxembourg;Q985478;CFL;;nom;3734399406;Q2753608;;XLKB;000191103004;Kleinbettingen
+TNOSM3734422881;gare;Mamer Lycée;Mamer Lycée;Mamer Lycée;;;49.618382;6.029697;LU;Europe/Luxembourg;Q921291;CFL;;nom;3734422881;Q3067850;;;000190903011;Mamer (Lycée)
+TNOSM3964570119;gare;Luxembourg;Luxembourg;Luxembourg;;;49.599968;6.134249;LU;Europe/Luxembourg;Q1842;CFL;;nom;3964570119;Q801140;;XLL;000200405060;Luxembourg
+TNOSM420756851;gare;Drauffelt;Drauffelt;Drauffelt;;;50.016858;6.007203;LU;Europe/Luxembourg;Q836075;CFL;;nom;420756851;Q3067835;;XLDF;000110109004;Drauffelt
+TNOSM5072163539;gare;Ettelbruck;Ettelbruck;Ettelbruck;;;49.847777;6.106863;LU;Europe/Luxembourg;Q659351;CFL;;nom;5072163539;Q2680903;;XLET;000140701022;Ettelbruck
+TNOSM5221201562;gare;Pfaffenthal-Kirchberg;Pfaffenthal-Kirchberg;Pfaffenthal-Kirchberg;;;49.618951;6.132928;LU;Europe/Luxembourg;Q1842;CFL;;nom;5221201562;Q25583594;;;000200417051;Pfaffenthal-Kirchberg
+TNOSM5248211590;gare;Howald;Howald;Howald;;;49.580777;6.132429;LU;Europe/Luxembourg;Q921321;CFL;;nom;5248211590;Q29455394;;;000200304014;Howald
+TNOSM700960967;gare;Igel;Igel;Igel;;;49.707534;6.550117;DE;Europe/Berlin;Q543497;CFL;;nom;700960967;;;SIG;000500000019;Igel
+TNOSM704409331;gare;Rodange;Rodange;Rodange;;;49.551381;5.845186;LU;Europe/Luxembourg;Q602441;CFL;;nom;704409331;Q2805202;;XLRD;000220903011;Rodange
+TNOSM7840298315;gare;Esch-sur-Alzette;Esch-sur-Alzette;Esch-sur-Alzette;;;49.493909;5.985082;LU;Europe/Luxembourg;Q16010;CFL;;nom;7840298315;Q2484377;;XLEA;000220402046;Esch-sur-Alzette

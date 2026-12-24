@@ -1,0 +1,3 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNNORDLAND-nsr-stopplace-47378;NSR:StopPlace:47378;Myken (bateau rapide);Myken (bateau rapide);gtfs;;;Myken (bateau rapide);gare;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNORDLAND-nsr-stopplace-48615;NSR:StopPlace:48615;Givær (bateau rapide);Givær (bateau rapide);gtfs;;;Givær (bateau rapide);gare;ville sans Wikidata : vérifier ou renseigner ville_parent

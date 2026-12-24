@@ -1,0 +1,4 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNDOEKSEN-4280893;port;Harlingen (port);Harlingen (ferry terminal);Harlingen (port);;;53.1765;5.412217;NL;Europe/Amsterdam;Q60475;;FERRY;gtfs;;;;;4280893;Harlingen (port)
+TNDOEKSEN-4280895;port;Terschelling (port);Terschelling (ferry terminal);Terschelling (port);;;53.356502;5.216585;NL;Europe/Amsterdam;Q2785515;;FERRY;gtfs;;;;;4280895;Terschelling (port)
+TNDOEKSEN-4280897;port;Vlieland (port);Vlieland (ferry terminal);Vlieland (port);;;53.296022;5.075788;NL;Europe/Amsterdam;Q207851;;FERRY;gtfs;;;;;4280897;Vlieland (port)

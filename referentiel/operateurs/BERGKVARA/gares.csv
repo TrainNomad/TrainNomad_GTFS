@@ -1,0 +1,47 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNBERGKVARA-740000030;arret_car;Falun Centralstation;Falun Centralstation;Falun Centralstation;;;60.60329;15.641624;SE;Europe/Stockholm;Q26509;;Bergkvara;gtfs;;;;;740000030;Falun Centralstation
+TNBERGKVARA-740000191;arret_car;Trollhättan Centralstation;Trollhättan Centralstation;Trollhättan Centralstation;;;58.28758;12.299218;SE;Europe/Stockholm;Q54339;;Bergkvara;gtfs;;;;;740000191;Trollhättan Centralstation
+TNBERGKVARA-740000302;arret_car;Mora station;Mora station;Mora station;;;61.009052;14.560044;SE;Europe/Stockholm;Q504239;;Bergkvara;gtfs;;;;;740000302;Mora station
+TNBERGKVARA-740000367;arret_car;Malung centrum;Malung centrum;Malung centrum;;;60.683796;13.710869;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740000367;Malung centrum
+TNBERGKVARA-740000573;arret_car;Sälen centrum;Sälen centrum;Sälen centrum;;;61.15671;13.2658;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740000573;Sälen centrum
+TNBERGKVARA-740000574;arret_car;Grövelsjön fjällstationen;Grövelsjön fjällstationen;Grövelsjön fjällstationen;;;62.09868;12.312653;SE;Europe/Stockholm;Q123855;;Bergkvara;gtfs;;;;;740000574;Grövelsjön fjällstationen
+TNBERGKVARA-740000622;arret_car;Stockholm Cityterminalen;Stockholm Cityterminalen;Stockholm Cityterminalen;;;59.330845;18.056374;SE;Europe/Stockholm;Q1754;;Bergkvara;gtfs;;;;;740000622;Stockholm Cityterminalen
+TNBERGKVARA-740000646;arret_car;Sälen Hundfjället hotellet;Sälen Hundfjället hotellet;Sälen Hundfjället hotellet;;;61.178;12.965423;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740000646;Sälen Hundfjället hotellet
+TNBERGKVARA-740000647;arret_car;Idre Konsum;Idre Konsum;Idre Konsum;;;61.857838;12.726196;SE;Europe/Stockholm;Q123855;;Bergkvara;gtfs;;;;;740000647;Idre Konsum
+TNBERGKVARA-740000648;arret_car;Sälen Lindvallen Snöcentret;Sälen Lindvallen Snöcentret;Sälen Lindvallen Snöcentret;;;61.15518;13.205494;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740000648;Sälen Lindvallen Snöcentret
+TNBERGKVARA-740000656;arret_car;Sälen Högfjällshotellet;Sälen Högfjällshotellet;Sälen Högfjällshotellet;;;61.15761;13.118003;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740000656;Sälen Högfjällshotellet
+TNBERGKVARA-740000658;arret_car;Tandådalen Fjällkyrkan;Tandådalen Fjällkyrkan;Tandådalen Fjällkyrkan;;;61.177486;12.993998;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740000658;Tandådalen Fjällkyrkan
+TNBERGKVARA-740000863;arret_car;Idre Fjäll;Idre Fjäll;Idre Fjäll;;;61.889942;12.830072;SE;Europe/Stockholm;Q123855;;Bergkvara;gtfs;;;;;740000863;Idre Fjäll
+TNBERGKVARA-740001160;arret_car;Stöten hotellet;Stöten hotellet;Stöten hotellet;;;61.266747;12.887839;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740001160;Stöten hotellet
+TNBERGKVARA-740001350;arret_car;Transtrand Stinas kiosk;Transtrand Stinas kiosk;Transtrand Stinas kiosk;;;61.092896;13.318583;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740001350;Transtrand Stinas kiosk
+TNBERGKVARA-740011597;arret_car;Sörsjön;Sörsjön;Sörsjön;;;61.41183;13.084131;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740011597;Sörsjön
+TNBERGKVARA-740013153;arret_car;Särna kyrkan;Särna kyrkan;Särna kyrkan;;;61.69332;13.139724;SE;Europe/Stockholm;Q123855;;Bergkvara;gtfs;;;;;740013153;Särna kyrkan
+TNBERGKVARA-740013158;arret_car;Sågliden;Sågliden;Sågliden;;;62.022057;12.386755;SE;Europe/Stockholm;Q123855;;Bergkvara;gtfs;;;;;740013158;Sågliden
+TNBERGKVARA-740018293;arret_car;Uppsala Hj Brantings gata 46;Uppsala Hj Brantings gata 46;Uppsala Hj Brantings gata 46;;;59.86525;17.66265;SE;Europe/Stockholm;Q25286;;Bergkvara;gtfs;;;;;740018293;Uppsala Hj Brantings gata 46
+TNBERGKVARA-740020469;arret_car;Helsingborg Hamntorget;Helsingborg Hamntorget;Helsingborg Hamntorget;;;56.045723;12.691763;SE;Europe/Stockholm;Q25411;;Bergkvara;gtfs;;;;;740020469;Helsingborg Hamntorget
+TNBERGKVARA-740020483;arret_car;Göteborg Nils Ericsonterminal;Göteborg Nils Ericsonterminal;Göteborg Nils Ericsonterminal;;;57.710274;11.971855;SE;Europe/Stockholm;Q25287;;Bergkvara;gtfs;;;;;740020483;Göteborg Nils Ericsonterminal
+TNBERGKVARA-740020862;arret_car;Kläppen;Kläppen;Kläppen;;;61.032043;13.339437;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740020862;Kläppen
+TNBERGKVARA-740022350;arret_car;Värnäs bytespunkt;Värnäs bytespunkt;Värnäs bytespunkt;;;60.423374;13.25786;SE;Europe/Stockholm;Q510135;;Bergkvara;gtfs;;;;;740022350;Värnäs bytespunkt
+TNBERGKVARA-740023144;arret_car;Gävle Gävlebro E4;Gävle Gävlebro E4;Gävle Gävlebro E4;;;60.648876;17.118692;SE;Europe/Stockholm;Q510010;;Bergkvara;gtfs;;;;;740023144;Gävle Gävlebro E4
+TNBERGKVARA-740023256;arret_car;Falkenberg E6 McDonald's;Falkenberg E6 McDonald's;Falkenberg E6 McDonald's;;;56.932114;12.517759;SE;Europe/Stockholm;Q508168;;Bergkvara;gtfs;;;;;740023256;Falkenberg E6 McDonald's
+TNBERGKVARA-740024272;arret_car;Sälfjällstorget;Sälfjällstorget;Sälfjällstorget;;;61.165398;13.177531;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740024272;Sälfjällstorget
+TNBERGKVARA-740024273;arret_car;Sälen Högfjällscenter;Sälen Högfjällscenter;Sälen Högfjällscenter;;;61.160686;13.11053;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740024273;Sälen Högfjällscenter
+TNBERGKVARA-740049109;arret_car;Storsätra fjällhotell;Storsätra fjällhotell;Storsätra fjällhotell;;;62.07023;12.311577;SE;Europe/Stockholm;Q123855;;Bergkvara;gtfs;;;;;740049109;Storsätra fjällhotell
+TNBERGKVARA-740049131;arret_car;Grums Nyängen;Grums Nyängen;Grums Nyängen;;;59.36777;13.143192;SE;Europe/Stockholm;Q503122;;Bergkvara;gtfs;;;;;740049131;Grums Nyängen
+TNBERGKVARA-740057125;arret_car;Överbyn Torsby;Överbyn Torsby;Överbyn Torsby;;;60.27526;13.02971;SE;Europe/Stockholm;Q510135;;Bergkvara;gtfs;;;;;740057125;Överbyn Torsby
+TNBERGKVARA-740058961;arret_car;Torsby Coop Toriarondellen;Torsby Coop Toriarondellen;Torsby Coop Toriarondellen;;;60.131073;12.998452;SE;Europe/Stockholm;Q510135;;Bergkvara;gtfs;;;;;740058961;Torsby Coop Toriarondellen
+TNBERGKVARA-740058974;arret_car;Sporthälla, Säffle;Sporthälla, Säffle;Sporthälla, Säffle;;;59.138374;12.933119;SE;Europe/Stockholm;Q511326;;Bergkvara;gtfs;;;;;740058974;Sporthälla, Säffle
+TNBERGKVARA-740059033;arret_car;Ängelholm E6 Shell McDonald's;Ängelholm E6 Shell McDonald's;Ängelholm E6 Shell McDonald's;;;56.250465;12.893896;SE;Europe/Stockholm;Q255206;;Bergkvara;gtfs;;;;;740059033;Ängelholm E6 Shell McDonald's
+TNBERGKVARA-740071688;arret_car;Varberg Norra Circle K;Varberg Norra Circle K;Varberg Norra Circle K;;;57.167732;12.276516;SE;Europe/Stockholm;Q179180;;Bergkvara;gtfs;;;;;740071688;Varberg Norra Circle K
+TNBERGKVARA-740072050;arret_car;Malmö C Norra Vallgatan;Malmö C Norra Vallgatan;Malmö C Norra Vallgatan;;;55.60811;13.003232;SE;Europe/Stockholm;Q2211;;Bergkvara;gtfs;;;;;740072050;Malmö C Norra Vallgatan
+TNBERGKVARA-740072325;arret_car;Halmstad Hallarna;Halmstad Hallarna;Halmstad Hallarna;;;56.65675;12.907155;SE;Europe/Stockholm;Q26521;;Bergkvara;gtfs;;;;;740072325;Halmstad Hallarna
+TNBERGKVARA-740073662;arret_car;Sälen Lindvallen Fjällvägen;Sälen Lindvallen Fjällvägen;Sälen Lindvallen Fjällvägen;;;61.163937;13.191538;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740073662;Sälen Lindvallen Fjällvägen
+TNBERGKVARA-740073663;arret_car;Sälen Tandådalen, Tandådalstorget;Sälen Tandådalen, Tandådalstorget;Sälen Tandådalen, Tandådalstorget;;;61.17542;12.995633;SE;Europe/Stockholm;Q504266;;Bergkvara;gtfs;;;;;740073663;Sälen Tandådalen, Tandådalstorget
+TNBERGKVARA-740073664;arret_car;Lund Västra Stationstorget;Lund Västra Stationstorget;Lund Västra Stationstorget;;;55.70536;13.185715;SE;Europe/Stockholm;Q2167;;Bergkvara;gtfs;;;;;740073664;Lund Västra Stationstorget
+TNBERGKVARA-740073666;arret_car;Åmål Dalhall;Åmål Dalhall;Åmål Dalhall;;;59.045376;12.679486;SE;Europe/Stockholm;Q271079;;Bergkvara;gtfs;;;;;740073666;Åmål Dalhall
+TNBERGKVARA-740074627;arret_car;Himmelfjäll;Himmelfjäll;Himmelfjäll;;;61.8899;12.779646;SE;Europe/Stockholm;Q123855;;Bergkvara;gtfs;;;;;740074627;Himmelfjäll
+TNBERGKVARA-740075440;arret_car;Sunne väg 45 OKQ8;Sunne väg 45 OKQ8;Sunne väg 45 OKQ8;;;59.83733;13.128444;SE;Europe/Stockholm;Q501205;;Bergkvara;gtfs;;;;;740075440;Sunne väg 45 OKQ8
+TNBERGKVARA-740075443;arret_car;Landskrona Södra (Preem/MAX);Landskrona Södra (Preem/MAX);Landskrona Södra (Preem/MAX);;;55.875145;12.885776;SE;Europe/Stockholm;Q502298;;Bergkvara;gtfs;;;;;740075443;Landskrona Södra (Preem/MAX)
+TNBERGKVARA-740075444;arret_car;Rättvik Dala Värdshus;Rättvik Dala Värdshus;Rättvik Dala Värdshus;;;60.86104;15.105383;SE;Europe/Stockholm;Q504244;;Bergkvara;gtfs;;;;;740075444;Rättvik Dala Värdshus
+TNBERGKVARA-740076411;arret_car;Mellerud Brandt Personbilar;Mellerud Brandt Personbilar;Mellerud Brandt Personbilar;;;58.69732;12.446951;SE;Europe/Stockholm;Q501438;;Bergkvara;gtfs;;;;;740076411;Mellerud Brandt Personbilar
+TNBERGKVARA-760090019;arret_car;Trysil Turistcentret;Trysil Turistcentret;Trysil Turistcentret;;;61.305954;12.241965;NO;Europe/Oslo;Q48529;;Bergkvara;gtfs;;;;;760090019;Trysil Turistcentret

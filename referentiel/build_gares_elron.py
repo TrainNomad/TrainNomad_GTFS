@@ -21,6 +21,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from commun import GTFS_DIR, run  # noqa: E402
 
 ZIP = os.path.join(GTFS_DIR, "BALTICS", "ee_gtfs.zip")
+# gares lettones nommées en estonien dans le flux : sous ce nom, OSM ne les trouve pas et Riia raudteejaam restait
+# une gare à part, à 170 m de la gare centrale de LTG Link et Vivi. Nom letton et UIC de la gare (celui d'OSM)
+NOMS_LOCAUX = {"Riia raudteejaam": ("Rīga", "2509010")}
 
 
 def load_stations(path: str = ZIP) -> list[dict]:
@@ -31,7 +34,9 @@ def load_stations(path: str = ZIP) -> list[dict]:
     used = set(pd.read_csv(z.open("stop_times.txt"), dtype=str, usecols=["stop_id"])["stop_id"])
     out = []
     for r in stops[stops["stop_id"].isin(used)].itertuples(index=False):
-        out.append({"cle": r.stop_id, "uic": "", "nom_gtfs": " ".join(r.stop_name.split()),
+        name = " ".join(r.stop_name.split())
+        name, uic = NOMS_LOCAUX.get(name, (name, ""))
+        out.append({"cle": r.stop_id, "uic": uic, "nom_gtfs": name,
                     "lat": float(r.stop_lat), "lon": float(r.stop_lon), "type": "gare",
                     "trains": "ELRON", "cars": "", "codes": [("ELRON", r.stop_id)]})
     logging.info(f"   {len(out)} gares Elron (Estonie)")

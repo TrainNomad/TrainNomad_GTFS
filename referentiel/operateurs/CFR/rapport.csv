@@ -1,0 +1,96 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TN5311748;5311748;Belinț;Belinț;gtfs;;Belinț;Belinț;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5311803;5311803;Recaș;Recaș;gtfs;;Recaș;Recaș;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5312974;5312974;Brăneț;Brăneț;nom;0.087;Brăneț Hc.;Bârza;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5312998;5312998;Balș;Balș;gtfs;;Balș;Balș;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5313186;5313186;Valea Voivozilor;Valea Voivozilor;nom;0.013;Valea Voivozilor hc;Răzvad;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5313203;5313203;Romlux;Romlux;nom;0.023;Romlux hc;Târgoviște;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5313215;5313215;TEIȘ;TEIȘ;nom;0.007;Teiș Hm;Târgoviște;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5313227;5313227;Aninoasa;Aninoasa;nom;0.017;Aninoasa Hm;Aninoasa;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5313485;5313485;Schitu Golești;Schitu Golești;gtfs;;Schitu Golești;Schitu Golești;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5313502;5313502;Parcul Krețulescu;Parcul Krețulescu;gtfs;;Parcul Krețulescu;Câmpulung;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNCFR-5314104;5314104;Ruse Triaj;Ruse Triaj;gtfs;;Ruse Triaj;Roussé;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5314855;5314855;Corabia;Corabia;gtfs;;Corabia;Corabia;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5314879;5314879;Jiu;Jiu;nom;0.057;Jiu Hm.;Craiova;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5317479;5317479;București Triaj;București Triaj;gtfs;;București Triaj;Bucarest;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5320892;5320892;Miercurea Sibiu;Miercurea Sibiu;gtfs;;Miercurea Sibiu;Miercurea Sibiului;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5321705;5321705;Radna;Radna;gtfs;;Radna;Lipova;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5322010;5322010;Cristian;Cristian;nom;0.022;Cristian Hm.;Cristian;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5322060;5322060;Tohanu Vechi;Tohanu Vechi;nom;0.737;Tohanu Vechi hc.;Zărnești;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5322072;5322072;G-ral T.Moșoiu;G-ral T.Moșoiu;gtfs;;G-ral T.Moșoiu;Zărnești;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5322993;5322993;Bărăbanț Nord;Bărăbanț Nord;nom;0.51;Bărăbanț Nord h;Alba Iulia;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5324044;5324044;Băcia;Băcia;nom;0.306;Băcia hm;Băcia;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5325282;5325282;Ronaț Triaj Gr. D;Ronaț Triaj Gr. D;gtfs;;Ronaț Triaj Gr. D;Timișoara;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5325921;5325921;Satu Nou Nord;Satu Nou Nord;gtfs;;Satu Nou Nord;Lovrin;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5326171;5326171;Tomnaticu;Tomnaticu;nom;0.037;Tomnatic;Tomnatic;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5327046;5327046;Tăutu Ampoiului;Tăutu Ampoiului;gtfs;;Tăutu Ampoiului;Meteș;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5327072;5327072;Prisaca;Prisaca;nom;0.097;Prisaca Ampoiului;Meteș;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5327101;5327101;Zlatna;Zlatna;gtfs;;Zlatna;Zlatna;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5330483;5330483;Comarnic;Comarnic;gtfs;;Comarnic;Comarnic;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5330988;5330988;Augustin;Augustin;gtfs;;Augustin;Augustin;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5331217;5331217;Sighișoara;Sighișoara;gtfs;;Sighișoara;Sighișoara;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5331619;5331619;Coșlariu Gr. P. Mureș;Coșlariu Gr. P. Mureș;gtfs;;Coșlariu Gr. P. Mureș;Mihalț;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5332118;5332118;Mera;Mera;gtfs;;Mera;Baciu;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5332223;5332223;Stana;Stana;gtfs;;Stana;Almașu;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5332883;5332883;Cringu lui Bot;Cringu lui Bot;gtfs;;Cringu lui Bot;Târgșoru Vechi;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5332895;5332895;Cringul lui Tei;Cringul lui Tei;gtfs;;Cringul lui Tei;Ariceștii Rahtivani;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5332900;5332900;Tirgsoru Nou;Tirgsoru Nou;gtfs;;Tirgsoru Nou;Ariceștii Rahtivani;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5332912;5332912;Bratasanca;Bratasanca;nom;0.059;Brătășanca hc;Mănești;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5332986;5332986;Bucsani;Bucsani;gtfs;;Bucsani;Gura Ocniței;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5332998;5332998;Adinca;Adinca;gtfs;;Adinca;Gura Ocniței;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5333033;5333033;Tirgoviste Nord;Tirgoviste Nord;gtfs;;Tirgoviste Nord;Aninoasa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5333318;5333318;Mălăești;Mălăești;gtfs;;Mălăești;Dumbrăvești;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5333332;5333332;Poiana Slănic;Poiana Slănic;gtfs;;Poiana Slănic;Vărbilău;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5336798;5336798;Dep Petroșani;Dep Petroșani;gtfs;;Dep Petroșani;Petroșani;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5340206;5340206;Malnaș Băi;Malnaș Băi;gtfs;;Malnaș Băi;Malnaș;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5340256;5340256;Băile Tușnad;Băile Tușnad;gtfs;;Băile Tușnad;Băile Tușnad;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5340311;5340311;Sânsimion;Sânsimion;gtfs;;Sânsimion;Sânsimion;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5340347;5340347;Sâncrăieni;Sâncrăieni;gtfs;;Sâncrăieni;Sâncrăieni;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5340464;5340464;Mădăraș Ciuc;Mădăraș Ciuc;gtfs;;Mădăraș Ciuc;Mădăraș (Harghita);wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5340658;5340658;Gălăuțaș;Gălăuțaș;gtfs;;Gălăuțaș;Gălăutaș;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5340749;5340749;Lunca Bradului;Lunca Bradului;gtfs;;Lunca Bradului;Lunca Bradului;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5340787;5340787;Răstolița;Răstolița;gtfs;;Răstolița;Răstolița;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5341145;5341145;Dej Triaj;Dej Triaj;gtfs;;Dej Triaj;Dej;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5342993;5342993;Rusul Bârgăului;Rusul Bârgăului;gtfs;;Rusul Bârgăului;Josenii Bârgăului;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5343088;5343088;Prundul Bârgaului;Prundul Bârgaului;gtfs;;Prundul Bârgaului;Prundu Bârgăului;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5343208;5343208;Budești Cluj;Budești Cluj;gtfs;;Budești Cluj;Budești;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5343246;5343246;Sărmășel hcv .;Sărmășel hcv .;gtfs;;Sărmășel hcv .;Sărmașu;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5343258;5343258;Sărmășel Gaz Metan;Sărmășel Gaz Metan;gtfs;;Sărmășel Gaz Metan;Sărmașu;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5343272;5343272;Balda;Balda;nom;0.055;Halta Balda;Sărmașu;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5343296;5343296;Bota Sat;Bota Sat;gtfs;;Bota Sat;Zau de Câmpie;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5343301;5343301;Miheșu de Câmpie Sat;Miheșu de Câmpie Sat;gtfs;;Miheșu de Câmpie Sat;Mihesu de Câmpie;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5343313;5343313;Miheșu de Câmpie;Miheșu de Câmpie;gtfs;;Miheșu de Câmpie;Zau de Câmpie;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5343325;5343325;Zau de Câmpie;Zau de Câmpie;nom;0.018;Halta Zau de Câmpie;Zau de Câmpie;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5343612;5343612;Vișeu de Jos;Vișeu de Jos;gtfs;;Vișeu de Jos;Săliștea de Sus;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5351231;5351231;Săbăoani;Săbăoani;gtfs;;Săbăoani;Săbăoani;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5351920;5351920;Ploiesti Est Post 1;Ploiesti Est Post 1;gtfs;;Ploiesti Est Post 1;Ploiești;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5352003;5352003;Boldești;Boldești;nom;0.051;Halta Boldești;Boldești-Scăeni;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5352015;5352015;Lipănești;Lipănești;nom;0.025;Lipănești hc;Lipănești;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5352027;5352027;Măgurele Sud;Măgurele Sud;nom;0.006;Halta Măgurele Sud;Măgurele;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5352053;5352053;PO Gura Vitioarei;PO Gura Vitioarei;gtfs;;PO Gura Vitioarei;Gura Vitioarei;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5352106;5352106;P.mac. Văleni Nord;Văleni Nord;nom;0.037;Văleni Nord;Vălenii de Munte;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5353332;5353332;Lunca de Mijloc;Lunca de Mijloc;gtfs;;Lunca de Mijloc;Lunca de Jos;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5353394;5353394;Livezi Ciuc;Livezi Ciuc;gtfs;;Livezi Ciuc;Mihăileni;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5353423;5353423;Mihăileni;Mihăileni;gtfs;;Mihăileni;Mihăileni;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5362606;5362606;Mareșal C-tin Prezan;Mareșal C-tin Prezan;gtfs;;Mareșal C-tin Prezan;Băcești;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5363181;5363181;Movileni;Movileni;nom;0.23;Movileni H;Românești;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5363193;5363193;Potângeni;Potângeni;gtfs;;Potângeni;Movileni (Iași);wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5363210;5363210;Biserica Larga Jijia;Biserica Larga Jijia;nom;0.001;Biserica Larga Jijia h;Movileni (Iași);wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5363246;5363246;Iacobenii Vechi;Iacobenii Vechi;gtfs;;Iacobenii Vechi;Vlădeni;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5363428;5363428;Dângeni Nord;Dângeni Nord;gtfs;;Dângeni Nord;Dângeni;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5372170;5372170;Cilibia;Cilibia;gtfs;;Cilibia;Cilibia;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5380610;5380610;Saligny;Saligny;nom;0.008;Saligny Grupa Est;Saligny;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5381664;5381664;Titan Sud;Titan Sud;gtfs;;Titan Sud;Cernica;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5381690;5381690;Buc. Sud Gr. Călători;Buc. Sud Gr. Călători;gtfs;;Buc. Sud Gr. Călători;Cernica;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5381717;5381717;PO Podu Pitarului;PO Podu Pitarului;gtfs;;PO Podu Pitarului;Plătărești;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5381779;5381779;Gălbinași;Gălbinași;nom;0.105;Gălbinași Hm;Gălbinași;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TN5200024;5200024;Ruse;Ruse;gtfs;;;Roussé;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200279;5200279;Vidin;Vidin;gtfs;;;Vidine;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5310380;5310380;Vârtoapele;Vârtoapele;uic;0.0;Vârtoapele Hc.;Vârtoape;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TN5312912;5312912;Milcov;Milcov;uic;0.0;Milcov;Milcov;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TN5330550;5330550;Azuga;Azuga;uic;0.0;Azuga;Azuga;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TN5332948;5332948;I.L.Caragiale;I.L.Caragiale;gtfs;;;I. L. Caragiale;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TN5332950;5332950;I.L.Caragiale Vest;I.L.Caragiale Vest;gtfs;;;I. L. Caragiale;nominatim;"gare absente d'OpenRailwayMap : relancer avec --avec-overpass ; ville sans Wikidata : vérifier ou renseigner ville_parent"
+TN5332974;5332974;Mija;Mija;nom;0.006;Mija;I. L. Caragiale;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TN5353291;5353291;Ghimeș;Ghimeș;uic;0.0;Ghimeș;Ghimeș-Făget;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TN5353318;5353318;Bolovăniș;Bolovăniș;uic;0.0;Bolovăniș hc;Ghimeș-Făget;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

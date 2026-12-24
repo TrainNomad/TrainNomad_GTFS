@@ -3,7 +3,7 @@ name: GTFS · Serbie, Monténégro, Bulgarie (Srbija Voz, ŽPCG, BDŽ)
 # Met à jour le GTFS de cette compagnie dans la Release gtfs-latest, sans toucher aux autres.
 # Le dimanche, l'assemblage du réseau (reseau.yml, 04:00 UTC) reprend tous les GTFS publiés.
 # Lancé à la main, il reconstruit aussi le réseau global juste après (case « assembler »).
-# Sans effet tant que SRBIJAVOZ, ZPCG et BDZ sont désactivés dans operators.json.
+# SRBIJAVOZ est désactivé dans operators.json (source en panne) : seuls ŽPCG et BDŽ sont publiés.
 
 on:
   schedule:

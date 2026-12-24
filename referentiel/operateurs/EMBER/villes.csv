@@ -1,0 +1,175 @@
+id;nom_fr;nom_en;pays;lat;lon
+Q1002177;Stonehaven;Stonehaven;GB;56.96;-2.21
+Q1008929;Newtonhill;Newtonhill;GB;57.032;-2.15
+Q1009153;Johnshaven;Johnshaven;GB;56.7953;-2.33556
+Q1009288;Inchture;Inchture;GB;56.4459;-3.1679
+Q1009662;Longforgan;Longforgan;GB;56.4572;-3.1233
+Q1010142;Evanton;Evanton;GB;57.663130555556;-4.3383194444444
+Q1010156;Kelty;Kelty;GB;56.1333;-3.38333
+Q1010363;Newtonmore;Newtonmore;GB;57.0692;-4.1188
+Q1010372;North Kessock;North Kessock;GB;57.5015;-4.2453
+Q1010428;Drumnadrochit;Drumnadrochit;GB;57.3373;-4.48
+Q1010531;Forres;Forres;GB;57.60859;-3.6157
+Q1010998;Portree;Portree;GB;57.413055555556;-6.1936111111111
+Q1011416;Dingwall;Dingwall;GB;57.597222222222;-4.4277777777778
+Q1011526;Strathpeffer;Strathpeffer;GB;57.5832;-4.5457
+Q1011584;Halkirk;Halkirk;GB;58.51;-3.49
+Q1011665;Pitlochry;Pitlochry;GB;56.7033;-3.7332
+Q1011677;Invergordon;Invergordon;GB;57.68833333333333;-4.168888888888889
+Q1011681;Coupar Angus;Coupar Angus;GB;56.546425;-3.266958
+Q1011697;Mosstodloch;Mosstodloch;GB;57.625146;-3.123803
+Q1011728;Fochabers;Fochabers;GB;57.6122;-3.09711
+Q1012033;Fort Augustus;Fort Augustus;GB;57.1432;-4.68066
+Q1012311;Lhanbryde;Lhanbryde;GB;57.6333;-3.21667
+Q1012502;Wick;Wick;GB;58.44317;-3.09171
+Q1013733;Conon Bridge;Conon Bridge;GB;57.5667;-4.43333
+Q1014066;Callander;Callander;GB;56.244;-4.21446
+Q1014524;Doune;Doune;GB;56.19;-4.053
+Q1016323;Luss;Luss;GB;56.096944444444;-4.6447222222222
+Q1016904;Kingussie;Kingussie;GB;57.08;-4.05
+Q1016920;Dornoch;Dornoch;GB;57.88;-4.03
+Q1016931;Huntly;Huntly;GB;57.45;-2.78333
+Q1016971;Bridge of Earn;Bridge of Earn;GB;56.3509;-3.40125
+Q1017182;Dunbeg;Dunbeg;GB;56.4458;-5.44281
+Q1017537;Inverurie;Inverurie;GB;57.284166666666664;-2.374722222222222
+Q1018753;Kyleakin;Kyleakin;GB;57.27;-5.73
+Q1020220;Tain;Tain;GB;57.8118;-4.0567
+Q1020232;Golspie;Golspie;GB;57.973331;-3.975074
+Q1020236;Portlethen;Portlethen;GB;57.061;-2.13
+Q1026775;Spean Bridge;Spean Bridge;GB;56.8912;-4.92154
+Q1026785;Dalwhinnie;Dalwhinnie;GB;56.9348;-4.2417
+Q1109293;Dalmally;Dalmally;GB;56.4042;-4.97417
+Q1139052;Crathie;Crathie;GB;57.0403;-3.21528
+Q1181179;Deanston;Deanston;GB;56.1899;-4.0739
+Q122570236;Lochyside;Lochyside;GB;56.8354;-5.0882
+Q1235112;Keith;Keith;GB;57.5428;-2.9555
+Q1235639;Doll;Doll;GB;58.0018;-3.88239
+Q123709;Dundee;Dundee;GB;56.46055555555556;-2.97
+Q1404409;Appin;Appin;GB;56.5622;-5.35889
+Q160493;Inverness;Inverness;GB;57.483888888889;-4.2258333333333
+Q165022;Lewiston;Lewiston;GB;57.326808;-4.476056
+Q1741697;Kincardine O’Neil;Kincardine O'Neil;GB;57.0869;-2.67399
+Q182923;Stirling;Stirling;GB;56.1166;-3.9369
+Q1831575;Tore;Tore;GB;57.5386;-4.33204
+Q1867311;Lochawe;Lochawe;GB;56.39833333;-5.04916667
+Q188281;Helmsdale;Helmsdale;GB;58.12;-3.66
+Q188313;Blackburn;Blackburn;GB;53.7449;-2.4769
+Q189912;Aberdeenshire;Aberdeenshire;GB;57.151;-2.123
+Q1924131;Dores;Dores;GB;57.3808;-4.3331
+Q1968984;Corran;Corran;GB;56.7235;-5.24924
+Q1970441;Castletown;Castletown;GB;58.59;-3.38
+Q1985973;Auldearn;Auldearn;GB;57.5765;-3.81595
+Q1987181;Latheronwheel;Latheronwheel;GB;58.2775;-3.37424
+Q2009809;Abriachan;Abriachan;GB;57.3847;-4.4012
+Q202174;Argyll and Bute;Argyll and Bute;GB;55.98333333;-5.45
+Q202177;Angus;Angus;GB;56.666666666667;-2.9166666666667
+Q203000;Perth;Perth;GB;56.395833333333336;-3.4333333333333336
+Q207679;Perth-et-Kinross;Perth and Kinross;GB;56.41666667;-3.48333333
+Q208279;Highland;Highland;GB;57.5;-5.0
+Q211870;Paisley;Paisley;GB;55.845555555555556;-4.4238888888888885
+Q217838;Stirling;Stirling;GB;56.2533;-4.3259
+Q2181270;Bower;Bower;GB;58.5472;-3.313
+Q2197148;Balloch;Balloch;GB;57.495029;-4.115023
+Q2244887;Eastfield;Eastfield;GB;54.2402;-0.396
+Q23436;Édimbourg;Edinburgh;GB;55.95333333333333;-3.1891666666666665
+Q2434473;Thrumster;Thrumster;GB;58.3888;-3.12993
+Q2440565;Tomatin;Tomatin;GB;57.3339;-3.9917
+Q2453949;Murkle;Murkle;GB;58.5943;-3.44353
+Q2464541;Dunbeath;Dunbeath;GB;58.25;-3.42
+Q2553536;Portgower;Portgower;GB;58.0988;-3.68401
+Q2575679;Sconser;Sconser;GB;57.312;-6.11498
+Q2619833;Garve;Garve;GB;57.6143;-4.68481
+Q2627775;Inverinate;Inverinate;GB;57.2457;-5.46036
+Q2661576;Reiss;Reiss;GB;58.476446;-3.144635
+Q2726131;Watten;Watten;GB;58.4753;-3.3008
+Q2801181;Contin;Contin;GB;57.568;-4.57868
+Q280410;Invermoriston;Invermoriston;GB;57.216;-4.61856
+Q30627220;Duror;Duror;GB;56.64754;-5.27279
+Q3179174;Monifieth;Monifieth;GB;56.481;-2.82
+Q323196;Aboyne;Aboyne;GB;57.0766;-2.77949
+Q3250464;Tyndrum;Tyndrum;GB;56.4352;-4.71009
+Q3272882;Ardelve;Ardelve;GB;57.283712;-5.529204
+Q3425064;Lybster;Lybster;GB;58.3;-3.28
+Q34779;Dumbarton;Dumbarton;GB;55.948611111111;-4.5472222222222
+Q36405;Aberdeen;Aberdeen;GB;57.15;-2.1
+Q376329;Rosyth;Rosyth;GB;56.03388;-3.43226
+Q3776501;Spittal of Glenshee;Spittal of Glenshee;GB;56.8139;-3.45944
+Q407193;Kintore;Kintore;GB;57.236;-2.34621
+Q4093;Glasgow;Glasgow;GB;55.861111111111114;-4.25
+Q420303;Montrose;Montrose;GB;56.708;-2.467
+Q45848;Brechin;Brechin;GB;56.73;-2.6552777777778
+Q4737997;Alves;Alves;GB;57.6425;-3.45054
+Q4819478;Auchtertyre;Auchtertyre;GB;57.286;-5.585
+Q4852329;Balmacara;Balmacara;GB;57.2929;-5.6429
+Q4859818;Barcaldine;Barcaldine;GB;56.5228;-5.31556
+Q4894695;Berriedale;Berriedale;GB;58.1894;-3.49583
+Q4916475;Birkhill;Birkhill;GB;56.4927;-3.05564
+Q499886;Taynuilt;Taynuilt;GB;56.433055555556;-5.2325
+Q5073132;Chapelhall;Chapelhall;GB;55.845;-3.9472
+Q5161721;Connel;Connel;GB;56.4544;-5.386
+Q526576;Thurso;Thurso;GB;58.596111111111;-3.5211111111111
+Q5278439;Dinnet;Dinnet;GB;57.077;-2.893
+Q5309183;Drumlithie;Drumlithie;GB;56.91901;-2.35236
+Q5468100;Fordoun;Fordoun;GB;56.873548;-2.411687
+Q5588407;Gourdon;Gourdon;GB;56.828521;-2.285875
+Q5604307;Greenloaning;Greenloaning;GB;56.2474;-3.8816
+Q582452;Alness;Alness;GB;57.695;-4.258
+Q596798;Tarbet;Tarbet;GB;56.203;-4.717
+Q60558171;North Ballachulish;North Ballachulish;GB;56.69429;-5.1808
+Q60558183;South Ballachulish;South Ballachulish;GB;56.6875;-5.18443
+Q6059957;Inver;Inver;GB;57.82;-3.9167
+Q6059978;Inveraldie;Inveraldie;GB;56.5214;-2.94754
+Q6060097;Invergarry;Invergarry;GB;57.0689;-4.80086
+Q6060115;Inverkeilor;Inverkeilor;GB;56.6343;-2.54934
+Q613130;Benderloch;Benderloch;GB;56.4922;-5.40361
+Q614314;Dunblane;Dunblane;GB;56.18833333333333;-3.964166666666667
+Q617845;Grangemouth;Grangemouth;GB;56.01972222222222;-3.7225
+Q630668;Arbroath;Arbroath;GB;56.561386111111;-2.5857055555556
+Q635398;Drumoak;Drumoak;GB;57.0862;-2.33828
+Q6408207;Kilspindie;Kilspindie;GB;56.4162;-3.26587
+Q6414018;Kinnaird;Kinnaird;GB;56.4435;-3.23109
+Q6665086;Lochearnhead;Lochearnhead;GB;56.385313;-4.287475
+Q679476;Scrabster;Scrabster;GB;58.609722222222;-3.5525
+Q7084820;Old Rayne;Old Rayne;GB;57.34;-2.54
+Q7093884;Onich;Onich;GB;56.7051;-5.2199
+Q758623;Auchterarder;Auchterarder;GB;56.2932;-3.70614
+Q7594086;St Madoes;St Madoes;GB;56.3753;-3.30337
+Q7622184;Strathyre;Strathyre;GB;56.326;-4.329
+Q781885;Kinross;Kinross;GB;56.2;-3.42
+Q7826059;Tornagrain;Tornagrain;GB;57.5206;-4.06331
+Q787611;Foyers;Foyers;GB;57.2539;-4.4947
+Q7898511;Upper Breakish;Upper Breakish;GB;57.2434;-5.83863
+Q790938;Aviemore;Aviemore;GB;57.194;-3.823
+Q805175;Ballater;Ballater;GB;57.0448;-3.04942
+Q806177;Banchory;Banchory;GB;57.055;-2.49
+Q840684;Whitburn;Whitburn;GB;55.8621;-3.68719
+Q841074;Elgin;Elgin;GB;57.646388888889;-3.3152777777778
+Q848287;Livingston;Livingston;GB;55.8834;-3.5157
+Q848909;Fort William;Fort William;GB;56.816944444444;-5.1097222222222
+Q864668;Caithness;Caithness;GB;58.416666666667;-3.5
+Q881185;Blairgowrie et Rattray;Blairgowrie and Rattray;GB;56.592;-3.34014
+Q897175;Braemar;Braemar;GB;57.01;-3.4
+Q909138;Dornie;Dornie;GB;57.2763;-5.51565
+Q913641;Bridge of Cally;Bridge of Cally;GB;56.64;-3.4
+Q913663;Bridge of Orchy;Bridge of Orchy;GB;56.5179;-4.7705
+Q922593;Broadford;Broadford;GB;57.241;-5.907
+Q935702;Oban;Oban;GB;56.409722222222;-5.4725
+Q939913;Kyle of Lochalsh;Kyle of Lochalsh;GB;57.281666666667;-5.7133333333333
+Q956688;Glencoe;Glencoe;GB;56.6828;-5.10598
+Q965305;Crianlarich;Crianlarich;GB;56.3942;-4.61667
+Q980084;Nairn;Nairn;GB;57.583333333333;-3.8666666666667
+Q987772;Latheron;Latheron;GB;58.28;-3.37
+Q990677;Brora;Brora;GB;58.01;-3.85
+Q996509;Forfar;Forfar;GB;56.643055555556;-2.89
+Q996526;Ullapool;Ullapool;GB;57.897288;-5.161394
+Q996616;Cumbernauld;Cumbernauld;GB;55.94;-3.98
+VGB-brodie;Brodie;Brodie;GB;57.59296;-3.71171
+VGB-dykes-of-gray;Dykes of Gray;Dykes of Gray;GB;56.462496;-3.05469
+VGB-haster;Haster;Haster;GB;58.44416;-3.15678
+VGB-kentallen;Kentallen;Kentallen;GB;56.67467;-5.24342
+VGB-kildary;Kildary;Kildary;GB;57.75347;-4.06046
+VGB-muirdrum;Muirdrum;Muirdrum;GB;56.52340321416656;-2.711577109258644
+VGB-north-connel;North Connel;North Connel;GB;56.45364;-5.39515
+VGB-piperdam;Piperdam;Piperdam;GB;56.5048289524478;-3.131205627755963
+VGB-roadside-of-kinneff;Roadside of Kinneff;Roadside of Kinneff;GB;56.902497;-2.232265
+VGB-whiteford;Whiteford;Whiteford;GB;57.320869;-2.461644

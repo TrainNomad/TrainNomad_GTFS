@@ -1,0 +1,22 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNMASEXPRESSEN-740000019;arret_car;Leksand station;Leksand station;Leksand station;;;60.733994;15.003328;SE;Europe/Stockholm;Q509651;;Masexpressen;gtfs;;;;;740000019;Leksand station
+TNMASEXPRESSEN-740000030;arret_car;Falun Centralstation;Falun Centralstation;Falun Centralstation;;;60.60329;15.641624;SE;Europe/Stockholm;Q26509;;Masexpressen;gtfs;;;;;740000030;Falun Centralstation
+TNMASEXPRESSEN-740000158;arret_car;Rättvik station;Rättvik station;Rättvik station;;;60.885117;15.115628;SE;Europe/Stockholm;Q504244;;Masexpressen;gtfs;;;;;740000158;Rättvik station
+TNMASEXPRESSEN-740000160;arret_car;Borlänge Centralstation;Borlänge Centralstation;Borlänge Centralstation;;;60.483536;15.42584;SE;Europe/Stockholm;Q503209;;Masexpressen;gtfs;;;;;740000160;Borlänge Centralstation
+TNMASEXPRESSEN-740000302;arret_car;Mora station;Mora station;Mora station;;;61.009052;14.560044;SE;Europe/Stockholm;Q504239;;Masexpressen;gtfs;;;;;740000302;Mora station
+TNMASEXPRESSEN-740000303;arret_car;Djurås station;Djurås station;Djurås station;;;60.560177;15.138593;SE;Europe/Stockholm;Q2642771;;Masexpressen;gtfs;;;;;740000303;Djurås station
+TNMASEXPRESSEN-740000575;arret_car;Älvdalen busstation;Älvdalen busstation;Älvdalen busstation;;;61.223057;14.04444;SE;Europe/Stockholm;Q123855;;Masexpressen;gtfs;;;;;740000575;Älvdalen busstation
+TNMASEXPRESSEN-740000622;arret_car;Stockholm Cityterminalen;Stockholm Cityterminalen;Stockholm Cityterminalen;;;59.330845;18.056374;SE;Europe/Stockholm;Q1754;;Masexpressen;gtfs;;;;;740000622;Stockholm Cityterminalen
+TNMASEXPRESSEN-740000647;arret_car;Idre Konsum;Idre Konsum;Idre Konsum;;;61.857838;12.726196;SE;Europe/Stockholm;Q123855;;Masexpressen;gtfs;;;;;740000647;Idre Konsum
+TNMASEXPRESSEN-740000863;arret_car;Idre Fjäll;Idre Fjäll;Idre Fjäll;;;61.889942;12.830072;SE;Europe/Stockholm;Q123855;;Masexpressen;gtfs;;;;;740000863;Idre Fjäll
+TNMASEXPRESSEN-740009543;arret_car;Torstuna vägskäl (Enköping);Torstuna vägskäl (Enköping);Torstuna vägskäl (Enköping);;;59.657494;17.07859;SE;Europe/Stockholm;Q509568;;Masexpressen;gtfs;;;;;740009543;Torstuna vägskäl (Enköping)
+TNMASEXPRESSEN-740012938;arret_car;Säter torget;Säter torget;Säter torget;;;60.347073;15.752616;SE;Europe/Stockholm;Q1345439;;Masexpressen;gtfs;;;;;740012938;Säter torget
+TNMASEXPRESSEN-740024290;arret_car;Avesta väg 70 Dalahästen;Avesta väg 70 Dalahästen;Avesta väg 70 Dalahästen;;;60.15295;16.19834;SE;Europe/Stockholm;Q500071;;Masexpressen;gtfs;;;;;740024290;Avesta väg 70 Dalahästen
+TNMASEXPRESSEN-740025076;arret_car;Fjätervålen värdshuset;Fjätervålen värdshuset;Fjätervålen värdshuset;;;61.94268;13.010107;SE;Europe/Stockholm;Q123855;;Masexpressen;gtfs;;;;;740025076;Fjätervålen värdshuset
+TNMASEXPRESSEN-740025164;arret_car;Hedemora Gussarvsgatan;Hedemora Gussarvsgatan;Hedemora Gussarvsgatan;;;60.28253;15.990775;SE;Europe/Stockholm;Q507684;;Masexpressen;gtfs;;;;;740025164;Hedemora Gussarvsgatan
+TNMASEXPRESSEN-740035832;arret_car;Insjön väg 70 Hjultorget;Insjön väg 70 Hjultorget;Insjön väg 70 Hjultorget;;;60.672466;15.088722;SE;Europe/Stockholm;Q509651;;Masexpressen;gtfs;;;;;740035832;Insjön väg 70 Hjultorget
+TNMASEXPRESSEN-740049062;arret_car;Nornäsvägen;Nornäsvägen;Nornäsvägen;;;61.446903;13.451176;SE;Europe/Stockholm;Q123855;;Masexpressen;gtfs;;;;;740049062;Nornäsvägen
+TNMASEXPRESSEN-740074627;arret_car;Himmelfjäll;Himmelfjäll;Himmelfjäll;;;61.8899;12.779646;SE;Europe/Stockholm;Q123855;;Masexpressen;gtfs;;;;;740074627;Himmelfjäll
+TNMASEXPRESSEN-740076265;arret_car;Särna OKQ8;Särna OKQ8;Särna OKQ8;;;61.693203;13.141379;SE;Europe/Stockholm;Q123855;;Masexpressen;gtfs;;;;;740076265;Särna OKQ8
+TNMASEXPRESSEN-740077613;arret_car;Grängesåsvallen;Grängesåsvallen;Grängesåsvallen;;;61.902573;12.858239;SE;Europe/Stockholm;Q123855;;Masexpressen;gtfs;;;;;740077613;Grängesåsvallen
+TNMASEXPRESSEN-740077863;arret_car;Sala Evelund RV 70;Sala Evelund RV 70;Sala Evelund RV 70;;;59.88766;16.566631;SE;Europe/Stockholm;Q37399;;Masexpressen;gtfs;;;;;740077863;Sala Evelund RV 70

@@ -23,6 +23,7 @@ Réponses de l'API gardées 3 jours dans traces/cache/cartes/ : une relance ne r
     python traces/cartes_villes.py --ville Paris --ville Rennes
     python traces/cartes_villes.py --toutes --images toutes      (images des 4 filtres, plus long)
     python traces/cartes_villes.py --ville Paris --sortie C:/tmp/cartes
+    python traces/cartes_villes.py --toutes --manquantes --part 1/3   (3 terminaux en parallèle : 1/3, 2/3, 3/3)
 """
 import argparse
 import base64
@@ -63,7 +64,10 @@ STATION_KM = 3           # gare introuvable par son id : gares tracées à moins
 API = os.environ.get("VITE_API_URL", "https://api.trainnomad.eu")
 CACHE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache", "cartes")
 CACHE_DAYS = 3
-FERRY_OPERATORS = {"BRITTANY_FERRIES", "DFDS", "TRANSMANCHE", "IRISH_FERRIES", "STENA_LINE"}
+FERRY_OPERATORS = {"BRITTANY_FERRIES", "DFDS", "TRANSMANCHE", "IRISH_FERRIES", "STENA_LINE",
+                   "CORSICA_LINEA", "CORSICA_FERRIES", "YEU_CONTINENT", "ILES_BRETAGNE", "GIRONDE_FERRIES", "TS_LAEVAD", "FJORD_LINE",
+                   "NORDLAND", "MOLSLINJEN", "SAMSO_REDERI", "AEROFAERGERNE", "LAESOEFAERGEN", "CALMAC",
+                   "NORTHLINK", "PENTLAND_FERRIES", "DOEKSEN", "TESO", "WAGENBORG", "WESTERSCHELDE_FERRY"}
 
 BG = "#0e1a2b"
 MINT = "#34d399"
@@ -76,6 +80,7 @@ OPERATORS = {            # couleur, nom affiché
     "ITALO": ("#e0567a", "Italo"),
     "RENFE": ("#b38cff", "Renfe"),
     "OUIGO_ES": ("#ff7ad9", "Ouigo España"),
+    "IRYO": ("#ce0511", "Iryo"),
     "DB": ("#ff5d6c", "DB"),
     "DB_REGIO": ("#ff9aa8", "DB Regio"),
     "EUROPEAN_SLEEPER": ("#7fa8ff", "European Sleeper"),
@@ -89,6 +94,9 @@ OPERATORS = {            # couleur, nom affiché
     "LTG_LINK": ("#fbbf24", "LTG Link"),
     "VIVI": ("#f87171", "Vivi"),
     "ELRON": ("#fb923c", "Elron"),
+    "CFL": ("#f43f5e", "CFL"),
+    "VR": ("#22c55e", "VR"),
+    "CFR": ("#3b82f6", "CFR Călători"),
     "NATIONAL_RAIL": ("#9fe26a", "National Rail"),
     "CP": ("#ff8a4c", "CP"),
     "SWISS": ("#ff4545", "CFF"),
@@ -871,7 +879,7 @@ def render(city, mode, ctx, collected):
     # légende
     ly = H - 70
     out.append(f'<line x1="{PAD}" y1="{ly}" x2="{PAD + 46}" y2="{ly}" stroke="#fff" stroke-width="{LINE_W}" stroke-linecap="round"/>')
-    out.append(f'<text x="{PAD + 58}" y="{ly + 6}" font-size="17" font-weight="500">Train direct</text>')
+    out.append(f'<text x="{PAD + 58}" y="{ly + 6}" font-size="17" font-weight="500">{LEGEND_DIRECT}</text>')
     if any(l["after"] for l in lines):
         out.append(f'<line x1="{PAD + 200}" y1="{ly}" x2="{PAD + 246}" y2="{ly}" stroke="#fff" stroke-width="{LINE_W + .6}" '
                f'stroke-linecap="round" stroke-dasharray="0.1 7"/>')
@@ -914,18 +922,48 @@ def rasterize(svg_path, webp_path):
         print("   ⚠️ ni Edge ni Chrome : pas d'image WebP")
         return False
     from PIL import Image
-    with tempfile.TemporaryDirectory() as tmp:
-        png = os.path.join(tmp, "carte.png")
-        html = os.path.join(tmp, "carte.html")
-        with open(html, "w", encoding="utf-8") as f:
-            f.write(f'<html><body style="margin:0"><img src="file:///{svg_path.replace(os.sep, "/")}" '
-                    f'width="{W}" height="{H}"></body></html>')
-        subprocess.run([exe, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={tmp}",
-                        f"--window-size={W},{H}", "--default-background-color=00000000", "--virtual-time-budget=3000",
-                        f"--screenshot={png}", f"file:///{html.replace(os.sep, '/')}"],
-                       check=True, capture_output=True, timeout=120)
-        Image.open(png).convert("RGB").save(webp_path, "WEBP", quality=86, method=6)
-    return True
+    # navigateur qui ne répond pas (plusieurs calculs en parallèle, mémoire juste) : un second essai, puis la ville
+    # reste sans nouvelle image (l'ancienne est gardée) au lieu d'arrêter tout le calcul
+    for attempt in range(2):
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            png = os.path.join(tmp, "carte.png")
+            html = os.path.join(tmp, "carte.html")
+            with open(html, "w", encoding="utf-8") as f:
+                f.write(f'<html><body style="margin:0"><img src="file:///{svg_path.replace(os.sep, "/")}" '
+                        f'width="{W}" height="{H}"></body></html>')
+            try:
+                subprocess.run([exe, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={tmp}",
+                                f"--window-size={W},{H}", "--default-background-color=00000000",
+                                "--virtual-time-budget=3000", f"--screenshot={png}",
+                                f"file:///{html.replace(os.sep, '/')}"],
+                               check=True, capture_output=True, timeout=120)
+                Image.open(png).convert("RGB").save(webp_path, "WEBP", quality=86, method=6)
+                return True
+            except (subprocess.TimeoutExpired, subprocess.CalledProcessError, OSError) as err:
+                print(f"   ⚠️ image {os.path.basename(webp_path)}, essai {attempt + 1} : {type(err).__name__}")
+    return False
+
+
+# ---------------------------------------------------------------- réglages remplaçables
+# cartes_bus.py réutilise tout le calcul avec ses propres données, dossiers et tracés (routes FlixBus)
+
+INDEX_REL = ("src", "lib", "cartes.json")   # index, dans le front
+LEGEND_DIRECT = "Train direct"              # légende des images
+OUT_REL = ("public", "cartes")              # fond, calques et images, dans le front
+
+
+def load_site_data(front):
+    """Liaisons du site ({date, liaisons: [{slug, from, to}]}) : leurs villes sont celles de la carte."""
+    with open(os.path.join(front, "src", "lib", "seoPagesData.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def extra_cities(front, known, log):
+    return settings_cities(front, known, log)
+
+
+def make_router():
+    return Router()
 
 
 def main():
@@ -939,29 +977,30 @@ def main():
     parser.add_argument("--images", default="correspondance,nuit",
                         help="filtres dont on fait l'image : liste (correspondance,direct,3h,nuit), toutes ou aucune")
     parser.add_argument("--sortie", help="dossier de sortie (défaut : public/cartes du front)")
+    parser.add_argument("--part", help="K/N : seulement une ville sur N (la K-ième), pour N lancements en parallèle ; "
+                                       "l'index est fusionné avec celui du disque à chaque sauvegarde")
     args = parser.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     image_modes = list(MODES) if args.images == "toutes" else [] if args.images == "aucune" else args.images.split(",")
 
-    with open(os.path.join(args.front, "src", "lib", "seoPagesData.json"), encoding="utf-8") as f:
-        data = json.load(f)
+    data = load_site_data(args.front)
     cities = site_cities(data)
-    cities.update(settings_cities(args.front, cities, print))
+    cities.update(extra_cities(args.front, cities, print))
     todo = list(cities) if args.toutes else (args.ville or [])
     if not todo:
         parser.error("--ville ou --toutes")
     unknown = [c for c in todo if c not in cities]
     if unknown:
         parser.error(f"villes absentes des liaisons du site : {', '.join(unknown)}")
-    out_dir = args.sortie or os.path.join(args.front, "public", "cartes")
+    out_dir = args.sortie or os.path.join(args.front, *OUT_REL)
     os.makedirs(os.path.join(out_dir, "reseau"), exist_ok=True)
-    index_path = os.path.join(args.front, "src", "lib", "cartes.json") if not args.sortie \
+    index_path = os.path.join(args.front, *INDEX_REL) if not args.sortie \
         else os.path.join(out_dir, "index.json")
 
     first = date.fromisoformat(data["date"])
     print("Graphe des tracés…")
-    ctx = {"front": args.front, "router": Router(), "cities": cities, "reach": {}, "pairs": {},
+    ctx = {"front": args.front, "router": make_router(), "cities": cities, "reach": {}, "pairs": {},
            "slug_of": {(l["from"]["name"], l["to"]["name"]): l["slug"] for l in data["liaisons"]},
            # la journée type des pages et la même une semaine plus tard (travaux)
            "days": [data["date"], (first + timedelta(days=7)).isoformat()]}
@@ -1007,18 +1046,41 @@ def main():
                    "label": [lab[0], round(float(lab[1]), 1), round(float(lab[2]), 1)] if lab else None,
                    "maps": old_maps.get(n, []), "dests": old_dests.get(n, []), "date": old_dates.get(n)}
 
+    done_here = set()   # villes calculées par ce lancement ; les autres viennent du disque (--part en parallèle)
+
     def save_index():
+        if os.path.exists(index_path):
+            try:
+                with open(index_path, encoding="utf-8") as f:
+                    disk = {c["name"]: c for c in json.load(f).get("cities", [])}
+            except (OSError, ValueError):
+                disk = {}
+            for n, c in base.items():
+                d = disk.get(n)
+                if n not in done_here and d and d.get("date") == ctx["days"][0]:
+                    c.update(maps=d.get("maps", []), dests=d.get("dests", []), date=d["date"])
         index.update({"built_at": datetime.now().isoformat(timespec="seconds"), "width": W, "height": H,
                       "margin": MARGE, "proj": proj_sig,
                       "cities": sorted(base.values(), key=lambda c: -weight[c["name"]])})
-        with open(index_path, "w", encoding="utf-8") as f:
+        tmp = f"{index_path}.{os.getpid()}.tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
             json.dump(index, f, ensure_ascii=False, indent=1)
+        for attempt in range(20):   # Windows : le fichier peut être ouvert par un autre lancement
+            try:
+                os.replace(tmp, index_path)
+                break
+            except PermissionError:
+                time.sleep(0.5)
 
     # tout de suite : les positions des villes suivent le fond qui vient d'être réécrit (sinon, pendant le calcul,
     # la page montre les anciennes positions sur le nouveau fond)
     save_index()
 
     fonts = font_face(args.front)
+    if args.part:   # sur la liste complète : chaque lancement garde sa part, quoi que les autres aient déjà fait
+        k, n = (int(v) for v in args.part.split("/"))
+        todo = todo[k - 1::n]
+        print(f"Part {k}/{n} : {len(todo)} villes")
     if args.manquantes:
         done = {c["name"] for c in index.get("cities", []) if c.get("dests") and c.get("date") == ctx["days"][0]}
         todo = [c for c in todo if c not in done]
@@ -1061,6 +1123,7 @@ def main():
             json.dump({"proj": proj_sig, **layers}, f, ensure_ascii=False, separators=(",", ":"))
         base[city]["maps"] = maps
         base[city]["date"] = ctx["days"][0]   # journée type du calcul (reprise avec --manquantes)
+        done_here.add(city)
         save_index()   # après chaque ville : un arrêt en cours de route garde les villes déjà faites
     save_index()
     print(f"Index des cartes -> {index_path}")

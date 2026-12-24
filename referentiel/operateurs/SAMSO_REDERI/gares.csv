@@ -1,0 +1,4 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNSAMSO_REDERI-000110000501;port;Sælvig (port);Sælvig (ferry terminal);Sælvig (port);;;55.864255;10.549356;DK;Europe/Copenhagen;Q513256;;FERRY;gtfs;;;;;000110000501;Sælvig (port)
+TNSAMSO_REDERI-000110000502;port;Hou (port);Hou (ferry terminal);Hou (port);;;55.912249;10.257807;DK;Europe/Copenhagen;Q500058;;FERRY;gtfs;;;;;000110000502;Hou (port)
+TNSAMSO_REDERI-000110000504;port;Aarhus (Dokk1);Aarhus (Dokk1);Aarhus (Dokk1);;;56.154095;10.21521;DK;Europe/Copenhagen;Q25319;;FERRY;gtfs;;;;;000110000504;Aarhus (Dokk1)

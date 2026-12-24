@@ -1,0 +1,5 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNFJORD_LINE-nsr-stopplace-57959;port;Kristiansand (port);Kristiansand (ferry terminal);Kristiansand (port);;;58.144186;7.985526;NO;Europe/Oslo;Q26772254;;FERRY;gtfs;;;;;NSR:StopPlace:57959;Kristiansand (port)
+TNFJORD_LINE-nsr-stopplace-62026;port;Stavanger (Risavika);Stavanger (Risavika);Stavanger (Risavika);;;58.921032;5.582533;NO;Europe/Oslo;Q488948;;FERRY;gtfs;;;;;NSR:StopPlace:62026;Stavanger (Risavika)
+TNFJORD_LINE-nsr-stopplace-63632;port;Hirtshals (Fjord Line);Hirtshals (Fjord Line);Hirtshals (Fjord Line);;;57.596282;9.974052;DK;Europe/Copenhagen;Q511214;;FERRY;gtfs;;;;;NSR:StopPlace:63632;Hirtshals (Fjord Line)
+TNFJORD_LINE-nsr-stopplace-64572;port;Bergen (Jekteviken);Bergen (Jekteviken);Bergen (Jekteviken);;;60.392058;5.311632;NO;Europe/Oslo;Q10428388;;FERRY;gtfs;;;;;NSR:StopPlace:64572;Bergen (Jekteviken)

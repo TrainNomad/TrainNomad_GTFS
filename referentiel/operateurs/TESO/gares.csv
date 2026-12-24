@@ -1,0 +1,3 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNTESO-4284382;port;Den Helder (port);Den Helder (ferry terminal);Den Helder (port);;;52.962813;4.778065;NL;Europe/Amsterdam;Q33432868;;FERRY;gtfs;;;;;4284382;Den Helder (port)
+TNTESO-4284384;port;Texel ('t Horntje);Texel ('t Horntje);Texel ('t Horntje);;;53.003571;4.781414;NL;Europe/Amsterdam;Q992737;;FERRY;gtfs;;;;;4284384;Texel ('t Horntje)

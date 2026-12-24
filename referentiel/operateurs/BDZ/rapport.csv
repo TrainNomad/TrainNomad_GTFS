@@ -1,0 +1,43 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TN5216035;5216035;Blagoj Zahariev;Blagoj Zahariev;gtfs;;;Belovo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200163;5200163;Kostenec;Kostenec;gtfs;;;Dolna Vasilitsa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200560;5200560;Lomec;Lomec;gtfs;;;Lomets;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200773;5200773;Stambolovo;Stambolovo;gtfs;;;Stambolovo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200329;5200329;Берковица;Берковица;gtfs;;;Berkovitsa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200074;5200074;Борово;Борово;gtfs;;;Borovo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200359;5200359;Ботунец;Ботунец;gtfs;;;Sofia;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200348;5200348;Брацигово;Брацигово;gtfs;;;Bratsigovo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200073;5200073;Брусарци;Брусарци;gtfs;;;Brusartsi;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200005;5200005;Бяла;Бяла;gtfs;;;Byala;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200281;5200281;Велико Търново;Велико Търново;gtfs;;;Veliko Tarnovo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200116;5200116;Гаврайлово;Гаврайлово;gtfs;;;Sliven;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200438;5200438;Ганчовец;Ганчовец;gtfs;;;Ganchovets;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200121;5200121;Горна баня спирка;Горна баня спирка;gtfs;;;Sofia;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200435;5200435;Гривица;Гривица;gtfs;;;Pleven;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200097;5200097;Делян;Делян;gtfs;;;Dupnitsa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200057;5200057;Димитровград;Димитровград;gtfs;;;Dimitrovgrad;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200404;5200404;Долене;Долене;gtfs;;;Velingrad;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200416;5200416;Долна Митрополия;Долна Митрополия;gtfs;;;Dolna Mitropolyia;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200085;5200085;Долни Дъбник;Долни Дъбник;gtfs;;;Dolni Dabnik;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200527;5200527;Долни Раковец;Долни Раковец;gtfs;;;Radomir;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200107;5200107;Дулово;Дулово;gtfs;;;Doulovo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200015;5200015;Дупница;Дупница;gtfs;;;Dupnitsa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200295;5200295;Железни врата;Железни врата;gtfs;;;Kardjali;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200283;5200283;Златица;Златица;gtfs;;;Zlatitsa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200148;5200148;Калофер;Калофер;gtfs;;;Kalofer;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200160;5200160;Клисура;Клисура;gtfs;;;Karlovo;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200156;5200156;Кракра;Кракра;gtfs;;;Pernik;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200158;5200158;Кръстец;Кръстец;gtfs;;;Stanchov Han;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200166;5200166;Кунино;Кунино;gtfs;;;Roman;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200188;5200188;Мост;Мост;gtfs;;;Kardjali;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200613;5200613;Негован;Негован;gtfs;;;Negovan;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200622;5200622;Огняново;Огняново;gtfs;;;Pazardjik;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200020;5200020;Перник;Перник;gtfs;;;Pernik;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200197;5200197;Плачковци;Плачковци;gtfs;;;Plachkovtsi;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200208;5200208;Плевен Запад;Плевен Запад;gtfs;;;Pleven;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200214;5200214;Полски Тръмбеш;Полски Тръмбеш;gtfs;;;Polski Trambesh;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200657;5200657;Пролет;Пролет;gtfs;;;Gabrovnitsa;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200211;5200211;Първомай;Първомай;gtfs;;;Parvomaï;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200240;5200240;Силистра;Силистра;gtfs;;;Silistra;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200263;5200263;Трявна;Трявна;gtfs;;;Tryavna;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN5200043;5200043;Чирпан;Чирпан;gtfs;;;Tchirpan;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass

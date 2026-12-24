@@ -1,0 +1,5 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNGIRONDE_FERRIES-mobiiti-stopplace-72496;port;Le Verdon-sur-Mer (embarcadère);Le Verdon-sur-Mer (ferry pier);Le Verdon-sur-Mer (embarcadère);;;45.568172;-1.063842;FR;Europe/Paris;Q186324;;FERRY;gtfs;;;;;MOBIITI:StopPlace:72496;Le Verdon-sur-Mer (embarcadère)
+TNGIRONDE_FERRIES-mobiiti-stopplace-72497;port;Royan (embarcadère);Royan (ferry pier);Royan (embarcadère);;;45.617851;-1.031685;FR;Europe/Paris;Q81909;;FERRY;gtfs;;;;;MOBIITI:StopPlace:72497;Royan (embarcadère)
+TNGIRONDE_FERRIES-mobiiti-stopplace-72498;port;Lamarque (embarcadère);Lamarque (ferry pier);Lamarque (embarcadère);;;45.09853;-0.695288;FR;Europe/Paris;Q186925;;FERRY;gtfs;;;;;MOBIITI:StopPlace:72498;Lamarque (embarcadère)
+TNGIRONDE_FERRIES-mobiiti-stopplace-72499;port;Blaye (embarcadère);Blaye (ferry pier);Blaye (embarcadère);;;45.123219;-0.665392;FR;Europe/Paris;Q202562;;FERRY;gtfs;;;;;MOBIITI:StopPlace:72499;Blaye (embarcadère)

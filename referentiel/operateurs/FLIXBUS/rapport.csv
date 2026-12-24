@@ -1,0 +1,5 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNFLIXBUS-04eb96ed-2242-4152-b0f7-d8f17da844df;04eb96ed-2242-4152-b0f7-d8f17da844df;Falmouth University and University of Exeter (Cornwall)– Penryn Campus;Falmouth University and University of Exeter (Cornwall)– Penryn Campus;gtfs;;;Tremough;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNFLIXBUS-1f252878-0cda-4b67-af90-0fe0be15373b;1f252878-0cda-4b67-af90-0fe0be15373b;M6 Moto Hilton Park Southbound;M6 Moto Hilton Park Southbound;gtfs;;;Hatherton Junction;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNFLIXBUS-8e198f4f-9910-462d-a8ca-21fb57f844cd;8e198f4f-9910-462d-a8ca-21fb57f844cd;Kuševac autobusno stajalište;Kuševac autobusno stajalište;gtfs;;;Kuševac;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNFLIXBUS-dcc44862-9603-11e6-9066-549f350fcb0c;dcc44862-9603-11e6-9066-549f350fcb0c;Mostar Zapadni kolodvor;Mostar Zapadni kolodvor;gtfs;;;MZ Zgoni;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

@@ -1,0 +1,8 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNKOMBARDO-740000044;arret_car;Helsingborg Centralstation;Helsingborg Centralstation;Helsingborg Centralstation;;;56.044403;12.694261;SE;Europe/Stockholm;Q25411;;Kombardo Expressen;gtfs;;;;;740000044;Helsingborg Centralstation
+TNKOMBARDO-740020483;arret_car;Göteborg Nils Ericsonterminal;Göteborg Nils Ericsonterminal;Göteborg Nils Ericsonterminal;;;57.710274;11.971855;SE;Europe/Stockholm;Q25287;;Kombardo Expressen;gtfs;;;;;740020483;Göteborg Nils Ericsonterminal
+TNKOMBARDO-740043449;arret_car;Halmstad C Resecentrum;Halmstad C Resecentrum;Halmstad C Resecentrum;;;56.670273;12.865807;SE;Europe/Stockholm;Q26521;;Kombardo Expressen;gtfs;;;;;740043449;Halmstad C Resecentrum
+TNKOMBARDO-860000669;arret_car;Helsingør;Helsingør;Helsingør;;;56.033703;12.614486;DK;Europe/Copenhagen;Q511546;;Kombardo Expressen;gtfs;;;;;860000669;Helsingør
+TNKOMBARDO-860000675;arret_car;Lyngby;Lyngby;Lyngby;;;55.768147;12.504657;DK;Europe/Copenhagen;Q493826;;Kombardo Expressen;gtfs;;;;;860000675;Lyngby
+TNKOMBARDO-860000858;arret_car;Copenhagen Airport;Copenhagen Airport;Copenhagen Airport;;;55.6295;12.645194;DK;Europe/Copenhagen;Q282496;;Kombardo Expressen;gtfs;;;;;860000858;Copenhagen Airport
+TNKOMBARDO-860090634;arret_car;Köpenhamn Dybbölsbro busterm;Köpenhamn Dybbölsbro busterm;Köpenhamn Dybbölsbro busterm;;;55.664318;12.560601;DK;Europe/Copenhagen;Q1748;;Kombardo Expressen;gtfs;;;;;860090634;Köpenhamn Dybbölsbro busterm

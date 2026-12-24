@@ -42,6 +42,10 @@ RELATIONS = [
     ("Vilnius", "Kaunas", "LTG_LINK"),
     ("Riga", "Daugavpils", "VIVI"),
     ("Tallinn", "Tartu", "ELRON"),
+    ("Luxembourg", "Esch-sur-Alzette", "CFL"),
+    ("Helsinki", "Tampere", "VR"),
+    ("Bucarest", "Brașov", "CFR"),
+    ("Madrid", "Barcelone", "IRYO"),
     ("Belgrade", "Novi Sad", "SRBIJAVOZ"),
     ("Podgorica", "Bar", "ZPCG"),
     ("Sofia", "Plovdiv", "BDZ"),
@@ -50,6 +54,12 @@ RELATIONS = [
     ("Copenhague", "Aarhus", "DSB"),
     ("Oslo", "Bergen", "VY"),
     ("Stockholm", "Göteborg", "SJ"),
+    # traversées en ferry
+    ("Marseille", "Ajaccio", "CORSICA_LINEA"),
+    ("Paris", "Groix", "ILES_BRETAGNE"),
+    ("Glasgow", "Brodick", "CALMAC"),
+    ("Amsterdam", "Texel", "TESO"),
+    ("Ystad", "Rønne", "MOLSLINJEN"),
 ]
 IN_CI = os.environ.get("GITHUB_ACTIONS") == "true"
 OPERATORS_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "operators.json")
@@ -122,14 +132,18 @@ def main() -> int:
             rows.append(f"| {a} → {b} | ⚠️ horaire {op} publié jusqu'au {end} seulement, non testé |")
             expired.append(f"{op} ({end})")
             continue
-        q = urllib.parse.urlencode({"from": a, "to": b, "date": day, "time": "08:00"})
-        try:
-            n = len(get(f"{base}/search?{q}").get("journeys") or [])
-        except OSError as e:
-            n, err = 0, str(e)
-        else:
-            err = ""
-        rows.append(f"| {a} → {b} | {n if n else '❌ ' + (err or 'aucun')} |")
+        # sans résultat, les jours suivants sont essayés : aucun train en Irlande ni presque en Grande-Bretagne
+        # le 25 et le 26 décembre, ce n'est pas un pays cassé
+        for k in range(4):
+            d = (datetime.date.fromisoformat(day) + datetime.timedelta(days=k)).isoformat()
+            q = urllib.parse.urlencode({"from": a, "to": b, "date": d, "time": "08:00"})
+            try:
+                n, err = len(get(f"{base}/search?{q}").get("journeys") or []), ""
+            except OSError as e:
+                n, err = 0, str(e)
+            if n or err:
+                break
+        rows.append(f"| {a} → {b} | {n if n else '❌ ' + (err or 'aucun')}{f' (le {d})' if n and d != day else ''} |")
         if not n:
             failures.append(f"{a} → {b}")
 

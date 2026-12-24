@@ -1,0 +1,3 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNMOLSLINJEN-000110000102;port;Rønne (port);Rønne (ferry terminal);Rønne (port);;;55.099006;14.690053;DK;Europe/Copenhagen;Q2598329;;FERRY;gtfs;;;;;000110000102;Rønne (port)
+TNMOLSLINJEN-000110000103;port;Ystad (port);Ystad (ferry terminal);Ystad (port);;;55.42683;13.82475;SE;Europe/Stockholm;Q505102;;FERRY;gtfs;;;;;000110000103;Ystad (port)

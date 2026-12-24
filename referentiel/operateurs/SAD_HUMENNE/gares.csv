@@ -1,0 +1,59 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNSAD_HUMENNE-s-00ced876;arret_car;Rožňava (AS);Rožňava (AS);Rožňava (AS);;;48.659981;20.53459;SK;Europe/Bratislava;Q267888;;SAD Humenné;gtfs;;;;;S-00ced876;Rožňava (AS)
+TNSAD_HUMENNE-s-07e5dc86;arret_car;Kručov (vyšný koniec);Kručov (vyšný koniec);Kručov (vyšný koniec);;;49.11718;21.60458;SK;Europe/Bratislava;Q999271;;SAD Humenné;gtfs;;;;;S-07e5dc86;Kručov (vyšný koniec)
+TNSAD_HUMENNE-s-0b629339;arret_car;Fijaš;Fijaš;Fijaš;;;49.126179;21.57304;SK;Europe/Bratislava;Q1001107;;SAD Humenné;gtfs;;;;;S-0b629339;Fijaš
+TNSAD_HUMENNE-s-0d7cb6e0;arret_car;Chmeľov (kopec);Chmeľov (kopec);Chmeľov (kopec);;;49.075008;21.43704;SK;Europe/Bratislava;Q743475;;SAD Humenné;gtfs;;;;;S-0d7cb6e0;Chmeľov (kopec)
+TNSAD_HUMENNE-s-0fb176cd;arret_car;Prešov (AS);Prešov (AS);Prešov (AS);;;48.984192;21.25086;SK;Europe/Bratislava;Q26119;;SAD Humenné;gtfs;;;;;S-0fb176cd;Prešov (AS)
+TNSAD_HUMENNE-s-126467d0;arret_car;Ľubotice (Dopravný podnik);Ľubotice (Dopravný podnik);Ľubotice (Dopravný podnik);;;49.010712;21.257771;SK;Europe/Bratislava;Q345031;;SAD Humenné;gtfs;;;;;S-126467d0;Ľubotice (Dopravný podnik)
+TNSAD_HUMENNE-s-133564b0;arret_car;Hanušovce nad Topľou (centrum);Hanušovce nad Topľou (centrum);Hanušovce nad Topľou (centrum);;;49.024269;21.498865;SK;Europe/Bratislava;Q780527;;SAD Humenné;gtfs;;;;;S-133564b0;Hanušovce nad Topľou (centrum)
+TNSAD_HUMENNE-s-134725a9;arret_car;Hôrka (Kišovce);Hôrka (Kišovce);Hôrka (Kišovce);;;49.020691;20.38344;SK;Europe/Bratislava;Q1094191;;SAD Humenné;gtfs;;;;;S-134725a9;Hôrka (Kišovce)
+TNSAD_HUMENNE-s-14992455;arret_car;Breznica (motorest);Breznica (motorest);Breznica (motorest);;;49.157532;21.662809;SK;Europe/Bratislava;Q911638;;SAD Humenné;gtfs;;;;;S-14992455;Breznica (motorest)
+TNSAD_HUMENNE-s-19f0b847;arret_car;Švábovce (OcÚ);Švábovce (OcÚ);Švábovce (OcÚ);;;49.027309;20.355221;SK;Europe/Bratislava;Q392801;;SAD Humenné;gtfs;;;;;S-19f0b847;Švábovce (OcÚ)
+TNSAD_HUMENNE-s-1e2dd0db;arret_car;Kručov (stred);Kručov (stred);Kručov (stred);;;49.11311;21.607771;SK;Europe/Bratislava;Q999271;;SAD Humenné;gtfs;;;;;S-1e2dd0db;Kručov (stred)
+TNSAD_HUMENNE-s-27faab9b;arret_car;Poprad AS;Poprad AS;Poprad AS;;;49.058849;20.293289;SK;Europe/Bratislava;Q26393;;SAD Humenné;gtfs;;;;;S-27faab9b;Poprad AS
+TNSAD_HUMENNE-s-29b87813;arret_car;Široké (OcÚ);Široké (OcÚ);Široké (OcÚ);;;48.999031;20.942801;SK;Europe/Bratislava;Q391724;;SAD Humenné;gtfs;;;;;S-29b87813;Široké (OcÚ)
+TNSAD_HUMENNE-s-33a0dac1;arret_car;Spišský Štvrtok (OcÚ);Spišský Štvrtok (OcÚ);Spišský Štvrtok (OcÚ);;;49.003181;20.46492;SK;Europe/Bratislava;Q876522;;SAD Humenné;gtfs;;;;;S-33a0dac1;Spišský Štvrtok (OcÚ)
+TNSAD_HUMENNE-s-36dff20e;arret_car;Humenné (Terminál);Humenné (Terminál);Humenné (Terminál);;;48.941429;21.933969;SK;Europe/Bratislava;Q502264;;SAD Humenné;gtfs;;;;;S-36dff20e;Humenné (Terminál)
+TNSAD_HUMENNE-s-375c714a;arret_car;Rakovčík;Rakovčík;Rakovčík;;;49.241749;21.580179;SK;Europe/Bratislava;Q636731;;SAD Humenné;gtfs;;;;;S-375c714a;Rakovčík
+TNSAD_HUMENNE-s-3acb1ccc;arret_car;Valkovce (rázc.);Valkovce (rázc.);Valkovce (rázc.);;;49.16486;21.54598;SK;Europe/Bratislava;Q630806;;SAD Humenné;gtfs;;;;;S-3acb1ccc;Valkovce (rázc.)
+TNSAD_HUMENNE-s-3b04e866;arret_car;Hozelec (Popradská);Hozelec (Popradská);Hozelec (Popradská);;;49.03178;20.34436;SK;Europe/Bratislava;Q1025230;;SAD Humenné;gtfs;;;;;S-3b04e866;Hozelec (Popradská)
+TNSAD_HUMENNE-s-57839f97;arret_car;Klčov;Klčov;Klčov;;;49.002361;20.669279;SK;Europe/Bratislava;Q1045729;;SAD Humenné;gtfs;;;;;S-57839f97;Klčov
+TNSAD_HUMENNE-s-58c726ee;arret_car;Levoča (AS);Levoča (AS);Levoča (AS);;;49.018799;20.58703;SK;Europe/Bratislava;Q242478;;SAD Humenné;gtfs;;;;;S-58c726ee;Levoča (AS)
+TNSAD_HUMENNE-s-61c9adf5;arret_car;Jánovce (Machalovce);Jánovce (Machalovce);Jánovce (Machalovce);;;49.01506;20.44281;SK;Europe/Bratislava;Q876522;;SAD Humenné;gtfs;;;;;S-61c9adf5;Jánovce (Machalovce)
+TNSAD_HUMENNE-s-6a7a94de;arret_car;Turany nad Ondavou;Turany nad Ondavou;Turany nad Ondavou;;;49.09972;21.65411;SK;Europe/Bratislava;Q1028048;;SAD Humenné;gtfs;;;;;S-6a7a94de;Turany nad Ondavou
+TNSAD_HUMENNE-s-7c8b0f1b;arret_car;Fričovce (centrum);Fričovce (centrum);Fričovce (centrum);;;49.016667;20.966667;SK;Europe/Bratislava;Q1003886;;SAD Humenné;gtfs;;;;;S-7c8b0f1b;Fričovce (centrum)
+TNSAD_HUMENNE-s-7db4377b;arret_car;Kračúnovce (hlavná);Kračúnovce (hlavná);Kračúnovce (hlavná);;;49.098862;21.484989;SK;Europe/Bratislava;Q540611;;SAD Humenné;gtfs;;;;;S-7db4377b;Kračúnovce (hlavná)
+TNSAD_HUMENNE-s-809be8fd;arret_car;Matovce;Matovce;Matovce;;;49.138531;21.54966;SK;Europe/Bratislava;Q1094186;;SAD Humenné;gtfs;;;;;S-809be8fd;Matovce
+TNSAD_HUMENNE-s-817cc2f3;arret_car;Svidník (AS);Svidník (AS);Svidník (AS);;;49.302441;21.574579;SK;Europe/Bratislava;Q833845;;SAD Humenné;gtfs;;;;;S-817cc2f3;Svidník (AS)
+TNSAD_HUMENNE-s-84c2c609;arret_car;Spišské Podhradie (nám.);Spišské Podhradie (nám.);Spišské Podhradie (nám.);;;49.001381;20.752119;SK;Europe/Bratislava;Q537778;;SAD Humenné;gtfs;;;;;S-84c2c609;Spišské Podhradie (nám.)
+TNSAD_HUMENNE-s-8ead9acd;arret_car;Vranov nad Topľou (AS);Vranov nad Topľou (AS);Vranov nad Topľou (AS);;;48.891312;21.67415;SK;Europe/Bratislava;Q842005;;SAD Humenné;gtfs;;;;;S-8ead9acd;Vranov nad Topľou (AS)
+TNSAD_HUMENNE-s-8ee66e52;arret_car;Lada (hlavná);Lada (hlavná);Lada (hlavná);;;49.043889;21.357778;SK;Europe/Bratislava;Q549778;;SAD Humenné;gtfs;;;;;S-8ee66e52;Lada (hlavná)
+TNSAD_HUMENNE-s-8ef84630;arret_car;Breznica (kaplnka);Breznica (kaplnka);Breznica (kaplnka);;;49.157532;21.662809;SK;Europe/Bratislava;Q911638;;SAD Humenné;gtfs;;;;;S-8ef84630;Breznica (kaplnka)
+TNSAD_HUMENNE-s-976d4fe9;arret_car;Tornaľa (aut.st.);Tornaľa (aut.st.);Tornaľa (aut.st.);;;48.424149;20.32457;SK;Europe/Bratislava;Q909291;;SAD Humenné;gtfs;;;;;S-976d4fe9;Tornaľa (aut.st.)
+TNSAD_HUMENNE-s-980db288;arret_car;Poprad (Juh-nemocnica);Poprad (Juh-nemocnica);Poprad (Juh-nemocnica);;;49.05088;20.29714;SK;Europe/Bratislava;Q26393;;SAD Humenné;gtfs;;;;;S-980db288;Poprad (Juh-nemocnica)
+TNSAD_HUMENNE-s-9c96f733;arret_car;Rimavská Sobota (AS);Rimavská Sobota (AS);Rimavská Sobota (AS);;;48.383678;20.02898;SK;Europe/Bratislava;Q829812;;SAD Humenné;gtfs;;;;;S-9c96f733;Rimavská Sobota (AS)
+TNSAD_HUMENNE-s-a2bd80c8;arret_car;Okrúhle;Okrúhle;Okrúhle;;;49.181549;21.553841;SK;Europe/Bratislava;Q1094203;;SAD Humenné;gtfs;;;;;S-a2bd80c8;Okrúhle
+TNSAD_HUMENNE-s-a72f9028;arret_car;Jánovce (stred);Jánovce (stred);Jánovce (stred);;;49.01672;20.43268;SK;Europe/Bratislava;Q1093865;;SAD Humenné;gtfs;;;;;S-a72f9028;Jánovce (stred)
+TNSAD_HUMENNE-s-a7cf4a97;arret_car;Mestisko;Mestisko;Mestisko;;;49.264778;21.579849;SK;Europe/Bratislava;Q534254;;SAD Humenné;gtfs;;;;;S-a7cf4a97;Mestisko
+TNSAD_HUMENNE-s-aa0f2f07;arret_car;Lúčka;Lúčka;Lúčka;;;49.102222;21.476111;SK;Europe/Bratislava;Q1186882;;SAD Humenné;gtfs;;;;;S-aa0f2f07;Lúčka
+TNSAD_HUMENNE-s-ae058e81;arret_car;Zvolen (AS);Zvolen (AS);Zvolen (AS);;;48.571129;19.11919;SK;Europe/Bratislava;Q11874;;SAD Humenné;gtfs;;;;;S-ae058e81;Zvolen (AS)
+TNSAD_HUMENNE-s-ae1f90d9;arret_car;Košice (AS);Košice (AS);Košice (AS);;;48.7211;21.267521;SK;Europe/Bratislava;Q25409;;SAD Humenné;gtfs;;;;;S-ae1f90d9;Košice (AS)
+TNSAD_HUMENNE-s-b1247bb0;arret_car;Bertotovce (vyšný koniec);Bertotovce (vyšný koniec);Bertotovce (vyšný koniec);;;49.023611;21.021944;SK;Europe/Bratislava;Q793829;;SAD Humenné;gtfs;;;;;S-b1247bb0;Bertotovce (vyšný koniec)
+TNSAD_HUMENNE-s-b18cbfec;arret_car;Nemcovce (rázc.);Nemcovce (rázc.);Nemcovce (rázc.);;;49.044521;21.380671;SK;Europe/Bratislava;Q975771;;SAD Humenné;gtfs;;;;;S-b18cbfec;Nemcovce (rázc.)
+TNSAD_HUMENNE-s-b1becb14;arret_car;Nižná Olšava (rázc.);Nižná Olšava (rázc.);Nižná Olšava (rázc.);;;49.143291;21.65275;SK;Europe/Bratislava;Q1028043;;SAD Humenné;gtfs;;;;;S-b1becb14;Nižná Olšava (rázc.)
+TNSAD_HUMENNE-s-b4988429;arret_car;Giraltovce (AS);Giraltovce (AS);Giraltovce (AS);;;49.11692;21.52051;SK;Europe/Bratislava;Q550357;;SAD Humenné;gtfs;;;;;S-b4988429;Giraltovce (AS)
+TNSAD_HUMENNE-s-be8a6cb0;arret_car;Tisinec;Tisinec;Tisinec;;;49.22089;21.63792;SK;Europe/Bratislava;Q1186886;;SAD Humenné;gtfs;;;;;S-be8a6cb0;Tisinec
+TNSAD_HUMENNE-s-c1cdba60;arret_car;Lomné (rázc.);Lomné (rázc.);Lomné (rázc.);;;49.110222;21.637859;SK;Europe/Bratislava;Q599727;;SAD Humenné;gtfs;;;;;S-c1cdba60;Lomné (rázc.)
+TNSAD_HUMENNE-s-c8d3fa6c;arret_car;Kapušany (Prešovská);Kapušany (Prešovská);Kapušany (Prešovská);;;49.042439;21.33168;SK;Europe/Bratislava;Q1095718;;SAD Humenné;gtfs;;;;;S-c8d3fa6c;Kapušany (Prešovská)
+TNSAD_HUMENNE-s-cbc34346;arret_car;Chminianska Nová Ves (kostol);Chminianska Nová Ves (kostol);Chminianska Nová Ves (kostol);;;49.002778;21.081944;SK;Europe/Bratislava;Q1075503;;SAD Humenné;gtfs;;;;;S-cbc34346;Chminianska Nová Ves (kostol)
+TNSAD_HUMENNE-s-cc1aea0b;arret_car;Nemešany (bytovky);Nemešany (bytovky);Nemešany (bytovky);;;49.003578;20.681629;SK;Europe/Bratislava;Q430346;;SAD Humenné;gtfs;;;;;S-cc1aea0b;Nemešany (bytovky)
+TNSAD_HUMENNE-s-cefb045f;arret_car;Prešov (AS MHD žel.st.);Prešov (AS MHD žel.st.);Prešov (AS MHD žel.st.);;;48.983845;21.249926;SK;Europe/Bratislava;Q26119;;SAD Humenné;gtfs;;;;;S-cefb045f;Prešov (AS MHD žel.st.)
+TNSAD_HUMENNE-s-d1916eca;arret_car;Lučenec (AS);Lučenec (AS);Lučenec (AS);;;48.334209;19.668631;SK;Europe/Bratislava;Q728965;;SAD Humenné;gtfs;;;;;S-d1916eca;Lučenec (AS)
+TNSAD_HUMENNE-s-d22722f8;arret_car;Stropkov (AS);Stropkov (AS);Stropkov (AS);;;49.197208;21.654949;SK;Europe/Bratislava;Q750413;;SAD Humenné;gtfs;;;;;S-d22722f8;Stropkov (AS)
+TNSAD_HUMENNE-s-d3620ae4;arret_car;Nemešany (kaplnka);Nemešany (kaplnka);Nemešany (kaplnka);;;49.004002;20.68548;SK;Europe/Bratislava;Q430346;;SAD Humenné;gtfs;;;;;S-d3620ae4;Nemešany (kaplnka)
+TNSAD_HUMENNE-s-d395f12c;arret_car;Soboš;Soboš;Soboš;;;49.14502;21.55022;SK;Europe/Bratislava;Q1094186;;SAD Humenné;gtfs;;;;;S-d395f12c;Soboš
+TNSAD_HUMENNE-s-e47d93ca;arret_car;Chmeľov (Podhrabina);Chmeľov (Podhrabina);Chmeľov (Podhrabina);;;49.06123;21.417521;SK;Europe/Bratislava;Q743475;;SAD Humenné;gtfs;;;;;S-e47d93ca;Chmeľov (Podhrabina)
+TNSAD_HUMENNE-s-e6314699;arret_car;Miňovce;Miňovce;Miňovce;;;49.135429;21.65152;SK;Europe/Bratislava;Q1028043;;SAD Humenné;gtfs;;;;;S-e6314699;Miňovce
+TNSAD_HUMENNE-s-e7044142;arret_car;Lipníky (centrum);Lipníky (centrum);Lipníky (centrum);;;49.046638;21.40727;SK;Europe/Bratislava;Q771997;;SAD Humenné;gtfs;;;;;S-e7044142;Lipníky (centrum)
+TNSAD_HUMENNE-s-f631fec3;arret_car;Hôrka (pekáreň);Hôrka (pekáreň);Hôrka (pekáreň);;;49.020691;20.38344;SK;Europe/Bratislava;Q1094191;;SAD Humenné;gtfs;;;;;S-f631fec3;Hôrka (pekáreň)
+TNSAD_HUMENNE-s-f6646ef3;arret_car;Detva (aut.st.);Detva (aut.st.);Detva (aut.st.);;;48.54171;19.401291;SK;Europe/Bratislava;Q11857;;SAD Humenné;gtfs;;;;;S-f6646ef3;Detva (aut.st.)

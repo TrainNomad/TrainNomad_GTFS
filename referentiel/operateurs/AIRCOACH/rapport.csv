@@ -1,0 +1,2 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNAIRCOACH-702000015422;702000015422;Belfast Glengall Street;Belfast Glengall Street;gtfs;;;County Borough of Belfast;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

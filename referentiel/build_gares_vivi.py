@@ -29,11 +29,18 @@ def load_stations(path: str = ZIP) -> list[dict]:
     z = zipfile.ZipFile(path)
     stops = pd.read_csv(z.open("stops.txt"), dtype=str, keep_default_na=False, encoding="utf-8-sig")
     used = set(pd.read_csv(z.open("stop_times.txt"), dtype=str, usecols=["stop_id"])["stop_id"])
+    # une gare = une gare mère du flux ("mgd-648", location_type 1), ses quais sont ses arrêts enfants : sans ce
+    # regroupement, Rīga donnait 8 gares (pv-1, pv-1-1…), séparées de celle de LTG Link et d'Elron
+    stops = stops.set_index("stop_id", drop=False)
+    used_stops = stops[stops["stop_id"].isin(used)]
+    parent = used_stops["parent_station"].where(used_stops["parent_station"].isin(stops.index), used_stops["stop_id"])
     out = []
-    for r in stops[stops["stop_id"].isin(used)].itertuples(index=False):
-        out.append({"cle": r.stop_id, "uic": "", "nom_gtfs": " ".join(r.stop_name.split()),
-                    "lat": float(r.stop_lat), "lon": float(r.stop_lon), "type": "gare",
-                    "trains": "VIVI", "cars": "", "codes": [("VIVI", r.stop_id)]})
+    for pid, grp in used_stops.groupby(parent):
+        p = stops.loc[pid]
+        out.append({"cle": pid, "uic": "", "nom_gtfs": " ".join(p["stop_name"].split()),
+                    "lat": float(p["stop_lat"]), "lon": float(p["stop_lon"]), "type": "gare",
+                    "trains": "VIVI", "cars": "",
+                    "codes": [("VIVI", c) for c in dict.fromkeys([pid, *grp["stop_id"]])]})
     logging.info(f"   {len(out)} gares Vivi (Lettonie)")
     return out
 

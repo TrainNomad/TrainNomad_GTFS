@@ -1,0 +1,75 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNSAD_PRESOV-s-0b629339;arret_car;Fijaš;Fijaš;Fijaš;;;49.126179;21.57304;SK;Europe/Bratislava;Q1001107;;SAD Prešov;gtfs;;;;;S-0b629339;Fijaš
+TNSAD_PRESOV-s-0bd4adee;arret_car;Bardejov (AS);Bardejov (AS);Bardejov (AS);;;49.297668;21.282049;SK;Europe/Bratislava;Q27007;;SAD Prešov;gtfs;;;;;S-0bd4adee;Bardejov (AS)
+TNSAD_PRESOV-s-0d7cb6e0;arret_car;Chmeľov (kopec);Chmeľov (kopec);Chmeľov (kopec);;;49.075008;21.43704;SK;Europe/Bratislava;Q743475;;SAD Prešov;gtfs;;;;;S-0d7cb6e0;Chmeľov (kopec)
+TNSAD_PRESOV-s-0e846bc1;arret_car;Tulčík;Tulčík;Tulčík;;;49.088889;21.3125;SK;Europe/Bratislava;Q961487;;SAD Prešov;gtfs;;;;;S-0e846bc1;Tulčík
+TNSAD_PRESOV-s-19823ce0;arret_car;Chmeľnica (rázc.);Chmeľnica (rázc.);Chmeľnica (rázc.);;;49.28854;20.72893;SK;Europe/Bratislava;Q683460;;SAD Prešov;gtfs;;;;;S-19823ce0;Chmeľnica (rázc.)
+TNSAD_PRESOV-s-19f0b847;arret_car;Švábovce (OcÚ);Švábovce (OcÚ);Švábovce (OcÚ);;;49.027309;20.355221;SK;Europe/Bratislava;Q392801;;SAD Prešov;gtfs;;;;;S-19f0b847;Švábovce (OcÚ)
+TNSAD_PRESOV-s-1af4a856;arret_car;Ďurková (rázc.);Ďurková (rázc.);Ďurková (rázc.);;;49.24691;20.88121;SK;Europe/Bratislava;Q598592;;SAD Prešov;gtfs;;;;;S-1af4a856;Ďurková (rázc.)
+TNSAD_PRESOV-s-1e2dd0db;arret_car;Kručov (stred);Kručov (stred);Kručov (stred);;;49.11311;21.607771;SK;Europe/Bratislava;Q999271;;SAD Prešov;gtfs;;;;;S-1e2dd0db;Kručov (stred)
+TNSAD_PRESOV-s-1f0556d5;arret_car;Červenica pri Sabinove (centrum);Červenica pri Sabinove (centrum);Červenica pri Sabinove (centrum);;;49.134998;21.02607;SK;Europe/Bratislava;Q1072789;;SAD Prešov;gtfs;;;;;S-1f0556d5;Červenica pri Sabinove (centrum)
+TNSAD_PRESOV-s-250ee3df;arret_car;Fulianka (rázc.);Fulianka (rázc.);Fulianka (rázc.);;;49.064941;21.330509;SK;Europe/Bratislava;Q367012;;SAD Prešov;gtfs;;;;;S-250ee3df;Fulianka (rázc.)
+TNSAD_PRESOV-s-27b8bc40;arret_car;Kapušany (ZŠ);Kapušany (ZŠ);Kapušany (ZŠ);;;49.048401;21.33803;SK;Europe/Bratislava;Q1095718;;SAD Prešov;gtfs;;;;;S-27b8bc40;Kapušany (ZŠ)
+TNSAD_PRESOV-s-27faab9b;arret_car;Poprad AS;Poprad AS;Poprad AS;;;49.058849;20.293289;SK;Europe/Bratislava;Q26393;;SAD Prešov;gtfs;;;;;S-27faab9b;Poprad AS
+TNSAD_PRESOV-s-2855fc1a;arret_car;Sabinov (AS);Sabinov (AS);Sabinov (AS);;;49.103729;21.090019;SK;Europe/Bratislava;Q837478;;SAD Prešov;gtfs;;;;;S-2855fc1a;Sabinov (AS)
+TNSAD_PRESOV-s-29b87813;arret_car;Široké (OcÚ);Široké (OcÚ);Široké (OcÚ);;;48.999031;20.942801;SK;Europe/Bratislava;Q391724;;SAD Prešov;gtfs;;;;;S-29b87813;Široké (OcÚ)
+TNSAD_PRESOV-s-33a0dac1;arret_car;Spišský Štvrtok (OcÚ);Spišský Štvrtok (OcÚ);Spišský Štvrtok (OcÚ);;;49.003181;20.46492;SK;Europe/Bratislava;Q876522;;SAD Prešov;gtfs;;;;;S-33a0dac1;Spišský Štvrtok (OcÚ)
+TNSAD_PRESOV-s-375c714a;arret_car;Rakovčík;Rakovčík;Rakovčík;;;49.241749;21.580179;SK;Europe/Bratislava;Q636731;;SAD Prešov;gtfs;;;;;S-375c714a;Rakovčík
+TNSAD_PRESOV-s-3a612b14;arret_car;Pečovská Nová Ves (centrum);Pečovská Nová Ves (centrum);Pečovská Nová Ves (centrum);;;49.125069;21.04277;SK;Europe/Bratislava;Q1068547;;SAD Prešov;gtfs;;;;;S-3a612b14;Pečovská Nová Ves (centrum)
+TNSAD_PRESOV-s-3acb1ccc;arret_car;Valkovce (rázc.);Valkovce (rázc.);Valkovce (rázc.);;;49.16486;21.54598;SK;Europe/Bratislava;Q630806;;SAD Prešov;gtfs;;;;;S-3acb1ccc;Valkovce (rázc.)
+TNSAD_PRESOV-s-3b04e866;arret_car;Hozelec (Popradská);Hozelec (Popradská);Hozelec (Popradská);;;49.03178;20.34436;SK;Europe/Bratislava;Q1025230;;SAD Prešov;gtfs;;;;;S-3b04e866;Hozelec (Popradská)
+TNSAD_PRESOV-s-42240e03;arret_car;Demjata;Demjata;Demjata;;;49.106111;21.314444;SK;Europe/Bratislava;Q590006;;SAD Prešov;gtfs;;;;;S-42240e03;Demjata
+TNSAD_PRESOV-s-45d3fbff;arret_car;Lacková (rázc.);Lacková (rázc.);Lacková (rázc.);;;49.298859;20.600969;SK;Europe/Bratislava;Q636769;;SAD Prešov;gtfs;;;;;S-45d3fbff;Lacková (rázc.)
+TNSAD_PRESOV-s-4831e0f5;arret_car;Plaveč (most);Plaveč (most);Plaveč (most);;;49.257568;20.848181;SK;Europe/Bratislava;Q1025197;;SAD Prešov;gtfs;;;;;S-4831e0f5;Plaveč (most)
+TNSAD_PRESOV-s-528f2ac7;arret_car;Pusté Pole (rázc.);Pusté Pole (rázc.);Pusté Pole (rázc.);;;49.220558;20.90275;SK;Europe/Bratislava;Q1121273;;SAD Prešov;gtfs;;;;;S-528f2ac7;Pusté Pole (rázc.)
+TNSAD_PRESOV-s-52b7a9c9;arret_car;Janovce (rázc.);Janovce (rázc.);Janovce (rázc.);;;49.187771;21.30904;SK;Europe/Bratislava;Q607510;;SAD Prešov;gtfs;;;;;S-52b7a9c9;Janovce (rázc.)
+TNSAD_PRESOV-s-5533fb0e;arret_car;Hniezdne (centrum);Hniezdne (centrum);Hniezdne (centrum);;;49.303322;20.631451;SK;Europe/Bratislava;Q611604;;SAD Prešov;gtfs;;;;;S-5533fb0e;Hniezdne (centrum)
+TNSAD_PRESOV-s-570501bb;arret_car;Kobyly (centrum);Kobyly (centrum);Kobyly (centrum);;;49.2136;21.2967;SK;Europe/Bratislava;Q1073078;;SAD Prešov;gtfs;;;;;S-570501bb;Kobyly (centrum)
+TNSAD_PRESOV-s-57839f97;arret_car;Klčov;Klčov;Klčov;;;49.002361;20.669279;SK;Europe/Bratislava;Q1045729;;SAD Prešov;gtfs;;;;;S-57839f97;Klčov
+TNSAD_PRESOV-s-58c726ee;arret_car;Levoča (AS);Levoča (AS);Levoča (AS);;;49.018799;20.58703;SK;Europe/Bratislava;Q242478;;SAD Prešov;gtfs;;;;;S-58c726ee;Levoča (AS)
+TNSAD_PRESOV-s-61c9adf5;arret_car;Jánovce (Machalovce);Jánovce (Machalovce);Jánovce (Machalovce);;;49.01506;20.44281;SK;Europe/Bratislava;Q876522;;SAD Prešov;gtfs;;;;;S-61c9adf5;Jánovce (Machalovce)
+TNSAD_PRESOV-s-6d23354c;arret_car;Stará Ľubovňa (AS);Stará Ľubovňa (AS);Stará Ľubovňa (AS);;;49.30827;20.683969;SK;Europe/Bratislava;Q605521;;SAD Prešov;gtfs;;;;;S-6d23354c;Stará Ľubovňa (AS)
+TNSAD_PRESOV-s-775c728d;arret_car;Kysak (žel.stanica);Kysak (žel.stanica);Kysak (žel.stanica);;;48.853611;21.221389;SK;Europe/Bratislava;Q1088731;;SAD Prešov;gtfs;;;;;S-775c728d;Kysak (žel.stanica)
+TNSAD_PRESOV-s-7c8b0f1b;arret_car;Fričovce (centrum);Fričovce (centrum);Fričovce (centrum);;;49.015239;20.96637;SK;Europe/Bratislava;Q1003886;;SAD Prešov;gtfs;;;;;S-7c8b0f1b;Fričovce (centrum)
+TNSAD_PRESOV-s-7db4377b;arret_car;Kračúnovce (hlavná);Kračúnovce (hlavná);Kračúnovce (hlavná);;;49.098862;21.484989;SK;Europe/Bratislava;Q540611;;SAD Prešov;gtfs;;;;;S-7db4377b;Kračúnovce (hlavná)
+TNSAD_PRESOV-s-809be8fd;arret_car;Matovce;Matovce;Matovce;;;49.138531;21.54966;SK;Europe/Bratislava;Q1094186;;SAD Prešov;gtfs;;;;;S-809be8fd;Matovce
+TNSAD_PRESOV-s-817cc2f3;arret_car;Svidník (AS);Svidník (AS);Svidník (AS);;;49.302441;21.574579;SK;Europe/Bratislava;Q833845;;SAD Prešov;gtfs;;;;;S-817cc2f3;Svidník (AS)
+TNSAD_PRESOV-s-83975e04;arret_car;Veľký Šariš (rázc.Kanaš);Veľký Šariš (rázc.Kanaš);Veľký Šariš (rázc.Kanaš);;;49.04295;21.210741;SK;Europe/Bratislava;Q852313;;SAD Prešov;gtfs;;;;;S-83975e04;Veľký Šariš (rázc.Kanaš)
+TNSAD_PRESOV-s-84c2c609;arret_car;Spišské Podhradie (nám.);Spišské Podhradie (nám.);Spišské Podhradie (nám.);;;49.001381;20.752119;SK;Europe/Bratislava;Q537778;;SAD Prešov;gtfs;;;;;S-84c2c609;Spišské Podhradie (nám.)
+TNSAD_PRESOV-s-863b80a0;arret_car;Raslavice (Hlavná);Raslavice (Hlavná);Raslavice (Hlavná);;;49.149792;21.31571;SK;Europe/Bratislava;Q261228;;SAD Prešov;gtfs;;;;;S-863b80a0;Raslavice (Hlavná)
+TNSAD_PRESOV-s-8bb9e3c7;arret_car;Ľubotice (Dopravný podnik);Ľubotice (Dopravný podnik);Ľubotice (Dopravný podnik);;;49.018028;21.271721;SK;Europe/Bratislava;Q345031;;SAD Prešov;gtfs;;;;;S-8bb9e3c7;Ľubotice (Dopravný podnik)
+TNSAD_PRESOV-s-8e79bb53;arret_car;Hromoš (rázc.);Hromoš (rázc.);Hromoš (rázc.);;;49.264771;20.805349;SK;Europe/Bratislava;Q279322;;SAD Prešov;gtfs;;;;;S-8e79bb53;Hromoš (rázc.)
+TNSAD_PRESOV-s-8ee66e52;arret_car;Lada (hlavná);Lada (hlavná);Lada (hlavná);;;49.043889;21.357778;SK;Europe/Bratislava;Q549778;;SAD Prešov;gtfs;;;;;S-8ee66e52;Lada (hlavná)
+TNSAD_PRESOV-s-980db288;arret_car;Poprad (Juh-nemocnica);Poprad (Juh-nemocnica);Poprad (Juh-nemocnica);;;49.059214;20.300266;SK;Europe/Bratislava;Q26393;;SAD Prešov;gtfs;;;;;S-980db288;Poprad (Juh-nemocnica)
+TNSAD_PRESOV-s-9862b0a7;arret_car;Prešov (AS);Prešov (AS);Prešov (AS);;;48.994896;21.23778;SK;Europe/Bratislava;Q26119;;SAD Prešov;gtfs;;;;;S-9862b0a7;Prešov (AS)
+TNSAD_PRESOV-s-9b3ca363;arret_car;Lúčka;Lúčka;Lúčka;;;49.101009;21.472349;SK;Europe/Bratislava;Q1186882;;SAD Prešov;gtfs;;;;;S-9b3ca363;Lúčka
+TNSAD_PRESOV-s-9bc43acf;arret_car;Hendrichovce (kostol);Hendrichovce (kostol);Hendrichovce (kostol);;;49.022301;20.99325;SK;Europe/Bratislava;Q610498;;SAD Prešov;gtfs;;;;;S-9bc43acf;Hendrichovce (kostol)
+TNSAD_PRESOV-s-a2bd80c8;arret_car;Okrúhle;Okrúhle;Okrúhle;;;49.181549;21.553841;SK;Europe/Bratislava;Q1094203;;SAD Prešov;gtfs;;;;;S-a2bd80c8;Okrúhle
+TNSAD_PRESOV-s-a799e0d6;arret_car;Kuková (rázcestie);Kuková (rázcestie);Kuková (rázcestie);;;49.110611;21.45262;SK;Europe/Bratislava;Q1094142;;SAD Prešov;gtfs;;;;;S-a799e0d6;Kuková (rázcestie)
+TNSAD_PRESOV-s-a7cf4a97;arret_car;Mestisko;Mestisko;Mestisko;;;49.264778;21.579849;SK;Europe/Bratislava;Q534254;;SAD Prešov;gtfs;;;;;S-a7cf4a97;Mestisko
+TNSAD_PRESOV-s-ae7c6c3d;arret_car;Šarišské Michaľany;Šarišské Michaľany;Šarišské Michaľany;;;49.067871;21.139839;SK;Europe/Bratislava;Q391231;;SAD Prešov;gtfs;;;;;S-ae7c6c3d;Šarišské Michaľany
+TNSAD_PRESOV-s-b1247bb0;arret_car;Bertotovce (vyšný koniec);Bertotovce (vyšný koniec);Bertotovce (vyšný koniec);;;49.021919;21.026609;SK;Europe/Bratislava;Q793829;;SAD Prešov;gtfs;;;;;S-b1247bb0;Bertotovce (vyšný koniec)
+TNSAD_PRESOV-s-b18cbfec;arret_car;Nemcovce (rázc.);Nemcovce (rázc.);Nemcovce (rázc.);;;49.044521;21.380671;SK;Europe/Bratislava;Q975771;;SAD Prešov;gtfs;;;;;S-b18cbfec;Nemcovce (rázc.)
+TNSAD_PRESOV-s-b1becb14;arret_car;Nižná Olšava (rázc.);Nižná Olšava (rázc.);Nižná Olšava (rázc.);;;49.143291;21.65275;SK;Europe/Bratislava;Q1028043;;SAD Prešov;gtfs;;;;;S-b1becb14;Nižná Olšava (rázc.)
+TNSAD_PRESOV-s-b2be9dc5;arret_car;Rožkovany (žel.zast.);Rožkovany (žel.zast.);Rožkovany (žel.zast.);;;49.143509;20.993509;SK;Europe/Bratislava;Q542562;;SAD Prešov;gtfs;;;;;S-b2be9dc5;Rožkovany (žel.zast.)
+TNSAD_PRESOV-s-b4988429;arret_car;Giraltovce (AS);Giraltovce (AS);Giraltovce (AS);;;49.11692;21.52051;SK;Europe/Bratislava;Q550357;;SAD Prešov;gtfs;;;;;S-b4988429;Giraltovce (AS)
+TNSAD_PRESOV-s-c0b10507;arret_car;Kapušany (Prešovská);Kapušany (Prešovská);Kapušany (Prešovská);;;49.048401;21.33803;SK;Europe/Bratislava;Q1095718;;SAD Prešov;gtfs;;;;;S-c0b10507;Kapušany (Prešovská)
+TNSAD_PRESOV-s-c1cdba60;arret_car;Lomné (rázc.);Lomné (rázc.);Lomné (rázc.);;;49.110222;21.637859;SK;Europe/Bratislava;Q599727;;SAD Prešov;gtfs;;;;;S-c1cdba60;Lomné (rázc.)
+TNSAD_PRESOV-s-c496c83d;arret_car;Košice (AS);Košice (AS);Košice (AS);;;48.716667;21.25;SK;Europe/Bratislava;Q25409;;SAD Prešov;gtfs;;;;;S-c496c83d;Košice (AS)
+TNSAD_PRESOV-s-cb14de70;arret_car;Ľubotín;Ľubotín;Ľubotín;;;49.261871;20.876869;SK;Europe/Bratislava;Q598592;;SAD Prešov;gtfs;;;;;S-cb14de70;Ľubotín
+TNSAD_PRESOV-s-cbc34346;arret_car;Chminianska Nová Ves (kostol);Chminianska Nová Ves (kostol);Chminianska Nová Ves (kostol);;;49.01413;21.070601;SK;Europe/Bratislava;Q1075503;;SAD Prešov;gtfs;;;;;S-cbc34346;Chminianska Nová Ves (kostol)
+TNSAD_PRESOV-s-cfacef72;arret_car;Lipany (AS);Lipany (AS);Lipany (AS);;;49.152561;20.960011;SK;Europe/Bratislava;Q847118;;SAD Prešov;gtfs;;;;;S-cfacef72;Lipany (AS)
+TNSAD_PRESOV-s-d22722f8;arret_car;Stropkov (AS);Stropkov (AS);Stropkov (AS);;;49.197208;21.654949;SK;Europe/Bratislava;Q750413;;SAD Prešov;gtfs;;;;;S-d22722f8;Stropkov (AS)
+TNSAD_PRESOV-s-d3620ae4;arret_car;Nemešany (kaplnka);Nemešany (kaplnka);Nemešany (kaplnka);;;49.004002;20.68548;SK;Europe/Bratislava;Q430346;;SAD Prešov;gtfs;;;;;S-d3620ae4;Nemešany (kaplnka)
+TNSAD_PRESOV-s-d395f12c;arret_car;Soboš;Soboš;Soboš;;;49.14502;21.55022;SK;Europe/Bratislava;Q1094186;;SAD Prešov;gtfs;;;;;S-d395f12c;Soboš
+TNSAD_PRESOV-s-d86ba352;arret_car;Nižné Ružbachy (kostol);Nižné Ružbachy (kostol);Nižné Ružbachy (kostol);;;49.281872;20.575911;SK;Europe/Bratislava;Q680104;;SAD Prešov;gtfs;;;;;S-d86ba352;Nižné Ružbachy (kostol)
+TNSAD_PRESOV-s-dfd85d9d;arret_car;Kľušov (kopec);Kľušov (kopec);Kľušov (kopec);;;49.242432;21.26671;SK;Europe/Bratislava;Q1072925;;SAD Prešov;gtfs;;;;;S-dfd85d9d;Kľušov (kopec)
+TNSAD_PRESOV-s-e3bdaffa;arret_car;Plaveč (rázc.Kozelec);Plaveč (rázc.Kozelec);Plaveč (rázc.Kozelec);;;49.256618;20.830339;SK;Europe/Bratislava;Q1025197;;SAD Prešov;gtfs;;;;;S-e3bdaffa;Plaveč (rázc.Kozelec)
+TNSAD_PRESOV-s-e47d93ca;arret_car;Chmeľov (Podhrabina);Chmeľov (Podhrabina);Chmeľov (Podhrabina);;;49.06123;21.417521;SK;Europe/Bratislava;Q743475;;SAD Prešov;gtfs;;;;;S-e47d93ca;Chmeľov (Podhrabina)
+TNSAD_PRESOV-s-e4863fec;arret_car;Plavnica (obchvat);Plavnica (obchvat);Plavnica (obchvat);;;49.284939;20.784241;SK;Europe/Bratislava;Q1186898;;SAD Prešov;gtfs;;;;;S-e4863fec;Plavnica (obchvat)
+TNSAD_PRESOV-s-e6314699;arret_car;Miňovce;Miňovce;Miňovce;;;49.135429;21.65152;SK;Europe/Bratislava;Q1028043;;SAD Prešov;gtfs;;;;;S-e6314699;Miňovce
+TNSAD_PRESOV-s-e7044142;arret_car;Lipníky (centrum);Lipníky (centrum);Lipníky (centrum);;;49.046638;21.40727;SK;Europe/Bratislava;Q771997;;SAD Prešov;gtfs;;;;;S-e7044142;Lipníky (centrum)
+TNSAD_PRESOV-s-e778f7cb;arret_car;Vyšné Ružbachy (kúpele);Vyšné Ružbachy (kúpele);Vyšné Ružbachy (kúpele);;;49.305939;20.55982;SK;Europe/Bratislava;Q746119;;SAD Prešov;gtfs;;;;;S-e778f7cb;Vyšné Ružbachy (kúpele)
+TNSAD_PRESOV-s-e79e216b;arret_car;Kamenica (Pomykal);Kamenica (Pomykal);Kamenica (Pomykal);;;49.184059;20.952999;SK;Europe/Bratislava;Q1186911;;SAD Prešov;gtfs;;;;;S-e79e216b;Kamenica (Pomykal)
+TNSAD_PRESOV-s-ec1de568;arret_car;Kyjov (rázc.);Kyjov (rázc.);Kyjov (rázc.);;;49.2187;20.940241;SK;Europe/Bratislava;Q612866;;SAD Prešov;gtfs;;;;;S-ec1de568;Kyjov (rázc.)
+TNSAD_PRESOV-s-f631fec3;arret_car;Hôrka (pekáreň);Hôrka (pekáreň);Hôrka (pekáreň);;;49.020691;20.38344;SK;Europe/Bratislava;Q1094191;;SAD Prešov;gtfs;;;;;S-f631fec3;Hôrka (pekáreň)

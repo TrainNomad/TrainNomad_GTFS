@@ -1,0 +1,127 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNIRISH_CITYLINK-8220b1021101;arret_car;Dublin (Bachelors Walk);Dublin (Bachelors Walk);Dublin (Bachelors Walk);;;53.346833;-6.262471;IE;Europe/Dublin;Q1761;;Irish Citylink;gtfs;;;;;8220B1021101;Dublin (Bachelors Walk)
+TNIRISH_CITYLINK-8220b10995;arret_car;Dublin (Heuston Station);Dublin (Heuston Station);Dublin (Heuston Station);;;53.34587;-6.29366;IE;Europe/Dublin;Q1761;;Irish Citylink;gtfs;;;;;8220B10995;Dublin (Heuston Station)
+TNIRISH_CITYLINK-8220co10996;arret_car;Dublin (Parkgate Street);Dublin (Parkgate Street);Dublin (Parkgate Street);;;53.347888;-6.290712;IE;Europe/Dublin;Q1761;;Irish Citylink;gtfs;;;;;8220CO10996;Dublin (Parkgate Street)
+TNIRISH_CITYLINK-8220db000330;arret_car;Dublin (Crampton Quay);Dublin (Crampton Quay);Dublin (Crampton Quay);;;53.34613;-6.262334;IE;Europe/Dublin;Q1761;;Irish Citylink;gtfs;;;;;8220DB000330;Dublin (Crampton Quay)
+TNIRISH_CITYLINK-8230b1025101;arret_car;Dublin (Liffey Valley);Dublin (Liffey Valley);Dublin (Liffey Valley);;;53.35574;-6.391939;IE;Europe/Dublin;Q822865;;Irish Citylink;gtfs;;;;;8230B1025101;Dublin (Liffey Valley)
+TNIRISH_CITYLINK-8230b1034401;arret_car;Dublin (Tandy's Lane);Dublin (Tandy's Lane);Dublin (Tandy's Lane);;;53.354034;-6.458852;IE;Europe/Dublin;Q822865;;Irish Citylink;gtfs;;;;;8230B1034401;Dublin (Tandy's Lane)
+TNIRISH_CITYLINK-8230b1034501;arret_car;Dublin (Liffey Valley SC);Dublin (Liffey Valley SC);Dublin (Liffey Valley SC);;;53.356177;-6.391667;IE;Europe/Dublin;Q822865;;Irish Citylink;gtfs;;;;;8230B1034501;Dublin (Liffey Valley SC)
+TNIRISH_CITYLINK-8230b134461;arret_car;Dublin (Lucan Spa Hotel);Dublin (Lucan Spa Hotel);Dublin (Lucan Spa Hotel);;;53.356832;-6.465332;IE;Europe/Dublin;Q822865;;Irish Citylink;gtfs;;;;;8230B134461;Dublin (Lucan Spa Hotel)
+TNIRISH_CITYLINK-8240000548;arret_car;Dublin Airport Zone 11;Dublin Airport Zone 11;Dublin Airport Zone 11;;;53.42789;-6.24214;IE;Europe/Dublin;Q520000;;Irish Citylink;gtfs;;;;;8240000548;Dublin Airport Zone 11
+TNIRISH_CITYLINK-8240b112021;arret_car;Dublin Airport Zone 13;Dublin Airport Zone 13;Dublin Airport Zone 13;;;53.42792;-6.24197;IE;Europe/Dublin;Q520000;;Irish Citylink;gtfs;;;;;8240B112021;Dublin Airport Zone 13
+TNIRISH_CITYLINK-8240b1308801;arret_car;Dublin Airport Zone 10;Dublin Airport Zone 10;Dublin Airport Zone 10;;;53.42829;-6.24278;IE;Europe/Dublin;Q520000;;Irish Citylink;gtfs;;;;;8240B1308801;Dublin Airport Zone 10
+TNIRISH_CITYLINK-8240b1309001;arret_car;Dublin Airport Zone 10;Dublin Airport Zone 10;Dublin Airport Zone 10;;;53.4284;-6.24296;IE;Europe/Dublin;Q520000;;Irish Citylink;gtfs;;;;;8240B1309001;Dublin Airport Zone 10
+TNIRISH_CITYLINK-8240db003665;arret_car;Dublin Airport Terminal 1 Zone 2;Dublin Airport Terminal 1 Zone 2;Dublin Airport Terminal 1 Zone 2;;;53.42813;-6.24411;IE;Europe/Dublin;Q520000;;Irish Citylink;gtfs;;;;;8240DB003665;Dublin Airport Terminal 1 Zone 2
+TNIRISH_CITYLINK-8240db008364;arret_car;Dublin Airport Zone 11;Dublin Airport Zone 11;Dublin Airport Zone 11;;;53.42777;-6.24195;IE;Europe/Dublin;Q520000;;Irish Citylink;gtfs;;;;;8240DB008364;Dublin Airport Zone 11
+TNIRISH_CITYLINK-8310b103381;arret_car;Innfield (Enfield);Innfield (Enfield);Innfield (Enfield);;;53.414068;-6.827825;IE;Europe/Dublin;Q54376900;;Irish Citylink;gtfs;;;;;8310B103381;Innfield (Enfield)
+TNIRISH_CITYLINK-8310b1332301;arret_car;Innfield (Enfield);Innfield (Enfield);Innfield (Enfield);;;53.413984;-6.828444;IE;Europe/Dublin;Q54376900;;Irish Citylink;gtfs;;;;;8310B1332301;Innfield (Enfield)
+TNIRISH_CITYLINK-8330b1354401;arret_car;Kinnegad;Kinnegad;Kinnegad;;;53.454618;-7.100323;IE;Europe/Dublin;Q54377015;;Irish Citylink;gtfs;;;;;8330B1354401;Kinnegad
+TNIRISH_CITYLINK-8330b1354501;arret_car;Kinnegad;Kinnegad;Kinnegad;;;53.454632;-7.101015;IE;Europe/Dublin;Q54377015;;Irish Citylink;gtfs;;;;;8330B1354501;Kinnegad
+TNIRISH_CITYLINK-8330b150621;arret_car;Milltownpass;Milltownpass;Milltownpass;;;53.441186;-7.246264;IE;Europe/Dublin;Q54377015;;Irish Citylink;gtfs;;;;;8330B150621;Milltownpass
+TNIRISH_CITYLINK-8330b150631;arret_car;Rochfortbridge;Rochfortbridge;Rochfortbridge;;;53.41291;-7.30293;IE;Europe/Dublin;Q54377015;;Irish Citylink;gtfs;;;;;8330B150631;Rochfortbridge
+TNIRISH_CITYLINK-8330b150641;arret_car;Tyrrellspass;Tyrrellspass;Tyrrellspass;;;53.38751;-7.37872;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B150641;Tyrrellspass
+TNIRISH_CITYLINK-8330b150651;arret_car;Kilbeggan;Kilbeggan;Kilbeggan;;;53.368114;-7.497841;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B150651;Kilbeggan
+TNIRISH_CITYLINK-8330b150671;arret_car;Moate;Moate;Moate;;;53.39528;-7.71976;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B150671;Moate
+TNIRISH_CITYLINK-8330b152171;arret_car;Tyrrellspass;Tyrrellspass;Tyrrellspass;;;53.38743;-7.37855;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B152171;Tyrrellspass
+TNIRISH_CITYLINK-8330b1522101;arret_car;Rochfortbridge;Rochfortbridge;Rochfortbridge;;;53.41263;-7.3031;IE;Europe/Dublin;Q54377015;;Irish Citylink;gtfs;;;;;8330B1522101;Rochfortbridge
+TNIRISH_CITYLINK-8330b1522401;arret_car;Milltownpass;Milltownpass;Milltownpass;;;53.442215;-7.244198;IE;Europe/Dublin;Q54377015;;Irish Citylink;gtfs;;;;;8330B1522401;Milltownpass
+TNIRISH_CITYLINK-8330b1554301;arret_car;Moate;Moate;Moate;;;53.39519;-7.71991;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B1554301;Moate
+TNIRISH_CITYLINK-8330b1554401;arret_car;Kilbeggan;Kilbeggan;Kilbeggan;;;53.368107;-7.498186;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B1554401;Kilbeggan
+TNIRISH_CITYLINK-8330b455591;arret_car;Athlone (TUS East Campus);Athlone (TUS East Campus);Athlone (TUS East Campus);;;53.41569;-7.89991;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B455591;Athlone (TUS East Campus)
+TNIRISH_CITYLINK-8330b455851;arret_car;Arcadia Retail Centre (Arcadia);Arcadia Retail Centre (Arcadia);Arcadia Retail Centre (Arcadia);;;53.432269;-7.938137;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B455851;Arcadia Retail Centre (Arcadia)
+TNIRISH_CITYLINK-8330b456021;arret_car;Athlone (Arcadia);Athlone (Arcadia);Athlone (Arcadia);;;53.432377;-7.937926;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B456021;Athlone (Arcadia)
+TNIRISH_CITYLINK-8330b555391;arret_car;Athlone (TUS East Campus);Athlone (TUS East Campus);Athlone (TUS East Campus);;;53.41526;-7.89871;IE;Europe/Dublin;Q54377006;;Irish Citylink;gtfs;;;;;8330B555391;Athlone (TUS East Campus)
+TNIRISH_CITYLINK-8360b600301;arret_car;Ennis Bóthar na Trócaire;Ennis Bóthar na Trócaire;Ennis Bóthar na Trócaire;;;52.843143;-8.977982;IE;Europe/Dublin;Q54376660;;Irish Citylink;gtfs;;;;;8360B600301;Ennis Bóthar na Trócaire
+TNIRISH_CITYLINK-8370b11052;arret_car;Cork Anderson's Quay;Cork Anderson's Quay;Cork Anderson's Quay;;;51.899764;-8.465062;IE;Europe/Dublin;Q36647;;Irish Citylink;gtfs;;;;;8370B11052;Cork Anderson's Quay
+TNIRISH_CITYLINK-8370b11053;arret_car;Cork Alfred Street;Cork Alfred Street;Cork Alfred Street;;;51.90134;-8.4646;IE;Europe/Dublin;Q36647;;Irish Citylink;gtfs;;;;;8370B11053;Cork Alfred Street
+TNIRISH_CITYLINK-8380b2300601;arret_car;Cork Airport;Cork Airport;Cork Airport;;;51.848976;-8.489083;IE;Europe/Dublin;Q36647;;Irish Citylink;gtfs;;;;;8380B2300601;Cork Airport
+TNIRISH_CITYLINK-8400b6055501;arret_car;Limerick Arthur's Quay;Limerick Arthur's Quay;Limerick Arthur's Quay;;;52.66567;-8.626245;IE;Europe/Dublin;Q133315;;Irish Citylink;gtfs;;;;;8400B6055501;Limerick Arthur's Quay
+TNIRISH_CITYLINK-8400b6080401;arret_car;Limerick (Henry Street);Limerick (Henry Street);Limerick (Henry Street);;;52.661834;-8.631016;IE;Europe/Dublin;Q133315;;Irish Citylink;gtfs;;;;;8400B6080401;Limerick (Henry Street)
+TNIRISH_CITYLINK-8410b3510701;arret_car;Newcastle (Elm Park);Newcastle (Elm Park);Newcastle (Elm Park);;;52.667669;-8.558996;IE;Europe/Dublin;Q133315;;Irish Citylink;gtfs;;;;;8410B3510701;Newcastle (Elm Park)
+TNIRISH_CITYLINK-8410b607671;arret_car;Newcastle (Elm Park);Newcastle (Elm Park);Newcastle (Elm Park);;;52.66755;-8.559438;IE;Europe/Dublin;Q133315;;Irish Citylink;gtfs;;;;;8410B607671;Newcastle (Elm Park)
+TNIRISH_CITYLINK-846000192;arret_car;Galway Cathedral;Galway Cathedral;Galway Cathedral;;;53.27527;-9.058259;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;846000192;Galway Cathedral
+TNIRISH_CITYLINK-8460b511201;arret_car;Galway Coach Station;Galway Coach Station;Galway Coach Station;;;53.27483;-9.04549;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B511201;Galway Coach Station
+TNIRISH_CITYLINK-8460b5225901;arret_car;Galway (Saint Francis Street);Galway (Saint Francis Street);Galway (Saint Francis Street);;;53.275045;-9.05329;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B5225901;Galway (Saint Francis Street)
+TNIRISH_CITYLINK-8460b5228101;arret_car;Galway (ATU Galway);Galway (ATU Galway);Galway (ATU Galway);;;53.27718;-9.00992;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B5228101;Galway (ATU Galway)
+TNIRISH_CITYLINK-8460b5228401;arret_car;Galway (ATU Galway);Galway (ATU Galway);Galway (ATU Galway);;;53.277113;-9.010562;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B5228401;Galway (ATU Galway)
+TNIRISH_CITYLINK-8460b5232101;arret_car;Galway (Bóthar Bhreandán Uí Eithir);Galway (Bóthar Bhreandán Uí Eithir);Galway (Bóthar Bhreandán Uí Eithir);;;53.27627;-9.04664;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B5232101;Galway (Bóthar Bhreandán Uí Eithir)
+TNIRISH_CITYLINK-8460b5243401;arret_car;Galway (Belmont);Galway (Belmont);Galway (Belmont);;;53.277577;-9.014097;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B5243401;Galway (Belmont)
+TNIRISH_CITYLINK-8460b5256501;arret_car;Galway (Lower Newcastle);Galway (Lower Newcastle);Galway (Lower Newcastle);;;53.278883;-9.063356;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B5256501;Galway (Lower Newcastle)
+TNIRISH_CITYLINK-8460b5256801;arret_car;Galway (Lower Newcastle);Galway (Lower Newcastle);Galway (Lower Newcastle);;;53.27858;-9.06307;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B5256801;Galway (Lower Newcastle)
+TNIRISH_CITYLINK-8460b5550401;arret_car;Galway Ceannt Station;Galway Ceannt Station;Galway Ceannt Station;;;53.27395;-9.0474;IE;Europe/Dublin;Q129610;;Irish Citylink;gtfs;;;;;8460B5550401;Galway Ceannt Station
+TNIRISH_CITYLINK-847000013;arret_car;Ballinasloe;Ballinasloe;Ballinasloe;;;53.330483;-8.221298;IE;Europe/Dublin;Q54376792;;Irish Citylink;gtfs;;;;;847000013;Ballinasloe
+TNIRISH_CITYLINK-847000014;arret_car;Ballinasloe;Ballinasloe;Ballinasloe;;;53.330402;-8.221208;IE;Europe/Dublin;Q54376792;;Irish Citylink;gtfs;;;;;847000014;Ballinasloe
+TNIRISH_CITYLINK-847000567;arret_car;Gortnagroagh (Rosscahill);Gortnagroagh (Rosscahill);Gortnagroagh (Rosscahill);;;53.386562;-9.246209;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;847000567;Gortnagroagh (Rosscahill)
+TNIRISH_CITYLINK-847000628;arret_car;Cleggan;Cleggan;Cleggan;;;53.55718;-10.11227;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;847000628;Cleggan
+TNIRISH_CITYLINK-8470b150711;arret_car;Garbally Demesne (Portiuncula Hospital);Garbally Demesne (Portiuncula Hospital);Garbally Demesne (Portiuncula Hospital);;;53.325946;-8.234935;IE;Europe/Dublin;Q54376792;;Irish Citylink;gtfs;;;;;8470B150711;Garbally Demesne (Portiuncula Hospital)
+TNIRISH_CITYLINK-8470b150721;arret_car;Aughrim;Aughrim;Aughrim;;;53.301475;-8.319549;IE;Europe/Dublin;Q54376792;;Irish Citylink;gtfs;;;;;8470B150721;Aughrim
+TNIRISH_CITYLINK-8470b150741;arret_car;Loughrea;Loughrea;Loughrea;;;53.19858;-8.56844;IE;Europe/Dublin;Q54376794;;Irish Citylink;gtfs;;;;;8470B150741;Loughrea
+TNIRISH_CITYLINK-8470b150751;arret_car;Craughwell;Craughwell;Craughwell;;;53.23119;-8.7362;IE;Europe/Dublin;Q54376794;;Irish Citylink;gtfs;;;;;8470B150751;Craughwell
+TNIRISH_CITYLINK-8470b3507101;arret_car;Milltown;Milltown;Milltown;;;53.614496;-8.899703;IE;Europe/Dublin;Q54376799;;Irish Citylink;gtfs;;;;;8470B3507101;Milltown
+TNIRISH_CITYLINK-8470b530941;arret_car;Na Tuairíní;Na Tuairíní;Na Tuairíní;;;53.31609;-9.15221;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B530941;Na Tuairíní
+TNIRISH_CITYLINK-8470b530951;arret_car;Droimnín;Droimnín;Droimnín;;;53.35576;-9.20752;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B530951;Droimnín
+TNIRISH_CITYLINK-8470b530971;arret_car;Oughterard (Rushveala);Oughterard (Rushveala);Oughterard (Rushveala);;;53.42082;-9.29658;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B530971;Oughterard (Rushveala)
+TNIRISH_CITYLINK-8470b530981;arret_car;Oughterard (Rushveala);Oughterard (Rushveala);Oughterard (Rushveala);;;53.42087;-9.29644;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B530981;Oughterard (Rushveala)
+TNIRISH_CITYLINK-8470b531001;arret_car;Béal an Átha Fada (Ballinafad);Béal an Átha Fada (Ballinafad);Béal an Átha Fada (Ballinafad);;;53.463442;-9.803196;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B531001;Béal an Átha Fada (Ballinafad)
+TNIRISH_CITYLINK-8470b531131;arret_car;Gortnagroagh;Gortnagroagh;Gortnagroagh;;;53.39599;-9.25576;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B531131;Gortnagroagh
+TNIRISH_CITYLINK-8470b531161;arret_car;Ross Demesne (Doon);Ross Demesne (Doon);Ross Demesne (Doon);;;53.38035;-9.24981;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B531161;Ross Demesne (Doon)
+TNIRISH_CITYLINK-8470b531171;arret_car;Droimnín;Droimnín;Droimnín;;;53.35577;-9.20728;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B531171;Droimnín
+TNIRISH_CITYLINK-8470b531181;arret_car;Maigh Cuilinn;Maigh Cuilinn;Maigh Cuilinn;;;53.338389;-9.180824;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B531181;Maigh Cuilinn
+TNIRISH_CITYLINK-8470b531651;arret_car;Ogúil;Ogúil;Ogúil;;;53.32728;-9.16822;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B531651;Ogúil
+TNIRISH_CITYLINK-8470b5321901;arret_car;Ballinasloe (Portiuncula Hospital);Ballinasloe (Portiuncula Hospital);Ballinasloe (Portiuncula Hospital);;;53.326713;-8.233288;IE;Europe/Dublin;Q54376792;;Irish Citylink;gtfs;;;;;8470B5321901;Ballinasloe (Portiuncula Hospital)
+TNIRISH_CITYLINK-8470b532201;arret_car;Aughrim;Aughrim;Aughrim;;;53.30164;-8.31852;IE;Europe/Dublin;Q54376792;;Irish Citylink;gtfs;;;;;8470B532201;Aughrim
+TNIRISH_CITYLINK-8470b532211;arret_car;Ogúil;Ogúil;Ogúil;;;53.32731;-9.16802;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B532211;Ogúil
+TNIRISH_CITYLINK-8470b532231;arret_car;Na Tuairíní;Na Tuairíní;Na Tuairíní;;;53.31595;-9.15156;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B532231;Na Tuairíní
+TNIRISH_CITYLINK-8470b532361;arret_car;Milltown;Milltown;Milltown;;;53.614514;-8.899733;IE;Europe/Dublin;Q54376799;;Irish Citylink;gtfs;;;;;8470B532361;Milltown
+TNIRISH_CITYLINK-8470b532461;arret_car;Oughterard;Oughterard;Oughterard;;;53.42819;-9.32233;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B532461;Oughterard
+TNIRISH_CITYLINK-8470b533121;arret_car;Béal an Átha Fada (Ballinafad);Béal an Átha Fada (Ballinafad);Béal an Átha Fada (Ballinafad);;;53.46344;-9.80302;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B533121;Béal an Átha Fada (Ballinafad)
+TNIRISH_CITYLINK-8470b533131;arret_car;Sraith Salach;Sraith Salach;Sraith Salach;;;53.467058;-9.739333;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B533131;Sraith Salach
+TNIRISH_CITYLINK-8470b533151;arret_car;Arderry (Maam Cross);Arderry (Maam Cross);Arderry (Maam Cross);;;53.45584;-9.53763;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B533151;Arderry (Maam Cross)
+TNIRISH_CITYLINK-8470b533501;arret_car;Letterfrack;Letterfrack;Letterfrack;;;53.55347;-9.94838;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B533501;Letterfrack
+TNIRISH_CITYLINK-8470b533691;arret_car;Lurgan (Maam Cross);Lurgan (Maam Cross);Lurgan (Maam Cross);;;53.45572;-9.53836;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B533691;Lurgan (Maam Cross)
+TNIRISH_CITYLINK-8470b5343401;arret_car;Oughterard;Oughterard;Oughterard;;;53.42812;-9.32212;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B5343401;Oughterard
+TNIRISH_CITYLINK-8470b534651;arret_car;Gortnagroagh;Gortnagroagh;Gortnagroagh;;;53.39591;-9.25593;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B534651;Gortnagroagh
+TNIRISH_CITYLINK-8470b535131;arret_car;Gortnagroagh (Doon);Gortnagroagh (Doon);Gortnagroagh (Doon);;;53.37905;-9.24977;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B535131;Gortnagroagh (Doon)
+TNIRISH_CITYLINK-8470b554021;arret_car;Letterfrack;Letterfrack;Letterfrack;;;53.55332;-9.94879;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B554021;Letterfrack
+TNIRISH_CITYLINK-8470b554031;arret_car;Maigh Cuilinn;Maigh Cuilinn;Maigh Cuilinn;;;53.338487;-9.181235;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B554031;Maigh Cuilinn
+TNIRISH_CITYLINK-8470b554541;arret_car;Sraith Salach;Sraith Salach;Sraith Salach;;;53.46697;-9.73935;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B554541;Sraith Salach
+TNIRISH_CITYLINK-8470b555411;arret_car;Loughrea;Loughrea;Loughrea;;;53.19865;-8.56701;IE;Europe/Dublin;Q54376794;;Irish Citylink;gtfs;;;;;8470B555411;Loughrea
+TNIRISH_CITYLINK-8470b5560301;arret_car;Craughwell;Craughwell;Craughwell;;;53.231388;-8.736731;IE;Europe/Dublin;Q54376794;;Irish Citylink;gtfs;;;;;8470B5560301;Craughwell
+TNIRISH_CITYLINK-8470b5560901;arret_car;Oranmore North;Oranmore North;Oranmore North;;;53.272763;-8.928809;IE;Europe/Dublin;Q54376796;;Irish Citylink;gtfs;;;;;8470B5560901;Oranmore North
+TNIRISH_CITYLINK-8470b556161;arret_car;Oranmore North;Oranmore North;Oranmore North;;;53.272747;-8.928538;IE;Europe/Dublin;Q54376796;;Irish Citylink;gtfs;;;;;8470B556161;Oranmore North
+TNIRISH_CITYLINK-8470b635401;arret_car;Clifden;Clifden;Clifden;;;53.48751;-10.02047;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470B635401;Clifden
+TNIRISH_CITYLINK-8470cl11524;arret_car;Tuam Holy Cross College;Tuam Holy Cross College;Tuam Holy Cross College;;;53.517057;-8.850411;IE;Europe/Dublin;Q54376799;;Irish Citylink;gtfs;;;;;8470CL11524;Tuam Holy Cross College
+TNIRISH_CITYLINK-8470pb12947;arret_car;Derrylea (Clifden Glen);Derrylea (Clifden Glen);Derrylea (Clifden Glen);;;53.486144;-9.989256;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12947;Derrylea (Clifden Glen)
+TNIRISH_CITYLINK-8470pb12948;arret_car;Derrylea (Tullyvoheen);Derrylea (Tullyvoheen);Derrylea (Tullyvoheen);;;53.488404;-10.007287;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12948;Derrylea (Tullyvoheen)
+TNIRISH_CITYLINK-8470pb12949;arret_car;Derrylea (Clifden East);Derrylea (Clifden East);Derrylea (Clifden East);;;53.488689;-10.013357;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12949;Derrylea (Clifden East)
+TNIRISH_CITYLINK-8470pb12950;arret_car;Derrylea (Clifden East);Derrylea (Clifden East);Derrylea (Clifden East);;;53.488752;-10.013349;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12950;Derrylea (Clifden East)
+TNIRISH_CITYLINK-8470pb12951;arret_car;Derrylea (Tullyvoheen);Derrylea (Tullyvoheen);Derrylea (Tullyvoheen);;;53.488441;-10.007273;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12951;Derrylea (Tullyvoheen)
+TNIRISH_CITYLINK-8470pb12952;arret_car;Derrylea (Clifden Glen);Derrylea (Clifden Glen);Derrylea (Clifden Glen);;;53.486171;-9.989208;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12952;Derrylea (Clifden Glen)
+TNIRISH_CITYLINK-8470pb12953;arret_car;Gortnagroagh (Killola);Gortnagroagh (Killola);Gortnagroagh (Killola);;;53.399339;-9.267592;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12953;Gortnagroagh (Killola)
+TNIRISH_CITYLINK-8470pb12954;arret_car;Gortnagroagh (Moyvoon West);Gortnagroagh (Moyvoon West);Gortnagroagh (Moyvoon West);;;53.412359;-9.285351;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12954;Gortnagroagh (Moyvoon West)
+TNIRISH_CITYLINK-8470pb12955;arret_car;Gortnagroagh (Moyvoon West);Gortnagroagh (Moyvoon West);Gortnagroagh (Moyvoon West);;;53.412385;-9.28519;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12955;Gortnagroagh (Moyvoon West)
+TNIRISH_CITYLINK-8470pb12956;arret_car;Gortnagroagh (Killola);Gortnagroagh (Killola);Gortnagroagh (Killola);;;53.399419;-9.267509;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12956;Gortnagroagh (Killola)
+TNIRISH_CITYLINK-8470pb12957;arret_car;Corr Chuilinn;Corr Chuilinn;Corr Chuilinn;;;53.30964;-9.14069;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12957;Corr Chuilinn
+TNIRISH_CITYLINK-8470pb12958;arret_car;Corr Chuilinn;Corr Chuilinn;Corr Chuilinn;;;53.30978;-9.1407;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12958;Corr Chuilinn
+TNIRISH_CITYLINK-8470pb12959;arret_car;Gortnagroagh (Rosscahill);Gortnagroagh (Rosscahill);Gortnagroagh (Rosscahill);;;53.386;-9.2467;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12959;Gortnagroagh (Rosscahill)
+TNIRISH_CITYLINK-8470pb12960;arret_car;Gortnagroagh (Doonnakilla Bridge);Gortnagroagh (Doonnakilla Bridge);Gortnagroagh (Doonnakilla Bridge);;;53.376977;-9.246091;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12960;Gortnagroagh (Doonnakilla Bridge)
+TNIRISH_CITYLINK-8470pb12961;arret_car;Gortnagroagh (Doonnakilla Bridge);Gortnagroagh (Doonnakilla Bridge);Gortnagroagh (Doonnakilla Bridge);;;53.376993;-9.245965;IE;Europe/Dublin;Q54376793;;Irish Citylink;gtfs;;;;;8470PB12961;Gortnagroagh (Doonnakilla Bridge)
+TNIRISH_CITYLINK-8490b150901;arret_car;Ballyvary;Ballyvary;Ballyvary;;;53.89594;-9.15003;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B150901;Ballyvary
+TNIRISH_CITYLINK-8490b151021;arret_car;Castlebar;Castlebar;Castlebar;;;53.854105;-9.303273;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B151021;Castlebar
+TNIRISH_CITYLINK-8490b151031;arret_car;Breaghwy (Breaffy);Breaghwy (Breaffy);Breaghwy (Breaffy);;;53.84711;-9.239119;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B151031;Breaghwy (Breaffy)
+TNIRISH_CITYLINK-8490b151041;arret_car;Balla;Balla;Balla;;;53.804705;-9.130514;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B151041;Balla
+TNIRISH_CITYLINK-8490b151051;arret_car;Claremorris;Claremorris;Claremorris;;;53.721442;-8.997926;IE;Europe/Dublin;Q54376883;;Irish Citylink;gtfs;;;;;8490B151051;Claremorris
+TNIRISH_CITYLINK-8490b520721;arret_car;Strade;Strade;Strade;;;53.920744;-9.131089;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B520721;Strade
+TNIRISH_CITYLINK-8490b5500201;arret_car;Foxford;Foxford;Foxford;;;53.981308;-9.115348;IE;Europe/Dublin;Q54376883;;Irish Citylink;gtfs;;;;;8490B5500201;Foxford
+TNIRISH_CITYLINK-8490b550031;arret_car;Foxford;Foxford;Foxford;;;53.981281;-9.115409;IE;Europe/Dublin;Q54376883;;Irish Citylink;gtfs;;;;;8490B550031;Foxford
+TNIRISH_CITYLINK-8490b5506501;arret_car;Bellavary (Ballyvary);Bellavary (Ballyvary);Bellavary (Ballyvary);;;53.895917;-9.151598;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B5506501;Bellavary (Ballyvary)
+TNIRISH_CITYLINK-8490b5549901;arret_car;Strade;Strade;Strade;;;53.920727;-9.131073;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B5549901;Strade
+TNIRISH_CITYLINK-8490b5553701;arret_car;Claremorris;Claremorris;Claremorris;;;53.72186;-8.99757;IE;Europe/Dublin;Q54376883;;Irish Citylink;gtfs;;;;;8490B5553701;Claremorris
+TNIRISH_CITYLINK-8490b5557201;arret_car;Castlebar;Castlebar;Castlebar;;;53.85412;-9.303623;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B5557201;Castlebar
+TNIRISH_CITYLINK-8490b555891;arret_car;Balla;Balla;Balla;;;53.805224;-9.13074;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B555891;Balla
+TNIRISH_CITYLINK-8490b5559301;arret_car;Breaghwy (Breaffy);Breaghwy (Breaffy);Breaghwy (Breaffy);;;53.847055;-9.239208;IE;Europe/Dublin;Q54376881;;Irish Citylink;gtfs;;;;;8490B5559301;Breaghwy (Breaffy)
+TNIRISH_CITYLINK-8490b559701;arret_car;Ballina Humbert Street;Ballina Humbert Street;Ballina Humbert Street;;;54.116356;-9.153433;IE;Europe/Dublin;Q54376880;;Irish Citylink;gtfs;;;;;8490B559701;Ballina Humbert Street
+TNIRISH_CITYLINK-8490b631111;arret_car;Ballindine;Ballindine;Ballindine;;;53.670229;-8.957958;IE;Europe/Dublin;Q54376883;;Irish Citylink;gtfs;;;;;8490B631111;Ballindine
+TNIRISH_CITYLINK-8490b6313601;arret_car;Ballindine;Ballindine;Ballindine;;;53.670098;-8.957592;IE;Europe/Dublin;Q54376883;;Irish Citylink;gtfs;;;;;8490B6313601;Ballindine
+TNIRISH_CITYLINK-8500b150691;arret_car;Glentaun;Glentaun;Glentaun;;;53.32895;-8.18952;IE;Europe/Dublin;Q54376792;;Irish Citylink;gtfs;;;;;8500B150691;Glentaun
+TNIRISH_CITYLINK-8500b532171;arret_car;Glentaun;Glentaun;Glentaun;;;53.32884;-8.18944;IE;Europe/Dublin;Q54376916;;Irish Citylink;gtfs;;;;;8500B532171;Glentaun

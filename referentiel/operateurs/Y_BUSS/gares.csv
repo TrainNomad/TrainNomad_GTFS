@@ -1,0 +1,36 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNY_BUSS-740000043;arret_car;Sollefteå station;Sollefteå station;Sollefteå station;;;63.16699;17.264906;SE;Europe/Stockholm;VSE-solleftea-distrikt;;Y-Buss;gtfs;;;;;740000043;Sollefteå station
+TNY_BUSS-740000130;arret_car;Sundsvall Centralstation;Sundsvall Centralstation;Sundsvall Centralstation;;;62.386875;17.31563;SE;Europe/Stockholm;Q26476;;Y-Buss;gtfs;;;;;740000130;Sundsvall Centralstation
+TNY_BUSS-740000154;arret_car;Söderhamn station;Söderhamn station;Söderhamn station;;;61.2996;17.035679;SE;Europe/Stockholm;Q145835;;Y-Buss;gtfs;;;;;740000154;Söderhamn station
+TNY_BUSS-740000187;arret_car;Hudiksvall station;Hudiksvall station;Hudiksvall station;;;61.724495;17.109037;SE;Europe/Stockholm;Q29963;;Y-Buss;gtfs;;;;;740000187;Hudiksvall station
+TNY_BUSS-740000220;arret_car;Kramfors station;Kramfors station;Kramfors station;;;62.929115;17.77818;SE;Europe/Stockholm;Q21721343;;Y-Buss;gtfs;;;;;740000220;Kramfors station
+TNY_BUSS-740000253;arret_car;Härnösand station;Härnösand station;Härnösand station;;;62.635185;17.928637;SE;Europe/Stockholm;Q21721349;;Y-Buss;gtfs;;;;;740000253;Härnösand station
+TNY_BUSS-740000467;arret_car;Ullånger busstation;Ullånger busstation;Ullånger busstation;;;63.01092;18.188538;SE;Europe/Stockholm;Q21721388;;Y-Buss;gtfs;;;;;740000467;Ullånger busstation
+TNY_BUSS-740000622;arret_car;Stockholm Cityterminalen;Stockholm Cityterminalen;Stockholm Cityterminalen;;;59.330845;18.056374;SE;Europe/Stockholm;Q1754;;Y-Buss;gtfs;;;;;740000622;Stockholm Cityterminalen
+TNY_BUSS-740001386;arret_car;Stockholm Värtahamnen;Stockholm Värtahamnen;Stockholm Värtahamnen;;;59.35132;18.114162;SE;Europe/Stockholm;Q1754;;Y-Buss;gtfs;;;;;740001386;Stockholm Värtahamnen
+TNY_BUSS-740001570;arret_car;Örnsköldsvik Centralstation;Örnsköldsvik Centralstation;Örnsköldsvik Centralstation;;;63.289288;18.704304;SE;Europe/Stockholm;Q28327;;Y-Buss;gtfs;;;;;740001570;Örnsköldsvik Centralstation
+TNY_BUSS-740001583;arret_car;Nordmaling Resecentrum/Station;Nordmaling Resecentrum/Station;Nordmaling Resecentrum/Station;;;63.578304;19.486284;SE;Europe/Stockholm;VSE-nordmalings-distrikt;;Y-Buss;gtfs;;;;;740001583;Nordmaling Resecentrum/Station
+TNY_BUSS-740008380;arret_car;Hudiksvall Circle K E4 GladaHudik;Hudiksvall Circle K E4 GladaHudik;Hudiksvall Circle K E4 GladaHudik;;;61.713837;17.073036;SE;Europe/Stockholm;Q29963;;Y-Buss;gtfs;;;;;740008380;Hudiksvall Circle K E4 GladaHudik
+TNY_BUSS-740008781;arret_car;Hornöberget E4;Hornöberget E4;Hornöberget E4;;;62.806915;17.952333;SE;Europe/Stockholm;Q21721361;;Y-Buss;gtfs;;;;;740008781;Hornöberget E4
+TNY_BUSS-740015112;arret_car;Bollstabruk busstation;Bollstabruk busstation;Bollstabruk busstation;;;62.997147;17.674343;SE;Europe/Stockholm;Q21721391;;Y-Buss;gtfs;;;;;740015112;Bollstabruk busstation
+TNY_BUSS-740015120;arret_car;Bjästa E4 södra utfarten;Bjästa E4 södra utfarten;Bjästa E4 södra utfarten;;;63.207123;18.486444;SE;Europe/Stockholm;VSE-natra-distrikt;;Y-Buss;gtfs;;;;;740015120;Bjästa E4 södra utfarten
+TNY_BUSS-740015125;arret_car;Docksta E4 Marina;Docksta E4 Marina;Docksta E4 Marina;;;63.05352;18.32762;SE;Europe/Stockholm;VSE-vibyggera-distrikt;;Y-Buss;gtfs;;;;;740015125;Docksta E4 Marina
+TNY_BUSS-740015169;arret_car;Husum E4;Husum E4;Husum E4;;;63.34771;19.142412;SE;Europe/Stockholm;VSE-grundsunda-distrikt;;Y-Buss;gtfs;;;;;740015169;Husum E4
+TNY_BUSS-740015174;arret_car;Hälledal södra;Hälledal södra;Hälledal södra;;;62.80523;17.866255;SE;Europe/Stockholm;Q21721351;;Y-Buss;gtfs;;;;;740015174;Hälledal södra
+TNY_BUSS-740015177;arret_car;Hörnefors E4;Hörnefors E4;Hörnefors E4;;;63.63808;19.908926;SE;Europe/Stockholm;Q507709;;Y-Buss;gtfs;;;;;740015177;Hörnefors E4
+TNY_BUSS-740015318;arret_car;Torsboda E4;Torsboda E4;Torsboda E4;;;62.52931;17.485746;SE;Europe/Stockholm;VSE-hassjo-distrikt;;Y-Buss;gtfs;;;;;740015318;Torsboda E4
+TNY_BUSS-740020461;arret_car;Umeå Busstation;Umeå Busstation;Umeå Busstation;;;63.829983;20.264746;SE;Europe/Stockholm;Q25579;;Y-Buss;gtfs;;;;;740020461;Umeå Busstation
+TNY_BUSS-740023106;arret_car;Naturum Höga Kusten E4;Naturum Höga Kusten E4;Naturum Höga Kusten E4;;;63.07048;18.357473;SE;Europe/Stockholm;VSE-vibyggera-distrikt;;Y-Buss;gtfs;;;;;740023106;Naturum Höga Kusten E4
+TNY_BUSS-740023131;arret_car;Gnarp Circle K;Gnarp Circle K;Gnarp Circle K;;;62.056995;17.267057;SE;Europe/Stockholm;VSE-gnarps-distrikt;;Y-Buss;gtfs;;;;;740023131;Gnarp Circle K
+TNY_BUSS-740023133;arret_car;Dvästa;Dvästa;Dvästa;;;61.96934;17.241144;SE;Europe/Stockholm;Q514805;;Y-Buss;gtfs;;;;;740023133;Dvästa
+TNY_BUSS-740023135;arret_car;Harmånger E4 Nordanå;Harmånger E4 Nordanå;Harmånger E4 Nordanå;;;61.934464;17.217222;SE;Europe/Stockholm;Q514805;;Y-Buss;gtfs;;;;;740023135;Harmånger E4 Nordanå
+TNY_BUSS-740023136;arret_car;Tönnebro Värdshus;Tönnebro Värdshus;Tönnebro Värdshus;;;61.071667;16.965773;SE;Europe/Stockholm;Q145835;;Y-Buss;gtfs;;;;;740023136;Tönnebro Värdshus
+TNY_BUSS-740023139;arret_car;Upplands Väsby Scandic Hotel;Upplands Väsby Scandic Hotel;Upplands Väsby Scandic Hotel;;;59.51494;17.922325;SE;Europe/Stockholm;Q499425;;Y-Buss;gtfs;;;;;740023139;Upplands Väsby Scandic Hotel
+TNY_BUSS-740023144;arret_car;Gävle Gävlebro E4;Gävle Gävlebro E4;Gävle Gävlebro E4;;;60.648876;17.118692;SE;Europe/Stockholm;Q510010;;Y-Buss;gtfs;;;;;740023144;Gävle Gävlebro E4
+TNY_BUSS-740025851;arret_car;Timrå E4;Timrå E4;Timrå E4;;;62.48829;17.323448;SE;Europe/Stockholm;VSE-timra-distrikt;;Y-Buss;gtfs;;;;;740025851;Timrå E4
+TNY_BUSS-740033206;arret_car;Arlanda terminal 4 buss;Arlanda terminal 4 buss;Arlanda terminal 4 buss;;;59.647808;17.928629;SE;Europe/Stockholm;Q216915;;Y-Buss;gtfs;;;;;740033206;Arlanda terminal 4 buss
+TNY_BUSS-740050747;arret_car;Lunde Kramfors;Lunde Kramfors;Lunde Kramfors;;;62.87619;17.857468;SE;Europe/Stockholm;Q21721343;;Y-Buss;gtfs;;;;;740050747;Lunde Kramfors
+TNY_BUSS-740059441;arret_car;Iggesund E4;Iggesund E4;Iggesund E4;;;61.653862;17.018473;SE;Europe/Stockholm;Q29963;;Y-Buss;gtfs;;;;;740059441;Iggesund E4
+TNY_BUSS-740076211;arret_car;Uppsala Gränby Circle K;Uppsala Gränby Circle K;Uppsala Gränby Circle K;;;59.885674;17.666773;SE;Europe/Stockholm;Q25286;;Y-Buss;gtfs;;;;;740076211;Uppsala Gränby Circle K
+TNY_BUSS-740076425;arret_car;Enånger E4;Enånger E4;Enånger E4;;;61.55116;16.97278;SE;Europe/Stockholm;Q29963;;Y-Buss;gtfs;;;;;740076425;Enånger E4
+TNY_BUSS-740080032;arret_car;Harmånger värdshus;Harmånger värdshus;Harmånger värdshus;;;61.928852;17.216507;SE;Europe/Stockholm;Q514805;;Y-Buss;gtfs;;;;;740080032;Harmånger värdshus

@@ -1,0 +1,21 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNPLUSBUS-0;arret_car;Białystok (Dworzec PKS, Peron 5 Stanowisko 10);Białystok (Dworzec PKS, Peron 5 Stanowisko 10);Białystok (Dworzec PKS, Peron 5 Stanowisko 10);;;53.132849;23.135502;PL;Europe/Warsaw;Q761;;PlusBus;gtfs;;;;;0;Białystok (Dworzec PKS, Peron 5 Stanowisko 10)
+TNPLUSBUS-1;arret_car;Jeżewo Stare (d/w);Jeżewo Stare (d/w);Jeżewo Stare (d/w);;;53.134785;22.74187;PL;Europe/Warsaw;Q5101918;;PlusBus;gtfs;;;;;1;Jeżewo Stare (d/w)
+TNPLUSBUS-10;arret_car;Lotnisko Modlin;Lotnisko Modlin;Lotnisko Modlin;;;52.44587;20.650621;PL;Europe/Warsaw;Q690039;;PlusBus;gtfs;;;;;10;Lotnisko Modlin
+TNPLUSBUS-11;arret_car;Białystok - Przy Dworcu PKS 059;Białystok - Przy Dworcu PKS 059;Białystok - Przy Dworcu PKS 059;;;53.131377;23.135872;PL;Europe/Warsaw;Q761;;PlusBus;gtfs;;;;;11;Białystok - Przy Dworcu PKS 059
+TNPLUSBUS-12;arret_car;Zambrów;Zambrów;Zambrów;;;52.98941;22.249351;PL;Europe/Warsaw;Q145719;;PlusBus;gtfs;;;;;12;Zambrów
+TNPLUSBUS-13;arret_car;Ostrów Mazowiecka;Ostrów Mazowiecka;Ostrów Mazowiecka;;;52.799354;21.895661;PL;Europe/Warsaw;Q841352;;PlusBus;gtfs;;;;;13;Ostrów Mazowiecka
+TNPLUSBUS-14;arret_car;Warszawa (ul. Wileńska);Warszawa (ul. Wileńska);Warszawa (ul. Wileńska);;;52.255931;21.035238;PL;Europe/Warsaw;Q270;;PlusBus;gtfs;;;;;14;Warszawa (ul. Wileńska)
+TNPLUSBUS-15;arret_car;Warszawa (Dw. Centralny);Warszawa (Dw. Centralny);Warszawa (Dw. Centralny);;;52.22755;21.00013;PL;Europe/Warsaw;Q270;;PlusBus;gtfs;;;;;15;Warszawa (Dw. Centralny)
+TNPLUSBUS-16;arret_car;Warszawa (Port Lotniczy);Warszawa (Port Lotniczy);Warszawa (Port Lotniczy);;;52.169276;20.973414;PL;Europe/Warsaw;Q270;;PlusBus;gtfs;;;;;16;Warszawa (Port Lotniczy)
+TNPLUSBUS-17;arret_car;Warszawa Centrum (ul. Marszałkowska przy sklepie Mango);Warszawa Centrum (ul. Marszałkowska przy sklepie Mango);Warszawa Centrum (ul. Marszałkowska przy sklepie Mango);;;52.232852;21.010069;PL;Europe/Warsaw;Q270;;PlusBus;gtfs;;;;;17;Warszawa Centrum (ul. Marszałkowska przy sklepie Mango)
+TNPLUSBUS-18;arret_car;Warszawa (ul. Wileńska);Warszawa (ul. Wileńska);Warszawa (ul. Wileńska);;;52.25587;21.035148;PL;Europe/Warsaw;Q270;;PlusBus;gtfs;;;;;18;Warszawa (ul. Wileńska)
+TNPLUSBUS-19;arret_car;Zambrów;Zambrów;Zambrów;;;52.989014;22.24894;PL;Europe/Warsaw;Q145719;;PlusBus;gtfs;;;;;19;Zambrów
+TNPLUSBUS-2;arret_car;Białystok (Dworzec PKS d/w);Białystok (Dworzec PKS d/w);Białystok (Dworzec PKS d/w);;;53.132561;23.135799;PL;Europe/Warsaw;Q761;;PlusBus;gtfs;;;;;2;Białystok (Dworzec PKS d/w)
+TNPLUSBUS-3;arret_car;Ostrów Mazowiecka (Kościuszki LO 12);Ostrów Mazowiecka (Kościuszki LO 12);Ostrów Mazowiecka (Kościuszki LO 12);;;52.805725;21.898914;PL;Europe/Warsaw;Q841352;;PlusBus;gtfs;;;;;3;Ostrów Mazowiecka (Kościuszki LO 12)
+TNPLUSBUS-4;arret_car;Warszawa/Młodzieńcza ZTM 01;Warszawa/Młodzieńcza ZTM 01;Warszawa/Młodzieńcza ZTM 01;;;52.286443;21.074686;PL;Europe/Warsaw;Q270;;PlusBus;gtfs;;;;;4;Warszawa/Młodzieńcza ZTM 01
+TNPLUSBUS-5;arret_car;Warszawa (Młodzieńcza ZTM 04);Warszawa (Młodzieńcza ZTM 04);Warszawa (Młodzieńcza ZTM 04);;;52.28761;21.076176;PL;Europe/Warsaw;Q270;;PlusBus;gtfs;;;;;5;Warszawa (Młodzieńcza ZTM 04)
+TNPLUSBUS-6;arret_car;Ostrów Mazowiecka (Kościuszki LO 13);Ostrów Mazowiecka (Kościuszki LO 13);Ostrów Mazowiecka (Kościuszki LO 13);;;52.805784;21.899165;PL;Europe/Warsaw;Q841352;;PlusBus;gtfs;;;;;6;Ostrów Mazowiecka (Kościuszki LO 13)
+TNPLUSBUS-7;arret_car;Wyszków;Wyszków;Wyszków;;;52.593954;21.452488;PL;Europe/Warsaw;Q910997;;PlusBus;gtfs;;;;;7;Wyszków
+TNPLUSBUS-8;arret_car;Wyszków;Wyszków;Wyszków;;;52.594949;21.451983;PL;Europe/Warsaw;Q910997;;PlusBus;gtfs;;;;;8;Wyszków
+TNPLUSBUS-9;arret_car;Jeżewo Stare;Jeżewo Stare;Jeżewo Stare;;;53.13533;22.742122;PL;Europe/Warsaw;Q5101918;;PlusBus;gtfs;;;;;9;Jeżewo Stare

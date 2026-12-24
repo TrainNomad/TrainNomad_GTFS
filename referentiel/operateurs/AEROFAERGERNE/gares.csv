@@ -1,0 +1,6 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNAEROFAERGERNE-000100200221;port;Faaborg (port);Faaborg (ferry terminal);Faaborg (port);;;55.092737;10.242213;DK;Europe/Copenhagen;Q27976;;FERRY;gtfs;;;;;000100200221;Faaborg (port)
+TNAEROFAERGERNE-000100200222;port;Ærøskøbing (port);Ærøskøbing (ferry terminal);Ærøskøbing (port);;;54.891548;10.412718;DK;Europe/Copenhagen;Q21104;;FERRY;gtfs;;;;;000100200222;Ærøskøbing (port)
+TNAEROFAERGERNE-000110000002;port;Fynshav (port);Fynshav (ferry terminal);Fynshav (port);;;54.99414;9.984951;DK;Europe/Copenhagen;Q21108;;FERRY;gtfs;;;;;000110000002;Fynshav (port)
+TNAEROFAERGERNE-000479950000;port;Svendborg (port);Svendborg (ferry terminal);Svendborg (port);;;55.057946;10.614694;DK;Europe/Copenhagen;Q21182;;FERRY;gtfs;;;;;000479950000;Svendborg (port)
+TNAEROFAERGERNE-000492362800;port;Søby Ærø (port);Søby Ærø (ferry terminal);Søby Ærø (port);;;54.941459;10.259509;DK;Europe/Copenhagen;Q21104;;FERRY;gtfs;;;;;000492362800;Søby Ærø (port)

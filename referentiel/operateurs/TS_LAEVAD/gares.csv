@@ -1,0 +1,5 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNTS_LAEVAD-133858;port;Heltermaa (port);Heltermaa (ferry terminal);Heltermaa (port);;;58.866054;23.046134;EE;;Q1466462;;FERRY;gtfs;;;;;133858;Heltermaa (port)
+TNTS_LAEVAD-29238;port;Kuivastu (port);Kuivastu (ferry terminal);Kuivastu (port);;;58.573105;23.394059;EE;;Q634654;;FERRY;gtfs;;;;;29238;Kuivastu (port)
+TNTS_LAEVAD-93023;port;Rohuküla (port);Rohuküla (ferry terminal);Rohuküla (port);;;58.904759;23.425042;EE;;Q43281004;;FERRY;gtfs;;;;;93023;Rohuküla (port)
+TNTS_LAEVAD-93025;port;Virtsu (port);Virtsu (ferry terminal);Virtsu (port);;;58.574999;23.508415;EE;;Q31273628;;FERRY;gtfs;;;;;93025;Virtsu (port)

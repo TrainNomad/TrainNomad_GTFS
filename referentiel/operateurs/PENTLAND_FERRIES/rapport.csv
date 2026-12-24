@@ -1,0 +1,2 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNPENTLAND_FERRIES-9300gil;9300GIL;Gills Bay (port);Gills Bay (port);gtfs;;;Gills Bay;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

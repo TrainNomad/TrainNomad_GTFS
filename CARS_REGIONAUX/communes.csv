@@ -1,0 +1,762 @@
+lat;lon;commune
+43.1272;5.9319;Toulon
+43.1280;5.9228;Toulon
+43.2923;5.7321;Cuges-les-Pins
+43.3038;5.3797;Marseille
+43.3040;5.3795;Marseille
+43.3041;5.3795;Marseille
+43.3939;6.3519;Le Cannet-des-Maures
+43.4087;6.0699;Brignoles
+43.4117;5.9204;Tourves
+43.4119;5.9142;Tourves
+43.4241;6.7694;Saint-Raphaël
+43.4351;6.7375;Fréjus
+43.4352;6.7378;Fréjus
+43.4437;5.2197;Marignane
+43.4452;5.8652;Saint-Maximin-la-Sainte-Baume
+43.4453;5.8654;Saint-Maximin-la-Sainte-Baume
+43.4502;5.6780;Trets
+43.4545;5.3167;Cabriès
+43.4557;5.3177;Aix-en-Provence
+43.4557;5.4643;Gardanne
+43.4557;5.8590;Saint-Maximin-la-Sainte-Baume
+43.4632;5.6121;Peynier
+43.4644;5.6114;Rousset
+43.4661;5.7957;Pourcieux
+43.4663;5.7944;Pourcieux
+43.4679;5.6131;Rousset
+43.4679;5.6134;Rousset
+43.4690;5.6080;Rousset
+43.4692;5.6075;Rousset
+43.4706;5.5982;Rousset
+43.4706;5.5985;Rousset
+43.4712;5.7842;Pourcieux
+43.4715;5.7835;Pourcieux
+43.4725;5.7769;Pourcieux
+43.4726;5.7769;Pourcieux
+43.5010;5.7345;Pourrières
+43.5120;5.4619;Aix-en-Provence
+43.5130;5.4371;Aix-en-Provence
+43.5131;5.4371;Aix-en-Provence
+43.5133;5.4531;Aix-en-Provence
+43.5140;5.4611;Aix-en-Provence
+43.5141;5.4621;Aix-en-Provence
+43.5141;5.4622;Aix-en-Provence
+43.5147;5.4427;Aix-en-Provence
+43.5148;5.4426;Aix-en-Provence
+43.5160;5.4667;Aix-en-Provence
+43.5195;5.4428;Aix-en-Provence
+43.5198;5.4427;Aix-en-Provence
+43.5211;5.4589;Aix-en-Provence
+43.5213;5.4585;Aix-en-Provence
+43.5223;5.4365;Aix-en-Provence
+43.5227;5.4369;Aix-en-Provence
+43.5230;5.4423;Aix-en-Provence
+43.5230;5.4424;Aix-en-Provence
+43.5230;5.4425;Aix-en-Provence
+43.5235;5.4400;Aix-en-Provence
+43.5279;5.4553;Aix-en-Provence
+43.5300;5.4531;Aix-en-Provence
+43.5317;5.4516;Aix-en-Provence
+43.5320;5.4514;Aix-en-Provence
+43.5322;5.4451;Aix-en-Provence
+43.5437;6.8117;Les Adrets-de-l'Estérel
+43.5481;6.9407;Mandelieu-la-Napoule
+43.5483;6.9407;Mandelieu-la-Napoule
+43.5537;7.0196;Cannes
+43.5680;7.0726;Vallauris
+43.5686;7.0725;Vallauris
+43.5708;7.0147;Le Cannet
+43.5708;7.0149;Le Cannet
+43.5716;7.1100;Antibes
+43.5718;7.1084;Antibes
+43.5722;7.1037;Antibes
+43.5723;7.1033;Antibes
+43.5734;7.0594;Vallauris
+43.5735;7.0884;Antibes
+43.5737;7.0888;Antibes
+43.5848;7.1197;Antibes
+43.5867;7.1191;Antibes
+43.6018;7.0928;Antibes
+43.6024;7.0857;Antibes
+43.6589;7.1471;Cagnes-sur-Mer
+43.6609;7.2048;Nice
+43.6610;7.2050;Nice
+43.6610;7.2051;Nice
+43.6611;6.9225;Grasse
+43.6649;7.2096;Nice
+43.6692;7.2101;Nice
+43.6822;7.1987;Nice
+43.6828;7.1986;Nice
+43.6997;6.8484;Saint-Vallier-de-Thiey
+43.6998;5.7394;Saint-Paul-lès-Durance
+43.6998;6.8486;Saint-Vallier-de-Thiey
+43.7003;5.7399;Saint-Paul-lès-Durance
+43.7006;5.7386;Saint-Paul-lès-Durance
+43.7007;5.7421;Saint-Paul-lès-Durance
+43.7087;7.2862;Nice
+43.7250;7.4015;Cap-d'Ail
+43.7255;7.3997;Cap-d'Ail
+43.7265;5.8115;Vinon-sur-Verdon
+43.7267;5.8118;Vinon-sur-Verdon
+43.7298;6.7926;Escragnolles
+43.7300;6.7926;Escragnolles
+43.7301;6.7853;Escragnolles
+43.7304;6.7845;Escragnolles
+43.7319;5.8209;Vinon-sur-Verdon
+43.7319;7.4137;
+43.7321;7.4186;
+43.7322;7.4185;
+43.7326;5.8249;Vinon-sur-Verdon
+43.7356;7.4213;
+43.7369;7.4212;
+43.7373;7.4188;
+43.7398;7.4251;
+43.7404;7.4295;
+43.7405;7.4295;
+43.7406;7.4295;
+43.7410;7.4261;
+43.7415;7.4305;
+43.7419;7.4304;
+43.7422;7.4304;
+43.7440;7.4312;
+43.7441;7.4312;
+43.7443;7.4312;
+43.7482;7.4350;
+43.7492;7.4375;
+43.7496;7.4391;Roquebrune-Cap-Martin
+43.7522;7.4392;Roquebrune-Cap-Martin
+43.7529;7.4397;Roquebrune-Cap-Martin
+43.7572;7.4816;Roquebrune-Cap-Martin
+43.7573;7.4817;Roquebrune-Cap-Martin
+43.7576;7.4741;Roquebrune-Cap-Martin
+43.7579;7.4741;Roquebrune-Cap-Martin
+43.7580;5.8896;Gréoux-les-Bains
+43.7580;5.8899;Gréoux-les-Bains
+43.7584;5.8822;Gréoux-les-Bains
+43.7584;5.8823;Gréoux-les-Bains
+43.7594;7.4828;Roquebrune-Cap-Martin
+43.7595;5.8964;Gréoux-les-Bains
+43.7595;7.4830;Roquebrune-Cap-Martin
+43.7600;7.4522;Roquebrune-Cap-Martin
+43.7605;7.4527;Roquebrune-Cap-Martin
+43.7615;7.4634;Roquebrune-Cap-Martin
+43.7635;7.2045;Colomars
+43.7638;7.2052;Colomars
+43.7642;7.4865;Roquebrune-Cap-Martin
+43.7644;6.6556;Séranon
+43.7645;6.6551;Séranon
+43.7646;6.6549;Séranon
+43.7648;7.4874;Roquebrune-Cap-Martin
+43.7653;6.7125;Séranon
+43.7656;6.7124;Séranon
+43.7662;7.4878;Menton
+43.7662;7.4881;Menton
+43.7690;5.9446;Saint-Martin-de-Brômes
+43.7690;5.9449;Saint-Martin-de-Brômes
+43.7692;7.4916;Menton
+43.7704;7.4934;Menton
+43.7722;6.6947;Séranon
+43.7723;6.6946;Séranon
+43.7725;7.4978;Menton
+43.7726;7.4979;Menton
+43.7772;7.4941;Menton
+43.7774;7.4939;Menton
+43.7794;6.6418;Séranon
+43.7797;6.6417;Séranon
+43.7820;6.0094;Allemagne-en-Provence
+43.7825;6.0068;Allemagne-en-Provence
+43.8111;6.5987;Peyroules
+43.8119;6.5980;Peyroules
+43.8156;6.0916;Riez
+43.8219;7.1919;Saint-Martin-du-Var
+43.8232;5.7930;Manosque
+43.8294;5.7874;Manosque
+43.8304;5.0374;Cavaillon
+43.8305;5.0374;Cavaillon
+43.8305;6.5577;La Garde
+43.8306;6.5575;La Garde
+43.8353;5.0433;Cavaillon
+43.8387;5.0382;Cavaillon
+43.8389;5.0381;Cavaillon
+43.8438;5.0386;Cavaillon
+43.8441;5.0384;Cavaillon
+43.8464;6.5126;Castellane
+43.8481;5.0387;Cavaillon
+43.8486;5.0384;Cavaillon
+43.8492;5.0380;Cavaillon
+43.8584;7.1972;Levens
+43.8586;7.1973;Levens
+43.8744;5.8433;Volx
+43.8747;5.8432;Volx
+43.8882;5.8691;Villeneuve
+43.8890;5.8707;Villeneuve
+43.9011;5.8121;Saint-Maime
+43.9014;5.8145;Villeneuve
+43.9025;5.7899;Saint-Maime
+43.9034;5.7872;Saint-Maime
+43.9035;5.7870;Saint-Maime
+43.9107;4.8835;Avignon
+43.9110;4.8835;Avignon
+43.9151;6.5423;Saint-Julien-du-Verdon
+43.9166;5.9190;Oraison
+43.9181;5.0531;L'Isle-sur-la-Sorgue
+43.9181;5.0532;L'Isle-sur-la-Sorgue
+43.9183;5.0473;L'Isle-sur-la-Sorgue
+43.9183;5.0539;L'Isle-sur-la-Sorgue
+43.9184;5.0470;L'Isle-sur-la-Sorgue
+43.9197;5.0285;L'Isle-sur-la-Sorgue
+43.9198;5.0285;L'Isle-sur-la-Sorgue
+43.9212;5.0479;L'Isle-sur-la-Sorgue
+43.9213;5.0478;L'Isle-sur-la-Sorgue
+43.9249;5.8922;La Brillanne
+43.9306;5.0646;L'Isle-sur-la-Sorgue
+43.9314;5.0632;L'Isle-sur-la-Sorgue
+43.9315;5.0633;L'Isle-sur-la-Sorgue
+43.9348;4.8305;Avignon
+43.9350;4.8304;Avignon
+43.9361;5.7675;Mane
+43.9367;5.7656;Mane
+43.9371;7.0857;Villars-sur-Var
+43.9372;7.0855;Villars-sur-Var
+43.9373;7.0854;Villars-sur-Var
+43.9422;4.8078;Avignon
+43.9436;4.8147;Avignon
+43.9437;4.8148;Avignon
+43.9438;4.8146;Avignon
+43.9477;7.0063;Touët-sur-Var
+43.9478;7.0063;Touët-sur-Var
+43.9519;5.7713;Forcalquier
+43.9528;5.7711;Forcalquier
+43.9542;6.3704;Barrême
+43.9551;5.7742;Forcalquier
+43.9554;5.7750;Forcalquier
+43.9561;5.9175;Les Mées
+43.9567;5.9178;Les Mées
+43.9589;5.0431;Velleron
+43.9590;5.0428;Velleron
+43.9603;5.7803;Forcalquier
+43.9612;6.4700;Moriez
+43.9613;6.4700;Moriez
+43.9695;6.5062;Saint-André-les-Alpes
+43.9791;6.3101;Chaudon-Norante
+43.9794;6.3099;Chaudon-Norante
+43.9831;5.9269;Les Mées
+43.9833;5.9271;Les Mées
+43.9940;5.0511;Pernes-les-Fontaines
+43.9941;5.0511;Pernes-les-Fontaines
+43.9946;5.0515;Pernes-les-Fontaines
+43.9979;5.0554;Pernes-les-Fontaines
+43.9980;5.0553;Pernes-les-Fontaines
+44.0042;5.0514;Pernes-les-Fontaines
+44.0047;5.0512;Pernes-les-Fontaines
+44.0096;6.2651;Entrages
+44.0146;6.2135;Châteauredon
+44.0160;6.2127;Châteauredon
+44.0243;5.0518;Pernes-les-Fontaines
+44.0303;5.9766;Les Mées
+44.0305;5.9784;Les Mées
+44.0324;6.1362;Le Chaffaut-Saint-Jurson
+44.0346;5.9878;Les Mées
+44.0349;5.9883;Les Mées
+44.0384;5.9610;Peyruis
+44.0410;6.1256;Mallemoisson
+44.0411;6.1257;Mallemoisson
+44.0422;5.0487;Carpentras
+44.0422;5.0489;Carpentras
+44.0422;6.1271;Mallemoisson
+44.0436;6.0294;Malijai
+44.0437;6.0294;Malijai
+44.0479;5.0452;Carpentras
+44.0480;5.0450;Carpentras
+44.0503;6.1478;Aiglun
+44.0504;6.1475;Aiglun
+44.0609;5.0580;Carpentras
+44.0610;5.0580;Carpentras
+44.0611;5.0580;Carpentras
+44.0725;6.1807;Digne-les-Bains
+44.0728;6.1809;Digne-les-Bains
+44.0760;6.1852;Digne-les-Bains
+44.0765;6.1856;Digne-les-Bains
+44.0832;5.0643;Carpentras
+44.0881;6.9411;Péone
+44.0885;6.9409;Péone
+44.0890;6.2259;Digne-les-Bains
+44.0893;6.2270;Digne-les-Bains
+44.0908;6.9700;Beuil
+44.0908;6.9702;Beuil
+44.0909;6.9698;Beuil
+44.0917;6.2308;Digne-les-Bains
+44.0917;6.9355;Péone
+44.0918;6.9355;Péone
+44.0919;6.9355;Péone
+44.0950;6.9311;Péone
+44.0964;6.9859;Beuil
+44.0964;6.9860;Beuil
+44.0964;6.9861;Beuil
+44.1005;6.2342;Digne-les-Bains
+44.1278;6.2819;Marcoux
+44.1312;6.2850;Marcoux
+44.1522;6.2964;Le Brusquet
+44.1527;6.2968;Le Brusquet
+44.1615;6.3082;Le Brusquet
+44.1618;6.3137;Le Brusquet
+44.1750;6.3520;La Javie
+44.1751;6.3519;La Javie
+44.1891;6.3641;Beaujeu
+44.1897;6.3648;Beaujeu
+44.1903;5.9462;Sisteron
+44.2030;6.3711;Beaujeu
+44.2245;5.9141;Sisteron
+44.2373;6.3584;Beaujeu
+44.2375;6.3583;Beaujeu
+44.2419;6.6272;Allos
+44.2634;6.3423;Verdaches
+44.2748;6.3868;Le Vernet
+44.2749;6.3867;Le Vernet
+44.2878;6.5703;Allos
+44.2878;6.5707;Allos
+44.3229;6.3982;Seyne
+44.3229;6.3984;Seyne
+44.3522;6.3563;Seyne
+44.3522;6.3564;Seyne
+44.3559;6.3381;Seyne
+44.3581;6.6889;Enchastrayes
+44.3582;6.6887;Enchastrayes
+44.3604;6.6142;Uvernet-Fours
+44.3605;6.6143;Uvernet-Fours
+44.3707;6.3145;Selonnet
+44.3707;6.6046;Uvernet-Fours
+44.3734;6.6806;Enchastrayes
+44.3739;6.6808;Enchastrayes
+44.3858;6.6508;Barcelonnette
+44.3888;6.3290;Montclar
+44.3889;6.3290;Montclar
+44.3933;6.5736;Les Thuiles
+44.3935;6.5724;Les Thuiles
+44.3964;6.3342;Montclar
+44.3969;6.4778;Méolans-Revel
+44.3969;6.4779;Méolans-Revel
+44.3969;6.4788;Méolans-Revel
+44.3996;6.5312;Méolans-Revel
+44.3998;6.5314;Méolans-Revel
+44.4016;6.5106;Méolans-Revel
+44.4016;6.5116;Méolans-Revel
+44.4055;4.3977;Vallon-Pont-d'Arc
+44.4059;4.1341;Les Vans
+44.4060;4.1344;Les Vans
+44.4060;4.1346;Les Vans
+44.4118;6.3493;Montclar
+44.4154;6.3513;Montclar
+44.4155;6.3512;Montclar
+44.4197;6.7344;Jausiers
+44.4285;6.4347;Le Lauzet-Ubaye
+44.4294;4.3579;Ruoms
+44.4295;4.3580;Ruoms
+44.4295;4.3582;Ruoms
+44.4346;6.4285;Le Lauzet-Ubaye
+44.4359;6.3660;Ubaye-Serre-Ponçon
+44.4367;6.3659;Ubaye-Serre-Ponçon
+44.4429;6.0282;La Saulce
+44.4506;4.3479;Ruoms
+44.4509;6.3714;Ubaye-Serre-Ponçon
+44.4515;4.3471;Ruoms
+44.4524;4.3462;Ruoms
+44.4580;6.0335;Tallard
+44.4582;6.0337;Tallard
+44.4643;4.2153;Lablachère
+44.4645;4.2154;Lablachère
+44.4647;4.2154;Lablachère
+44.4669;6.7214;La Condamine-Châtelard
+44.4740;4.3580;Pradons
+44.4742;4.3583;Pradons
+44.4743;4.3586;Pradons
+44.4798;4.2427;Joyeuse
+44.4798;4.2429;Joyeuse
+44.4799;4.2424;Joyeuse
+44.4826;4.2556;Rosières
+44.4827;4.2555;Rosières
+44.4854;6.5527;Les Orres
+44.4943;6.5568;Les Orres
+44.5026;4.3866;Balazuc
+44.5027;4.3866;Balazuc
+44.5028;4.3867;Balazuc
+44.5089;6.0455;Gap
+44.5100;6.0460;Gap
+44.5145;6.7488;Saint-Paul-sur-Ubaye
+44.5192;4.3245;Uzer
+44.5199;4.3261;Uzer
+44.5205;4.3278;Uzer
+44.5379;6.0539;Gap
+44.5383;4.2925;Largentière
+44.5405;4.4125;Vogüé
+44.5456;6.2720;Chorges
+44.5459;6.2720;Chorges
+44.5460;6.2716;Chorges
+44.5461;6.2724;Chorges
+44.5468;6.2714;Chorges
+44.5469;6.0649;Gap
+44.5478;6.4852;Baratier
+44.5478;6.4854;Baratier
+44.5479;6.6077;Crévoux
+44.5481;6.6079;Crévoux
+44.5542;4.6889;Le Teil
+44.5550;6.0761;Gap
+44.5561;6.0761;Gap
+44.5581;4.5026;Villeneuve-de-Berg
+44.5581;4.5027;Villeneuve-de-Berg
+44.5581;4.5028;Villeneuve-de-Berg
+44.5596;4.7454;Montélimar
+44.5614;6.0822;Gap
+44.5622;6.0785;Gap
+44.5627;4.5952;Alba-la-Romaine
+44.5628;4.5952;Alba-la-Romaine
+44.5629;4.5952;Alba-la-Romaine
+44.5632;6.0859;Gap
+44.5633;6.0860;Gap
+44.5648;4.3638;Lachapelle-sous-Aubenas
+44.5648;4.3639;Lachapelle-sous-Aubenas
+44.5648;4.3640;Lachapelle-sous-Aubenas
+44.5668;6.4970;Embrun
+44.5726;6.6799;Vars
+44.5729;4.5119;Villeneuve-de-Berg
+44.5729;4.5121;Villeneuve-de-Berg
+44.5729;4.5124;Villeneuve-de-Berg
+44.5741;4.4557;Lavilledieu
+44.5742;4.6253;Aubignas
+44.5742;4.6254;Aubignas
+44.5742;4.6255;Aubignas
+44.5743;4.4555;Lavilledieu
+44.5745;4.4554;Lavilledieu
+44.5764;6.3610;Réallon
+44.5905;4.4422;Lavilledieu
+44.5907;4.4422;Lavilledieu
+44.5908;4.4421;Lavilledieu
+44.5913;4.5346;Saint-Jean-le-Centenier
+44.5914;4.5346;Saint-Jean-le-Centenier
+44.5915;4.5347;Saint-Jean-le-Centenier
+44.5932;6.6893;Vars
+44.6029;4.3874;Aubenas
+44.6030;4.3873;Aubenas
+44.6031;4.3872;Aubenas
+44.6069;4.4155;Saint-Didier-sous-Aubenas
+44.6072;4.4153;Saint-Didier-sous-Aubenas
+44.6074;4.4151;Saint-Didier-sous-Aubenas
+44.6109;4.4072;Aubenas
+44.6181;4.3893;Aubenas
+44.6205;6.2019;Ancelle
+44.6206;6.2019;Ancelle
+44.6234;6.6340;Risoul
+44.6268;4.4182;Saint-Privat
+44.6444;6.2004;Saint-Léger-les-Mélèzes
+44.6525;4.4437;Vesseaux
+44.6526;4.4439;Vesseaux
+44.6527;4.4442;Vesseaux
+44.6571;6.6515;Guillestre
+44.6682;6.7778;Ceillac
+44.6747;6.6159;Eygliers
+44.6777;5.9266;Dévoluy
+44.6854;4.4663;Saint-Étienne-de-Boulogne
+44.6855;4.4660;Saint-Étienne-de-Boulogne
+44.6855;4.4661;Saint-Étienne-de-Boulogne
+44.6882;5.8919;Dévoluy
+44.6963;6.3218;Orcières
+44.6963;6.3220;Orcières
+44.6995;6.8691;Saint-Véran
+44.7292;4.5741;Veyras
+44.7292;4.5745;Veyras
+44.7293;4.5748;Veyras
+44.7314;4.5889;Privas
+44.7316;4.5886;Privas
+44.7317;4.5883;Privas
+44.7346;4.5999;Privas
+44.7346;4.6000;Privas
+44.7347;4.5998;Privas
+44.7360;4.6237;Coux
+44.7360;4.6238;Coux
+44.7361;4.6236;Coux
+44.7464;4.6741;Flaviac
+44.7465;4.6741;Flaviac
+44.7543;4.6978;Saint-Julien-en-Saint-Alban
+44.7543;4.6979;Saint-Julien-en-Saint-Alban
+44.7574;4.7501;Le Pouzin
+44.7613;4.7199;Rompon
+44.7615;4.7202;Rompon
+44.7617;4.7206;Rompon
+44.7666;6.7391;Arvieux
+44.7669;6.7388;Arvieux
+44.7736;6.9571;Abriès-Ristolas
+44.7906;6.5563;L'Argentière-la-Bessée
+44.7911;6.5579;L'Argentière-la-Bessée
+44.7912;6.5578;L'Argentière-la-Bessée
+44.7993;4.7810;La Voulte-sur-Rhône
+44.7993;4.7811;La Voulte-sur-Rhône
+44.7993;4.7812;La Voulte-sur-Rhône
+44.8096;4.7865;La Voulte-sur-Rhône
+44.8097;4.7866;La Voulte-sur-Rhône
+44.8097;4.7867;La Voulte-sur-Rhône
+44.8194;6.4860;Puy-Saint-Vincent
+44.8256;4.8015;Beauchastel
+44.8257;4.8015;Beauchastel
+44.8396;4.8154;Saint-Georges-les-Bains
+44.8397;4.8153;Saint-Georges-les-Bains
+44.8398;4.8153;Saint-Georges-les-Bains
+44.8623;4.8344;Charmes-sur-Rhône
+44.8624;4.8347;Charmes-sur-Rhône
+44.8626;4.8349;Charmes-sur-Rhône
+44.8888;4.8511;Soyons
+44.8889;4.8510;Soyons
+44.8893;6.6329;Briançon
+44.8969;6.6299;Briançon
+44.8969;6.6345;Briançon
+44.9014;6.6434;Briançon
+44.9015;6.6450;Briançon
+44.9042;6.6280;Briançon
+44.9060;6.6281;Briançon
+44.9151;6.6733;Val-des-Prés
+44.9261;6.6073;Saint-Chaffrey
+44.9261;6.6074;Saint-Chaffrey
+44.9267;4.8925;Valence
+44.9288;6.5994;Saint-Chaffrey
+44.9289;6.5995;Saint-Chaffrey
+44.9318;6.7257;Montgenèvre
+44.9324;4.8791;Guilherand-Granges
+44.9324;4.8793;Guilherand-Granges
+44.9325;4.8796;Guilherand-Granges
+44.9337;6.5884;Saint-Chaffrey
+44.9346;6.5872;Saint-Chaffrey
+44.9385;6.5766;La Salle-les-Alpes
+44.9461;6.5600;La Salle-les-Alpes
+44.9462;6.5602;La Salle-les-Alpes
+44.9490;6.5573;La Salle-les-Alpes
+44.9494;6.5566;La Salle-les-Alpes
+44.9499;6.5560;La Salle-les-Alpes
+44.9627;6.5374;Le Monêtier-les-Bains
+44.9632;6.5369;Le Monêtier-les-Bains
+44.9731;6.5185;Le Monêtier-les-Bains
+44.9737;6.5053;Le Monêtier-les-Bains
+44.9759;6.5106;Le Monêtier-les-Bains
+44.9763;6.5074;Le Monêtier-les-Bains
+44.9766;6.5065;Le Monêtier-les-Bains
+44.9922;4.9790;Alixan
+45.0141;6.4673;Le Monêtier-les-Bains
+45.0185;6.4657;Le Monêtier-les-Bains
+45.0348;6.4049;Villar-d'Arêne
+45.0387;6.8319;
+45.0437;6.2828;La Grave
+45.0440;6.1247;Le Freney-d'Oisans
+45.0442;6.1249;Le Freney-d'Oisans
+45.0442;6.3358;Villar-d'Arêne
+45.0443;6.2842;La Grave
+45.0443;6.3360;Villar-d'Arêne
+45.0462;6.3074;La Grave
+45.0463;6.3075;La Grave
+45.0585;6.0285;Le Bourg-d'Oisans
+45.0586;6.0285;Le Bourg-d'Oisans
+45.1929;5.7142;Grenoble
+45.2439;4.6686;Annonay
+45.2465;4.6757;Annonay
+45.2466;4.6758;Annonay
+45.2466;4.6760;Annonay
+45.2509;4.6876;Annonay
+45.2509;4.6877;Annonay
+45.2510;4.6878;Annonay
+45.2545;4.6883;Davézieux
+45.2546;4.6884;Davézieux
+45.2546;4.6885;Davézieux
+45.2554;4.7051;Davézieux
+45.2555;4.7053;Davézieux
+45.2555;4.7054;Davézieux
+45.2915;4.7342;Peaugres
+45.3088;4.7414;Félines
+45.3088;4.7415;Félines
+45.3089;4.7417;Félines
+45.3165;4.7651;Serrières
+45.3167;4.7650;Serrières
+45.3169;4.7649;Serrières
+45.3194;4.7683;Sablons
+45.3195;4.7683;Sablons
+45.3719;4.7954;Le Péage-de-Roussillon
+45.3720;4.7954;Le Péage-de-Roussillon
+45.3720;4.7955;Le Péage-de-Roussillon
+45.4426;4.4018;Saint-Étienne
+45.5220;4.2167;Bonson
+45.6044;4.0780;Montbrison
+45.6045;4.0777;Montbrison
+45.6046;4.0775;Montbrison
+45.6363;4.1970;Chalain-le-Comtal
+45.7414;4.0071;Boën-sur-Lignon
+45.7415;4.0054;Boën-sur-Lignon
+45.7415;4.0072;Boën-sur-Lignon
+45.7504;4.8320;Lyon
+45.7506;4.8320;Lyon
+45.7508;4.8320;Lyon
+45.7605;4.8627;Lyon
+45.7782;3.0990;Clermont-Ferrand
+45.7848;3.2887;Vertaizon
+45.8146;3.7686;Noirétable
+45.8214;3.3861;Lezoux
+45.8321;2.8525;Pontgibaud
+45.8322;2.8524;Pontgibaud
+45.8428;3.4909;Peschadoires
+45.8509;2.8948;Saint-Ours
+45.8509;2.8951;Saint-Ours
+45.8510;2.8944;Saint-Ours
+45.8588;2.9174;Saint-Ours
+45.8594;3.5046;Thiers
+45.8610;3.5432;Thiers
+45.8646;3.0030;Volvic
+45.8794;3.6948;Chabreloche
+45.8803;2.9972;Volvic
+45.8861;2.9836;Charbonnières-les-Varennes
+45.9259;2.8092;Les Ancizes-Comps
+45.9268;2.8358;Les Ancizes-Comps
+45.9271;2.8360;Les Ancizes-Comps
+45.9273;2.8361;Les Ancizes-Comps
+45.9405;2.8407;Saint-Georges-de-Mons
+45.9836;4.7203;Villefranche-sur-Saône
+45.9966;4.7190;Villefranche-sur-Saône
+45.9967;4.7191;Villefranche-sur-Saône
+45.9968;4.7192;Villefranche-sur-Saône
+46.0207;4.7207;Arnas
+46.0209;4.7206;Arnas
+46.0211;4.7204;Arnas
+46.0244;4.0870;Le Coteau
+46.0245;4.0870;Le Coteau
+46.0246;4.0870;Le Coteau
+46.0293;2.8204;Saint-Gervais-d'Auvergne
+46.0309;2.8111;Saint-Gervais-d'Auvergne
+46.0391;4.0623;Roanne
+46.0632;4.7227;Saint-Georges-de-Reneins
+46.0633;4.7227;Saint-Georges-de-Reneins
+46.0669;4.0820;Roanne
+46.0670;4.0820;Roanne
+46.0910;5.8600;Valserhône
+46.0992;5.8807;Léaz
+46.0992;5.8808;Léaz
+46.1108;5.8255;Valserhône
+46.1122;4.7295;Belleville-en-Beaujolais
+46.1123;4.7296;Belleville-en-Beaujolais
+46.1124;4.7296;Belleville-en-Beaujolais
+46.1148;5.8177;Valserhône
+46.1153;5.8831;Léaz
+46.1154;5.8831;Léaz
+46.1371;5.9032;Collonges
+46.1407;5.6306;Les Neyrolles
+46.1407;5.6307;Les Neyrolles
+46.1431;4.1082;Pouilly-sous-Charlieu
+46.1432;4.1083;Pouilly-sous-Charlieu
+46.1434;4.1083;Pouilly-sous-Charlieu
+46.1436;5.7984;Valserhône
+46.1437;5.7985;Valserhône
+46.1438;5.7986;Valserhône
+46.1519;5.4521;Serrières-sur-Ain
+46.1521;5.6027;Nantua
+46.1522;5.6027;Nantua
+46.1558;5.6023;Nantua
+46.1560;5.6028;Nantua
+46.1562;5.6033;Nantua
+46.1581;5.4200;Hautecourt-Romanèche
+46.1613;2.8202;Saint-Éloy-les-Mines
+46.1670;5.6897;Le Poizat-Lalleyriat
+46.1671;5.6896;Le Poizat-Lalleyriat
+46.1671;5.6897;Le Poizat-Lalleyriat
+46.1696;5.9067;Farges
+46.1697;5.9068;Farges
+46.1698;5.9069;Farges
+46.1713;5.5733;Montréal-la-Cluse
+46.1758;5.5587;Brion
+46.1768;5.7409;Saint-Germain-de-Joux
+46.1775;5.7393;Saint-Germain-de-Joux
+46.1781;5.7378;Saint-Germain-de-Joux
+46.1790;5.3220;Ceyzériat
+46.1790;5.3222;Ceyzériat
+46.1791;5.3218;Ceyzériat
+46.1801;5.9175;Péron
+46.1802;5.9174;Péron
+46.1814;4.7491;Romanèche-Thorins
+46.1816;4.7491;Romanèche-Thorins
+46.1818;4.7492;Romanèche-Thorins
+46.1838;5.5775;Montréal-la-Cluse
+46.1843;5.5773;Montréal-la-Cluse
+46.1844;5.5326;Nurieux-Volognat
+46.1848;5.5771;Montréal-la-Cluse
+46.1875;5.9295;Péron
+46.1876;5.9297;Péron
+46.1877;5.9299;Péron
+46.1945;5.3986;Villereversure
+46.1994;5.2155;Bourg-en-Bresse
+46.2030;4.0808;Iguerande
+46.2031;4.0808;Iguerande
+46.2032;4.0808;Iguerande
+46.2067;5.9611;Saint-Jean-de-Gonville
+46.2071;5.9615;Saint-Jean-de-Gonville
+46.2074;5.9619;Saint-Jean-de-Gonville
+46.2093;5.6104;Martignat
+46.2094;5.6104;Martignat
+46.2108;4.7733;La Chapelle-de-Guinchay
+46.2112;4.7736;La Chapelle-de-Guinchay
+46.2115;4.7738;La Chapelle-de-Guinchay
+46.2264;5.9926;Thoiry
+46.2268;5.9930;Thoiry
+46.2268;5.9940;Thoiry
+46.2270;5.9925;Thoiry
+46.2360;5.9802;Thoiry
+46.2361;5.9802;Thoiry
+46.2408;6.0293;Saint-Genis-Pouilly
+46.2409;6.0292;Saint-Genis-Pouilly
+46.2424;5.6295;Bellignat
+46.2425;5.6298;Bellignat
+46.2426;5.6301;Bellignat
+46.2444;5.9836;Thoiry
+46.2444;5.9840;Thoiry
+46.2445;5.9843;Thoiry
+46.2452;6.0233;Saint-Genis-Pouilly
+46.2452;6.0234;Saint-Genis-Pouilly
+46.2459;4.7870;Crêches-sur-Saône
+46.2462;4.7871;Crêches-sur-Saône
+46.2465;4.7872;Crêches-sur-Saône
+46.2487;5.6331;Bellignat
+46.2488;5.6331;Bellignat
+46.2495;5.6331;Bellignat
+46.2508;5.6332;Bellignat
+46.2526;5.9992;Sergy
+46.2526;5.9993;Sergy
+46.2544;6.0271;Saint-Genis-Pouilly
+46.2545;6.0809;Prévessin-Moëns
+46.2545;6.0810;Prévessin-Moëns
+46.2546;6.0271;Saint-Genis-Pouilly
+46.2546;6.0810;Prévessin-Moëns
+46.2548;6.0272;Saint-Genis-Pouilly
+46.2558;6.1083;Ferney-Voltaire
+46.2594;5.6533;Oyonnax
+46.2625;6.1157;Ferney-Voltaire
+46.2636;6.0306;Saint-Genis-Pouilly
+46.2637;6.0307;Saint-Genis-Pouilly
+46.2771;4.0325;Marcigny
+46.2822;6.0385;Chevry
+46.2822;6.0386;Chevry
+46.2827;4.7792;Mâcon
+46.3109;6.0493;Échenevex
+46.3112;6.0493;Échenevex
+46.3115;6.0493;Échenevex
+46.3186;5.6597;Dortan
+46.3187;5.6597;Dortan
+46.3261;6.0552;Gex
+46.3262;6.0552;Gex
+46.3264;6.0552;Gex
+46.3329;6.0598;Gex
+46.3329;6.0599;Gex
+46.3330;6.0597;Gex
+46.3380;6.0731;Gex
+46.3380;6.0733;Gex
+46.3380;6.0734;Gex
+46.3536;6.1372;Divonne-les-Bains
+46.3568;5.7652;Chassal-Molinges
+46.3569;5.7653;Chassal-Molinges
+46.3570;5.7654;Chassal-Molinges
+46.3892;5.8602;Saint-Claude
+46.4475;4.1139;Paray-le-Monial
+46.4475;4.1140;Paray-le-Monial
+46.7590;4.4817;Montchanin
+46.7649;4.4992;Écuisses

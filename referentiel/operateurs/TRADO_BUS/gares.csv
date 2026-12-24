@@ -1,0 +1,28 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNTRADO_BUS-jdf-stop-11164;arret_car;Třebíč (Hotel Atom);Třebíč (Hotel Atom);Třebíč (Hotel Atom);;;49.218765;15.890497;CZ;Europe/Prague;Q270704;;Trado-Bus;gtfs;;;;;jdf:stop:11164;Třebíč (Hotel Atom)
+TNTRADO_BUS-jdf-stop-12999;arret_car;Nové Sady;Nové Sady;Nové Sady;;;49.2909;16.192808;CZ;Europe/Prague;Q72385;;Trado-Bus;gtfs;;;;;jdf:stop:12999;Nové Sady
+TNTRADO_BUS-jdf-stop-14849;arret_car;Okříšky (aut.nádr.);Okříšky (aut.nádr.);Okříšky (aut.nádr.);;;49.245484;15.767709;CZ;Europe/Prague;Q2703812;;Trado-Bus;gtfs;;;;;jdf:stop:14849;Okříšky (aut.nádr.)
+TNTRADO_BUS-jdf-stop-16316;arret_car;Jihlava (aut.nádr.);Jihlava (aut.nádr.);Jihlava (aut.nádr.);;;49.39955;15.581382;CZ;Europe/Prague;Q183111;;Trado-Bus;gtfs;;;;;jdf:stop:16316;Jihlava (aut.nádr.)
+TNTRADO_BUS-jdf-stop-16661;arret_car;Brtnice (nám.);Brtnice (nám.);Brtnice (nám.);;;49.304676;15.677833;CZ;Europe/Prague;Q950352;;Trado-Bus;gtfs;;;;;jdf:stop:16661;Brtnice (nám.)
+TNTRADO_BUS-jdf-stop-17327;arret_car;Lavičky (rozc.);Lavičky (rozc.);Lavičky (rozc.);;;49.372458;15.961518;CZ;Europe/Prague;Q1808985;;Trado-Bus;gtfs;;;;;jdf:stop:17327;Lavičky (rozc.)
+TNTRADO_BUS-jdf-stop-23047;arret_car;Záblatí (rozc.Jáchymov);Záblatí (rozc.Jáchymov);Záblatí (rozc.Jáchymov);;;49.304687;16.161397;CZ;Europe/Prague;Q94201;;Trado-Bus;gtfs;;;;;jdf:stop:23047;Záblatí (rozc.Jáchymov)
+TNTRADO_BUS-jdf-stop-25976;arret_car;Praha (ÚAN Florenc);Praha (ÚAN Florenc);Praha (ÚAN Florenc);;;50.089428;14.440806;CZ;Europe/Prague;Q1085;;Trado-Bus;gtfs;;;;;jdf:stop:25976;Praha (ÚAN Florenc)
+TNTRADO_BUS-jdf-stop-27903;arret_car;Brno (ÚAN Zvonařka);Brno (ÚAN Zvonařka);Brno (ÚAN Zvonařka);;;49.185562;16.616701;CZ;Europe/Prague;Q14960;;Trado-Bus;gtfs;;;;;jdf:stop:27903;Brno (ÚAN Zvonařka)
+TNTRADO_BUS-jdf-stop-32325;arret_car;Stránecká Zhoř;Stránecká Zhoř;Stránecká Zhoř;;;49.380392;15.926944;CZ;Europe/Prague;Q94537;;Trado-Bus;gtfs;;;;;jdf:stop:32325;Stránecká Zhoř
+TNTRADO_BUS-jdf-stop-33190;arret_car;Jabloňov;Jabloňov;Jabloňov;;;49.326461;16.090879;CZ;Europe/Prague;Q72381;;Trado-Bus;gtfs;;;;;jdf:stop:33190;Jabloňov
+TNTRADO_BUS-jdf-stop-34073;arret_car;Humpolec (Poliklinika);Humpolec (Poliklinika);Humpolec (Poliklinika);;;49.538107;15.356406;CZ;Europe/Prague;Q1000060;;Trado-Bus;gtfs;;;;;jdf:stop:34073;Humpolec (Poliklinika)
+TNTRADO_BUS-jdf-stop-34600;arret_car;Ruda;Ruda;Ruda;;;49.324147;16.120282;CZ;Europe/Prague;Q1696272;;Trado-Bus;gtfs;;;;;jdf:stop:34600;Ruda
+TNTRADO_BUS-jdf-stop-34601;arret_car;Velké Meziříčí (U Kozů);Velké Meziříčí (U Kozů);Velké Meziříčí (U Kozů);;;49.350325;16.022211;CZ;Europe/Prague;Q703158;;Trado-Bus;gtfs;;;;;jdf:stop:34601;Velké Meziříčí (U Kozů)
+TNTRADO_BUS-jdf-stop-35263;arret_car;Loket (u dálnice);Loket (u dálnice);Loket (u dálnice);;;49.65874;15.123858;CZ;Europe/Prague;Q1868578;;Trado-Bus;gtfs;;;;;jdf:stop:35263;Loket (u dálnice)
+TNTRADO_BUS-jdf-stop-36036;arret_car;Ruda (Křeptov);Ruda (Křeptov);Ruda (Křeptov);;;49.318539;16.139048;CZ;Europe/Prague;Q1696272;;Trado-Bus;gtfs;;;;;jdf:stop:36036;Ruda (Křeptov)
+TNTRADO_BUS-jdf-stop-36240;arret_car;Velká Bíteš (nám.);Velká Bíteš (nám.);Velká Bíteš (nám.);;;49.288377;16.226798;CZ;Europe/Prague;Q158429;;Trado-Bus;gtfs;;;;;jdf:stop:36240;Velká Bíteš (nám.)
+TNTRADO_BUS-jdf-stop-4015;arret_car;Humpolec (aut.nádr.);Humpolec (aut.nádr.);Humpolec (aut.nádr.);;;49.539953;15.345444;CZ;Europe/Prague;Q1000060;;Trado-Bus;gtfs;;;;;jdf:stop:4015;Humpolec (aut.nádr.)
+TNTRADO_BUS-jdf-stop-4735;arret_car;Kozlov (rozc.);Kozlov (rozc.);Kozlov (rozc.);;;49.398383;15.700167;CZ;Europe/Prague;Q788160;;Trado-Bus;gtfs;;;;;jdf:stop:4735;Kozlov (rozc.)
+TNTRADO_BUS-jdf-stop-5742;arret_car;Vysoké Studnice;Vysoké Studnice;Vysoké Studnice;;;49.394148;15.730256;CZ;Europe/Prague;Q284356;;Trado-Bus;gtfs;;;;;jdf:stop:5742;Vysoké Studnice
+TNTRADO_BUS-jdf-stop-6269;arret_car;Kamenice (Řehořov);Kamenice (Řehořov);Kamenice (Řehořov);;;49.396235;15.787378;CZ;Europe/Prague;Q2154120;;Trado-Bus;gtfs;;;;;jdf:stop:6269;Kamenice (Řehořov)
+TNTRADO_BUS-jdf-stop-673;arret_car;Věžnice (rozc.Kamenice);Věžnice (rozc.Kamenice);Věžnice (rozc.Kamenice);;;49.39713;15.765357;CZ;Europe/Prague;Q284350;;Trado-Bus;gtfs;;;;;jdf:stop:673;Věžnice (rozc.Kamenice)
+TNTRADO_BUS-jdf-stop-7126;arret_car;Meziříčko (rozc.);Meziříčko (rozc.);Meziříčko (rozc.);;;49.400436;15.847072;CZ;Europe/Prague;Q72577;;Trado-Bus;gtfs;;;;;jdf:stop:7126;Meziříčko (rozc.)
+TNTRADO_BUS-jdf-stop-7158;arret_car;Měřín (Pustina);Měřín (Pustina);Měřín (Pustina);;;49.387204;15.902757;CZ;Europe/Prague;Q1959531;;Trado-Bus;gtfs;;;;;jdf:stop:7158;Měřín (Pustina)
+TNTRADO_BUS-jdf-stop-7312;arret_car;Velká Bíteš (Bezděkov);Velká Bíteš (Bezděkov);Velká Bíteš (Bezděkov);;;49.29965;16.17288;CZ;Europe/Prague;Q158429;;Trado-Bus;gtfs;;;;;jdf:stop:7312;Velká Bíteš (Bezděkov)
+TNTRADO_BUS-jdf-stop-7746;arret_car;Přibyslavice;Přibyslavice;Přibyslavice;;;49.278603;16.260035;CZ;Europe/Prague;Q2002869;;Trado-Bus;gtfs;;;;;jdf:stop:7746;Přibyslavice
+TNTRADO_BUS-jdf-stop-9798;arret_car;Měřín (nám.);Měřín (nám.);Měřín (nám.);;;49.392621;15.883823;CZ;Europe/Prague;Q1959531;;Trado-Bus;gtfs;;;;;jdf:stop:9798;Měřín (nám.)

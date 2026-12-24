@@ -41,7 +41,13 @@ opérateur simplement téléchargé depuis son `gtfs_url`. `python pipeline/gtfs
 | GTFS · Allemagne (DB) | `germany` | DB, DB_REGIO |
 | GTFS · Italie (Trenitalia + Italo) | `trenitalia` | TRENITALIA, ITALO |
 | GTFS · FlixTrain | `flixtrain` | FLIXTRAIN |
-| GTFS · FlixBus | `flixbus` | FLIXBUS (cars ; arrêts de type `arret_car`, empruntés par l'API seulement avec `include_bus=1` ; désactivé tant que l'API Europe est sur la VM de 1 Go) |
+| GTFS · FlixBus | `flixbus` | FLIXBUS (cars ; arrêts de type `arret_car`, empruntés par l'API seulement avec `include_bus=1`) |
+| GTFS · PACO (cars) | `paco` | PACO (cars en France, GTFS officiel transport.data.gouv.fr ; arrêts `arret_car`, empruntés par l'API seulement avec `include_bus=1`) |
+| GTFS · ALSA (cars) | `alsa` | ALSA (cars longue distance en Espagne, GTFS officiel du NAP espagnol, clé `OUIGO_ES_API_KEY` ; trajets de plus de 100 km seulement, arrêts `arret_car`, empruntés par l'API seulement avec `include_bus=1`) |
+| GTFS · Cars express régionaux | `cars_regionaux` | ZOU ! Express (Région Sud) et Cars Région Express (Auvergne-Rhône-Alpes), GTFS officiels transport.data.gouv.fr ; arrêts `arret_car` nommés « Commune (arrêt) », empruntés par l'API seulement avec `include_bus=1` |
+| GTFS · Cars britanniques | `uk_coach` | National Express, Scottish Citylink et Ember, extraits du GTFS national du Bus Open Data Service (DfT, Open Government Licence, ~2 Go lu par morceaux) ; arrêts `arret_car` nommés « Localité (arrêt) » (NaPTAN), empruntés par l'API seulement avec `include_bus=1` |
+| GTFS · Cars Irlande, Estonie, Scandinavie, Slovénie | `cars_europe` | Bus Éireann, Aircoach, Irish Citylink, Dublin Coach, JJ Kavanagh, Wexford Bus (NTA, CC BY 4.0), Lux Express, GoBus, Estonian Lines (registre estonien), NOR-WAY, Vy Buss, Vy Bus4You (Entur, NLOD), Arriva, Nomago, AP Murska Sobota (DUJPP, CC BY-SA 4.0), Y-Buss, Masexpressen, Bergkvara, Västervik Express, Silverlinjen, Kombardo, Härjedalingen (Trafiklab, CC0), Cotral, ARST, cars de Calabre (sources officielles), Galeb, Livno-Bus ; **non officiels** : RegioJet, BusLine, Arriva, United Buses, Trado-Bus (Oběhy, CC BY 4.0), SAD Prešov, Humenné, Zvolen, Arriva Michalovce (transiq, licence non précisée), PlusBus (files.girlc.at, CC0) ; cars de plus de 60 km, tracés routiers officiels ; arrêts `arret_car`, empruntés par l'API seulement avec `include_bus=1` |
+| GTFS · Cars des régions françaises | `cars_regions` | BreizhGo, Aléop, NOMAD, Rémi, Mobigo, liO, Fluo, ZOU ! Proximité, Auvergne-Rhône-Alpes, Nouvelle-Aquitaine, Hauts-de-France, Guingamp-Paimpol Mobilité (Bréhat), Transaltitude (ski, Isère), Via Strada (Corse) : GTFS officiels transport.data.gouv.fr ; cars de plus de 15 km (5 km vers un port), sans scolaire ni transport à la demande, un arrêt par commune ; arrêts `arret_car`, empruntés par l'API seulement avec `include_bus=1` |
 | GTFS · Pays-Bas (NS) | `netherlands` | NS |
 | GTFS · Italie (Trenord) | `trenord` | TRENORD |
 | GTFS · Pologne (PKP Intercity, PolRegio...) | `poland` | PKP (désactivé : référentiel des gares à construire) |
@@ -51,9 +57,13 @@ opérateur simplement téléchargé depuis son `gtfs_url`. `python pipeline/gtfs
 | GTFS · Slovénie (SŽ) | `slovenia` | SZ (GTFS national DUJPP, agence SŽ seule ; désactivé : référentiel des gares à construire) |
 | GTFS · Danemark (DSB, Öresundståg, Snälltåget) | `denmark` | DSB (GTFS national Rejseplanen, trains seuls ; Öresundståg et Snälltåget en opérateurs SKANETRAFIKEN et SNALLTAGET) |
 | GTFS · Pays baltes (LTG Link, Vivi, Elron) | `baltics` | LTG_LINK, VIVI, ELRON (Lituanie, Lettonie, Estonie) |
+| GTFS · Luxembourg (CFL) | `luxembourg` | CFL (GTFS national data.public.lu, trains CFL seuls) |
+| GTFS · Finlande (VR) | `finland` | VR (GTFS Fintraffic / Digitraffic, sans les trains de banlieue) |
+| GTFS · Roumanie (CFR Călători et privés) | `romania` | CFR (horaires XML officiels de data.gov.ro convertis ; compagnies privées en opérateurs à part) |
 | GTFS · Irlande (Irish Rail, Enterprise) | `ireland` | IRISH_RAIL (désactivé : référentiel des gares à construire) |
 | GTFS · Irlande du Nord (NI Railways) | `northern_ireland` | NI_RAILWAYS (TransXChange converti ; désactivé : référentiel des gares à construire) |
 | GTFS · Ferries (Brittany Ferries, Transmanche) | `ferries` | BRITTANY_FERRIES, TRANSMANCHE, IRISH_FERRIES |
+| GTFS · Ferries Europe (Corse, îles, Écosse, Scandinavie, Pays-Bas) | `ferries_europe` | CORSICA_LINEA, YEU_CONTINENT, ILES_BRETAGNE, GIRONDE_FERRIES, TS_LAEVAD, FJORD_LINE, NORDLAND, MOLSLINJEN, SAMSO_REDERI, AEROFAERGERNE, LAESOEFAERGEN, CALMAC, NORTHLINK, PENTLAND_FERRIES, DOEKSEN, TESO, WAGENBORG, WESTERSCHELDE_FERRY ; CORSICA_FERRIES désactivé (fichier officiel défectueux) |
 
 ## Contrôles (fiabilité)
 

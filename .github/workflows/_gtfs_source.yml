@@ -51,9 +51,10 @@ jobs:
         # chaque secret n'est transmis qu'à la source qui en a besoin
         NR_EMAIL: ${{ inputs.source == 'uk' && secrets.NR_EMAIL || '' }}
         NR_PASSWORD: ${{ inputs.source == 'uk' && secrets.NR_PASSWORD || '' }}
-        OUIGO_ES_API_KEY: ${{ inputs.source == 'ouigo_es' && secrets.OUIGO_ES_API_KEY || '' }}
+        # même compte NAP espagnol pour Ouigo España et ALSA
+        OUIGO_ES_API_KEY: ${{ (inputs.source == 'ouigo_es' || inputs.source == 'alsa') && secrets.OUIGO_ES_API_KEY || '' }}
         TRANSITLAND_API_KEY: ${{ inputs.source == 'austria' && secrets.TRANSITLAND_API_KEY || '' }}
-        TRAFIKLAB_KEY: ${{ inputs.source == 'sweden' && secrets.TRAFIKLAB_KEY || '' }}
+        TRAFIKLAB_KEY: ${{ (inputs.source == 'sweden' || inputs.source == 'cars_europe') && secrets.TRAFIKLAB_KEY || '' }}
       run: python pipeline/gtfs_source.py preparer "${{ inputs.source }}" ${{ inputs.forcer && '--forcer' || '' }}
 
     # Aussi après un échec partiel (ex. Italo refusé, Trenitalia valide) : ce qui est valide est publié.

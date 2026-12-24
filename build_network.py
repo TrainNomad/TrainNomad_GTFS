@@ -50,6 +50,7 @@ OUT_GZ = OUT_BIN + ".gz"
 REPORT_PATH = os.path.join(BASE_DIR, "harmonization_report.json")
 
 FORMAT_VERSION = 1
+BORDER_JOIN_TZ_MAX_MIN = 45 # ... frontière avec changement d'heure (Hongrie - Roumanie : 20 à 40 minutes à Lőkösháza)
 BORDER_JOIN_MAX_MIN = 15    # train coupé entre deux flux : arrêt à la frontière (changement de locomotive...)
 OVERLAP_JOIN_TOL_MIN = 3     # train publié en morceaux qui se chevauchent : mêmes gares à 3 minutes près
 OVERLAP_JOIN_MIN_STOPS = 2   # ... sur au moins deux gares consécutives
@@ -83,7 +84,11 @@ NO_DROPOFF = 2
 # Les numéros sont comparés sur leurs chiffres : "EC 163" (flux suisse et autrichien) = "163" (flux néerlandais).
 # Serbie, Monténégro : Bar - Belgrade publié par Srbija Voz et ŽPCG sous le même numéro ; Subotica - Szeged par MÁV.
 DEDUP_AGAINST_EARLIER = {"SNCB", "NS", "TRENORD", "OBB", "CD", "PKP", "ZSSK", "MAV", "HZPP", "SRBIJAVOZ", "ZPCG",
-                         "SZ"}
+                         "SZ", "CFL", "CFR"}
+# Roumanie : trains de Budapest et Vienne publiés en entier par MÁV, à l'heure de Budapest. Même numéro, mêmes gares,
+# horaires égaux au décalage des fuseaux près (à TZ_TIME_TOLERANCE minutes, TZ_MISSING_STOPS arrêts absents au plus).
+TZ_TIME_TOLERANCE = 10
+TZ_MISSING_STOPS = 3
 # Flux sans numéro de train (Allemagne) : même dédoublonnage, mais en comparant gares et horaires
 # (à TIME_TOLERANCE minutes près). Le numéro du trajet déjà connu est repris.
 DEDUP_BY_TIMES = {"DB", "DB_REGIO", "FLIXTRAIN", "SJ"}
@@ -115,6 +120,22 @@ SNCF_TYPES = {
     "Navette": "SNCF Navette",
     "Train": "SNCF Train",
 }
+
+# TER : marque de la région de la ligne ("SNCF TER NOMAD"), d'après la région de ses gares
+# (referentiel/regions_ter.csv, referentiel/build_regions_ter.py). L'Île-de-France ne compte pas (Paris - Caen :
+# Normandie). Ligne sans région nette (Lyon - Marseille, Valence - Briançon...) : « SNCF TER » sans marque.
+TER_MARQUES = {
+    "NOR": "NOMAD", "BRE": "BreizhGo", "PDL": "Aléop", "CVL": "Rémi", "NAQ": "Nouvelle-Aquitaine", "OCC": "liO",
+    "PAC": "ZOU!", "ARA": "Auvergne-Rhône-Alpes", "BFC": "Mobigo", "GES": "Fluo", "HDF": "Hauts-de-France",
+}
+TER_PART_MIN = 0.65         # part des arrêts de la ligne dans une même région
+TER_VOISINE_MAX_KM = 40     # arrêt de car sans gare : région de la gare la plus proche
+# Rennes - Nantes, publié par les deux régions : par Vitré, Laval et Angers c'est Aléop, en direct par Redon et
+# Guipry c'est BreizhGo. (gares desservies, marque), la première règle qui convient l'emporte.
+TER_LIAISONS = [
+    ({"87471003", "87481002", "87478404"}, "Aléop"),    # Rennes, Nantes, Laval
+    ({"87471003", "87481002"}, "BreizhGo"),             # Rennes, Nantes
+]
 
 RENFE_TYPES = {
     "AVE": "Renfe AVE",
@@ -327,6 +348,12 @@ SK_AGENCY_OPERATOR = {
 }
 # Flux hongrois (HUNGARY/ingest_hu_gtfs.py) : MÁV reste dans le flux MAV
 HU_AGENCY_OPERATOR = {"GYSEV Zrt.": "GYSEV"}
+# Flux roumain (ROMANIA/ingest_ro_xml.py) : CFR Călători reste dans le flux CFR, chaque compagnie privée vend ses billets
+RO_AGENCY_OPERATOR = {
+    "Regio Călători": "REGIO_CALATORI", "Transferoviar Călători": "TRANSFEROVIAR",
+    "InterRegional Călători": "INTERREGIONAL", "Softrans": "SOFTRANS",
+    "Astra Trans Carpatic": "ASTRA_TRANS_CARPATIC", "Ferotrafic": "FEROTRAFIC",
+}
 # Flux danois (DENMARK/ingest_dk_gtfs.py) : les trains suédois qui y passent vendent leurs propres billets
 DK_AGENCY_OPERATOR = {"Skånetrafiken": "SKANETRAFIKEN", "Snälltåget AB": "SNALLTAGET"}
 # Flux norvégien (NORWAY/ingest_no_gtfs.py) : Vy reste dans le flux VY
@@ -342,7 +369,7 @@ SE_AGENCY_OPERATOR = {
     "Östgötatrafiken": "OSTGOTATRAFIKEN", "X-trafik": "X_TRAFIK", "Inlandsbanan": "INLANDSBANAN",
 }
 AGENCY_OPERATOR = {"DB": DE_AGENCY_OPERATOR, "DB_REGIO": DE_AGENCY_OPERATOR, "CD": CZ_AGENCY_OPERATOR,
-                   "PKP": PL_AGENCY_OPERATOR, "ZSSK": SK_AGENCY_OPERATOR, "MAV": HU_AGENCY_OPERATOR,
+                   "PKP": PL_AGENCY_OPERATOR, "ZSSK": SK_AGENCY_OPERATOR, "MAV": HU_AGENCY_OPERATOR, "CFR": RO_AGENCY_OPERATOR,
                    "DSB": DK_AGENCY_OPERATOR, "VY": NO_AGENCY_OPERATOR,
                    "SJ": SE_AGENCY_OPERATOR}
 # Opérateurs sans GTFS propre, ajoutés au réseau dès qu'un de leurs trains y entre (nom affiché par l'API)
@@ -356,6 +383,9 @@ EXTRA_OPERATORS = {
     "KOLEJE_DOLNOSLASKIE": "Koleje Dolnośląskie", "KOLEJE_WIELKOPOLSKIE": "Koleje Wielkopolskie",
     "KOLEJE_MALOPOLSKIE": "Koleje Małopolskie", "LKA": "ŁKA", "ARRIVA_PL": "Arriva",
     "GYSEV": "GYSEV",
+    "REGIO_CALATORI": "Regio Călători", "TRANSFEROVIAR": "Transferoviar Călători",
+    "INTERREGIONAL": "InterRegional Călători", "SOFTRANS": "Softrans",
+    "ASTRA_TRANS_CARPATIC": "Astra Trans Carpatic", "FEROTRAFIC": "Ferotrafic",
     "SKANETRAFIKEN": "Skånetrafiken", "SNALLTAGET": "Snälltåget",
     "SJ_NORD": "SJ Nord", "GO_AHEAD_NORGE": "Go-Ahead Norge", "FLYTOGET": "Flytoget",
     "VR_SNABBTAG": "VR Snabbtåg", "MALARTAG": "Mälartåg", "VASTTRAFIK": "Västtrafik", "NORRTAG": "Norrtåg",
@@ -462,13 +492,99 @@ IE_TYPES = {"Enterprise": "Enterprise", "InterCity": "Irish Rail InterCity", "Co
 # Ferries entre les îles Britanniques et le continent (FERRIES/ingest_ferries.py) : type affiché par compagnie.
 # Les passagers à pied doivent être enregistrés avant le départ (environ 45 minutes chez Brittany Ferries et
 # DFDS) : comme l'enregistrement Eurostar, le moteur ne propose pas d'arriver au port après.
+# cars longue distance britanniques (UK_COACH/ingest_uk_coach.py) : opérateur -> type affiché
+UK_COACH_TYPES = {"NATIONAL_EXPRESS": "National Express", "SCOTTISH_CITYLINK": "Scottish Citylink", "EMBER": "Ember"}
+# cars longue distance irlandais, estoniens, norvégiens, suédois, slovènes (CARS_EUROPE/ingest_cars_europe.py)
+EUROPE_COACH_TYPES = {
+    "BUS_EIREANN": "Bus Éireann",
+    "AIRCOACH": "Aircoach",
+    "IRISH_CITYLINK": "Irish Citylink",
+    "DUBLIN_COACH": "Dublin Coach",
+    "JJ_KAVANAGH": "JJ Kavanagh",
+    "WEXFORD_BUS": "Wexford Bus",
+    "LUX_EXPRESS": "Lux Express",
+    "GOBUS": "GoBus",
+    "ESTONIAN_LINES": "Estonian Lines",
+    "NOR_WAY": "NOR-WAY",
+    "VY_BUSS": "Vy Buss",
+    "VY_BUS4YOU": "Vy Bus4You",
+    "ARRIVA_SI": "Arriva Slovenija",
+    "NOMAGO": "Nomago",
+    "APMS": "AP Murska Sobota",
+    "Y_BUSS": "Y-Buss",
+    "MASEXPRESSEN": "Masexpressen",
+    "BERGKVARA": "Bergkvara",
+    "VASTERVIK_EXPRESS": "Västervik Express",
+    "SILVERLINJEN": "Silverlinjen",
+    "KOMBARDO": "Kombardo Expressen",
+    "HARJEDALINGEN": "Härjedalingen",
+    "COTRAL": "Cotral",
+    "ARST_CAR": "ARST Car",
+    "CALABRIA_CAR": "Cars Calabre",
+    "GALEB": "Galeb",
+    "LIVNOBUS": "Livno-Bus",
+    "REGIOJET_CAR": "RegioJet Bus",
+    "BUSLINE_CZ": "BusLine",
+    "ARRIVA_CZ_CAR": "Arriva Bus",
+    "UNITED_BUSES": "United Buses",
+    "TRADO_BUS": "Trado-Bus",
+    "SAD_PRESOV": "SAD Prešov",
+    "SAD_HUMENNE": "SAD Humenné",
+    "SAD_ZVOLEN": "SAD Zvolen",
+    "ARRIVA_MICHALOVCE": "Arriva Michalovce",
+    "PLUSBUS": "PlusBus",
+}
+
+# cars interurbains des régions françaises (CARS_REGIONS/ingest_cars_regions.py)
+REGION_COACH_TYPES = {
+    "BREIZHGO_CAR": "BreizhGo Car",
+    "ALEOP_CAR": "Aléop Car",
+    "NOMAD_CAR": "NOMAD Car",
+    "REMI_CAR": "Rémi Car",
+    "MOBIGO_CAR": "Mobigo Car",
+    "LIO_CAR": "liO Car",
+    "FLUO_CAR": "Fluo Car",
+    "ZOU_PROXIMITE": "ZOU! Proximité",
+    "ARA_CAR": "Cars Région Auvergne-Rhône-Alpes",
+    "NAQ_CAR": "Cars Région Nouvelle-Aquitaine",
+    "HDF_CAR": "Cars Hauts-de-France",
+    "GUINGAMP_PAIMPOL": "Guingamp-Paimpol Mobilité",
+    "CORSE_CAR": "Via Strada",
+}
+
 FERRY_TYPES = {"BRITTANY_FERRIES": "Brittany Ferries", "TRANSMANCHE": "DFDS", "IRISH_FERRIES": "Irish Ferries"}
 FERRY_CHECKIN_MIN = 45
+# Ferries d'Europe (FERRIES_EUROPE/ingest_ferries_europe.py) : opérateur -> (type affiché, minutes à quai avant le
+# départ). Valeurs prudentes choisies par TrainNomad, aucun flux ne les publie : 45 pour les grands navires, 5 à 15
+# pour les traversées courtes où l'on monte à pied.
+EUROPE_FERRIES = {
+    "CORSICA_LINEA": ("Corsica Linea", 45),
+    "CORSICA_FERRIES": ("Corsica Ferries", 45),
+    "YEU_CONTINENT": ("Yeu-Continent", 15),
+    "ILES_BRETAGNE": ("Bateau îles bretonnes", 15),
+    "GIRONDE_FERRIES": ("Bac de la Gironde", 10),
+    "TS_LAEVAD": ("TS Laevad", 10),
+    "FJORD_LINE": ("Fjord Line", 45),
+    "NORDLAND": ("Nordland (bateau)", 10),
+    "MOLSLINJEN": ("Molslinjen", 15),
+    "SAMSO_REDERI": ("Samsø Rederi", 10),
+    "AEROFAERGERNE": ("Ærøfærgerne", 10),
+    "LAESOEFAERGEN": ("Læsøfærgen", 10),
+    "CALMAC": ("Caledonian MacBrayne", 10),
+    "NORTHLINK": ("NorthLink Ferries", 45),
+    "PENTLAND_FERRIES": ("Pentland Ferries", 30),
+    "DOEKSEN": ("Rederij Doeksen", 10),
+    "TESO": ("TESO", 5),
+    "WAGENBORG": ("Wagenborg", 10),
+    "WESTERSCHELDE_FERRY": ("Westerschelde Ferry", 5),
+}
+# saisonniers, comme Brittany Ferries : jamais prolongés au-delà de l'horaire publié
+PROLONGER_EXCLUS |= set(EUROPE_FERRIES)
 
 # type d'arrêt (colonne « type » du référentiel) -> section stop.kind de network.bin ; le serveur l'expose
-# (« kind »: "port") pour que le front affiche un bateau au lieu d'un train. 0 = gare, et tout arrêt hors
-# référentiel. Section facultative pour le serveur : un network.bin plus ancien se charge sans.
-STOP_KINDS = {"port": 1}
+# (« kind »: "port", "bus") pour que le front affiche un bateau ou un bus au lieu d'un train. 0 = gare, et tout
+# arrêt hors référentiel. Section facultative pour le serveur : un network.bin plus ancien se charge sans.
+STOP_KINDS = {"port": 1, "arret_car": 2}
 
 # route_short_name du GTFS SNCB/NMBS (Belgique) -> type affiché
 # (catégories normalisées par SNCB/ingest_sncb_gtfs.py ; S1..S64 sont regroupés sous "S")
@@ -765,8 +881,8 @@ class StationRef:
                             rid = self.by_uic.get(m.group(0))
                             if rid:
                                 break
-        elif op == "OUIGO_ES":
-            # Ouigo Espagne : mêmes gares que Renfe
+        elif op in ("OUIGO_ES", "IRYO"):
+            # Ouigo Espagne, Iryo : mêmes gares que Renfe
             rid = self.by_renfe.get(stop_id) or self.by_uic.get("71" + stop_id.zfill(5))
         elif op == "SWISS":
             # Suisse : stop_id = UIC codes (85xxxxx)
@@ -800,11 +916,13 @@ class StationRef:
             m = re.fullmatch(r"0*(\d{7})", stop_id or "")
             if m:
                 rid = self.by_uic.get(m.group(1))
-        elif op in ("LTG_LINK", "VIVI", "ELRON"):
-            # pays baltes : aucun UIC dans les flux (Lettonie : "atd-1018395", qui n'est pas un UIC) ; gares
+        elif op in ("LTG_LINK", "VIVI", "ELRON", "CFL", "VR"):
+            # Luxembourg : stop_id national à 12 chiffres ("000200405060"), pas un UIC ; Finlande : code court de la
+            # gare ("HKI" = Helsinki). Pays baltes : aucun UIC dans les flux (Lettonie : "atd-1018395", qui n'est pas un UIC) ; gares
             # rapprochées seulement par codes.csv (referentiel/build_gares_ltg_link.py, _vivi.py, _elron.py)
             rid = None
-        elif op in ("SRBIJAVOZ", "BDZ", "MZT"):
+        elif op in ("SRBIJAVOZ", "BDZ", "MZT", "CFR"):
+            # Roumanie : UIC à 7 chiffres (5310017 = București Nord), "RO-936" pour une gare étrangère
             # Serbie et Bulgarie : stop_id = UIC à 7 chiffres (7216001 = Beograd Centar, 52xxxxx en Bulgarie, 53xxxxx
             # pour Bucarest) ; Macédoine du Nord : UIC dans stop_code quand il existe (6500001 = Skopje). Sinon
             # codes.csv (referentiel/build_gares_srbijavoz.py, _bdz.py, _mzt.py)
@@ -813,6 +931,14 @@ class StationRef:
         elif op in ("VY", "SJ"):
             # Norvège (stop_id NSR:StopPlace) et Suède (stop_id national) : aucun UIC ; gares rapprochées seulement
             # par codes.csv (referentiel/build_gares_vy.py, _sj.py)
+            rid = None
+        elif op in ("FLIXBUS", "PACO", "ALSA", "ZOU_EXPRESS", "CARS_REGION_EXPRESS", "NATIONAL_EXPRESS", "SCOTTISH_CITYLINK", "EMBER") or op in EUROPE_COACH_TYPES or op in REGION_COACH_TYPES:
+            # arrêts de bus (stop_id = UUID Flix, identifiant hexadécimal PACO, 16 chiffres ALSA : jamais un UIC) :
+            # rapprochés seulement par codes.csv (referentiel/build_gares_flixbus.py, _paco.py, _alsa.py), jamais à la gare voisine
+            rid = None
+        elif op in EUROPE_FERRIES:
+            # ports (identifiants propres à chaque flux, jamais un UIC) : codes.csv seulement
+            # (referentiel/build_gares_ferries_europe.py)
             rid = None
         elif op in ("ZPCG", "HELLENIC_TRAIN"):
             # Monténégro (stop_id internes) et Grèce (stop_id « GR_LARISSA », GREECE/gares.csv) : aucun UIC ;
@@ -1322,12 +1448,18 @@ class NetworkBuilder:
         ends = np.concatenate([bounds, [len(trip_ids)]])
 
         earlier = defaultdict(list)    # numéro -> trajets des flux précédents
+        abroad = defaultdict(list)     # numéro -> (trajet, décalage en minutes) des flux d'un autre fuseau
         at_stop = defaultdict(list)    # gare -> (trajet, rang) des flux précédents (flux sans numéro)
         if op_id in DEDUP_AGAINST_EARLIER | DEDUP_BY_TIMES:
             same_clock = {i for i, tz in enumerate(self.timezones) if self.same_offsets(tz, agency_tz)}
             here = set(canon.values()) - {None}
+            shifts = {i: self.tz_shift(tz, agency_tz) for i, tz in enumerate(self.timezones) if i not in same_clock}
             for t in self.trips.values():
-                if t["op"] == op_idx or t["tz"] not in same_clock:
+                if t["op"] == op_idx:
+                    continue
+                if t["tz"] not in same_clock:
+                    if op_id in DEDUP_AGAINST_EARLIER and t["number"] and shifts.get(t["tz"]) is not None:
+                        abroad[number_key(t["number"])].append((t, shifts[t["tz"]]))
                     continue
                 if op_id in DEDUP_AGAINST_EARLIER and t["number"]:
                     earlier[number_key(t["number"])].append(t)
@@ -1335,6 +1467,9 @@ class NetworkBuilder:
                     for i, s in enumerate(t["stops"][:-1]):
                         if s in here:
                             at_stop[s].append((t, i))
+
+        if op_id == "SNCF":
+            self.ter_marques = self.marques_ter(raw_stops, trip_meta, trip_ids, stop_ids, starts, ends)
 
         kept = 0
         for a, b in zip(starts, ends):
@@ -1405,6 +1540,14 @@ class NetworkBuilder:
                     o["est"] &= o["days"]
                     number = number or o["number"]
                     self.stats[f"trips_{op_id}_replaced"] += 1
+            # même train publié en entier à l'heure du pays voisin ; k : parti la veille dans l'autre flux
+            for o, shift in abroad.get(number_key(number), ()) if number else ():
+                for k in (0, 1):
+                    late = shift - 1440 * k
+                    if days & (o["days"] << k) and covers(o["stops"], [x + late for x in o["arr"]],
+                                                          [x + late for x in o["dep"]], seq_stops, seq_arr, seq_dep,
+                                                          TZ_TIME_TOLERANCE, TZ_MISSING_STOPS):
+                        days &= ~(o["days"] << k)
             est &= days
             if not days:
                 self.stats[f"trips_{op_id}_duplicates"] += 1
@@ -1446,6 +1589,13 @@ class NetworkBuilder:
         days = (datetime(d.year, d.month, d.day, 12) for d in self.day_dates)
         return all(a.utcoffset(d) == b.utcoffset(d) for d in days)
 
+    def tz_shift(self, tz_a, tz_b):
+        """Minutes à ajouter à une heure de tz_a pour l'heure de tz_b ; None si l'écart change dans la fenêtre."""
+        a, b = ZoneInfo(tz_a), ZoneInfo(tz_b)
+        days = [datetime(d.year, d.month, d.day, 12) for d in self.day_dates]
+        shifts = {(b.utcoffset(d) - a.utcoffset(d)).total_seconds() / 60 for d in days}
+        return int(shifts.pop()) if len(shifts) == 1 else None
+
     def trip_operator(self, op_id: str, op_idx: int, route: dict) -> int:
         """Opérateur d'un trajet : pour les flux allemands et tchèque, sa vraie compagnie (AGENCY_OPERATOR), sinon
         le flux. Une compagnie dont le flux est désactivé dans operators.json reste dans le flux d'origine."""
@@ -1465,6 +1615,51 @@ class NetworkBuilder:
             extra.append(target)
         return len(self.operators) + extra.index(target)
 
+    @staticmethod
+    def marques_ter(raw_stops, trip_meta, trip_ids, stop_ids, starts, ends) -> dict:
+        """{trajet TER: marque de sa région} : la même pour toute une ligne, absente si aucune région n'est nette."""
+        path = os.path.join(REFERENTIEL_DIR, "regions_ter.csv")
+        if not os.path.exists(path):
+            logging.warning("  [SNCF] regions_ter.csv absent : TER sans marque régionale")
+            return {}
+        gares = pd.read_csv(path, sep=";", dtype={"uic": str})
+        by_uic = dict(zip(gares["uic"], gares["region"]))
+        lats, lons, regions = gares["lat"].to_numpy(), gares["lon"].to_numpy(), gares["region"].to_numpy()
+
+        def region(sid):
+            uic = sid[-8:]
+            if uic in by_uic or not uic.startswith("87"):
+                return by_uic.get(uic)  # gare étrangère : aucune région
+            lat, lon = raw_coords(raw_stops.get(sid, {}))
+            if lat is None:
+                return None
+            km = np.hypot((lats - lat) * 111.2, (lons - lon) * 111.2 * math.cos(math.radians(lat)))
+            return regions[km.argmin()] if km.min() <= TER_VOISINE_MAX_KM else None
+
+        stop_region = {sid: region(sid) for sid in pd.unique(stop_ids) if " TER-" in sid}
+        lines, trips = defaultdict(lambda: defaultdict(int)), {}
+        for a, b in zip(starts, ends):
+            meta = trip_meta.get(trip_ids[a])
+            if meta is None or " TER-" not in stop_ids[a]:
+                continue
+            trips[trip_ids[a]] = (meta["route_id"], a, b)
+            for sid in stop_ids[a:b]:
+                if stop_region.get(sid) in TER_MARQUES:
+                    lines[meta["route_id"]][stop_region[sid]] += 1
+        marques = {}
+        for rid, counts in lines.items():
+            best = max(counts, key=counts.get)
+            if counts[best] >= TER_PART_MIN * sum(counts.values()):
+                marques[rid] = TER_MARQUES[best]
+        out = {}
+        for tid, (rid, a, b) in trips.items():
+            uics = {sid[-8:] for sid in stop_ids[a:b]}
+            liaison = next((m for gares_liaison, m in TER_LIAISONS if gares_liaison <= uics), None)
+            if liaison or rid in marques:
+                out[tid] = liaison or marques[rid]
+        logging.info(f"  [SNCF] {len(out)} TER sur {len(trips)} à la marque de leur région")
+        return out
+
     def trip_labels(self, op_id, meta, route, first_stop_id):
         checkin = 0
         if op_id == "SNCF":
@@ -1475,6 +1670,8 @@ class NetworkBuilder:
             # type à part, que le moteur ne compte pas comme grande vitesse
             if m and m.group(1) == "OUIGO" and re.fullmatch(r"40\d\d", number):
                 ttype = "SNCF OUIGO Train Classique"
+            if ttype in ("SNCF TER", "SNCF Car TER"):
+                ttype = f"{ttype} {self.ter_marques.get(meta['trip_id'], '')}".strip()
         elif op_id == "RENFE":
             number = meta.get("trip_short_name", "")
             number = str(int(number)) if number.isdigit() else number
@@ -1497,6 +1694,8 @@ class NetworkBuilder:
                 ttype = "Ferry"
             else:
                 ttype = self.agency_names.get(route.get("agency_id", ""), "UK National Rail")
+        elif op_id == "IRYO":
+            number, ttype = meta.get("trip_short_name", ""), "Iryo"
         elif op_id == "EUROPEAN_SLEEPER":
             # trip_id "ES-400-2026-09-13" (un trajet par date) -> train "400"
             m = re.match(r"ES-(\d+)", meta["trip_id"]) or re.match(r"ES-(\d+)", meta["route_id"])
@@ -1607,12 +1806,14 @@ class NetworkBuilder:
             number = meta.get("trip_short_name", "")  # "1840" ; vide pour un bus de remplacement
             label = "Bus" if route.get("route_type") == "3" else "Vlak"
             ttype = f"{BALKAN_BRANDS[op_id]} {label}"
-        elif op_id in ("LTG_LINK", "VIVI", "ELRON", "SRBIJAVOZ", "ZPCG", "BDZ", "MZT", "HELLENIC_TRAIN", "VY", "SJ"):
+        elif op_id in ("LTG_LINK", "VIVI", "ELRON", "CFL", "VR", "CFR", "SRBIJAVOZ", "ZPCG", "BDZ", "MZT", "HELLENIC_TRAIN", "VY", "SJ"):
             # BALTICS/ingest_baltics_gtfs.py : type dans route_desc ("LTG Link", "Vivi", "Elron"), numéro dans
             # trip_short_name (Elron : la ligne, "R12"). Même forme : BALKANS/ingest_balkans_gtfs.py ("Srbija Voz
             # InterCity", "ŽPCG"), NORTH_MACEDONIA/ingest_mk_gtfs.py ("MŽT"), GREECE/ingest_gr_pdf.py
             # ("Hellenic Train", "Hellenic Train Bus" pour les cars de remplacement, numéro "C634"),
-            # NORWAY/ingest_no_gtfs.py ("Vy Fjerntog", "SJ Nord Buss for tog"), SWEDEN/ingest_se_gtfs.py ("SJ Snabbtåg")
+            # NORWAY/ingest_no_gtfs.py ("Vy Fjerntog", "SJ Nord Buss for tog"), SWEDEN/ingest_se_gtfs.py ("SJ Snabbtåg"),
+            # LUXEMBOURG/ingest_lu_gtfs.py ("CFL Regional-Express", numéro "3812"), FINLAND/ingest_fi_gtfs.py ("VR Pendolino",
+            # numéro "S 946")
             number = meta.get("trip_short_name", "")
             ttype = meta.get("route_desc", "") or route.get("route_desc", "") or op_id
         elif op_id == "DSB":
@@ -1628,6 +1829,9 @@ class NetworkBuilder:
             number = ""
             ttype = FERRY_TYPES[op_id]
             checkin = FERRY_CHECKIN_MIN
+        elif op_id in EUROPE_FERRIES:
+            number = ""
+            ttype, checkin = EUROPE_FERRIES[op_id]
         elif op_id == "NI_RAILWAYS":
             # TransXChange converti (NORTHERN_IRELAND/ingest_nir_txc.py) : aucun numéro de train publié
             number = ""
@@ -1635,6 +1839,39 @@ class NetworkBuilder:
         elif op_id == "FLIXTRAIN":
             number = meta.get("trip_short_name", "") or route.get("route_id", "")  # ligne FLX10...
             ttype = "FlixTrain"
+        elif op_id == "FLIXBUS":
+            # FLIXBUS/ingest_flixbus_gtfs.py : pas de numéro de course, la ligne (« N850 ») en tient lieu.
+            # Le type « FlixBus » est celui que l'API écarte sans include_bus=1 (Europe/engine.go, busTypes)
+            number = route.get("route_short_name", "") or meta.get("trip_short_name", "")
+            ttype = "FlixBus"
+        elif op_id == "PACO":
+            # PACO/ingest_paco_gtfs.py : trip_short_name = numéro de course (« 20012 »). Le type « PACO » est, comme
+            # « FlixBus », un car longue distance que l'API écarte sans include_bus=1 (Europe/engine.go, busTypeNames)
+            number = meta.get("trip_short_name", "")
+            ttype = "PACO"
+        elif op_id == "ALSA":
+            # ALSA/ingest_alsa_gtfs.py : pas de numéro de course, la ligne (« ALSA - S Mad-Bil ») en tient lieu, sans
+            # « ALSA - ». Car longue distance que l'API écarte sans include_bus=1 (Europe/engine.go, busTypeNames)
+            number = re.sub(r"^ALSA\s*-\s*", "", route.get("route_short_name", ""))
+            ttype = "ALSA"
+        elif op_id in ("ZOU_EXPRESS", "CARS_REGION_EXPRESS"):
+            # CARS_REGIONAUX/ingest_cars_regionaux.py : la ligne (« 51 », « X73 ») tient lieu de numéro. Cars que
+            # l'API écarte sans include_bus=1 (Europe/engine.go, busTypeNames)
+            number = route.get("route_short_name", "") or meta.get("trip_short_name", "")
+            ttype = "ZOU! Express" if op_id == "ZOU_EXPRESS" else "Cars Région Express"
+        elif op_id in UK_COACH_TYPES:
+            # UK_COACH/ingest_uk_coach.py (BODS) : pas de numéro de course, la ligne (« 025 », « M90 ») en tient lieu.
+            # Cars que l'API écarte sans include_bus=1 (Europe/engine.go, busTypeNames)
+            number = route.get("route_short_name", "")
+            ttype = UK_COACH_TYPES[op_id]
+        elif op_id in EUROPE_COACH_TYPES:
+            # CARS_EUROPE/ingest_cars_europe.py : pas de numéro de course, la ligne (« X1 », « NW400 ») en tient lieu
+            number = route.get("route_short_name", "")
+            ttype = EUROPE_COACH_TYPES[op_id]
+        elif op_id in REGION_COACH_TYPES:
+            # CARS_REGIONS/ingest_cars_regions.py : la ligne (« 201 », « P01 ») tient lieu de numéro
+            number = route.get("route_short_name", "")
+            ttype = REGION_COACH_TYPES[op_id]
         elif op_id == "SNCB":
             # trip_short_name = numéro commercial, route_short_name = catégorie (IC, L, P, S1..., EC...)
             number = meta.get("trip_short_name", "")
@@ -1652,8 +1889,8 @@ class NetworkBuilder:
         """Recolle les trains coupés entre deux flux à la frontière : le railjet Praha - Wien est « rj 55 » Praha ->
         Břeclav dans le flux tchèque, puis « RJ 55 » Břeclav -> Wien dans le flux ÖBB. Sans cela, le site propose
         une correspondance à Břeclav dans le même train. Trajet A d'un flux qui finit à la gare où repart, sous le
-        même numéro, un trajet B d'un autre flux, 0 à BORDER_JOIN_MAX_MIN minutes plus tard, dans un fuseau à la
-        même heure : un seul trajet, ses jours communs ; A et B gardent seuls leurs autres jours. Le trajet recollé
+        même numéro, un trajet B d'un autre flux, 0 à BORDER_JOIN_MAX_MIN minutes plus tard (fuseaux
+        différents : BORDER_JOIN_TZ_MAX_MIN, horaires de B convertis dans le fuseau de A) : un seul trajet, ses jours communs ; A et B gardent seuls leurs autres jours. Le trajet recollé
         garde la compagnie et le type de A (départ). Plusieurs passages : un Nightjet peut traverser trois flux."""
         joined = 0
         for _ in range(3):
@@ -1670,17 +1907,18 @@ class NetworkBuilder:
                         continue
                     if len(a["stops"]) > 1 and len(b["stops"]) > 1 and a["stops"][-2] == b["stops"][1]:
                         continue  # demi-tour : deux trains distincts
-                    if a["tz"] != b["tz"] and not self.same_offsets(self.timezones[a["tz"]], self.timezones[b["tz"]]):
+                    late = self.tz_shift(self.timezones[b["tz"]], self.timezones[a["tz"]]) if a["tz"] != b["tz"] else 0
+                    if late is None:
                         continue
                     # B part le même jour que A arrive à la frontière, ou le lendemain (A arrive après minuit)
-                    k = max(0, round((a["arr"][-1] - b["dep"][0]) / 1440))
-                    gap = b["dep"][0] + 1440 * k - a["arr"][-1]
-                    if not 0 <= gap <= BORDER_JOIN_MAX_MIN:
+                    k = max(0, round((a["arr"][-1] - b["dep"][0] - late) / 1440))
+                    gap = b["dep"][0] + late + 1440 * k - a["arr"][-1]
+                    if not 0 <= gap <= (BORDER_JOIN_TZ_MAX_MIN if late else BORDER_JOIN_MAX_MIN):
                         continue
                     common = a["days"] & (b["days"] >> k)
                     if not common:
                         continue
-                    shift = 1440 * k
+                    shift = 1440 * k + late
                     new.append({
                         **a, "days": common, "est": (a.get("est", 0) | (b.get("est", 0) >> k)) & common,
                         "stops": a["stops"] + b["stops"][1:],

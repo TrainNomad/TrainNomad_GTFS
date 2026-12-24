@@ -1,0 +1,73 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNDUBLIN_COACH-8220db000316;arret_car;Dublin (Bachelors Walk);Dublin (Bachelors Walk);Dublin (Bachelors Walk);;;53.346893;-6.262228;IE;Europe/Dublin;Q1761;;Dublin Coach;gtfs;;;;;8220DB000316;Dublin (Bachelors Walk)
+TNDUBLIN_COACH-8220db000339;arret_car;Dublin (Burgh Quay);Dublin (Burgh Quay);Dublin (Burgh Quay);;;53.347256;-6.256927;IE;Europe/Dublin;Q1761;;Dublin Coach;gtfs;;;;;8220DB000339;Dublin (Burgh Quay)
+TNDUBLIN_COACH-8230co11056;arret_car;Dublin (Red Cow Luas);Dublin (Red Cow Luas);Dublin (Red Cow Luas);;;53.31683;-6.370693;IE;Europe/Dublin;Q822865;;Dublin Coach;gtfs;;;;;8230CO11056;Dublin (Red Cow Luas)
+TNDUBLIN_COACH-8230co11059;arret_car;Dublin (Red Cow Luas);Dublin (Red Cow Luas);Dublin (Red Cow Luas);;;53.316675;-6.370504;IE;Europe/Dublin;Q822865;;Dublin Coach;gtfs;;;;;8230CO11059;Dublin (Red Cow Luas)
+TNDUBLIN_COACH-8240000549;arret_car;Dublin Airport Zone 16;Dublin Airport Zone 16;Dublin Airport Zone 16;;;53.42899;-6.24108;IE;Europe/Dublin;Q520000;;Dublin Coach;gtfs;;;;;8240000549;Dublin Airport Zone 16
+TNDUBLIN_COACH-826000175;arret_car;Ballymany (Curragh Racecourse);Ballymany (Curragh Racecourse);Ballymany (Curragh Racecourse);;;53.163398;-6.826232;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;826000175;Ballymany (Curragh Racecourse)
+TNDUBLIN_COACH-8260b1037901;arret_car;Maudlings;Maudlings;Maudlings;;;53.231106;-6.640548;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1037901;Maudlings
+TNDUBLIN_COACH-8260b1038001;arret_car;Naas (Roseville);Naas (Roseville);Naas (Roseville);;;53.227418;-6.64733;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1038001;Naas (Roseville)
+TNDUBLIN_COACH-8260b1038101;arret_car;Naas (Saint Corban's Cemetery);Naas (Saint Corban's Cemetery);Naas (Saint Corban's Cemetery);;;53.225649;-6.65068;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1038101;Naas (Saint Corban's Cemetery)
+TNDUBLIN_COACH-8260b1038301;arret_car;Naas (John Devoy Road);Naas (John Devoy Road);Naas (John Devoy Road);;;53.215943;-6.672323;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1038301;Naas (John Devoy Road)
+TNDUBLIN_COACH-8260b1038501;arret_car;Naas (Jigginstown);Naas (Jigginstown);Naas (Jigginstown);;;53.21184;-6.697153;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1038501;Naas (Jigginstown)
+TNDUBLIN_COACH-8260b1038701;arret_car;Newbridge (Ladytown);Newbridge (Ladytown);Newbridge (Ladytown);;;53.207301;-6.744074;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1038701;Newbridge (Ladytown)
+TNDUBLIN_COACH-8260b1039001;arret_car;Newbridge (Saint Conleth's Church);Newbridge (Saint Conleth's Church);Newbridge (Saint Conleth's Church);;;53.18327;-6.791143;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1039001;Newbridge (Saint Conleth's Church)
+TNDUBLIN_COACH-8260b1039101;arret_car;Newbridge (Bad Lippspringe Way);Newbridge (Bad Lippspringe Way);Newbridge (Bad Lippspringe Way);;;53.182004;-6.794799;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1039101;Newbridge (Bad Lippspringe Way)
+TNDUBLIN_COACH-8260b1039201;arret_car;Newbridge;Newbridge;Newbridge;;;53.180539;-6.797533;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1039201;Newbridge
+TNDUBLIN_COACH-8260b1039301;arret_car;Newbridge (Edward Street);Newbridge (Edward Street);Newbridge (Edward Street);;;53.17795;-6.801002;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1039301;Newbridge (Edward Street)
+TNDUBLIN_COACH-8260b1039401;arret_car;Newbridge (Moorfield);Newbridge (Moorfield);Newbridge (Moorfield);;;53.174179;-6.805864;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1039401;Newbridge (Moorfield)
+TNDUBLIN_COACH-8260b104001;arret_car;Kildare;Kildare;Kildare;;;53.156855;-6.910385;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B104001;Kildare
+TNDUBLIN_COACH-8260b1041001;arret_car;Newbridge (Aldi Newbridge);Newbridge (Aldi Newbridge);Newbridge (Aldi Newbridge);;;53.17663;-6.802968;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1041001;Newbridge (Aldi Newbridge)
+TNDUBLIN_COACH-8260b1041201;arret_car;Newbridge (Bad Lippspringe Way);Newbridge (Bad Lippspringe Way);Newbridge (Bad Lippspringe Way);;;53.182052;-6.795127;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1041201;Newbridge (Bad Lippspringe Way)
+TNDUBLIN_COACH-8260b1041301;arret_car;Newbridge (Saint Conleth's Church);Newbridge (Saint Conleth's Church);Newbridge (Saint Conleth's Church);;;53.183492;-6.790867;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1041301;Newbridge (Saint Conleth's Church)
+TNDUBLIN_COACH-8260b1041601;arret_car;Newbridge (Ladytown);Newbridge (Ladytown);Newbridge (Ladytown);;;53.207232;-6.745198;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1041601;Newbridge (Ladytown)
+TNDUBLIN_COACH-8260b1041801;arret_car;Naas (Jigginstown);Naas (Jigginstown);Naas (Jigginstown);;;53.212218;-6.695615;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1041801;Naas (Jigginstown)
+TNDUBLIN_COACH-8260b1041901;arret_car;Naas (John Devoy Road);Naas (John Devoy Road);Naas (John Devoy Road);;;53.216228;-6.669708;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1041901;Naas (John Devoy Road)
+TNDUBLIN_COACH-8260b1042001;arret_car;Naas (Poplar Square);Naas (Poplar Square);Naas (Poplar Square);;;53.219682;-6.661126;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1042001;Naas (Poplar Square)
+TNDUBLIN_COACH-8260b1042201;arret_car;Naas (Saint Corban's Cemetery);Naas (Saint Corban's Cemetery);Naas (Saint Corban's Cemetery);;;53.225942;-6.650372;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1042201;Naas (Saint Corban's Cemetery)
+TNDUBLIN_COACH-8260b1042301;arret_car;Naas (Roseville);Naas (Roseville);Naas (Roseville);;;53.227492;-6.647552;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1042301;Naas (Roseville)
+TNDUBLIN_COACH-8260b1042401;arret_car;Naas (Maudlings);Naas (Maudlings);Naas (Maudlings);;;53.232168;-6.639016;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1042401;Naas (Maudlings)
+TNDUBLIN_COACH-8260b136501;arret_car;Monasterevin;Monasterevin;Monasterevin;;;53.138122;-7.063188;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B136501;Monasterevin
+TNDUBLIN_COACH-8260b1369901;arret_car;Newbridge (Moorfield);Newbridge (Moorfield);Newbridge (Moorfield);;;53.173083;-6.807734;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1369901;Newbridge (Moorfield)
+TNDUBLIN_COACH-8260b1370001;arret_car;Naas;Naas;Naas;;;53.217647;-6.663959;IE;Europe/Dublin;Q54376815;;Dublin Coach;gtfs;;;;;8260B1370001;Naas
+TNDUBLIN_COACH-8260b1523601;arret_car;Monasterevin;Monasterevin;Monasterevin;;;53.138516;-7.059577;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1523601;Monasterevin
+TNDUBLIN_COACH-8260b1552601;arret_car;Kildare;Kildare;Kildare;;;53.15674;-6.910552;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260B1552601;Kildare
+TNDUBLIN_COACH-8260ll10123;arret_car;Kildare Village;Kildare Village;Kildare Village;;;53.154166;-6.919065;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260LL10123;Kildare Village
+TNDUBLIN_COACH-8260pb14410;arret_car;Ballymany (Curragh Racecourse);Ballymany (Curragh Racecourse);Ballymany (Curragh Racecourse);;;53.16346;-6.82664;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260PB14410;Ballymany (Curragh Racecourse)
+TNDUBLIN_COACH-8260pb14755;arret_car;Kildare (Mayfield);Kildare (Mayfield);Kildare (Mayfield);;;53.14551;-7.01239;IE;Europe/Dublin;Q54376813;;Dublin Coach;gtfs;;;;;8260PB14755;Kildare (Mayfield)
+TNDUBLIN_COACH-8270b337811;arret_car;Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);;;52.648113;-7.252244;IE;Europe/Dublin;Q54376831;;Dublin Coach;gtfs;;;;;8270B337811;Kilkenny (Ormonde Road)
+TNDUBLIN_COACH-8270b5571201;arret_car;Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);;;52.648229;-7.252094;IE;Europe/Dublin;Q54376831;;Dublin Coach;gtfs;;;;;8270B5571201;Kilkenny (Ormonde Road)
+TNDUBLIN_COACH-8270cd10326;arret_car;Kilkenny MacDonagh Station;Kilkenny MacDonagh Station;Kilkenny MacDonagh Station;;;52.655449;-7.245512;IE;Europe/Dublin;Q54376831;;Dublin Coach;gtfs;;;;;8270CD10326;Kilkenny MacDonagh Station
+TNDUBLIN_COACH-828000029;arret_car;Emo (Cappakeel);Emo (Cappakeel);Emo (Cappakeel);;;53.094442;-7.174848;IE;Europe/Dublin;Q54376838;;Dublin Coach;gtfs;;;;;828000029;Emo (Cappakeel)
+TNDUBLIN_COACH-828000053;arret_car;Emo (Cappakeel);Emo (Cappakeel);Emo (Cappakeel);;;53.094902;-7.173748;IE;Europe/Dublin;Q54376838;;Dublin Coach;gtfs;;;;;828000053;Emo (Cappakeel)
+TNDUBLIN_COACH-828000228;arret_car;Portlaoise (Kilminchy);Portlaoise (Kilminchy);Portlaoise (Kilminchy);;;53.041722;-7.266734;IE;Europe/Dublin;Q54376841;;Dublin Coach;gtfs;;;;;828000228;Portlaoise (Kilminchy)
+TNDUBLIN_COACH-8280b136511;arret_car;Ballybrittas;Ballybrittas;Ballybrittas;;;53.109589;-7.136083;IE;Europe/Dublin;Q54376838;;Dublin Coach;gtfs;;;;;8280B136511;Ballybrittas
+TNDUBLIN_COACH-8280b1523301;arret_car;Ballybrittas;Ballybrittas;Ballybrittas;;;53.109551;-7.13574;IE;Europe/Dublin;Q54376838;;Dublin Coach;gtfs;;;;;8280B1523301;Ballybrittas
+TNDUBLIN_COACH-8280b1552501;arret_car;Portlaoise JFL Avenue;Portlaoise JFL Avenue;Portlaoise JFL Avenue;;;53.03291;-7.297697;IE;Europe/Dublin;Q54376841;;Dublin Coach;gtfs;;;;;8280B1552501;Portlaoise JFL Avenue
+TNDUBLIN_COACH-8280b155311;arret_car;Portlaoise Hospital;Portlaoise Hospital;Portlaoise Hospital;;;53.038957;-7.274722;IE;Europe/Dublin;Q54376841;;Dublin Coach;gtfs;;;;;8280B155311;Portlaoise Hospital
+TNDUBLIN_COACH-8280b1553201;arret_car;Portlaoise JFL Avenue;Portlaoise JFL Avenue;Portlaoise JFL Avenue;;;53.03276;-7.29629;IE;Europe/Dublin;Q54376841;;Dublin Coach;gtfs;;;;;8280B1553201;Portlaoise JFL Avenue
+TNDUBLIN_COACH-8280b155451;arret_car;Portlaoise Hospital;Portlaoise Hospital;Portlaoise Hospital;;;53.038977;-7.275398;IE;Europe/Dublin;Q54376841;;Dublin Coach;gtfs;;;;;8280B155451;Portlaoise Hospital
+TNDUBLIN_COACH-8280pb001327;arret_car;Portlaoise (Kilminchy);Portlaoise (Kilminchy);Portlaoise (Kilminchy);;;53.042084;-7.266098;IE;Europe/Dublin;Q54376841;;Dublin Coach;gtfs;;;;;8280PB001327;Portlaoise (Kilminchy)
+TNDUBLIN_COACH-8360b609511;arret_car;Bunratty;Bunratty;Bunratty;;;52.698327;-8.815511;IE;Europe/Dublin;Q54376665;;Dublin Coach;gtfs;;;;;8360B609511;Bunratty
+TNDUBLIN_COACH-8360ll10845;arret_car;Ennis Friars Walk;Ennis Friars Walk;Ennis Friars Walk;;;52.843964;-8.981158;IE;Europe/Dublin;Q54376660;;Dublin Coach;gtfs;;;;;8360LL10845;Ennis Friars Walk
+TNDUBLIN_COACH-8370b11052;arret_car;Cork Anderson's Quay;Cork Anderson's Quay;Cork Anderson's Quay;;;51.899764;-8.465062;IE;Europe/Dublin;Q36647;;Dublin Coach;gtfs;;;;;8370B11052;Cork Anderson's Quay
+TNDUBLIN_COACH-839000004;arret_car;Killarney Mission Road;Killarney Mission Road;Killarney Mission Road;;;52.057416;-9.510175;IE;Europe/Dublin;Q54376803;;Dublin Coach;gtfs;;;;;839000004;Killarney Mission Road
+TNDUBLIN_COACH-8390b335761;arret_car;Farranfore;Farranfore;Farranfore;;;52.172331;-9.550692;IE;Europe/Dublin;Q54376809;;Dublin Coach;gtfs;;;;;8390B335761;Farranfore
+TNDUBLIN_COACH-8390b3577001;arret_car;Farranfore;Farranfore;Farranfore;;;52.172488;-9.550621;IE;Europe/Dublin;Q54376809;;Dublin Coach;gtfs;;;;;8390B3577001;Farranfore
+TNDUBLIN_COACH-8390ll11999;arret_car;Tralee Prince's Street;Tralee Prince's Street;Tralee Prince's Street;;;52.26575;-9.710611;IE;Europe/Dublin;Q54376809;;Dublin Coach;gtfs;;;;;8390LL11999;Tralee Prince's Street
+TNDUBLIN_COACH-8400b6055501;arret_car;Limerick Arthur's Quay;Limerick Arthur's Quay;Limerick Arthur's Quay;;;52.66567;-8.626245;IE;Europe/Dublin;Q133315;;Dublin Coach;gtfs;;;;;8400B6055501;Limerick Arthur's Quay
+TNDUBLIN_COACH-8410b1554601;arret_car;Annacotty Bridge;Annacotty Bridge;Annacotty Bridge;;;52.669844;-8.525609;IE;Europe/Dublin;Q133315;;Dublin Coach;gtfs;;;;;8410B1554601;Annacotty Bridge
+TNDUBLIN_COACH-8410b1554701;arret_car;Annacotty;Annacotty;Annacotty;;;52.668804;-8.531141;IE;Europe/Dublin;Q133315;;Dublin Coach;gtfs;;;;;8410B1554701;Annacotty
+TNDUBLIN_COACH-8410b3356701;arret_car;Newcastle West;Newcastle West;Newcastle West;;;52.449103;-9.050306;IE;Europe/Dublin;Q54376862;;Dublin Coach;gtfs;;;;;8410B3356701;Newcastle West
+TNDUBLIN_COACH-8410b3356702;arret_car;Newcastle West;Newcastle West;Newcastle West;;;52.449251;-9.050839;IE;Europe/Dublin;Q54376862;;Dublin Coach;gtfs;;;;;8410B3356702;Newcastle West
+TNDUBLIN_COACH-8410b335731;arret_car;Abbeyfeale;Abbeyfeale;Abbeyfeale;;;52.386581;-9.29541;IE;Europe/Dublin;Q54376862;;Dublin Coach;gtfs;;;;;8410B335731;Abbeyfeale
+TNDUBLIN_COACH-8410b336341;arret_car;Adare;Adare;Adare;;;52.564465;-8.789771;IE;Europe/Dublin;Q54376858;;Dublin Coach;gtfs;;;;;8410B336341;Adare
+TNDUBLIN_COACH-8410b6076301;arret_car;University of Limerick (UL Student Centre);University of Limerick (UL Student Centre);University of Limerick (UL Student Centre);;;52.672781;-8.570757;IE;Europe/Dublin;Q133315;;Dublin Coach;gtfs;;;;;8410B6076301;University of Limerick (UL Student Centre)
+TNDUBLIN_COACH-8410b6312801;arret_car;Adare;Adare;Adare;;;52.564394;-8.789651;IE;Europe/Dublin;Q54376858;;Dublin Coach;gtfs;;;;;8410B6312801;Adare
+TNDUBLIN_COACH-8410b6356601;arret_car;Abbeyfeale;Abbeyfeale;Abbeyfeale;;;52.386549;-9.2951;IE;Europe/Dublin;Q54376862;;Dublin Coach;gtfs;;;;;8410B6356601;Abbeyfeale
+TNDUBLIN_COACH-8440b352111;arret_car;Waterford (SETU Cork Road);Waterford (SETU Cork Road);Waterford (SETU Cork Road);;;52.24487;-7.13788;IE;Europe/Dublin;Q54376970;;Dublin Coach;gtfs;;;;;8440B352111;Waterford (SETU Cork Road)
+TNDUBLIN_COACH-8440b352501;arret_car;Waterford (SETU Cork Road);Waterford (SETU Cork Road);Waterford (SETU Cork Road);;;52.245078;-7.137685;IE;Europe/Dublin;Q54376970;;Dublin Coach;gtfs;;;;;8440B352501;Waterford (SETU Cork Road)
+TNDUBLIN_COACH-8440b3550501;arret_car;Waterford Bus Station;Waterford Bus Station;Waterford Bus Station;;;52.26323;-7.11548;IE;Europe/Dublin;Q54376970;;Dublin Coach;gtfs;;;;;8440B3550501;Waterford Bus Station
+TNDUBLIN_COACH-8440pb003006;arret_car;Waterford Bus Station;Waterford Bus Station;Waterford Bus Station;;;52.26288;-7.11447;IE;Europe/Dublin;Q54376970;;Dublin Coach;gtfs;;;;;8440PB003006;Waterford Bus Station
+TNDUBLIN_COACH-8450b216321;arret_car;Dungarvan;Dungarvan;Dungarvan;;;52.091475;-7.620915;IE;Europe/Dublin;Q54377002;;Dublin Coach;gtfs;;;;;8450B216321;Dungarvan
+TNDUBLIN_COACH-8450b356171;arret_car;Dungarvan;Dungarvan;Dungarvan;;;52.091737;-7.621102;IE;Europe/Dublin;Q54377002;;Dublin Coach;gtfs;;;;;8450B356171;Dungarvan

@@ -1,0 +1,10 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNY_BUSS-740015120;740015120;Bjästa E4 södra utfarten;Bjästa E4 södra utfarten;gtfs;;;Nätra distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNY_BUSS-740015125;740015125;Docksta E4 Marina;Docksta E4 Marina;gtfs;;;Vibyggerå distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNY_BUSS-740023131;740023131;Gnarp Circle K;Gnarp Circle K;gtfs;;;Gnarps distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNY_BUSS-740015169;740015169;Husum E4;Husum E4;gtfs;;;Grundsunda distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNY_BUSS-740023106;740023106;Naturum Höga Kusten E4;Naturum Höga Kusten E4;gtfs;;;Vibyggerå distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNY_BUSS-740001583;740001583;Nordmaling Resecentrum/Station;Nordmaling Resecentrum/Station;gtfs;;;Nordmalings distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNY_BUSS-740000043;740000043;Sollefteå station;Sollefteå station;gtfs;;;Sollefteå distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNY_BUSS-740025851;740025851;Timrå E4;Timrå E4;gtfs;;;Timrå distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNY_BUSS-740015318;740015318;Torsboda E4;Torsboda E4;gtfs;;;Hässjö distrikt;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

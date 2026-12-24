@@ -9,8 +9,10 @@ name: Tracés sur les voies
 # Chaque nuit de dimanche à lundi (22:00 UTC), après la mise à jour hebdomadaire des GTFS : toutes les compagnies
 # activées, seules les nouvelles paires de gares sont calculées (une nouvelle ligne, une gare ajoutée : GoVolta).
 # À la main : une compagnie, ou TOUS. Le téléchargement d'OpenStreetMap (Overpass) est lent ; les voies déjà
-# obtenues restent en cache d'une fois sur l'autre. Si des carreaux de voies restent indisponibles, rien n'est publié : relancer plus tard (les
-# carreaux déjà téléchargés sont gardés en cache), ou cocher « publier quand même ».
+# obtenues restent en cache d'une fois sur l'autre. Si des carreaux de voies restent indisponibles, rien n'est publié et le
+# workflow se relance tout seul 20 min plus tard (seuls les carreaux manquants sont redemandés), jusqu'à ESSAIS_MAX
+# fois ; au dernier essai, il publie quand même (tronçons manquants en trait droit). Case « publier quand même » :
+# publier dès le premier essai.
 #
 # Les tracés calculés sur un poste (python traces/publier.py --release) se publient en déposant le contenu
 # de traces/release/ dans la Release traces-latest.
@@ -36,9 +38,17 @@ on:
         description: "Publier quand même si des carreaux de voies sont indisponibles"
         type: boolean
         default: false
+      essai:
+        description: "Numéro d'essai (relances automatiques : laisser 1)"
+        type: number
+        default: 1
 
 permissions:
   contents: write   # Release traces-latest
+  actions: write    # relance automatique d'un calcul incomplet
+
+env:
+  ESSAIS_MAX: 6     # 1 lancement + 5 relances automatiques
 
 jobs:
   tracer:
@@ -50,6 +60,13 @@ jobs:
       cancel-in-progress: false
 
     steps:
+    # relance automatique : laisser le temps aux serveurs d'OpenStreetMap (Overpass) de se désengorger
+    - name: Patienter avant la relance
+      if: ${{ inputs.essai > 1 }}
+      run: |
+        echo "Essai ${{ inputs.essai }} sur ${{ env.ESSAIS_MAX }} : pause de 20 min avant de redemander les carreaux manquants"
+        sleep 1200
+
     - uses: actions/checkout@v4
 
     - uses: actions/setup-python@v5
@@ -70,7 +87,9 @@ jobs:
     - name: Reprendre le cache des voies OpenStreetMap
       uses: actions/cache/restore@v4
       with:
-        path: traces/cache/osm
+        path: |
+          traces/cache/osm
+          traces/cache/osrm
         key: traces-osm-${{ github.run_id }}
         restore-keys: traces-osm-
 
@@ -111,7 +130,8 @@ jobs:
         set -o pipefail
         OP="${{ inputs.operateur || 'TOUS' }}"
         if [ "$OP" = "TOUS" ]; then
-          OPS=$(python -c "import json; print(' '.join(o['id'] for o in json.load(open('operators.json', encoding='utf-8')) if o.get('enabled', True)))")
+          # FlixBus est tracé même désactivé (VM de 1 Go) : ses tracés sont des fichiers statiques du site, prêts pour son activation
+          OPS=$(python -c "import json; print(' '.join(o['id'] for o in json.load(open('operators.json', encoding='utf-8')) if o.get('enabled', True) or o['id'] == 'FLIXBUS'))")
         else
           OPS="$OP"
         fi
@@ -119,6 +139,24 @@ jobs:
         for op in $OPS; do
           echo "::group::$op"
           # une compagnie en échec (GTFS absent...) n'arrête pas les autres
+          if [ "$op" = "FLIXBUS" ]; then
+            # bus : tracés routiers publiés par Flix (shapes.txt), rien à calculer sur les voies
+            python traces/build_traces_bus.py 2>&1 | tee -a calcul.log || echo "::warning::$op : tracés en échec"
+            echo "::endgroup::"
+            continue
+          fi
+          case " BUS_EIREANN AIRCOACH IRISH_CITYLINK DUBLIN_COACH JJ_KAVANAGH WEXFORD_BUS LUX_EXPRESS GOBUS ESTONIAN_LINES NOR_WAY VY_BUSS VY_BUS4YOU ARRIVA_SI NOMAGO APMS Y_BUSS MASEXPRESSEN BERGKVARA VASTERVIK_EXPRESS SILVERLINJEN KOMBARDO HARJEDALINGEN COTRAL ARST_CAR CALABRIA_CAR GALEB LIVNOBUS REGIOJET_CAR BUSLINE_CZ ARRIVA_CZ_CAR UNITED_BUSES TRADO_BUS SAD_PRESOV SAD_HUMENNE SAD_ZVOLEN ARRIVA_MICHALOVCE PLUSBUS BREIZHGO_CAR ALEOP_CAR NOMAD_CAR REMI_CAR MOBIGO_CAR LIO_CAR FLUO_CAR ZOU_PROXIMITE ARA_CAR NAQ_CAR HDF_CAR GUINGAMP_PAIMPOL CORSE_CAR " in *" $op "*)
+            # cars dont le GTFS donne les tracés routiers (CARS_EUROPE, CARS_REGIONS, shapes.txt), secours OSRM
+            python traces/build_traces_bus.py --op "$op" 2>&1 | tee -a calcul.log || echo "::warning::$op : tracés en échec"
+            echo "::endgroup::"
+            continue ;;
+          esac
+          if [ "$op" = "PACO" ] || [ "$op" = "ALSA" ] || [ "$op" = "ZOU_EXPRESS" ] || [ "$op" = "CARS_REGION_EXPRESS" ] || [ "$op" = "NATIONAL_EXPRESS" ] || [ "$op" = "SCOTTISH_CITYLINK" ] || [ "$op" = "EMBER" ]; then
+            # cars sans tracé publié : itinéraire routier calculé par OSRM (cache traces/cache/osrm), jamais sur les voies
+            python traces/build_traces_paco.py --op "$op" 2>&1 | tee -a calcul.log || echo "::warning::$op : tracés en échec"
+            echo "::endgroup::"
+            continue
+          fi
           python traces/build_traces.py --op "$op" \
             ${{ inputs.pays != '' && format('--pays "{0}"', inputs.pays) || '' }} \
             ${{ inputs.refaire && '--refaire' || '' }} 2>&1 | tee -a calcul.log \
@@ -144,7 +182,9 @@ jobs:
       if: ${{ !cancelled() && hashFiles('traces/cache/osm/*.json.gz') != '' }}
       uses: actions/cache/save@v4
       with:
-        path: traces/cache/osm
+        path: |
+          traces/cache/osm
+          traces/cache/osrm
         key: traces-osm-${{ github.run_id }}
 
     - name: Garder les voies dans la Release
@@ -158,11 +198,24 @@ jobs:
         fi
         gh release upload traces-latest voies-osm.tar.gz --clobber
 
-    - name: Refuser un calcul incomplet
-      if: ${{ steps.bilan.outputs.incomplet == 'true' && !inputs.incomplet }}
+    # Incomplet : relance automatique (le cache des voies vient d'être enregistré, la relance attend la fin de
+    # celle-ci grâce au groupe « traces »), sauf au dernier essai où l'on publie quand même.
+    - name: Relancer un calcul incomplet
+      if: ${{ steps.bilan.outputs.incomplet == 'true' && !inputs.incomplet && (inputs.essai || 1) < fromJSON(env.ESSAIS_MAX) }}
+      env:
+        GH_TOKEN: ${{ github.token }}
       run: |
-        echo "::error::Calcul incomplet, rien n'est publié. Relancer plus tard (les carreaux obtenus sont en cache) ou cocher « publier quand même »."
+        NEXT=$(( ${{ inputs.essai || 1 }} + 1 ))
+        gh workflow run traces.yml --ref "${{ github.ref_name }}" \
+          -f operateur="${{ inputs.operateur || 'TOUS' }}" -f pays="${{ inputs.pays }}" \
+          -f refaire="${{ inputs.refaire || false }}" -f essai="$NEXT"
+        echo "::error::Calcul incomplet, rien n'est publié : essai $NEXT sur ${{ env.ESSAIS_MAX }} lancé (dans 20 min)."
         exit 1
+
+    - name: Dernier essai incomplet
+      if: ${{ steps.bilan.outputs.incomplet == 'true' && !inputs.incomplet && (inputs.essai || 1) >= fromJSON(env.ESSAIS_MAX) }}
+      run: |
+        echo "::warning::Toujours incomplet après ${{ env.ESSAIS_MAX }} essais : publié quand même (tronçons manquants en trait droit)."
 
     - name: Assembler les tracés de toutes les compagnies
       run: python traces/publier.py --release --sans-front

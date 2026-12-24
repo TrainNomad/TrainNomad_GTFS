@@ -1,0 +1,9 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNLIVNOBUS-stop-3-autobusni-kolodvor-mostar-zapad;stop-3-autobusni-kolodvor-mostar-zapad;Mostar (Zapad) (gare routière);Mostar (Zapad) (gare routière);gtfs;;;MZ Zgoni;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNLIVNOBUS-stop-12-autobusni-kolodvor-kiseljak;stop-12-autobusni-kolodvor-kiseljak;Kiseljak (gare routière);Kiseljak (gare routière);gtfs;;;Municipalité Kiseljak;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNLIVNOBUS-stop-17-autobusni-kolodvor-bugojno;stop-17-autobusni-kolodvor-bugojno;Bugojno (gare routière);Bugojno (gare routière);gtfs;;;Municipalité Bugojno;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNLIVNOBUS-stop-25-autobusni-kolodvor-busovaca;stop-25-autobusni-kolodvor-busovaca;Busovača (gare routière);Busovača (gare routière);gtfs;;;Municipalité Busovača;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNLIVNOBUS-stop-33-mostar-balinovac;stop-33-mostar-balinovac;Mostar (Balinovac);Mostar (Balinovac);gtfs;;;MZ Rondo;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNLIVNOBUS-stop-60-autobusni-kolodvor-gradiska;stop-60-autobusni-kolodvor-gradiska;Gradiška (gare routière);Gradiška (gare routière);gtfs;;;Grad Gradiška;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNLIVNOBUS-stop-64-autobusni-kolodvor-bihac;stop-64-autobusni-kolodvor-bihac;Bihać (gare routière);Bihać (gare routière);gtfs;;;Ville de Bihać;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNLIVNOBUS-stop-138-sujica;stop-138-sujica;Šujica;Šujica;gtfs;;;Commune de Šuica;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

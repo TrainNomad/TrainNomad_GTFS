@@ -1,0 +1,199 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNARRIVA_SI-1121040;arret_car;Hrušica/Jes.;Hrušica/Jes.;Hrušica/Jes.;;;46.446713;14.01651;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121040;Hrušica/Jes.
+TNARRIVA_SI-1121041;arret_car;Hrušica/Jes.;Hrušica/Jes.;Hrušica/Jes.;;;46.447496;14.013704;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121041;Hrušica/Jes.
+TNARRIVA_SI-1121047;arret_car;Jesenice bolnica;Jesenice bolnica;Jesenice bolnica;;;46.442992;14.035053;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121047;Jesenice bolnica
+TNARRIVA_SI-1121048;arret_car;Jesenice bolnica;Jesenice bolnica;Jesenice bolnica;;;46.442872;14.03565;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121048;Jesenice bolnica
+TNARRIVA_SI-1121049;arret_car;Jesenice Gimnazija;Jesenice Gimnazija;Jesenice Gimnazija;;;46.435691;14.059597;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121049;Jesenice Gimnazija
+TNARRIVA_SI-1121050;arret_car;Jesenice Gimnazija;Jesenice Gimnazija;Jesenice Gimnazija;;;46.435887;14.059538;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121050;Jesenice Gimnazija
+TNARRIVA_SI-1121051;arret_car;Jesenice Integral;Jesenice Integral;Jesenice Integral;;;46.437198;14.048649;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121051;Jesenice Integral
+TNARRIVA_SI-1121052;arret_car;Jesenice Integral;Jesenice Integral;Jesenice Integral;;;46.437138;14.049588;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121052;Jesenice Integral
+TNARRIVA_SI-1121053;arret_car;Jesenice občina;Jesenice občina;Jesenice občina;;;46.432049;14.062704;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121053;Jesenice občina
+TNARRIVA_SI-1121054;arret_car;Jesenice občina;Jesenice občina;Jesenice občina;;;46.431889;14.063433;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121054;Jesenice občina
+TNARRIVA_SI-1121055;arret_car;Jesenice Senožeti;Jesenice Senožeti;Jesenice Senožeti;;;46.430171;14.073293;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121055;Jesenice Senožeti
+TNARRIVA_SI-1121056;arret_car;Jesenice Senožeti;Jesenice Senožeti;Jesenice Senožeti;;;46.430298;14.073286;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121056;Jesenice Senožeti
+TNARRIVA_SI-1121057;arret_car;Jesenice ZD;Jesenice ZD;Jesenice ZD;;;46.439665;14.044397;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121057;Jesenice ZD
+TNARRIVA_SI-1121058;arret_car;Jesenice ZD;Jesenice ZD;Jesenice ZD;;;46.439857;14.044259;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121058;Jesenice ZD
+TNARRIVA_SI-1121059;arret_car;Jesenice ŽP;Jesenice ŽP;Jesenice ŽP;;;46.436458;14.05503;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121059;Jesenice ŽP
+TNARRIVA_SI-1121060;arret_car;Jesenice ŽP;Jesenice ŽP;Jesenice ŽP;;;46.436665;14.054835;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121060;Jesenice ŽP
+TNARRIVA_SI-1121084;arret_car;Slovenski Javornik;Slovenski Javornik;Slovenski Javornik;;;46.428055;14.081565;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121084;Slovenski Javornik
+TNARRIVA_SI-1121085;arret_car;Slovenski Javornik;Slovenski Javornik;Slovenski Javornik;;;46.427592;14.08338;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121085;Slovenski Javornik
+TNARRIVA_SI-1121087;arret_car;Slovenski Javornik Turist;Slovenski Javornik Turist;Slovenski Javornik Turist;;;46.426559;14.088764;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121087;Slovenski Javornik Turist
+TNARRIVA_SI-1121088;arret_car;Slovenski Javornik Turist;Slovenski Javornik Turist;Slovenski Javornik Turist;;;46.426709;14.088664;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1121088;Slovenski Javornik Turist
+TNARRIVA_SI-1121103;arret_car;Koper;Koper;Koper;;;45.53824;13.738235;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1121103;Koper
+TNARRIVA_SI-1121104;arret_car;Koper Banka;Koper Banka;Koper Banka;;;45.544002;13.730521;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1121104;Koper Banka
+TNARRIVA_SI-1121237;arret_car;Kranj AP;Kranj AP;Kranj AP;;;46.245971;14.354714;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121237;Kranj AP
+TNARRIVA_SI-1121238;arret_car;Kranj AP;Kranj AP;Kranj AP;;;46.245816;14.35453;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121238;Kranj AP
+TNARRIVA_SI-1121246;arret_car;Kranj Globus;Kranj Globus;Kranj Globus;;;46.241971;14.355457;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121246;Kranj Globus
+TNARRIVA_SI-1121247;arret_car;Kranj Globus;Kranj Globus;Kranj Globus;;;46.242204;14.35551;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121247;Kranj Globus
+TNARRIVA_SI-1121253;arret_car;Kranj Labore;Kranj Labore;Kranj Labore;;;46.232211;14.352806;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121253;Kranj Labore
+TNARRIVA_SI-1121254;arret_car;Kranj Labore;Kranj Labore;Kranj Labore;;;46.230948;14.353549;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121254;Kranj Labore
+TNARRIVA_SI-1121307;arret_car;Kranj ZD;Kranj ZD;Kranj ZD;;;46.249573;14.352858;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121307;Kranj ZD
+TNARRIVA_SI-1121309;arret_car;Kranj ŽP;Kranj ŽP;Kranj ŽP;;;46.237277;14.349376;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121309;Kranj ŽP
+TNARRIVA_SI-1121310;arret_car;Kranj ŽP;Kranj ŽP;Kranj ŽP;;;46.236708;14.349383;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1121310;Kranj ŽP
+TNARRIVA_SI-1121830;arret_car;Ljubljana Tivolska;Ljubljana Tivolska;Ljubljana Tivolska;;;46.052797;14.497752;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1121830;Ljubljana Tivolska
+TNARRIVA_SI-1121831;arret_car;Ljubljana Tivolska;Ljubljana Tivolska;Ljubljana Tivolska;;;46.052956;14.49825;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1121831;Ljubljana Tivolska
+TNARRIVA_SI-1122417;arret_car;Medvode;Medvode;Medvode;;;46.138371;14.413382;SI;Europe/Ljubljana;Q15894;;Arriva Slovenija;gtfs;;;;;1122417;Medvode
+TNARRIVA_SI-1122418;arret_car;Medvode;Medvode;Medvode;;;46.137912;14.415179;SI;Europe/Ljubljana;Q15894;;Arriva Slovenija;gtfs;;;;;1122418;Medvode
+TNARRIVA_SI-1122637;arret_car;Lucija TPC;Lucija TPC;Lucija TPC;;;45.50255;13.602919;SI;Europe/Ljubljana;Q565170;;Arriva Slovenija;gtfs;;;;;1122637;Lucija TPC
+TNARRIVA_SI-1122645;arret_car;Piran;Piran;Piran;;;45.524835;13.567225;SI;Europe/Ljubljana;Q565170;;Arriva Slovenija;gtfs;;;;;1122645;Piran
+TNARRIVA_SI-1122649;arret_car;Portorož;Portorož;Portorož;;;45.513519;13.595582;SI;Europe/Ljubljana;Q565170;;Arriva Slovenija;gtfs;;;;;1122649;Portorož
+TNARRIVA_SI-1122652;arret_car;Strunjan;Strunjan;Strunjan;;;45.525392;13.610622;SI;Europe/Ljubljana;Q565170;;Arriva Slovenija;gtfs;;;;;1122652;Strunjan
+TNARRIVA_SI-1122678;arret_car;Postojna LIV;Postojna LIV;Postojna LIV;;;45.770011;14.197879;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1122678;Postojna LIV
+TNARRIVA_SI-1122679;arret_car;Postojna LIV;Postojna LIV;Postojna LIV;;;45.769678;14.195798;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1122679;Postojna LIV
+TNARRIVA_SI-1123098;arret_car;Ankaran K;Ankaran K;Ankaran K;;;45.55747;13.786089;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1123098;Ankaran K
+TNARRIVA_SI-1123099;arret_car;Ankaran K;Ankaran K;Ankaran K;;;45.557438;13.785773;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1123099;Ankaran K
+TNARRIVA_SI-1123227;arret_car;Belca;Belca;Belca;;;46.471145;13.918335;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1123227;Belca
+TNARRIVA_SI-1123228;arret_car;Belca;Belca;Belca;;;46.471625;13.916133;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1123228;Belca
+TNARRIVA_SI-1123229;arret_car;Belca pri mostu;Belca pri mostu;Belca pri mostu;;;46.475928;13.907319;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1123229;Belca pri mostu
+TNARRIVA_SI-1123230;arret_car;Belca pri mostu;Belca pri mostu;Belca pri mostu;;;46.476153;13.907799;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1123230;Belca pri mostu
+TNARRIVA_SI-1123279;arret_car;Bertoki ZAD;Bertoki ZAD;Bertoki ZAD;;;45.54732;13.766193;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1123279;Bertoki ZAD
+TNARRIVA_SI-1123409;arret_car;Blekova vas;Blekova vas;Blekova vas;;;45.915585;14.214636;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1123409;Blekova vas
+TNARRIVA_SI-1123410;arret_car;Blekova vas;Blekova vas;Blekova vas;;;45.915212;14.213167;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1123410;Blekova vas
+TNARRIVA_SI-1123473;arret_car;Bolk;Bolk;Bolk;;;45.772278;14.140896;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1123473;Bolk
+TNARRIVA_SI-1123474;arret_car;Bolk;Bolk;Bolk;;;45.772172;14.140254;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1123474;Bolk
+TNARRIVA_SI-1124144;arret_car;Črni Kal sp.;Črni Kal sp.;Črni Kal sp.;;;45.550464;13.871849;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1124144;Črni Kal sp.
+TNARRIVA_SI-1124145;arret_car;Črni Kal sp.;Črni Kal sp.;Črni Kal sp.;;;45.549643;13.871973;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1124145;Črni Kal sp.
+TNARRIVA_SI-1124146;arret_car;Črni Kal zg.;Črni Kal zg.;Črni Kal zg.;;;45.550148;13.877046;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1124146;Črni Kal zg.
+TNARRIVA_SI-1124147;arret_car;Črni Kal zg.;Črni Kal zg.;Črni Kal zg.;;;45.550142;13.877228;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1124147;Črni Kal zg.
+TNARRIVA_SI-1124166;arret_car;Črnivec/Rad.;Črnivec/Rad.;Črnivec/Rad.;;;46.33019;14.220699;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1124166;Črnivec/Rad.
+TNARRIVA_SI-1124167;arret_car;Črnivec/Rad.;Črnivec/Rad.;Črnivec/Rad.;;;46.330874;14.222021;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1124167;Črnivec/Rad.
+TNARRIVA_SI-1124336;arret_car;Dane/Sežani;Dane/Sežani;Dane/Sežani;;;45.71553;13.883541;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1124336;Dane/Sežani
+TNARRIVA_SI-1124337;arret_car;Dane/Sežani;Dane/Sežani;Dane/Sežani;;;45.715475;13.883485;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1124337;Dane/Sežani
+TNARRIVA_SI-1124366;arret_car;Dekani;Dekani;Dekani;;;45.546323;13.807992;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1124366;Dekani
+TNARRIVA_SI-1124367;arret_car;Dekani;Dekani;Dekani;;;45.546616;13.807283;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1124367;Dekani
+TNARRIVA_SI-1124399;arret_car;Divača;Divača;Divača;;;45.682006;13.96503;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1124399;Divača
+TNARRIVA_SI-1125324;arret_car;Gozd Martuljek Sp.Rute;Gozd Martuljek Sp.Rute;Gozd Martuljek Sp.Rute;;;46.482808;13.84905;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1125324;Gozd Martuljek Sp.Rute
+TNARRIVA_SI-1125325;arret_car;Gozd Martuljek Sp.Rute;Gozd Martuljek Sp.Rute;Gozd Martuljek Sp.Rute;;;46.483041;13.848911;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1125325;Gozd Martuljek Sp.Rute
+TNARRIVA_SI-1125326;arret_car;Gozd Martuljek Zg.Rute;Gozd Martuljek Zg.Rute;Gozd Martuljek Zg.Rute;;;46.484106;13.832647;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1125326;Gozd Martuljek Zg.Rute
+TNARRIVA_SI-1125327;arret_car;Gozd Martuljek Zg.Rute;Gozd Martuljek Zg.Rute;Gozd Martuljek Zg.Rute;;;46.484125;13.832191;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1125327;Gozd Martuljek Zg.Rute
+TNARRIVA_SI-1125411;arret_car;Grčarevec;Grčarevec;Grčarevec;;;45.872968;14.213262;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1125411;Grčarevec
+TNARRIVA_SI-1125412;arret_car;Grčarevec;Grčarevec;Grčarevec;;;45.872304;14.213278;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1125412;Grčarevec
+TNARRIVA_SI-1125580;arret_car;Hrašče;Hrašče;Hrašče;;;45.775486;14.155068;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1125580;Hrašče
+TNARRIVA_SI-1125581;arret_car;Hrašče;Hrašče;Hrašče;;;45.775578;14.154927;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1125581;Hrašče
+TNARRIVA_SI-1125645;arret_car;Hruševje;Hruševje;Hruševje;;;45.762108;14.110936;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1125645;Hruševje
+TNARRIVA_SI-1125646;arret_car;Hruševje;Hruševje;Hruševje;;;45.762167;14.111124;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1125646;Hruševje
+TNARRIVA_SI-1125769;arret_car;Izola;Izola;Izola;;;45.536741;13.660747;SI;Europe/Ljubljana;Q12042076;;Arriva Slovenija;gtfs;;;;;1125769;Izola
+TNARRIVA_SI-1125909;arret_car;Jeprca;Jeprca;Jeprca;;;46.156984;14.395527;SI;Europe/Ljubljana;Q15894;;Arriva Slovenija;gtfs;;;;;1125909;Jeprca
+TNARRIVA_SI-1125910;arret_car;Jeprca;Jeprca;Jeprca;;;46.157073;14.395652;SI;Europe/Ljubljana;Q15894;;Arriva Slovenija;gtfs;;;;;1125910;Jeprca
+TNARRIVA_SI-1126036;arret_car;Kačiče;Kačiče;Kačiče;;;45.643618;13.967923;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1126036;Kačiče
+TNARRIVA_SI-1126054;arret_car;Kalce/Logatcu;Kalce/Logatcu;Kalce/Logatcu;;;45.896842;14.196936;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1126054;Kalce/Logatcu
+TNARRIVA_SI-1126055;arret_car;Kalce/Logatcu;Kalce/Logatcu;Kalce/Logatcu;;;45.896433;14.195909;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1126055;Kalce/Logatcu
+TNARRIVA_SI-1126074;arret_car;Kamne;Kamne;Kamne;;;46.463584;13.957822;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1126074;Kamne
+TNARRIVA_SI-1126075;arret_car;Kamne;Kamne;Kamne;;;46.463845;13.956506;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1126075;Kamne
+TNARRIVA_SI-1126166;arret_car;Kastelec K;Kastelec K;Kastelec K;;;45.568969;13.872272;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1126166;Kastelec K
+TNARRIVA_SI-1126167;arret_car;Kastelec K;Kastelec K;Kastelec K;;;45.569057;13.872043;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1126167;Kastelec K
+TNARRIVA_SI-1126368;arret_car;Koroška Bela;Koroška Bela;Koroška Bela;;;46.425163;14.097219;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1126368;Koroška Bela
+TNARRIVA_SI-1126369;arret_car;Koroška Bela;Koroška Bela;Koroška Bela;;;46.425304;14.097098;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1126369;Koroška Bela
+TNARRIVA_SI-1126450;arret_car;Kozina;Kozina;Kozina;;;45.607703;13.93441;SI;Europe/Ljubljana;Q556206;;Arriva Slovenija;gtfs;;;;;1126450;Kozina
+TNARRIVA_SI-1126451;arret_car;Kozina;Kozina;Kozina;;;45.607527;13.934481;SI;Europe/Ljubljana;Q556206;;Arriva Slovenija;gtfs;;;;;1126451;Kozina
+TNARRIVA_SI-1126452;arret_car;Kozina pošta;Kozina pošta;Kozina pošta;;;45.609403;13.938884;SI;Europe/Ljubljana;Q556206;;Arriva Slovenija;gtfs;;;;;1126452;Kozina pošta
+TNARRIVA_SI-1126488;arret_car;Kranj Orehek;Kranj Orehek;Kranj Orehek;;;46.219828;14.360221;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1126488;Kranj Orehek
+TNARRIVA_SI-1126489;arret_car;Kranj Orehek;Kranj Orehek;Kranj Orehek;;;46.219752;14.360037;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1126489;Kranj Orehek
+TNARRIVA_SI-1126490;arret_car;Kranjska Gora;Kranjska Gora;Kranjska Gora;;;46.486919;13.786767;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1126490;Kranjska Gora
+TNARRIVA_SI-1126746;arret_car;Laže K;Laže K;Laže K;;;45.743755;14.064091;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1126746;Laže K
+TNARRIVA_SI-1126747;arret_car;Laže K;Laže K;Laže K;;;45.74339;14.063604;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1126747;Laže K
+TNARRIVA_SI-1126802;arret_car;Lesce;Lesce;Lesce;;;46.357819;14.162685;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1126802;Lesce
+TNARRIVA_SI-1126803;arret_car;Lesce;Lesce;Lesce;;;46.357345;14.163505;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1126803;Lesce
+TNARRIVA_SI-1126805;arret_car;Lesce ŽP;Lesce ŽP;Lesce ŽP;;;46.360579;14.158188;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1126805;Lesce ŽP
+TNARRIVA_SI-1126806;arret_car;Lesce ŽP;Lesce ŽP;Lesce ŽP;;;46.360748;14.157908;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1126806;Lesce ŽP
+TNARRIVA_SI-1127018;arret_car;Log/Kr.Gori;Log/Kr.Gori;Log/Kr.Gori;;;46.487501;13.81021;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1127018;Log/Kr.Gori
+TNARRIVA_SI-1127019;arret_car;Log/Kr.Gori;Log/Kr.Gori;Log/Kr.Gori;;;46.487629;13.809343;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1127019;Log/Kr.Gori
+TNARRIVA_SI-1127020;arret_car;Log/Kr.Gori Petrol;Log/Kr.Gori Petrol;Log/Kr.Gori Petrol;;;46.486162;13.798684;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1127020;Log/Kr.Gori Petrol
+TNARRIVA_SI-1127021;arret_car;Log/Kr.Gori Petrol;Log/Kr.Gori Petrol;Log/Kr.Gori Petrol;;;46.486181;13.797957;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1127021;Log/Kr.Gori Petrol
+TNARRIVA_SI-1127033;arret_car;Logatec;Logatec;Logatec;;;45.911864;14.205881;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1127033;Logatec
+TNARRIVA_SI-1127034;arret_car;Logatec;Logatec;Logatec;;;45.911543;14.205637;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1127034;Logatec
+TNARRIVA_SI-1127036;arret_car;Logatec Krpan;Logatec Krpan;Logatec Krpan;;;45.917288;14.225435;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1127036;Logatec Krpan
+TNARRIVA_SI-1127037;arret_car;Logatec Krpan;Logatec Krpan;Logatec Krpan;;;45.917207;14.224117;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1127037;Logatec Krpan
+TNARRIVA_SI-1127267;arret_car;M.Otok;M.Otok;M.Otok;;;45.773102;14.172258;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1127267;M.Otok
+TNARRIVA_SI-1127268;arret_car;M.Otok;M.Otok;M.Otok;;;45.773161;14.171742;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1127268;M.Otok
+TNARRIVA_SI-1127314;arret_car;Mačkovec/Postojni;Mačkovec/Postojni;Mačkovec/Postojni;;;45.807539;14.233668;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1127314;Mačkovec/Postojni
+TNARRIVA_SI-1127315;arret_car;Mačkovec/Postojni;Mačkovec/Postojni;Mačkovec/Postojni;;;45.807501;14.233873;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1127315;Mačkovec/Postojni
+TNARRIVA_SI-1127365;arret_car;Maribor AP;Maribor AP;Maribor AP;;;46.559527;15.655789;SI;Europe/Ljubljana;Q3435104;;Arriva Slovenija;gtfs;;;;;1127365;Maribor AP
+TNARRIVA_SI-1127468;arret_car;Medvode na klancu;Medvode na klancu;Medvode na klancu;;;46.146963;14.41025;SI;Europe/Ljubljana;Q15894;;Arriva Slovenija;gtfs;;;;;1127468;Medvode na klancu
+TNARRIVA_SI-1127469;arret_car;Medvode na klancu;Medvode na klancu;Medvode na klancu;;;46.147706;14.40879;SI;Europe/Ljubljana;Q15894;;Arriva Slovenija;gtfs;;;;;1127469;Medvode na klancu
+TNARRIVA_SI-1127470;arret_car;Meja/Kr.;Meja/Kr.;Meja/Kr.;;;46.18944;14.377488;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1127470;Meja/Kr.
+TNARRIVA_SI-1127471;arret_car;Meja/Kr.;Meja/Kr.;Meja/Kr.;;;46.189329;14.377296;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1127471;Meja/Kr.
+TNARRIVA_SI-1127612;arret_car;Mojstrana Dovje;Mojstrana Dovje;Mojstrana Dovje;;;46.464786;13.944781;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1127612;Mojstrana Dovje
+TNARRIVA_SI-1127613;arret_car;Mojstrana Dovje;Mojstrana Dovje;Mojstrana Dovje;;;46.465027;13.943686;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1127613;Mojstrana Dovje
+TNARRIVA_SI-1127614;arret_car;Mojstrana Podkepa;Mojstrana Podkepa;Mojstrana Podkepa;;;46.466937;13.929893;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1127614;Mojstrana Podkepa
+TNARRIVA_SI-1127615;arret_car;Mojstrana Podkepa;Mojstrana Podkepa;Mojstrana Podkepa;;;46.467068;13.930393;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1127615;Mojstrana Podkepa
+TNARRIVA_SI-1127661;arret_car;Žirovnica OPC;Žirovnica OPC;Žirovnica OPC;;;46.404112;14.133736;SI;Europe/Ljubljana;Q394103;;Arriva Slovenija;gtfs;;;;;1127661;Žirovnica OPC
+TNARRIVA_SI-1127662;arret_car;Žirovnica OPC;Žirovnica OPC;Žirovnica OPC;;;46.404499;14.133434;SI;Europe/Ljubljana;Q394103;;Arriva Slovenija;gtfs;;;;;1127662;Žirovnica OPC
+TNARRIVA_SI-1127782;arret_car;Naklo/Kr.;Naklo/Kr.;Naklo/Kr.;;;46.270712;14.313215;SI;Europe/Ljubljana;Q1569014;;Arriva Slovenija;gtfs;;;;;1127782;Naklo/Kr.
+TNARRIVA_SI-1127783;arret_car;Naklo/Kr.;Naklo/Kr.;Naklo/Kr.;;;46.270869;14.312614;SI;Europe/Ljubljana;Q1569014;;Arriva Slovenija;gtfs;;;;;1127783;Naklo/Kr.
+TNARRIVA_SI-1128236;arret_car;Petrinje;Petrinje;Petrinje;;;45.574367;13.90788;SI;Europe/Ljubljana;Q556206;;Arriva Slovenija;gtfs;;;;;1128236;Petrinje
+TNARRIVA_SI-1128237;arret_car;Petrinje;Petrinje;Petrinje;;;45.574427;13.907029;SI;Europe/Ljubljana;Q556206;;Arriva Slovenija;gtfs;;;;;1128237;Petrinje
+TNARRIVA_SI-1128291;arret_car;Planina/Rakeku;Planina/Rakeku;Planina/Rakeku;;;45.828093;14.250229;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1128291;Planina/Rakeku
+TNARRIVA_SI-1128292;arret_car;Planina/Rakeku;Planina/Rakeku;Planina/Rakeku;;;45.82776;14.250024;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1128292;Planina/Rakeku
+TNARRIVA_SI-1128484;arret_car;Podkoren;Podkoren;Podkoren;;;46.492396;13.755356;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1128484;Podkoren
+TNARRIVA_SI-1128485;arret_car;Podkoren;Podkoren;Podkoren;;;46.492089;13.755798;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1128485;Podkoren
+TNARRIVA_SI-1128491;arret_car;Podkuže;Podkuže;Podkuže;;;46.47542;13.900215;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1128491;Podkuže
+TNARRIVA_SI-1128492;arret_car;Podkuže;Podkuže;Podkuže;;;46.475345;13.899845;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1128492;Podkuže
+TNARRIVA_SI-1128609;arret_car;Podvin/Rad.;Podvin/Rad.;Podvin/Rad.;;;46.34058;14.210436;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1128609;Podvin/Rad.
+TNARRIVA_SI-1128610;arret_car;Podvin/Rad.;Podvin/Rad.;Podvin/Rad.;;;46.340718;14.211011;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1128610;Podvin/Rad.
+TNARRIVA_SI-1128664;arret_car;Polica/Kr.;Polica/Kr.;Polica/Kr.;;;46.264822;14.328956;SI;Europe/Ljubljana;Q1569014;;Arriva Slovenija;gtfs;;;;;1128664;Polica/Kr.
+TNARRIVA_SI-1128665;arret_car;Polica/Kr.;Polica/Kr.;Polica/Kr.;;;46.26442;14.329532;SI;Europe/Ljubljana;Q1569014;;Arriva Slovenija;gtfs;;;;;1128665;Polica/Kr.
+TNARRIVA_SI-1128742;arret_car;Postojna;Postojna;Postojna;;;45.773513;14.211044;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1128742;Postojna
+TNARRIVA_SI-1128756;arret_car;Potoki/Jes.;Potoki/Jes.;Potoki/Jes.;;;46.414812;14.120523;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1128756;Potoki/Jes.
+TNARRIVA_SI-1128757;arret_car;Potoki/Jes.;Potoki/Jes.;Potoki/Jes.;;;46.415047;14.119775;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1128757;Potoki/Jes.
+TNARRIVA_SI-1129160;arret_car;Radovljica;Radovljica;Radovljica;;;46.343417;14.17281;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1129160;Radovljica
+TNARRIVA_SI-1129219;arret_car;Rateče Planica;Rateče Planica;Rateče Planica;;;46.496048;13.71945;SI;Europe/Ljubljana;Q507051;;Arriva Slovenija;gtfs;;;;;1129219;Rateče Planica
+TNARRIVA_SI-1129275;arret_car;Razdrto K;Razdrto K;Razdrto K;;;45.758546;14.071489;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1129275;Razdrto K
+TNARRIVA_SI-1129276;arret_car;Razdrto K;Razdrto K;Razdrto K;;;45.75818;14.070035;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1129276;Razdrto K
+TNARRIVA_SI-1129278;arret_car;Razdrto tri hiše;Razdrto tri hiše;Razdrto tri hiše;;;45.760722;14.086189;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1129278;Razdrto tri hiše
+TNARRIVA_SI-1129279;arret_car;Razdrto tri hiše;Razdrto tri hiše;Razdrto tri hiše;;;45.760622;14.086118;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1129279;Razdrto tri hiše
+TNARRIVA_SI-1129420;arret_car;Rižana;Rižana;Rižana;;;45.544106;13.847559;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1129420;Rižana
+TNARRIVA_SI-1129439;arret_car;Rodik;Rodik;Rodik;;;45.628354;13.976047;SI;Europe/Ljubljana;Q556206;;Arriva Slovenija;gtfs;;;;;1129439;Rodik
+TNARRIVA_SI-1129771;arret_car;Senadolice;Senadolice;Senadolice;;;45.73173;13.958906;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1129771;Senadolice
+TNARRIVA_SI-1129772;arret_car;Senadolice;Senadolice;Senadolice;;;45.73173;13.959226;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1129772;Senadolice
+TNARRIVA_SI-1129802;arret_car;Senožeče;Senožeče;Senožeče;;;45.720882;14.039298;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1129802;Senožeče
+TNARRIVA_SI-1129803;arret_car;Senožeče;Senožeče;Senožeče;;;45.72105;14.039479;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1129803;Senožeče
+TNARRIVA_SI-1129913;arret_car;Sežana;Sežana;Sežana;;;45.705687;13.86416;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1129913;Sežana
+TNARRIVA_SI-1129914;arret_car;Sežana občina;Sežana občina;Sežana občina;;;45.709168;13.873483;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1129914;Sežana občina
+TNARRIVA_SI-1129915;arret_car;Sežana občina;Sežana občina;Sežana občina;;;45.709352;13.874198;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1129915;Sežana občina
+TNARRIVA_SI-1130032;arret_car;Sl.Bistrica;Sl.Bistrica;Sl.Bistrica;;;46.390813;15.577176;SI;Europe/Ljubljana;Q11211457;;Arriva Slovenija;gtfs;;;;;1130032;Sl.Bistrica
+TNARRIVA_SI-1130724;arret_car;Štorje;Štorje;Štorje;;;45.736102;13.925229;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1130724;Štorje
+TNARRIVA_SI-1130725;arret_car;Štorje;Štorje;Štorje;;;45.735783;13.924974;SI;Europe/Ljubljana;Q554854;;Arriva Slovenija;gtfs;;;;;1130725;Štorje
+TNARRIVA_SI-1131716;arret_car;Vrba;Vrba;Vrba;;;46.387454;14.145431;SI;Europe/Ljubljana;Q394103;;Arriva Slovenija;gtfs;;;;;1131716;Vrba
+TNARRIVA_SI-1131717;arret_car;Vrba;Vrba;Vrba;;;46.387637;14.145409;SI;Europe/Ljubljana;Q394103;;Arriva Slovenija;gtfs;;;;;1131717;Vrba
+TNARRIVA_SI-1131763;arret_car;Vrhnika;Vrhnika;Vrhnika;;;45.965519;14.29787;SI;Europe/Ljubljana;Q9014817;;Arriva Slovenija;gtfs;;;;;1131763;Vrhnika
+TNARRIVA_SI-1131764;arret_car;Vrhnika;Vrhnika;Vrhnika;;;45.965801;14.298286;SI;Europe/Ljubljana;Q9014817;;Arriva Slovenija;gtfs;;;;;1131764;Vrhnika
+TNARRIVA_SI-1132513;arret_car;Koroška Bela Acroni;Koroška Bela Acroni;Koroška Bela Acroni;;;46.42599;14.093458;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1132513;Koroška Bela Acroni
+TNARRIVA_SI-1132514;arret_car;Koroška Bela Acroni;Koroška Bela Acroni;Koroška Bela Acroni;;;46.425867;14.093461;SI;Europe/Ljubljana;Q15881;;Arriva Slovenija;gtfs;;;;;1132514;Koroška Bela Acroni
+TNARRIVA_SI-1132602;arret_car;Ledenica/Kačičah;Ledenica/Kačičah;Ledenica/Kačičah;;;45.650554;13.969294;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1132602;Ledenica/Kačičah
+TNARRIVA_SI-1132603;arret_car;Liplje;Liplje;Liplje;;;45.84607;14.24966;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1132603;Liplje
+TNARRIVA_SI-1132604;arret_car;Liplje;Liplje;Liplje;;;45.846828;14.249606;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1132604;Liplje
+TNARRIVA_SI-1151180;arret_car;Postojnska jama;Postojnska jama;Postojnska jama;;;45.780959;14.205379;SI;Europe/Ljubljana;Q2242799;;Arriva Slovenija;gtfs;;;;;1151180;Postojnska jama
+TNARRIVA_SI-1151960;arret_car;Koper Mandrač;Koper Mandrač;Koper Mandrač;;;45.540245;13.720834;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1151960;Koper Mandrač
+TNARRIVA_SI-1164968;arret_car;Koper Zeleni park;Koper Zeleni park;Koper Zeleni park;;;45.545271;13.726798;SI;Europe/Ljubljana;Q556203;;Arriva Slovenija;gtfs;;;;;1164968;Koper Zeleni park
+TNARRIVA_SI-1165165;arret_car;Radovljica zahod;Radovljica zahod;Radovljica zahod;;;46.350134;14.168341;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1165165;Radovljica zahod
+TNARRIVA_SI-1165166;arret_car;Radovljica zahod;Radovljica zahod;Radovljica zahod;;;46.34991;14.16819;SI;Europe/Ljubljana;Q15910;;Arriva Slovenija;gtfs;;;;;1165166;Radovljica zahod
+TNARRIVA_SI-1165625;arret_car;Ljubljana AMZS;Ljubljana AMZS;Ljubljana AMZS;;;46.077635;14.512092;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165625;Ljubljana AMZS
+TNARRIVA_SI-1165626;arret_car;Ljubljana AMZS;Ljubljana AMZS;Ljubljana AMZS;;;46.07732;14.512282;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165626;Ljubljana AMZS
+TNARRIVA_SI-1165643;arret_car;Ljubljana Hajdrihova;Ljubljana Hajdrihova;Ljubljana Hajdrihova;;;46.04569;14.490499;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165643;Ljubljana Hajdrihova
+TNARRIVA_SI-1165648;arret_car;Ljubljana Kino Šiška;Ljubljana Kino Šiška;Ljubljana Kino Šiška;;;46.06964;14.489526;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165648;Ljubljana Kino Šiška
+TNARRIVA_SI-1165649;arret_car;Ljubljana Kino Šiška;Ljubljana Kino Šiška;Ljubljana Kino Šiška;;;46.069202;14.49031;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165649;Ljubljana Kino Šiška
+TNARRIVA_SI-1165662;arret_car;Ljubljana Remiza;Ljubljana Remiza;Ljubljana Remiza;;;46.074293;14.485482;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165662;Ljubljana Remiza
+TNARRIVA_SI-1165667;arret_car;Ljubljana Slovenija avto;Ljubljana Slovenija avto;Ljubljana Slovenija avto;;;46.072988;14.486411;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165667;Ljubljana Slovenija avto
+TNARRIVA_SI-1165676;arret_car;Ljubljana Stadion;Ljubljana Stadion;Ljubljana Stadion;;;46.069405;14.510483;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165676;Ljubljana Stadion
+TNARRIVA_SI-1165677;arret_car;Ljubljana Stadion;Ljubljana Stadion;Ljubljana Stadion;;;46.069299;14.510235;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165677;Ljubljana Stadion
+TNARRIVA_SI-1165684;arret_car;Ljubljana Šentvid;Ljubljana Šentvid;Ljubljana Šentvid;;;46.096781;14.465047;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165684;Ljubljana Šentvid
+TNARRIVA_SI-1165685;arret_car;Ljubljana Šentvid;Ljubljana Šentvid;Ljubljana Šentvid;;;46.095264;14.466712;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165685;Ljubljana Šentvid
+TNARRIVA_SI-1165686;arret_car;Ljubljana Tivoli;Ljubljana Tivoli;Ljubljana Tivoli;;;46.060423;14.497217;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165686;Ljubljana Tivoli
+TNARRIVA_SI-1165687;arret_car;Ljubljana Tivoli;Ljubljana Tivoli;Ljubljana Tivoli;;;46.06023;14.497764;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165687;Ljubljana Tivoli
+TNARRIVA_SI-1165689;arret_car;Ljubljana Tobačna;Ljubljana Tobačna;Ljubljana Tobačna;;;46.046942;14.493499;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165689;Ljubljana Tobačna
+TNARRIVA_SI-1165691;arret_car;Ljubljana Trata;Ljubljana Trata;Ljubljana Trata;;;46.087185;14.474129;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165691;Ljubljana Trata
+TNARRIVA_SI-1165692;arret_car;Ljubljana Trata;Ljubljana Trata;Ljubljana Trata;;;46.086877;14.474781;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165692;Ljubljana Trata
+TNARRIVA_SI-1165701;arret_car;Medno;Medno;Medno;;;46.124207;14.437162;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165701;Medno
+TNARRIVA_SI-1165702;arret_car;Medno;Medno;Medno;;;46.124882;14.43674;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1165702;Medno
+TNARRIVA_SI-1166281;arret_car;Lucija Valeta;Lucija Valeta;Lucija Valeta;;;45.516243;13.601324;SI;Europe/Ljubljana;Q565170;;Arriva Slovenija;gtfs;;;;;1166281;Lucija Valeta
+TNARRIVA_SI-1166857;arret_car;Grčarevski Vrh;Grčarevski Vrh;Grčarevski Vrh;;;45.879712;14.207409;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1166857;Grčarevski Vrh
+TNARRIVA_SI-1166858;arret_car;Grčarevski Vrh;Grčarevski Vrh;Grčarevski Vrh;;;45.878735;14.20823;SI;Europe/Ljubljana;Q15893;;Arriva Slovenija;gtfs;;;;;1166858;Grčarevski Vrh
+TNARRIVA_SI-1166903;arret_car;Gabrče;Gabrče;Gabrče;;;45.71423;14.0244;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1166903;Gabrče
+TNARRIVA_SI-1166904;arret_car;Gabrče;Gabrče;Gabrče;;;45.71424;14.02495;SI;Europe/Ljubljana;Q557216;;Arriva Slovenija;gtfs;;;;;1166904;Gabrče
+TNARRIVA_SI-1168498;arret_car;Izola;Izola;Izola;;;45.536755;13.660564;SI;Europe/Ljubljana;Q12042076;;Arriva Slovenija;gtfs;;;;;1168498;Izola
+TNARRIVA_SI-1168611;arret_car;Logatec Cesarski Vrh;Logatec Cesarski Vrh;Logatec Cesarski Vrh;;;45.944687;14.246986;SI;Europe/Ljubljana;Q9014817;;Arriva Slovenija;gtfs;;;;;1168611;Logatec Cesarski Vrh
+TNARRIVA_SI-1168612;arret_car;Logatec Cesarski Vrh;Logatec Cesarski Vrh;Logatec Cesarski Vrh;;;45.944892;14.246942;SI;Europe/Ljubljana;Q9014817;;Arriva Slovenija;gtfs;;;;;1168612;Logatec Cesarski Vrh
+TNARRIVA_SI-1168813;arret_car;Ljubljana AP;Ljubljana AP;Ljubljana AP;;;46.057944;14.514695;SI;Europe/Ljubljana;Q3434113;;Arriva Slovenija;gtfs;;;;;1168813;Ljubljana AP
+TNARRIVA_SI-1168869;arret_car;Kranj Zlato polje P+R;Kranj Zlato polje P+R;Kranj Zlato polje P+R;;;46.24931;14.347484;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1168869;Kranj Zlato polje P+R
+TNARRIVA_SI-1168870;arret_car;Kranj Zlato polje P+R;Kranj Zlato polje P+R;Kranj Zlato polje P+R;;;46.250532;14.346165;SI;Europe/Ljubljana;Q3441893;;Arriva Slovenija;gtfs;;;;;1168870;Kranj Zlato polje P+R

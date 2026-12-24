@@ -1,0 +1,4 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNVR-kr;KR;Karjaa;Karjaa;gtfs;;;Raseborg;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVR-pna;PNÄ;Pännäinen;Pännäinen;gtfs;;;Pedersöre;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNVR-rak;RAK;Rauma keskusta;Rauma keskusta;gtfs;;;Rauma;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass

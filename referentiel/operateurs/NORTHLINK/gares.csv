@@ -1,0 +1,6 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNNORTHLINK-9300aba;port;Aberdeen (port);Aberdeen (ferry terminal);Aberdeen (ferry terminal);;;57.144805;-2.091698;GB;Europe/London;Q36405;;FERRY;gtfs;;;;;9300ABA;Aberdeen (port)
+TNNORTHLINK-9300kwh;port;Kirkwall (Hatston);Kirkwall (Hatston);Kirkwall (Hatston);;;58.999881;-2.97408;GB;Europe/London;Q208329;;FERRY;gtfs;;;;;9300KWH;Kirkwall (Hatston)
+TNNORTHLINK-9300lhm;port;Lerwick (Holmsgarth);Lerwick (Holmsgarth);Lerwick (Holmsgarth);;;60.162583;-1.157567;GB;Europe/London;Q213485;;FERRY;gtfs;;;;;9300LHM;Lerwick (Holmsgarth)
+TNNORTHLINK-9300scr;port;Scrabster (port);Scrabster (ferry terminal);Scrabster (ferry terminal);;;58.612456;-3.539756;GB;Europe/London;Q679476;;FERRY;gtfs;;;;;9300SCR;Scrabster (port)
+TNNORTHLINK-9300sns;port;Stromness (port);Stromness (ferry terminal);Stromness (ferry terminal);;;58.964661;-3.295322;GB;Europe/London;Q839556;;FERRY;gtfs;;;;;9300SNS;Stromness (port)

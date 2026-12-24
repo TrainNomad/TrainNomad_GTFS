@@ -1,0 +1,957 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNNOMAGO-1120993;arret_car;Idrija;Idrija;Idrija;;;46.001149;14.025829;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1120993;Idrija
+TNNOMAGO-1120994;arret_car;Idrija Kolektor;Idrija Kolektor;Idrija Kolektor;;;46.007552;14.027973;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1120994;Idrija Kolektor
+TNNOMAGO-1120995;arret_car;Idrija Kolektor;Idrija Kolektor;Idrija Kolektor;;;46.00767;14.028247;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1120995;Idrija Kolektor
+TNNOMAGO-1120996;arret_car;Idrija Likerca;Idrija Likerca;Idrija Likerca;;;45.995546;14.034524;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1120996;Idrija Likerca
+TNNOMAGO-1120997;arret_car;Idrija Likerca;Idrija Likerca;Idrija Likerca;;;45.996817;14.034907;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1120997;Idrija Likerca
+TNNOMAGO-1121000;arret_car;Podroteja;Podroteja;Podroteja;;;45.987393;14.032305;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1121000;Podroteja
+TNNOMAGO-1121001;arret_car;Podroteja;Podroteja;Podroteja;;;45.987049;14.03204;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1121001;Podroteja
+TNNOMAGO-1121002;arret_car;Idrija Uta;Idrija Uta;Idrija Uta;;;46.00197;14.028434;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1121002;Idrija Uta
+TNNOMAGO-1121003;arret_car;Idrija Uta;Idrija Uta;Idrija Uta;;;46.001652;14.028961;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1121003;Idrija Uta
+TNNOMAGO-1121004;arret_car;Marof/Idriji;Marof/Idriji;Marof/Idriji;;;46.020511;14.029357;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1121004;Marof/Idriji
+TNNOMAGO-1121005;arret_car;Marof/Idriji;Marof/Idriji;Marof/Idriji;;;46.021135;14.029183;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1121005;Marof/Idriji
+TNNOMAGO-1121007;arret_car;Sp.Idrija;Sp.Idrija;Sp.Idrija;;;46.032426;14.025602;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1121007;Sp.Idrija
+TNNOMAGO-1121008;arret_car;Sp.Idrija;Sp.Idrija;Sp.Idrija;;;46.032288;14.025448;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1121008;Sp.Idrija
+TNNOMAGO-1121103;arret_car;Koper;Koper;Koper;;;45.53824;13.738235;SI;Europe/Ljubljana;Q556203;;Nomago;gtfs;;;;;1121103;Koper
+TNNOMAGO-1121365;arret_car;Krško;Krško;Krško;;;45.956842;15.493451;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1121365;Krško
+TNNOMAGO-1121830;arret_car;Ljubljana Tivolska;Ljubljana Tivolska;Ljubljana Tivolska;;;46.052797;14.497752;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1121830;Ljubljana Tivolska
+TNNOMAGO-1121831;arret_car;Ljubljana Tivolska;Ljubljana Tivolska;Ljubljana Tivolska;;;46.052956;14.49825;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1121831;Ljubljana Tivolska
+TNNOMAGO-1122464;arret_car;Ajševica vrh;Ajševica vrh;Ajševica vrh;;;45.944674;13.686207;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122464;Ajševica vrh
+TNNOMAGO-1122465;arret_car;Ajševica vrh;Ajševica vrh;Ajševica vrh;;;45.944437;13.687057;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122465;Ajševica vrh
+TNNOMAGO-1122466;arret_car;Bajta;Bajta;Bajta;;;45.938505;13.664167;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122466;Bajta
+TNNOMAGO-1122467;arret_car;Bajta;Bajta;Bajta;;;45.938593;13.665353;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122467;Bajta
+TNNOMAGO-1122472;arret_car;Kromberk Hrast;Kromberk Hrast;Kromberk Hrast;;;45.957698;13.655932;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122472;Kromberk Hrast
+TNNOMAGO-1122473;arret_car;Kromberk Hrast;Kromberk Hrast;Kromberk Hrast;;;45.957237;13.658378;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122473;Kromberk Hrast
+TNNOMAGO-1122477;arret_car;Kromberk Meblo;Kromberk Meblo;Kromberk Meblo;;;45.957159;13.663465;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122477;Kromberk Meblo
+TNNOMAGO-1122478;arret_car;Kromberk Meblo;Kromberk Meblo;Kromberk Meblo;;;45.957327;13.66186;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122478;Kromberk Meblo
+TNNOMAGO-1122497;arret_car;Nova Gorica Grčna;Nova Gorica Grčna;Nova Gorica Grčna;;;45.954031;13.652902;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1122497;Nova Gorica Grčna
+TNNOMAGO-1122530;arret_car;Novo mesto;Novo mesto;Novo mesto;;;45.802032;15.160602;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1122530;Novo mesto
+TNNOMAGO-1122547;arret_car;Novo mesto Gotna vas;Novo mesto Gotna vas;Novo mesto Gotna vas;;;45.788829;15.179424;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1122547;Novo mesto Gotna vas
+TNNOMAGO-1122548;arret_car;Novo mesto Gotna vas;Novo mesto Gotna vas;Novo mesto Gotna vas;;;45.790173;15.178829;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1122548;Novo mesto Gotna vas
+TNNOMAGO-1122555;arret_car;Novo mesto Kandija;Novo mesto Kandija;Novo mesto Kandija;;;45.801162;15.171487;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1122555;Novo mesto Kandija
+TNNOMAGO-1122606;arret_car;Novo mesto novi most;Novo mesto novi most;Novo mesto novi most;;;45.804612;15.162569;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1122606;Novo mesto novi most
+TNNOMAGO-1122618;arret_car;Novo mesto Žabja vas;Novo mesto Žabja vas;Novo mesto Žabja vas;;;45.79985;15.182411;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1122618;Novo mesto Žabja vas
+TNNOMAGO-1122619;arret_car;Novo mesto Žabja vas;Novo mesto Žabja vas;Novo mesto Žabja vas;;;45.799714;15.181652;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1122619;Novo mesto Žabja vas
+TNNOMAGO-1122621;arret_car;Novo mesto Bršljin;Novo mesto Bršljin;Novo mesto Bršljin;;;45.812691;15.155662;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1122621;Novo mesto Bršljin
+TNNOMAGO-1122678;arret_car;Postojna LIV;Postojna LIV;Postojna LIV;;;45.770011;14.197879;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1122678;Postojna LIV
+TNNOMAGO-1122679;arret_car;Postojna LIV;Postojna LIV;Postojna LIV;;;45.769678;14.195798;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1122679;Postojna LIV
+TNNOMAGO-1122728;arret_car;Velenje;Velenje;Velenje;;;46.358593;15.119273;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1122728;Velenje
+TNNOMAGO-1122764;arret_car;Šempeter/Gorici Biotehn.;Šempeter/Gorici Biotehn.;Šempeter/Gorici Biotehn.;;;45.93187;13.644108;SI;Europe/Ljubljana;Q391428;;Nomago;gtfs;;;;;1122764;Šempeter/Gorici Biotehn.
+TNNOMAGO-1123062;arret_car;Ajba;Ajba;Ajba;;;46.100824;13.649654;SI;Europe/Ljubljana;Q3435496;;Nomago;gtfs;;;;;1123062;Ajba
+TNNOMAGO-1123064;arret_car;Ajdovščina;Ajdovščina;Ajdovščina;;;45.886628;13.90143;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1123064;Ajdovščina
+TNNOMAGO-1123065;arret_car;Ajdovščina ribnik;Ajdovščina ribnik;Ajdovščina ribnik;;;45.883751;13.911501;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1123065;Ajdovščina ribnik
+TNNOMAGO-1123066;arret_car;Ajdovščina ribnik;Ajdovščina ribnik;Ajdovščina ribnik;;;45.881726;13.912042;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1123066;Ajdovščina ribnik
+TNNOMAGO-1123067;arret_car;Ajdovščina Š;Ajdovščina Š;Ajdovščina Š;;;45.890428;13.90053;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1123067;Ajdovščina Š
+TNNOMAGO-1123068;arret_car;Ajševica sp.;Ajševica sp.;Ajševica sp.;;;45.949075;13.702813;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1123068;Ajševica sp.
+TNNOMAGO-1123069;arret_car;Ajševica sp.;Ajševica sp.;Ajševica sp.;;;45.9493;13.702333;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1123069;Ajševica sp.
+TNNOMAGO-1123074;arret_car;Andlovec;Andlovec;Andlovec;;;45.876992;13.917125;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1123074;Andlovec
+TNNOMAGO-1123075;arret_car;Andlovec;Andlovec;Andlovec;;;45.876903;13.916969;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1123075;Andlovec
+TNNOMAGO-1123122;arret_car;Arclin;Arclin;Arclin;;;46.279284;15.301105;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1123122;Arclin
+TNNOMAGO-1123123;arret_car;Arclin;Arclin;Arclin;;;46.279047;15.301069;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1123123;Arclin
+TNNOMAGO-1123141;arret_car;Arto;Arto;Arto;;;45.984201;15.396638;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1123141;Arto
+TNNOMAGO-1123142;arret_car;Arto;Arto;Arto;;;45.984382;15.396549;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1123142;Arto
+TNNOMAGO-1123168;arret_car;Bača pri Modreju;Bača pri Modreju;Bača pri Modreju;;;46.145484;13.765547;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1123168;Bača pri Modreju
+TNNOMAGO-1123169;arret_car;Bača pri Modreju;Bača pri Modreju;Bača pri Modreju;;;46.145072;13.767012;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1123169;Bača pri Modreju
+TNNOMAGO-1123210;arret_car;Begant;Begant;Begant;;;46.577012;15.028605;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1123210;Begant
+TNNOMAGO-1123211;arret_car;Begant;Begant;Begant;;;46.576196;15.029737;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1123211;Begant
+TNNOMAGO-1123240;arret_car;Beli Potok Laznik;Beli Potok Laznik;Beli Potok Laznik;;;46.345753;15.340032;SI;Europe/Ljubljana;Q227163;;Nomago;gtfs;;;;;1123240;Beli Potok Laznik
+TNNOMAGO-1123241;arret_car;Beli Potok Laznik;Beli Potok Laznik;Beli Potok Laznik;;;46.345423;15.339256;SI;Europe/Ljubljana;Q227163;;Nomago;gtfs;;;;;1123241;Beli Potok Laznik
+TNNOMAGO-1123270;arret_car;Bereča vas;Bereča vas;Bereča vas;;;45.684227;15.278845;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1123270;Bereča vas
+TNNOMAGO-1123271;arret_car;Bereča vas;Bereča vas;Bereča vas;;;45.684072;15.279092;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1123271;Bereča vas
+TNNOMAGO-1123332;arret_car;Bistrica ob Sotli;Bistrica ob Sotli;Bistrica ob Sotli;;;46.0567;15.66224;SI;Europe/Ljubljana;Q13377731;;Nomago;gtfs;;;;;1123332;Bistrica ob Sotli
+TNNOMAGO-1123333;arret_car;Bistrica ob Sotli;Bistrica ob Sotli;Bistrica ob Sotli;;;46.055865;15.660242;SI;Europe/Ljubljana;Q13377731;;Nomago;gtfs;;;;;1123333;Bistrica ob Sotli
+TNNOMAGO-1123350;arret_car;Bistrica/Selnici;Bistrica/Selnici;Bistrica/Selnici;;;46.555368;15.510593;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1123350;Bistrica/Selnici
+TNNOMAGO-1123351;arret_car;Bistrica/Selnici;Bistrica/Selnici;Bistrica/Selnici;;;46.555225;15.510482;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1123351;Bistrica/Selnici
+TNNOMAGO-1123366;arret_car;Bizeljsko Šekoranja;Bizeljsko Šekoranja;Bizeljsko Šekoranja;;;46.015158;15.692766;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123366;Bizeljsko Šekoranja
+TNNOMAGO-1123377;arret_car;Blagovica;Blagovica;Blagovica;;;46.175808;14.804473;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1123377;Blagovica
+TNNOMAGO-1123378;arret_car;Blagovica;Blagovica;Blagovica;;;46.175984;14.804547;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1123378;Blagovica
+TNNOMAGO-1123379;arret_car;Blanca;Blanca;Blanca;;;45.991876;15.39016;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1123379;Blanca
+TNNOMAGO-1123387;arret_car;Blanca ŽP;Blanca ŽP;Blanca ŽP;;;45.989951;15.396709;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1123387;Blanca ŽP
+TNNOMAGO-1123409;arret_car;Blekova vas;Blekova vas;Blekova vas;;;45.915585;14.214636;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1123409;Blekova vas
+TNNOMAGO-1123410;arret_car;Blekova vas;Blekova vas;Blekova vas;;;45.915212;14.213167;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1123410;Blekova vas
+TNNOMAGO-1123416;arret_car;Bočna;Bočna;Bočna;;;46.289848;14.853513;SI;Europe/Ljubljana;Q726548;;Nomago;gtfs;;;;;1123416;Bočna
+TNNOMAGO-1123473;arret_car;Bolk;Bolk;Bolk;;;45.772278;14.140896;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1123473;Bolk
+TNNOMAGO-1123474;arret_car;Bolk;Bolk;Bolk;;;45.772172;14.140254;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1123474;Bolk
+TNNOMAGO-1123514;arret_car;Boršt/Krki K;Boršt/Krki K;Boršt/Krki K;;;45.888246;15.548483;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123514;Boršt/Krki K
+TNNOMAGO-1123515;arret_car;Boršt/Krki K;Boršt/Krki K;Boršt/Krki K;;;45.888334;15.548592;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123515;Boršt/Krki K
+TNNOMAGO-1123524;arret_car;Boštanj K;Boštanj K;Boštanj K;;;46.013907;15.288961;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1123524;Boštanj K
+TNNOMAGO-1123526;arret_car;Boštanj most;Boštanj most;Boštanj most;;;46.007133;15.294642;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1123526;Boštanj most
+TNNOMAGO-1123527;arret_car;Boštanj most;Boštanj most;Boštanj most;;;46.007552;15.294374;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1123527;Boštanj most
+TNNOMAGO-1123530;arret_car;Boštjan;Boštjan;Boštjan;;;46.60037;15.053937;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1123530;Boštjan
+TNNOMAGO-1123531;arret_car;Boštjan;Boštjan;Boštjan;;;46.600515;15.054968;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1123531;Boštjan
+TNNOMAGO-1123548;arret_car;Brančurnik;Brančurnik;Brančurnik;;;46.544794;14.931328;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1123548;Brančurnik
+TNNOMAGO-1123549;arret_car;Brančurnik;Brančurnik;Brančurnik;;;46.544665;14.931354;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1123549;Brančurnik
+TNNOMAGO-1123559;arret_car;Braslovče;Braslovče;Braslovče;;;46.284018;15.04139;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1123559;Braslovče
+TNNOMAGO-1123560;arret_car;Braslovče;Braslovče;Braslovče;;;46.284281;15.041471;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1123560;Braslovče
+TNNOMAGO-1123594;arret_car;Breg pri Zagradcu;Breg pri Zagradcu;Breg pri Zagradcu;;;45.857881;14.858729;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1123594;Breg pri Zagradcu
+TNNOMAGO-1123595;arret_car;Breg pri Zagradcu;Breg pri Zagradcu;Breg pri Zagradcu;;;45.857884;14.859923;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1123595;Breg pri Zagradcu
+TNNOMAGO-1123633;arret_car;Brestanica ŽP;Brestanica ŽP;Brestanica ŽP;;;45.988017;15.46924;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1123633;Brestanica ŽP
+TNNOMAGO-1123638;arret_car;Brežice;Brežice;Brežice;;;45.907568;15.601131;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123638;Brežice
+TNNOMAGO-1123656;arret_car;Brežice ŽP;Brežice ŽP;Brežice ŽP;;;45.923576;15.589988;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123656;Brežice ŽP
+TNNOMAGO-1123683;arret_car;Brezniški Potok;Brezniški Potok;Brezniški Potok;;;46.597483;15.30683;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1123683;Brezniški Potok
+TNNOMAGO-1123688;arret_car;Brezno/Radljah ob Dravi;Brezno/Radljah ob Dravi;Brezno/Radljah ob Dravi;;;46.594298;15.31814;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1123688;Brezno/Radljah ob Dravi
+TNNOMAGO-1123689;arret_car;Brezno/Radljah ob Dravi;Brezno/Radljah ob Dravi;Brezno/Radljah ob Dravi;;;46.59345;15.318455;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1123689;Brezno/Radljah ob Dravi
+TNNOMAGO-1123749;arret_car;Brode/Vranskem;Brode/Vranskem;Brode/Vranskem;;;46.249003;14.967043;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1123749;Brode/Vranskem
+TNNOMAGO-1123750;arret_car;Brode/Vranskem;Brode/Vranskem;Brode/Vranskem;;;46.249062;14.967476;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1123750;Brode/Vranskem
+TNNOMAGO-1123819;arret_car;Bukovska vas;Bukovska vas;Bukovska vas;;;46.549375;15.049592;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1123819;Bukovska vas
+TNNOMAGO-1123820;arret_car;Bukovska vas;Bukovska vas;Bukovska vas;;;46.548847;15.05054;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1123820;Bukovska vas
+TNNOMAGO-1123849;arret_car;Caravaning;Caravaning;Caravaning;;;46.59885;15.148726;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1123849;Caravaning
+TNNOMAGO-1123850;arret_car;Caravaning;Caravaning;Caravaning;;;46.599133;15.148109;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1123850;Caravaning
+TNNOMAGO-1123854;arret_car;Čatež ob Savi;Čatež ob Savi;Čatež ob Savi;;;45.892395;15.602845;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123854;Čatež ob Savi
+TNNOMAGO-1123855;arret_car;Čatež ob Savi;Čatež ob Savi;Čatež ob Savi;;;45.892026;15.60356;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123855;Čatež ob Savi
+TNNOMAGO-1123856;arret_car;Čatež ob Savi;Čatež ob Savi;Čatež ob Savi;;;45.891949;15.603323;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123856;Čatež ob Savi
+TNNOMAGO-1123870;arret_car;Celje AP;Celje AP;Celje AP;;;46.232548;15.268426;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123870;Celje AP
+TNNOMAGO-1123907;arret_car;Celje Ložnica;Celje Ložnica;Celje Ložnica;;;46.235891;15.244922;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123907;Celje Ložnica
+TNNOMAGO-1123908;arret_car;Celje Ložnica;Celje Ložnica;Celje Ložnica;;;46.236267;15.244133;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123908;Celje Ložnica
+TNNOMAGO-1123909;arret_car;Celje Citycenter;Celje Citycenter;Celje Citycenter;;;46.241319;15.275855;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123909;Celje Citycenter
+TNNOMAGO-1123910;arret_car;Celje Citycenter;Celje Citycenter;Celje Citycenter;;;46.242166;15.276177;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123910;Celje Citycenter
+TNNOMAGO-1123911;arret_car;Celje Gaberje;Celje Gaberje;Celje Gaberje;;;46.236893;15.272455;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123911;Celje Gaberje
+TNNOMAGO-1123912;arret_car;Celje Gaberje;Celje Gaberje;Celje Gaberje;;;46.237107;15.272315;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123912;Celje Gaberje
+TNNOMAGO-1123920;arret_car;Celje Otok;Celje Otok;Celje Otok;;;46.23476;15.251348;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123920;Celje Otok
+TNNOMAGO-1123921;arret_car;Celje Otok;Celje Otok;Celje Otok;;;46.234853;15.250886;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1123921;Celje Otok
+TNNOMAGO-1123948;arret_car;Čeplje/Vranskem;Čeplje/Vranskem;Čeplje/Vranskem;;;46.249129;14.980514;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1123948;Čeplje/Vranskem
+TNNOMAGO-1123949;arret_car;Čeplje/Vranskem;Čeplje/Vranskem;Čeplje/Vranskem;;;46.249661;14.978952;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1123949;Čeplje/Vranskem
+TNNOMAGO-1123962;arret_car;Cerklje ob Krki;Cerklje ob Krki;Cerklje ob Krki;;;45.884591;15.522332;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123962;Cerklje ob Krki
+TNNOMAGO-1123963;arret_car;Cerklje ob Krki;Cerklje ob Krki;Cerklje ob Krki;;;45.884831;15.523413;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1123963;Cerklje ob Krki
+TNNOMAGO-1123967;arret_car;Cerkno;Cerkno;Cerkno;;;46.128895;13.98946;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1123967;Cerkno
+TNNOMAGO-1123968;arret_car;Cerkno Nova ETA;Cerkno Nova ETA;Cerkno Nova ETA;;;46.12346;13.979945;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1123968;Cerkno Nova ETA
+TNNOMAGO-1123969;arret_car;Cerkno Nova ETA;Cerkno Nova ETA;Cerkno Nova ETA;;;46.123477;13.979709;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1123969;Cerkno Nova ETA
+TNNOMAGO-1123970;arret_car;Cerkno pri Gorencu;Cerkno pri Gorencu;Cerkno pri Gorencu;;;46.117718;13.968846;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1123970;Cerkno pri Gorencu
+TNNOMAGO-1123971;arret_car;Cerkno pri Gorencu;Cerkno pri Gorencu;Cerkno pri Gorencu;;;46.117746;13.968251;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1123971;Cerkno pri Gorencu
+TNNOMAGO-1123972;arret_car;Cerkno Š;Cerkno Š;Cerkno Š;;;46.126365;13.985376;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1123972;Cerkno Š
+TNNOMAGO-1123973;arret_car;Cerkno Š;Cerkno Š;Cerkno Š;;;46.126852;13.985692;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1123973;Cerkno Š
+TNNOMAGO-1124001;arret_car;Cerovec/Gorjanci;Cerovec/Gorjanci;Cerovec/Gorjanci;;;45.739675;15.222664;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1124001;Cerovec/Gorjanci
+TNNOMAGO-1124002;arret_car;Cerovec/Gorjanci;Cerovec/Gorjanci;Cerovec/Gorjanci;;;45.739922;15.222846;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1124002;Cerovec/Gorjanci
+TNNOMAGO-1124025;arret_car;Cesta/Ajdovščini;Cesta/Ajdovščini;Cesta/Ajdovščini;;;45.887678;13.865319;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1124025;Cesta/Ajdovščini
+TNNOMAGO-1124026;arret_car;Cesta/Ajdovščini;Cesta/Ajdovščini;Cesta/Ajdovščini;;;45.887907;13.864976;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1124026;Cesta/Ajdovščini
+TNNOMAGO-1124044;arret_car;Čiginj;Čiginj;Čiginj;;;46.163229;13.709892;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1124044;Čiginj
+TNNOMAGO-1124046;arret_car;Čiginj tov.;Čiginj tov.;Čiginj tov.;;;46.168678;13.709248;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1124046;Čiginj tov.
+TNNOMAGO-1124117;arret_car;Črmošnjice pri Stopičah K;Črmošnjice pri Stopičah K;Črmošnjice pri Stopičah K;;;45.775078;15.186996;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1124117;Črmošnjice pri Stopičah K
+TNNOMAGO-1124119;arret_car;Črmošnjice pri Stopičah K;Črmošnjice pri Stopičah K;Črmošnjice pri Stopičah K;;;45.775849;15.186415;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1124119;Črmošnjice pri Stopičah K
+TNNOMAGO-1124120;arret_car;Črmošnjice/Gačami;Črmošnjice/Gačami;Črmošnjice/Gačami;;;45.67318;15.100445;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1124120;Črmošnjice/Gačami
+TNNOMAGO-1124121;arret_car;Črmošnjice/Gačami;Črmošnjice/Gačami;Črmošnjice/Gačami;;;45.672393;15.100625;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1124121;Črmošnjice/Gačami
+TNNOMAGO-1124122;arret_car;Črna na Kor.;Črna na Kor.;Črna na Kor.;;;46.47069;14.850575;SI;Europe/Ljubljana;Q279072;;Nomago;gtfs;;;;;1124122;Črna na Kor.
+TNNOMAGO-1124161;arret_car;Črniče;Črniče;Črniče;;;45.908038;13.777856;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1124161;Črniče
+TNNOMAGO-1124162;arret_car;Črniče;Črniče;Črniče;;;45.908077;13.778014;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1124162;Črniče
+TNNOMAGO-1124173;arret_car;Črnomelj;Črnomelj;Črnomelj;;;45.570913;15.193192;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1124173;Črnomelj
+TNNOMAGO-1124183;arret_car;Črnomelj Čardak;Črnomelj Čardak;Črnomelj Čardak;;;45.578007;15.187784;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1124183;Črnomelj Čardak
+TNNOMAGO-1124189;arret_car;Črnomelj h.Lahinja;Črnomelj h.Lahinja;Črnomelj h.Lahinja;;;45.578238;15.191082;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1124189;Črnomelj h.Lahinja
+TNNOMAGO-1124190;arret_car;Črnomelj h.Lahinja;Črnomelj h.Lahinja;Črnomelj h.Lahinja;;;45.578231;15.191312;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1124190;Črnomelj h.Lahinja
+TNNOMAGO-1124193;arret_car;Črnomelj PTT;Črnomelj PTT;Črnomelj PTT;;;45.574434;15.190317;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1124193;Črnomelj PTT
+TNNOMAGO-1124194;arret_car;Črnomelj PTT;Črnomelj PTT;Črnomelj PTT;;;45.574319;15.190573;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1124194;Črnomelj PTT
+TNNOMAGO-1124245;arret_car;D.Kot;D.Kot;D.Kot;;;45.796594;14.983106;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1124245;D.Kot
+TNNOMAGO-1124246;arret_car;D.Kot;D.Kot;D.Kot;;;45.795846;14.983298;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1124246;D.Kot
+TNNOMAGO-1124253;arret_car;D.Leskovec;D.Leskovec;D.Leskovec;;;45.989462;15.447671;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1124253;D.Leskovec
+TNNOMAGO-1124254;arret_car;D.Leskovec;D.Leskovec;D.Leskovec;;;45.989369;15.447655;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1124254;D.Leskovec
+TNNOMAGO-1124257;arret_car;D.Lokvica;D.Lokvica;D.Lokvica;;;45.671968;15.286629;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1124257;D.Lokvica
+TNNOMAGO-1124258;arret_car;D.Lokvica;D.Lokvica;D.Lokvica;;;45.672676;15.285931;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1124258;D.Lokvica
+TNNOMAGO-1124261;arret_car;D.Maharovec;D.Maharovec;D.Maharovec;;;45.843506;15.305572;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1124261;D.Maharovec
+TNNOMAGO-1124262;arret_car;D.Maharovec;D.Maharovec;D.Maharovec;;;45.843414;15.305584;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1124262;D.Maharovec
+TNNOMAGO-1124263;arret_car;D.Mokro Polje;D.Mokro Polje;D.Mokro Polje;;;45.834058;15.275054;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1124263;D.Mokro Polje
+TNNOMAGO-1124265;arret_car;D.Mokro Polje;D.Mokro Polje;D.Mokro Polje;;;45.834045;15.276162;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1124265;D.Mokro Polje
+TNNOMAGO-1124281;arret_car;D.Poljana;D.Poljana;D.Poljana;;;45.87291;13.925446;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1124281;D.Poljana
+TNNOMAGO-1124282;arret_car;D.Poljana;D.Poljana;D.Poljana;;;45.87225;13.926123;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1124282;D.Poljana
+TNNOMAGO-1124285;arret_car;D.Prekopa;D.Prekopa;D.Prekopa;;;45.852368;15.375835;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1124285;D.Prekopa
+TNNOMAGO-1124286;arret_car;D.Prekopa;D.Prekopa;D.Prekopa;;;45.852343;15.375204;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1124286;D.Prekopa
+TNNOMAGO-1124303;arret_car;D.Suhor pri Metliki;D.Suhor pri Metliki;D.Suhor pri Metliki;;;45.689155;15.273725;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1124303;D.Suhor pri Metliki
+TNNOMAGO-1124304;arret_car;D.Suhor pri Metliki;D.Suhor pri Metliki;D.Suhor pri Metliki;;;45.688371;15.274146;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1124304;D.Suhor pri Metliki
+TNNOMAGO-1124307;arret_car;D.Težka Voda;D.Težka Voda;D.Težka Voda;;;45.768208;15.195044;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1124307;D.Težka Voda
+TNNOMAGO-1124308;arret_car;D.Težka Voda;D.Težka Voda;D.Težka Voda;;;45.769022;15.19414;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1124308;D.Težka Voda
+TNNOMAGO-1124309;arret_car;D.Trebuša;D.Trebuša;D.Trebuša;;;46.096633;13.839935;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1124309;D.Trebuša
+TNNOMAGO-1124310;arret_car;D.Trebuša;D.Trebuša;D.Trebuša;;;46.096618;13.840188;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1124310;D.Trebuša
+TNNOMAGO-1124314;arret_car;D.vas pri Krškem;D.vas pri Krškem;D.vas pri Krškem;;;45.947852;15.545965;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1124314;D.vas pri Krškem
+TNNOMAGO-1124371;arret_car;Dekmanca;Dekmanca;Dekmanca;;;46.083722;15.629089;SI;Europe/Ljubljana;Q13377731;;Nomago;gtfs;;;;;1124371;Dekmanca
+TNNOMAGO-1124372;arret_car;Dekmanca;Dekmanca;Dekmanca;;;46.083777;15.629171;SI;Europe/Ljubljana;Q13377731;;Nomago;gtfs;;;;;1124372;Dekmanca
+TNNOMAGO-1124374;arret_car;Delce;Delce;Delce;;;46.289777;14.868687;SI;Europe/Ljubljana;Q726548;;Nomago;gtfs;;;;;1124374;Delce
+TNNOMAGO-1124380;arret_car;Dermota;Dermota;Dermota;;;46.03089;13.598198;SI;Europe/Ljubljana;Q3435496;;Nomago;gtfs;;;;;1124380;Dermota
+TNNOMAGO-1124385;arret_car;Deskle;Deskle;Deskle;;;46.052971;13.613047;SI;Europe/Ljubljana;Q3435496;;Nomago;gtfs;;;;;1124385;Deskle
+TNNOMAGO-1124401;arret_car;Dob/Domžalah;Dob/Domžalah;Dob/Domžalah;;;46.152478;14.623537;SI;Europe/Ljubljana;Q13377763;;Nomago;gtfs;;;;;1124401;Dob/Domžalah
+TNNOMAGO-1124402;arret_car;Dob/Domžalah;Dob/Domžalah;Dob/Domžalah;;;46.152711;14.623777;SI;Europe/Ljubljana;Q13377763;;Nomago;gtfs;;;;;1124402;Dob/Domžalah
+TNNOMAGO-1124406;arret_car;Dobe;Dobe;Dobe;;;45.851204;15.405286;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1124406;Dobe
+TNNOMAGO-1124407;arret_car;Dobe;Dobe;Dobe;;;45.85114;15.405285;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1124407;Dobe
+TNNOMAGO-1124414;arret_car;Dobja vas;Dobja vas;Dobja vas;;;46.544476;14.94316;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1124414;Dobja vas
+TNNOMAGO-1124415;arret_car;Dobja vas;Dobja vas;Dobja vas;;;46.544163;14.944207;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1124415;Dobja vas
+TNNOMAGO-1124421;arret_car;Doblar;Doblar;Doblar;;;46.113924;13.688578;SI;Europe/Ljubljana;Q3435496;;Nomago;gtfs;;;;;1124421;Doblar
+TNNOMAGO-1124465;arret_car;Dobravlje/Ajdovščini;Dobravlje/Ajdovščini;Dobravlje/Ajdovščini;;;45.884871;13.842378;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1124465;Dobravlje/Ajdovščini
+TNNOMAGO-1124466;arret_car;Dobravlje/Ajdovščini;Dobravlje/Ajdovščini;Dobravlje/Ajdovščini;;;45.884986;13.839623;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1124466;Dobravlje/Ajdovščini
+TNNOMAGO-1124469;arret_car;Dobrije;Dobrije;Dobrije;;;46.549719;14.984186;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1124469;Dobrije
+TNNOMAGO-1124470;arret_car;Dobrije;Dobrije;Dobrije;;;46.549614;14.983222;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1124470;Dobrije
+TNNOMAGO-1124485;arret_car;Dobrnež;Dobrnež;Dobrnež;;;46.342877;15.453478;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1124485;Dobrnež
+TNNOMAGO-1124486;arret_car;Dobrnež;Dobrnež;Dobrnež;;;46.342651;15.452634;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1124486;Dobrnež
+TNNOMAGO-1124548;arret_car;Dol.Toplice;Dol.Toplice;Dol.Toplice;;;45.756833;15.058526;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1124548;Dol.Toplice
+TNNOMAGO-1124577;arret_car;Dole/Metliki;Dole/Metliki;Dole/Metliki;;;45.700669;15.25401;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1124577;Dole/Metliki
+TNNOMAGO-1124578;arret_car;Dole/Metliki;Dole/Metliki;Dole/Metliki;;;45.700459;15.255251;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1124578;Dole/Metliki
+TNNOMAGO-1124649;arret_car;Domžale K;Domžale K;Domžale K;;;46.141487;14.589289;SI;Europe/Ljubljana;Q13377763;;Nomago;gtfs;;;;;1124649;Domžale K
+TNNOMAGO-1124650;arret_car;Domžale K;Domžale K;Domžale K;;;46.140989;14.588791;SI;Europe/Ljubljana;Q13377763;;Nomago;gtfs;;;;;1124650;Domžale K
+TNNOMAGO-1124671;arret_car;Dovže K;Dovže K;Dovže K;;;46.452141;15.154776;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1124671;Dovže K
+TNNOMAGO-1124672;arret_car;Dovže K;Dovže K;Dovže K;;;46.452436;15.15454;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1124672;Dovže K
+TNNOMAGO-1124673;arret_car;Dovže Lovrenc;Dovže Lovrenc;Dovže Lovrenc;;;46.459068;15.137978;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1124673;Dovže Lovrenc
+TNNOMAGO-1124674;arret_car;Dovže Lovrenc;Dovže Lovrenc;Dovže Lovrenc;;;46.458997;15.138673;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1124674;Dovže Lovrenc
+TNNOMAGO-1124693;arret_car;Dragatuš;Dragatuš;Dragatuš;;;45.51975;15.175268;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1124693;Dragatuš
+TNNOMAGO-1124735;arret_car;Dravograd;Dravograd;Dravograd;;;46.586494;15.023984;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1124735;Dravograd
+TNNOMAGO-1124736;arret_car;Dravograd BČ;Dravograd BČ;Dravograd BČ;;;46.590806;15.029008;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1124736;Dravograd BČ
+TNNOMAGO-1124737;arret_car;Dravograd BČ;Dravograd BČ;Dravograd BČ;;;46.590821;15.028843;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1124737;Dravograd BČ
+TNNOMAGO-1124766;arret_car;Drenovec/Vinici;Drenovec/Vinici;Drenovec/Vinici;;;45.463542;15.244395;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1124766;Drenovec/Vinici
+TNNOMAGO-1124770;arret_car;Drešinja vas;Drešinja vas;Drešinja vas;;;46.244832;15.201415;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1124770;Drešinja vas
+TNNOMAGO-1124771;arret_car;Drešinja vas;Drešinja vas;Drešinja vas;;;46.244435;15.202628;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1124771;Drešinja vas
+TNNOMAGO-1124803;arret_car;Družmirje;Družmirje;Družmirje;;;46.369548;15.06228;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1124803;Družmirje
+TNNOMAGO-1124804;arret_car;Družmirje;Družmirje;Družmirje;;;46.369198;15.063616;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1124804;Družmirje
+TNNOMAGO-1124824;arret_car;Dvor/Bovcu;Dvor/Bovcu;Dvor/Bovcu;;;46.333527;13.543512;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1124824;Dvor/Bovcu
+TNNOMAGO-1124825;arret_car;Dvor/Bovcu;Dvor/Bovcu;Dvor/Bovcu;;;46.333509;13.543886;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1124825;Dvor/Bovcu
+TNNOMAGO-1124917;arret_car;Frankolovo;Frankolovo;Frankolovo;;;46.329598;15.316289;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1124917;Frankolovo
+TNNOMAGO-1124918;arret_car;Frankolovo;Frankolovo;Frankolovo;;;46.32874;15.315869;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1124918;Frankolovo
+TNNOMAGO-1124939;arret_car;G.Brezovica/Šentj.;G.Brezovica/Šentj.;G.Brezovica/Šentj.;;;45.841965;15.319975;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1124939;G.Brezovica/Šentj.
+TNNOMAGO-1124940;arret_car;G.Brezovica/Šentj.;G.Brezovica/Šentj.;G.Brezovica/Šentj.;;;45.841863;15.32181;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1124940;G.Brezovica/Šentj.
+TNNOMAGO-1124951;arret_car;G.Dolič;G.Dolič;G.Dolič;;;46.424647;15.187528;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1124951;G.Dolič
+TNNOMAGO-1124952;arret_car;G.Dolič;G.Dolič;G.Dolič;;;46.4244;15.186507;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1124952;G.Dolič
+TNNOMAGO-1124956;arret_car;G.Grad;G.Grad;G.Grad;;;46.295019;14.806498;SI;Europe/Ljubljana;Q726548;;Nomago;gtfs;;;;;1124956;G.Grad
+TNNOMAGO-1124957;arret_car;G.Grad sp.trg;G.Grad sp.trg;G.Grad sp.trg;;;46.298686;14.815597;SI;Europe/Ljubljana;Q726548;;Nomago;gtfs;;;;;1124957;G.Grad sp.trg
+TNNOMAGO-1124959;arret_car;G.Gradišče pri Šentj.;G.Gradišče pri Šentj.;G.Gradišče pri Šentj.;;;45.8439;15.293325;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1124959;G.Gradišče pri Šentj.
+TNNOMAGO-1124960;arret_car;G.Gradišče pri Šentj.;G.Gradišče pri Šentj.;G.Gradišče pri Šentj.;;;45.843359;15.292003;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1124960;G.Gradišče pri Šentj.
+TNNOMAGO-1125025;arret_car;G.vas/Muljavi K;G.vas/Muljavi K;G.vas/Muljavi K;;;45.919474;14.806105;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1125025;G.vas/Muljavi K
+TNNOMAGO-1125026;arret_car;G.vas/Muljavi K;G.vas/Muljavi K;G.vas/Muljavi K;;;45.920047;14.805874;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1125026;G.vas/Muljavi K
+TNNOMAGO-1125036;arret_car;Gaber pri Semiču;Gaber pri Semiču;Gaber pri Semiču;;;45.645532;15.156303;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1125036;Gaber pri Semiču
+TNNOMAGO-1125037;arret_car;Gaber pri Semiču;Gaber pri Semiču;Gaber pri Semiču;;;45.644821;15.155825;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1125037;Gaber pri Semiču
+TNNOMAGO-1125077;arret_car;Gabrovčec K;Gabrovčec K;Gabrovčec K;;;45.882479;14.793086;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1125077;Gabrovčec K
+TNNOMAGO-1125078;arret_car;Gabrovčec K;Gabrovčec K;Gabrovčec K;;;45.881635;14.793595;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1125078;Gabrovčec K
+TNNOMAGO-1125130;arret_car;Globoče;Globoče;Globoče;;;46.316687;15.316394;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1125130;Globoče
+TNNOMAGO-1125131;arret_car;Globoče;Globoče;Globoče;;;46.316584;15.316182;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1125131;Globoče
+TNNOMAGO-1125172;arret_car;Godovič;Godovič;Godovič;;;45.957782;14.09222;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1125172;Godovič
+TNNOMAGO-1125195;arret_car;Golobinjek ob Sotli;Golobinjek ob Sotli;Golobinjek ob Sotli;;;46.120393;15.598698;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1125195;Golobinjek ob Sotli
+TNNOMAGO-1125196;arret_car;Golobinjek ob Sotli;Golobinjek ob Sotli;Golobinjek ob Sotli;;;46.12018;15.598835;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1125196;Golobinjek ob Sotli
+TNNOMAGO-1125225;arret_car;Gomilsko;Gomilsko;Gomilsko;;;46.2464;15.049782;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1125225;Gomilsko
+TNNOMAGO-1125226;arret_car;Gomilsko;Gomilsko;Gomilsko;;;46.246698;15.048051;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1125226;Gomilsko
+TNNOMAGO-1125253;arret_car;Gorenje/Paki;Gorenje/Paki;Gorenje/Paki;;;46.344582;15.009477;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1125253;Gorenje/Paki
+TNNOMAGO-1125254;arret_car;Gorenje/Paki;Gorenje/Paki;Gorenje/Paki;;;46.343686;15.009794;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1125254;Gorenje/Paki
+TNNOMAGO-1125274;arret_car;Gorica/Socki;Gorica/Socki;Gorica/Socki;;;46.329103;15.276638;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1125274;Gorica/Socki
+TNNOMAGO-1125275;arret_car;Gorica/Socki;Gorica/Socki;Gorica/Socki;;;46.329312;15.27678;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1125275;Gorica/Socki
+TNNOMAGO-1125304;arret_car;Gortina;Gortina;Gortina;;;46.60608;15.121415;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1125304;Gortina
+TNNOMAGO-1125305;arret_car;Gortina;Gortina;Gortina;;;46.605947;15.122617;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1125305;Gortina
+TNNOMAGO-1125306;arret_car;Gortina Š;Gortina Š;Gortina Š;;;46.607279;15.104699;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1125306;Gortina Š
+TNNOMAGO-1125307;arret_car;Gortina Š;Gortina Š;Gortina Š;;;46.607316;15.104223;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1125307;Gortina Š
+TNNOMAGO-1125310;arret_car;Gospodična K;Gospodična K;Gospodična K;;;45.724145;15.233883;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1125310;Gospodična K
+TNNOMAGO-1125311;arret_car;Gospodična K;Gospodična K;Gospodična K;;;45.72472;15.234195;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1125311;Gospodična K
+TNNOMAGO-1125365;arret_car;Gradac;Gradac;Gradac;;;45.614483;15.247071;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1125365;Gradac
+TNNOMAGO-1125366;arret_car;Gradac;Gradac;Gradac;;;45.614567;15.247486;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1125366;Gradac
+TNNOMAGO-1125411;arret_car;Grčarevec;Grčarevec;Grčarevec;;;45.872968;14.213262;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1125411;Grčarevec
+TNNOMAGO-1125412;arret_car;Grčarevec;Grčarevec;Grčarevec;;;45.872304;14.213278;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1125412;Grčarevec
+TNNOMAGO-1125462;arret_car;Groblje pri Prekopi;Groblje pri Prekopi;Groblje pri Prekopi;;;45.849336;15.36297;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1125462;Groblje pri Prekopi
+TNNOMAGO-1125463;arret_car;Groblje pri Prekopi;Groblje pri Prekopi;Groblje pri Prekopi;;;45.849202;15.361903;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1125463;Groblje pri Prekopi
+TNNOMAGO-1125502;arret_car;Havaji;Havaji;Havaji;;;46.599963;15.236256;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1125502;Havaji
+TNNOMAGO-1125503;arret_car;Havaji;Havaji;Havaji;;;46.599995;15.23633;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1125503;Havaji
+TNNOMAGO-1125546;arret_car;Hotedršica;Hotedršica;Hotedršica;;;45.929787;14.1402;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1125546;Hotedršica
+TNNOMAGO-1125547;arret_car;Hotedršica;Hotedršica;Hotedršica;;;45.929907;14.140289;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1125547;Hotedršica
+TNNOMAGO-1125552;arret_car;Hotemež;Hotemež;Hotemež;;;46.049394;15.198685;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1125552;Hotemež
+TNNOMAGO-1125553;arret_car;Hotemež;Hotemež;Hotemež;;;46.049309;15.198591;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1125553;Hotemež
+TNNOMAGO-1125554;arret_car;Hotemež Strnad;Hotemež Strnad;Hotemež Strnad;;;46.0548;15.192369;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1125554;Hotemež Strnad
+TNNOMAGO-1125555;arret_car;Hotemež Strnad;Hotemež Strnad;Hotemež Strnad;;;46.055286;15.19178;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1125555;Hotemež Strnad
+TNNOMAGO-1125580;arret_car;Hrašče;Hrašče;Hrašče;;;45.775486;14.155068;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1125580;Hrašče
+TNNOMAGO-1125581;arret_car;Hrašče;Hrašče;Hrašče;;;45.775578;14.154927;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1125581;Hrašče
+TNNOMAGO-1125584;arret_car;Hrast pri Jugorju;Hrast pri Jugorju;Hrast pri Jugorju;;;45.692193;15.258943;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1125584;Hrast pri Jugorju
+TNNOMAGO-1125585;arret_car;Hrast pri Jugorju;Hrast pri Jugorju;Hrast pri Jugorju;;;45.692101;15.259041;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1125585;Hrast pri Jugorju
+TNNOMAGO-1125586;arret_car;Hrast pri Vinici;Hrast pri Vinici;Hrast pri Vinici;;;45.473255;15.221036;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1125586;Hrast pri Vinici
+TNNOMAGO-1125645;arret_car;Hruševje;Hruševje;Hruševje;;;45.762108;14.110936;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1125645;Hruševje
+TNNOMAGO-1125646;arret_car;Hruševje;Hruševje;Hruševje;;;45.762167;14.111124;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1125646;Hruševje
+TNNOMAGO-1125686;arret_car;Idrija pri Bači;Idrija pri Bači;Idrija pri Bači;;;46.13851;13.779686;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1125686;Idrija pri Bači
+TNNOMAGO-1125687;arret_car;Idrija pri Bači;Idrija pri Bači;Idrija pri Bači;;;46.138483;13.779585;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1125687;Idrija pri Bači
+TNNOMAGO-1125688;arret_car;Idrsko;Idrsko;Idrsko;;;46.23329;13.590489;SI;Europe/Ljubljana;Q688287;;Nomago;gtfs;;;;;1125688;Idrsko
+TNNOMAGO-1125689;arret_car;Idrsko;Idrsko;Idrsko;;;46.233416;13.590176;SI;Europe/Ljubljana;Q688287;;Nomago;gtfs;;;;;1125689;Idrsko
+TNNOMAGO-1125719;arret_car;Imeno;Imeno;Imeno;;;46.13139;15.598997;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1125719;Imeno
+TNNOMAGO-1125720;arret_car;Imeno;Imeno;Imeno;;;46.132892;15.599646;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1125720;Imeno
+TNNOMAGO-1125721;arret_car;Impoljca;Impoljca;Impoljca;;;45.992323;15.355004;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1125721;Impoljca
+TNNOMAGO-1125722;arret_car;Impoljca;Impoljca;Impoljca;;;45.992429;15.355158;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1125722;Impoljca
+TNNOMAGO-1125739;arret_car;Ivančna Gorica;Ivančna Gorica;Ivančna Gorica;;;45.938313;14.803361;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1125739;Ivančna Gorica
+TNNOMAGO-1125741;arret_car;Ivančna Gorica ŠC;Ivančna Gorica ŠC;Ivančna Gorica ŠC;;;45.945528;14.807336;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1125741;Ivančna Gorica ŠC
+TNNOMAGO-1125760;arret_car;Ivenca;Ivenca;Ivenca;;;46.301572;15.310363;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1125760;Ivenca
+TNNOMAGO-1125761;arret_car;Ivenca;Ivenca;Ivenca;;;46.301041;15.309698;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1125761;Ivenca
+TNNOMAGO-1125817;arret_car;Janeče;Janeče;Janeče;;;46.543586;14.949135;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1125817;Janeče
+TNNOMAGO-1125818;arret_car;Janeče;Janeče;Janeče;;;46.543571;14.94865;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1125818;Janeče
+TNNOMAGO-1125833;arret_car;Janževa Gora;Janževa Gora;Janževa Gora;;;46.550835;15.467434;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1125833;Janževa Gora
+TNNOMAGO-1125834;arret_car;Janževa Gora;Janževa Gora;Janževa Gora;;;46.550525;15.467938;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1125834;Janževa Gora
+TNNOMAGO-1125865;arret_car;Javnik Čas;Javnik Čas;Javnik Čas;;;46.584238;15.367846;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1125865;Javnik Čas
+TNNOMAGO-1125866;arret_car;Javnik Čas;Javnik Čas;Javnik Čas;;;46.5834;15.367;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1125866;Javnik Čas
+TNNOMAGO-1125905;arret_car;Jelševica;Jelševica;Jelševica;;;46.203718;14.900423;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1125905;Jelševica
+TNNOMAGO-1125906;arret_car;Jelševica;Jelševica;Jelševica;;;46.204147;14.90004;SI;Europe/Ljubljana;Q13378328;;Nomago;gtfs;;;;;1125906;Jelševica
+TNNOMAGO-1125986;arret_car;Jugorje pri Metliki;Jugorje pri Metliki;Jugorje pri Metliki;;;45.709826;15.237016;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1125986;Jugorje pri Metliki
+TNNOMAGO-1125987;arret_car;Jugorje pri Metliki;Jugorje pri Metliki;Jugorje pri Metliki;;;45.709676;15.237165;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1125987;Jugorje pri Metliki
+TNNOMAGO-1126054;arret_car;Kalce/Logatcu;Kalce/Logatcu;Kalce/Logatcu;;;45.896842;14.196936;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1126054;Kalce/Logatcu
+TNNOMAGO-1126055;arret_car;Kalce/Logatcu;Kalce/Logatcu;Kalce/Logatcu;;;45.896433;14.195909;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1126055;Kalce/Logatcu
+TNNOMAGO-1126102;arret_car;Kamno;Kamno;Kamno;;;46.209213;13.635198;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1126102;Kamno
+TNNOMAGO-1126103;arret_car;Kamno;Kamno;Kamno;;;46.209224;13.634851;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1126103;Kamno
+TNNOMAGO-1126114;arret_car;Kanal;Kanal;Kanal;;;46.085261;13.634132;SI;Europe/Ljubljana;Q3435496;;Nomago;gtfs;;;;;1126114;Kanal
+TNNOMAGO-1126132;arret_car;Kanižarica;Kanižarica;Kanižarica;;;45.561137;15.170204;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1126132;Kanižarica
+TNNOMAGO-1126188;arret_car;Kladje/Blanco K;Kladje/Blanco K;Kladje/Blanco K;;;45.989625;15.406013;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1126188;Kladje/Blanco K
+TNNOMAGO-1126239;arret_car;Kobarid;Kobarid;Kobarid;;;46.247368;13.579231;SI;Europe/Ljubljana;Q688287;;Nomago;gtfs;;;;;1126239;Kobarid
+TNNOMAGO-1126241;arret_car;Kobarid TIK;Kobarid TIK;Kobarid TIK;;;46.241457;13.583228;SI;Europe/Ljubljana;Q688287;;Nomago;gtfs;;;;;1126241;Kobarid TIK
+TNNOMAGO-1126242;arret_car;Kobarid TIK;Kobarid TIK;Kobarid TIK;;;46.242053;13.582608;SI;Europe/Ljubljana;Q688287;;Nomago;gtfs;;;;;1126242;Kobarid TIK
+TNNOMAGO-1126274;arret_car;Kočevske Poljane;Kočevske Poljane;Kočevske Poljane;;;45.722164;15.056706;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1126274;Kočevske Poljane
+TNNOMAGO-1126275;arret_car;Kočevske Poljane;Kočevske Poljane;Kočevske Poljane;;;45.722675;15.055958;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1126275;Kočevske Poljane
+TNNOMAGO-1126288;arret_car;Kokarje;Kokarje;Kokarje;;;46.302929;14.934367;SI;Europe/Ljubljana;Q954987;;Nomago;gtfs;;;;;1126288;Kokarje
+TNNOMAGO-1126323;arret_car;Kompolje/Lukovici;Kompolje/Lukovici;Kompolje/Lukovici;;;46.171585;14.730918;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1126323;Kompolje/Lukovici
+TNNOMAGO-1126324;arret_car;Kompolje/Lukovici;Kompolje/Lukovici;Kompolje/Lukovici;;;46.17116;14.731846;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1126324;Kompolje/Lukovici
+TNNOMAGO-1126370;arret_car;Koroška vas/N.mestu K;Koroška vas/N.mestu K;Koroška vas/N.mestu K;;;45.751237;15.201423;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1126370;Koroška vas/N.mestu K
+TNNOMAGO-1126371;arret_car;Koroška vas/N.mestu K;Koroška vas/N.mestu K;Koroška vas/N.mestu K;;;45.75111;15.201708;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1126371;Koroška vas/N.mestu K
+TNNOMAGO-1126407;arret_car;Kostanjevica na Krki Žol.;Kostanjevica na Krki Žol.;Kostanjevica na Krki Žol.;;;45.851064;15.420471;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1126407;Kostanjevica na Krki Žol.
+TNNOMAGO-1126408;arret_car;Kostanjevica na Krki Žol.;Kostanjevica na Krki Žol.;Kostanjevica na Krki Žol.;;;45.851245;15.421291;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1126408;Kostanjevica na Krki Žol.
+TNNOMAGO-1126505;arret_car;Krašnja;Krašnja;Krašnja;;;46.166973;14.743558;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1126505;Krašnja
+TNNOMAGO-1126506;arret_car;Krašnja;Krašnja;Krašnja;;;46.166983;14.743198;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1126506;Krašnja
+TNNOMAGO-1126515;arret_car;Krepaka;Krepaka;Krepaka;;;46.096667;13.877647;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1126515;Krepaka
+TNNOMAGO-1126516;arret_car;Krepaka;Krepaka;Krepaka;;;46.096578;13.878244;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1126516;Krepaka
+TNNOMAGO-1126583;arret_car;Kromberk MIP;Kromberk MIP;Kromberk MIP;;;45.956784;13.677857;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1126583;Kromberk MIP
+TNNOMAGO-1126584;arret_car;Kromberk MIP;Kromberk MIP;Kromberk MIP;;;45.956847;13.679071;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1126584;Kromberk MIP
+TNNOMAGO-1126587;arret_car;Kropa/G.Gradu;Kropa/G.Gradu;Kropa/G.Gradu;;;46.290424;14.840048;SI;Europe/Ljubljana;Q726548;;Nomago;gtfs;;;;;1126587;Kropa/G.Gradu
+TNNOMAGO-1126594;arret_car;Krška vas;Krška vas;Krška vas;;;45.891378;15.57013;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1126594;Krška vas
+TNNOMAGO-1126595;arret_car;Krška vas;Krška vas;Krška vas;;;45.891344;15.570799;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1126595;Krška vas
+TNNOMAGO-1126598;arret_car;Krško Galerija;Krško Galerija;Krško Galerija;;;45.968859;15.484348;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1126598;Krško Galerija
+TNNOMAGO-1126683;arret_car;Kvasica;Kvasica;Kvasica;;;45.542732;15.159275;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1126683;Kvasica
+TNNOMAGO-1126688;arret_car;Lačja vas;Lačja vas;Lačja vas;;;46.296465;14.924123;SI;Europe/Ljubljana;Q954987;;Nomago;gtfs;;;;;1126688;Lačja vas
+TNNOMAGO-1126727;arret_car;Laško;Laško;Laško;;;46.154589;15.232707;SI;Europe/Ljubljana;Q15887;;Nomago;gtfs;;;;;1126727;Laško
+TNNOMAGO-1126734;arret_car;Lastnič;Lastnič;Lastnič;;;46.090947;15.617874;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1126734;Lastnič
+TNNOMAGO-1126735;arret_car;Lastnič;Lastnič;Lastnič;;;46.09064;15.617929;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1126735;Lastnič
+TNNOMAGO-1126738;arret_car;Latkova vas;Latkova vas;Latkova vas;;;46.253671;15.095637;SI;Europe/Ljubljana;Q1016698;;Nomago;gtfs;;;;;1126738;Latkova vas
+TNNOMAGO-1126752;arret_car;Laze/Cerknem;Laze/Cerknem;Laze/Cerknem;;;46.116644;13.909389;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1126752;Laze/Cerknem
+TNNOMAGO-1126753;arret_car;Laze/Cerknem;Laze/Cerknem;Laze/Cerknem;;;46.116726;13.909429;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1126753;Laze/Cerknem
+TNNOMAGO-1126848;arret_car;Letuš Rovšnik;Letuš Rovšnik;Letuš Rovšnik;;;46.305766;15.032291;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1126848;Letuš Rovšnik
+TNNOMAGO-1126849;arret_car;Letuš Rovšnik;Letuš Rovšnik;Letuš Rovšnik;;;46.306638;15.03173;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1126849;Letuš Rovšnik
+TNNOMAGO-1126854;arret_car;Levec;Levec;Levec;;;46.240927;15.221478;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1126854;Levec
+TNNOMAGO-1126855;arret_car;Levec;Levec;Levec;;;46.241175;15.219619;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1126855;Levec
+TNNOMAGO-1126868;arret_car;Libna;Libna;Libna;;;45.947359;15.52155;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1126868;Libna
+TNNOMAGO-1126952;arret_car;Ljubija;Ljubija;Ljubija;;;46.339157;14.97575;SI;Europe/Ljubljana;Q670975;;Nomago;gtfs;;;;;1126952;Ljubija
+TNNOMAGO-1126953;arret_car;Ljubija;Ljubija;Ljubija;;;46.339084;14.975738;SI;Europe/Ljubljana;Q670975;;Nomago;gtfs;;;;;1126953;Ljubija
+TNNOMAGO-1126992;arret_car;Ločica pri Vranskem;Ločica pri Vranskem;Ločica pri Vranskem;;;46.227439;14.943316;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1126992;Ločica pri Vranskem
+TNNOMAGO-1126993;arret_car;Ločica pri Vranskem;Ločica pri Vranskem;Ločica pri Vranskem;;;46.228199;14.943823;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1126993;Ločica pri Vranskem
+TNNOMAGO-1127000;arret_car;Log Čezsoški;Log Čezsoški;Log Čezsoški;;;46.315446;13.492313;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1127000;Log Čezsoški
+TNNOMAGO-1127001;arret_car;Log Čezsoški;Log Čezsoški;Log Čezsoški;;;46.315546;13.494262;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1127001;Log Čezsoški
+TNNOMAGO-1127014;arret_car;Log/Boštanju;Log/Boštanju;Log/Boštanju;;;46.001727;15.324347;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1127014;Log/Boštanju
+TNNOMAGO-1127015;arret_car;Log/Boštanju;Log/Boštanju;Log/Boštanju;;;46.002034;15.323513;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1127015;Log/Boštanju
+TNNOMAGO-1127024;arret_car;Log/Vipavi;Log/Vipavi;Log/Vipavi;;;45.864966;13.937599;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1127024;Log/Vipavi
+TNNOMAGO-1127025;arret_car;Log/Vipavi;Log/Vipavi;Log/Vipavi;;;45.864724;13.938164;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1127025;Log/Vipavi
+TNNOMAGO-1127033;arret_car;Logatec;Logatec;Logatec;;;45.911864;14.205881;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1127033;Logatec
+TNNOMAGO-1127034;arret_car;Logatec;Logatec;Logatec;;;45.911543;14.205637;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1127034;Logatec
+TNNOMAGO-1127036;arret_car;Logatec Krpan;Logatec Krpan;Logatec Krpan;;;45.917288;14.225435;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1127036;Logatec Krpan
+TNNOMAGO-1127037;arret_car;Logatec Krpan;Logatec Krpan;Logatec Krpan;;;45.917207;14.224117;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1127037;Logatec Krpan
+TNNOMAGO-1127089;arret_car;Lokovica/Vel.;Lokovica/Vel.;Lokovica/Vel.;;;46.361633;15.038525;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1127089;Lokovica/Vel.
+TNNOMAGO-1127090;arret_car;Lokovica/Vel.;Lokovica/Vel.;Lokovica/Vel.;;;46.361733;15.038434;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1127090;Lokovica/Vel.
+TNNOMAGO-1127091;arret_car;Lokovica/Vel.K;Lokovica/Vel.K;Lokovica/Vel.K;;;46.362953;15.056653;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1127091;Lokovica/Vel.K
+TNNOMAGO-1127092;arret_car;Lokovica/Vel.K;Lokovica/Vel.K;Lokovica/Vel.K;;;46.362735;15.057961;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1127092;Lokovica/Vel.K
+TNNOMAGO-1127096;arret_car;Lokve/Črnomlju;Lokve/Črnomlju;Lokve/Črnomlju;;;45.595707;15.174931;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1127096;Lokve/Črnomlju
+TNNOMAGO-1127097;arret_car;Lokve/Črnomlju;Lokve/Črnomlju;Lokve/Črnomlju;;;45.595116;15.175279;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1127097;Lokve/Črnomlju
+TNNOMAGO-1127098;arret_car;Lokve/Črnomlju Hudorovac;Lokve/Črnomlju Hudorovac;Lokve/Črnomlju Hudorovac;;;45.588513;15.180598;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1127098;Lokve/Črnomlju Hudorovac
+TNNOMAGO-1127099;arret_car;Lokve/Črnomlju Hudorovac;Lokve/Črnomlju Hudorovac;Lokve/Črnomlju Hudorovac;;;45.588861;15.180284;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1127099;Lokve/Črnomlju Hudorovac
+TNNOMAGO-1127133;arret_car;Loška vas;Loška vas;Loška vas;;;45.766624;15.026186;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1127133;Loška vas
+TNNOMAGO-1127134;arret_car;Loška vas;Loška vas;Loška vas;;;45.766993;15.026127;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1127134;Loška vas
+TNNOMAGO-1127155;arret_car;Lozice;Lozice;Lozice;;;45.783686;14.004687;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1127155;Lozice
+TNNOMAGO-1127156;arret_car;Lozice;Lozice;Lozice;;;45.783704;14.004347;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1127156;Lozice
+TNNOMAGO-1127182;arret_car;Lukovica pri Domžalah;Lukovica pri Domžalah;Lukovica pri Domžalah;;;46.169314;14.692061;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1127182;Lukovica pri Domžalah
+TNNOMAGO-1127183;arret_car;Lukovica pri Domžalah;Lukovica pri Domžalah;Lukovica pri Domžalah;;;46.168519;14.690777;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1127183;Lukovica pri Domžalah
+TNNOMAGO-1127201;arret_car;Lužnik;Lužnik;Lužnik;;;46.055525;14.017297;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1127201;Lužnik
+TNNOMAGO-1127202;arret_car;Lužnik;Lužnik;Lužnik;;;46.055564;14.017476;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1127202;Lužnik
+TNNOMAGO-1127204;arret_car;M.Braslovče;M.Braslovče;M.Braslovče;;;46.297503;15.042788;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1127204;M.Braslovče
+TNNOMAGO-1127255;arret_car;M.Mraševo;M.Mraševo;M.Mraševo;;;45.867509;15.450918;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1127255;M.Mraševo
+TNNOMAGO-1127256;arret_car;M.Mraševo;M.Mraševo;M.Mraševo;;;45.868548;15.452485;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1127256;M.Mraševo
+TNNOMAGO-1127263;arret_car;M.Nerajec;M.Nerajec;M.Nerajec;;;45.502038;15.190234;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1127263;M.Nerajec
+TNNOMAGO-1127267;arret_car;M.Otok;M.Otok;M.Otok;;;45.773102;14.172258;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1127267;M.Otok
+TNNOMAGO-1127268;arret_car;M.Otok;M.Otok;M.Otok;;;45.773161;14.171742;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1127268;M.Otok
+TNNOMAGO-1127269;arret_car;M.Pirešica;M.Pirešica;M.Pirešica;;;46.270337;15.190631;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1127269;M.Pirešica
+TNNOMAGO-1127270;arret_car;M.Pirešica;M.Pirešica;M.Pirešica;;;46.271079;15.190514;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1127270;M.Pirešica
+TNNOMAGO-1127314;arret_car;Mačkovec/Postojni;Mačkovec/Postojni;Mačkovec/Postojni;;;45.807539;14.233668;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1127314;Mačkovec/Postojni
+TNNOMAGO-1127315;arret_car;Mačkovec/Postojni;Mačkovec/Postojni;Mačkovec/Postojni;;;45.807501;14.233873;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1127315;Mačkovec/Postojni
+TNNOMAGO-1127354;arret_car;Manče K;Manče K;Manče K;;;45.823911;13.958605;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1127354;Manče K
+TNNOMAGO-1127355;arret_car;Manče K;Manče K;Manče K;;;45.82362;13.959123;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1127355;Manče K
+TNNOMAGO-1127363;arret_car;Marholče;Marholče;Marholče;;;46.504141;14.868267;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1127363;Marholče
+TNNOMAGO-1127364;arret_car;Marholče;Marholče;Marholče;;;46.504127;14.868158;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1127364;Marholče
+TNNOMAGO-1127365;arret_car;Maribor AP;Maribor AP;Maribor AP;;;46.559527;15.655789;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1127365;Maribor AP
+TNNOMAGO-1127374;arret_car;Marinča vas;Marinča vas;Marinča vas;;;45.870311;14.821049;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1127374;Marinča vas
+TNNOMAGO-1127375;arret_car;Marinča vas;Marinča vas;Marinča vas;;;45.870276;14.820365;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1127375;Marinča vas
+TNNOMAGO-1127434;arret_car;Maruškovec;Maruškovec;Maruškovec;;;46.077948;13.978977;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1127434;Maruškovec
+TNNOMAGO-1127435;arret_car;Maruškovec;Maruškovec;Maruškovec;;;46.077876;13.978902;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1127435;Maruškovec
+TNNOMAGO-1127455;arret_car;Medlog Š;Medlog Š;Medlog Š;;;46.237279;15.234169;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1127455;Medlog Š
+TNNOMAGO-1127456;arret_car;Medlog Š;Medlog Š;Medlog Š;;;46.237258;15.235149;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1127456;Medlog Š
+TNNOMAGO-1127490;arret_car;Meniška vas;Meniška vas;Meniška vas;;;45.761683;15.041938;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1127490;Meniška vas
+TNNOMAGO-1127497;arret_car;Mestinje;Mestinje;Mestinje;;;46.231475;15.562972;SI;Europe/Ljubljana;Q392173;;Nomago;gtfs;;;;;1127497;Mestinje
+TNNOMAGO-1127500;arret_car;Mestinje;Mestinje;Mestinje;;;46.230473;15.56281;SI;Europe/Ljubljana;Q392173;;Nomago;gtfs;;;;;1127500;Mestinje
+TNNOMAGO-1127501;arret_car;Mestinje ŽP;Mestinje ŽP;Mestinje ŽP;;;46.235527;15.564149;SI;Europe/Ljubljana;Q392173;;Nomago;gtfs;;;;;1127501;Mestinje ŽP
+TNNOMAGO-1127502;arret_car;Mestinje ŽP;Mestinje ŽP;Mestinje ŽP;;;46.235569;15.563985;SI;Europe/Ljubljana;Q392173;;Nomago;gtfs;;;;;1127502;Mestinje ŽP
+TNNOMAGO-1127517;arret_car;Metlika;Metlika;Metlika;;;45.651184;15.31581;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1127517;Metlika
+TNNOMAGO-1127518;arret_car;Metlika;Metlika;Metlika;;;45.650512;15.31652;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1127518;Metlika
+TNNOMAGO-1127519;arret_car;Metlika Črnomaljska;Metlika Črnomaljska;Metlika Črnomaljska;;;45.646073;15.315281;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1127519;Metlika Črnomaljska
+TNNOMAGO-1127520;arret_car;Mežica;Mežica;Mežica;;;46.520754;14.852751;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1127520;Mežica
+TNNOMAGO-1127521;arret_car;Mežica;Mežica;Mežica;;;46.520803;14.852898;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1127521;Mežica
+TNNOMAGO-1127522;arret_car;Mežica ND;Mežica ND;Mežica ND;;;46.516708;14.853439;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1127522;Mežica ND
+TNNOMAGO-1127523;arret_car;Mežica ND;Mežica ND;Mežica ND;;;46.516933;14.853358;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1127523;Mežica ND
+TNNOMAGO-1127528;arret_car;Mihelja vas;Mihelja vas;Mihelja vas;;;45.61594;15.166826;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1127528;Mihelja vas
+TNNOMAGO-1127529;arret_car;Mihelja vas;Mihelja vas;Mihelja vas;;;45.615954;15.166687;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1127529;Mihelja vas
+TNNOMAGO-1127581;arret_car;Mislinja;Mislinja;Mislinja;;;46.442714;15.192626;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1127581;Mislinja
+TNNOMAGO-1127605;arret_car;Modrej;Modrej;Modrej;;;46.158661;13.748772;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1127605;Modrej
+TNNOMAGO-1127606;arret_car;Modrej;Modrej;Modrej;;;46.158984;13.748706;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1127606;Modrej
+TNNOMAGO-1127654;arret_car;Most na Soči;Most na Soči;Most na Soči;;;46.151882;13.743811;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1127654;Most na Soči
+TNNOMAGO-1127655;arret_car;Most na Soči;Most na Soči;Most na Soči;;;46.151749;13.743851;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1127655;Most na Soči
+TNNOMAGO-1127656;arret_car;Most na Soči ŽP;Most na Soči ŽP;Most na Soči ŽP;;;46.146579;13.759745;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1127656;Most na Soči ŽP
+TNNOMAGO-1127703;arret_car;Mozirje;Mozirje;Mozirje;;;46.337937;14.964226;SI;Europe/Ljubljana;Q670975;;Nomago;gtfs;;;;;1127703;Mozirje
+TNNOMAGO-1127704;arret_car;Mozirje Celinšek;Mozirje Celinšek;Mozirje Celinšek;;;46.335296;14.959036;SI;Europe/Ljubljana;Q670975;;Nomago;gtfs;;;;;1127704;Mozirje Celinšek
+TNNOMAGO-1127708;arret_car;Mrtovec Lisičje Jame;Mrtovec Lisičje Jame;Mrtovec Lisičje Jame;;;46.02732;15.262499;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1127708;Mrtovec Lisičje Jame
+TNNOMAGO-1127709;arret_car;Mrtovec Lisičje Jame;Mrtovec Lisičje Jame;Mrtovec Lisičje Jame;;;46.026574;15.262124;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1127709;Mrtovec Lisičje Jame
+TNNOMAGO-1127720;arret_car;Mrzlo Polje;Mrzlo Polje;Mrzlo Polje;;;45.930338;14.805073;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1127720;Mrzlo Polje
+TNNOMAGO-1127721;arret_car;Mrzlo Polje;Mrzlo Polje;Mrzlo Polje;;;45.931015;14.805161;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1127721;Mrzlo Polje
+TNNOMAGO-1127722;arret_car;Muljava;Muljava;Muljava;;;45.90192;14.799074;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1127722;Muljava
+TNNOMAGO-1127723;arret_car;Muljava;Muljava;Muljava;;;45.902015;14.800579;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1127723;Muljava
+TNNOMAGO-1127756;arret_car;Mušenik;Mušenik;Mušenik;;;46.478263;14.852806;SI;Europe/Ljubljana;Q279072;;Nomago;gtfs;;;;;1127756;Mušenik
+TNNOMAGO-1127757;arret_car;Mušenik;Mušenik;Mušenik;;;46.47844;14.852687;SI;Europe/Ljubljana;Q279072;;Nomago;gtfs;;;;;1127757;Mušenik
+TNNOMAGO-1127760;arret_car;Muta sp.K;Muta sp.K;Muta sp.K;;;46.609272;15.168628;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1127760;Muta sp.K
+TNNOMAGO-1127761;arret_car;Muta sp.K;Muta sp.K;Muta sp.K;;;46.609751;15.168517;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1127761;Muta sp.K
+TNNOMAGO-1127797;arret_car;Nazarje;Nazarje;Nazarje;;;46.318234;14.949209;SI;Europe/Ljubljana;Q954987;;Nomago;gtfs;;;;;1127797;Nazarje
+TNNOMAGO-1127831;arret_car;Nemškarca;Nemškarca;Nemškarca;;;45.885783;13.880925;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1127831;Nemškarca
+TNNOMAGO-1127832;arret_car;Nemškarca;Nemškarca;Nemškarca;;;45.88609;13.880127;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1127832;Nemškarca
+TNNOMAGO-1127863;arret_car;Nova Gorica AP;Nova Gorica AP;Nova Gorica AP;;;45.955223;13.647096;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1127863;Nova Gorica AP
+TNNOMAGO-1127902;arret_car;Novi Svet K;Novi Svet K;Novi Svet K;;;45.920836;14.141208;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1127902;Novi Svet K
+TNNOMAGO-1127903;arret_car;Novi Svet K;Novi Svet K;Novi Svet K;;;45.920048;14.141354;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1127903;Novi Svet K
+TNNOMAGO-1127910;arret_car;Novo Celje;Novo Celje;Novo Celje;;;46.249823;15.177989;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1127910;Novo Celje
+TNNOMAGO-1127911;arret_car;Novo Celje;Novo Celje;Novo Celje;;;46.249618;15.17914;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1127911;Novo Celje
+TNNOMAGO-1127921;arret_car;Občice;Občice;Občice;;;45.709678;15.072561;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1127921;Občice
+TNNOMAGO-1127922;arret_car;Občice;Občice;Občice;;;45.709178;15.072684;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1127922;Občice
+TNNOMAGO-1127937;arret_car;Obrh;Obrh;Obrh;;;45.750877;15.035387;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1127937;Obrh
+TNNOMAGO-1127938;arret_car;Obrh;Obrh;Obrh;;;45.751372;15.035433;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1127938;Obrh
+TNNOMAGO-1128029;arret_car;Osek/Šempasu;Osek/Šempasu;Osek/Šempasu;;;45.92319;13.755142;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1128029;Osek/Šempasu
+TNNOMAGO-1128030;arret_car;Osek/Šempasu;Osek/Šempasu;Osek/Šempasu;;;45.923395;13.754958;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1128030;Osek/Šempasu
+TNNOMAGO-1128071;arret_car;Otiški Vrh;Otiški Vrh;Otiški Vrh;;;46.568387;15.037935;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1128071;Otiški Vrh
+TNNOMAGO-1128072;arret_car;Otiški Vrh;Otiški Vrh;Otiški Vrh;;;46.569036;15.037585;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1128072;Otiški Vrh
+TNNOMAGO-1128091;arret_car;Ožbalt HE;Ožbalt HE;Ožbalt HE;;;46.575043;15.410279;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1128091;Ožbalt HE
+TNNOMAGO-1128092;arret_car;Ožbalt HE;Ožbalt HE;Ožbalt HE;;;46.574483;15.410892;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1128092;Ožbalt HE
+TNNOMAGO-1128093;arret_car;Ozeljan;Ozeljan;Ozeljan;;;45.93622;13.72752;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1128093;Ozeljan
+TNNOMAGO-1128094;arret_car;Ozeljan;Ozeljan;Ozeljan;;;45.935477;13.729089;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1128094;Ozeljan
+TNNOMAGO-1128113;arret_car;Paka/Vel.;Paka/Vel.;Paka/Vel.;;;46.384359;15.158388;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128113;Paka/Vel.
+TNNOMAGO-1128114;arret_car;Paka/Vel.;Paka/Vel.;Paka/Vel.;;;46.384238;15.158322;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128114;Paka/Vel.
+TNNOMAGO-1128115;arret_car;Paka/Vel.Kovač;Paka/Vel.Kovač;Paka/Vel.Kovač;;;46.382494;15.148894;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128115;Paka/Vel.Kovač
+TNNOMAGO-1128116;arret_car;Paka/Vel.Kovač;Paka/Vel.Kovač;Paka/Vel.Kovač;;;46.382313;15.148373;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128116;Paka/Vel.Kovač
+TNNOMAGO-1128117;arret_car;Paka/Vel.Lampret;Paka/Vel.Lampret;Paka/Vel.Lampret;;;46.397102;15.173677;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128117;Paka/Vel.Lampret
+TNNOMAGO-1128118;arret_car;Paka/Vel.Lampret;Paka/Vel.Lampret;Paka/Vel.Lampret;;;46.396974;15.173689;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128118;Paka/Vel.Lampret
+TNNOMAGO-1128129;arret_car;Pameče;Pameče;Pameče;;;46.527992;15.078849;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1128129;Pameče
+TNNOMAGO-1128130;arret_car;Pameče;Pameče;Pameče;;;46.528096;15.07898;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1128130;Pameče
+TNNOMAGO-1128131;arret_car;Pameče Fancat;Pameče Fancat;Pameče Fancat;;;46.531978;15.073494;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1128131;Pameče Fancat
+TNNOMAGO-1128132;arret_car;Pameče Fancat;Pameče Fancat;Pameče Fancat;;;46.532088;15.073571;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1128132;Pameče Fancat
+TNNOMAGO-1128141;arret_car;Parižlje;Parižlje;Parižlje;;;46.280072;15.056153;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1128141;Parižlje
+TNNOMAGO-1128146;arret_car;Paška vas;Paška vas;Paška vas;;;46.341342;15.018896;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1128146;Paška vas
+TNNOMAGO-1128147;arret_car;Paška vas;Paška vas;Paška vas;;;46.341946;15.018695;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1128147;Paška vas
+TNNOMAGO-1128220;arret_car;Petelinjek/Blagovici;Petelinjek/Blagovici;Petelinjek/Blagovici;;;46.17733;14.821438;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1128220;Petelinjek/Blagovici
+TNNOMAGO-1128221;arret_car;Petelinjek/Blagovici;Petelinjek/Blagovici;Petelinjek/Blagovici;;;46.177223;14.821552;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1128221;Petelinjek/Blagovici
+TNNOMAGO-1128224;arret_car;Petelinjek/Ratežu;Petelinjek/Ratežu;Petelinjek/Ratežu;;;45.814897;15.220398;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1128224;Petelinjek/Ratežu
+TNNOMAGO-1128225;arret_car;Petelinjek/Ratežu;Petelinjek/Ratežu;Petelinjek/Ratežu;;;45.815968;15.219147;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1128225;Petelinjek/Ratežu
+TNNOMAGO-1128238;arret_car;Petrova vas K;Petrova vas K;Petrova vas K;;;45.611154;15.167624;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1128238;Petrova vas K
+TNNOMAGO-1128239;arret_car;Petrova vas K;Petrova vas K;Petrova vas K;;;45.611093;15.167831;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1128239;Petrova vas K
+TNNOMAGO-1128242;arret_car;Petrovče;Petrovče;Petrovče;;;46.247293;15.190189;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1128242;Petrovče
+TNNOMAGO-1128243;arret_car;Petrovče;Petrovče;Petrovče;;;46.247763;15.188063;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1128243;Petrovče
+TNNOMAGO-1128262;arret_car;Pirešica;Pirešica;Pirešica;;;46.345535;15.160653;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128262;Pirešica
+TNNOMAGO-1128263;arret_car;Pirešica;Pirešica;Pirešica;;;46.345165;15.161681;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128263;Pirešica
+TNNOMAGO-1128291;arret_car;Planina/Rakeku;Planina/Rakeku;Planina/Rakeku;;;45.828093;14.250229;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1128291;Planina/Rakeku
+TNNOMAGO-1128292;arret_car;Planina/Rakeku;Planina/Rakeku;Planina/Rakeku;;;45.82776;14.250024;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1128292;Planina/Rakeku
+TNNOMAGO-1128355;arret_car;Plužna;Plužna;Plužna;;;46.323245;13.518452;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1128355;Plužna
+TNNOMAGO-1128356;arret_car;Plužna;Plužna;Plužna;;;46.323167;13.518445;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1128356;Plužna
+TNNOMAGO-1128399;arret_car;Podčetrtek;Podčetrtek;Podčetrtek;;;46.150225;15.597522;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1128399;Podčetrtek
+TNNOMAGO-1128400;arret_car;Podčetrtek;Podčetrtek;Podčetrtek;;;46.15077;15.598105;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1128400;Podčetrtek
+TNNOMAGO-1128438;arret_car;Podgorje/Vel.K;Podgorje/Vel.K;Podgorje/Vel.K;;;46.36382;15.067224;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1128438;Podgorje/Vel.K
+TNNOMAGO-1128439;arret_car;Podgorje/Vel.K;Podgorje/Vel.K;Podgorje/Vel.K;;;46.363279;15.066297;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1128439;Podgorje/Vel.K
+TNNOMAGO-1128457;arret_car;Podgrič;Podgrič;Podgrič;;;45.790608;13.994394;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1128457;Podgrič
+TNNOMAGO-1128458;arret_car;Podgrič;Podgrič;Podgrič;;;45.790781;13.995308;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1128458;Podgrič
+TNNOMAGO-1128474;arret_car;Podklanc;Podklanc;Podklanc;;;46.573801;15.021408;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1128474;Podklanc
+TNNOMAGO-1128475;arret_car;Podklanc;Podklanc;Podklanc;;;46.573805;15.021229;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1128475;Podklanc
+TNNOMAGO-1128526;arret_car;Podlipje;Podlipje;Podlipje;;;46.616228;15.178612;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1128526;Podlipje
+TNNOMAGO-1128527;arret_car;Podlipje;Podlipje;Podlipje;;;46.615949;15.177827;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1128527;Podlipje
+TNNOMAGO-1128539;arret_car;Podmilj;Podmilj;Podmilj;;;46.175086;14.840442;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1128539;Podmilj
+TNNOMAGO-1128540;arret_car;Podmilj;Podmilj;Podmilj;;;46.175065;14.839716;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1128540;Podmilj
+TNNOMAGO-1128541;arret_car;Podnanos;Podnanos;Podnanos;;;45.797115;13.972115;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1128541;Podnanos
+TNNOMAGO-1128542;arret_car;Podnanos;Podnanos;Podnanos;;;45.797193;13.972239;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1128542;Podnanos
+TNNOMAGO-1128560;arret_car;Podplat;Podplat;Podplat;;;46.244593;15.575851;SI;Europe/Ljubljana;Q15913;;Nomago;gtfs;;;;;1128560;Podplat
+TNNOMAGO-1128561;arret_car;Podplat;Podplat;Podplat;;;46.244693;15.574287;SI;Europe/Ljubljana;Q15913;;Nomago;gtfs;;;;;1128561;Podplat
+TNNOMAGO-1128566;arret_car;Podravnik;Podravnik;Podravnik;;;45.909099;14.161425;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1128566;Podravnik
+TNNOMAGO-1128567;arret_car;Podravnik;Podravnik;Podravnik;;;45.908966;14.16137;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1128567;Podravnik
+TNNOMAGO-1128599;arret_car;Podturn pri Dol.T.;Podturn pri Dol.T.;Podturn pri Dol.T.;;;45.741771;15.041079;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1128599;Podturn pri Dol.T.
+TNNOMAGO-1128600;arret_car;Podturn pri Dol.T.;Podturn pri Dol.T.;Podturn pri Dol.T.;;;45.7419;15.040983;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1128600;Podturn pri Dol.T.
+TNNOMAGO-1128607;arret_car;Podvelka Potočnik;Podvelka Potočnik;Podvelka Potočnik;;;46.592823;15.342166;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1128607;Podvelka Potočnik
+TNNOMAGO-1128608;arret_car;Podvelka Potočnik;Podvelka Potočnik;Podvelka Potočnik;;;46.593636;15.33911;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1128608;Podvelka Potočnik
+TNNOMAGO-1128623;arret_car;Podzemelj K;Podzemelj K;Podzemelj K;;;45.613124;15.271505;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1128623;Podzemelj K
+TNNOMAGO-1128624;arret_car;Podzemelj K;Podzemelj K;Podzemelj K;;;45.612272;15.270897;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1128624;Podzemelj K
+TNNOMAGO-1128650;arret_car;Polena;Polena;Polena;;;46.511423;14.862237;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1128650;Polena
+TNNOMAGO-1128651;arret_car;Polena;Polena;Polena;;;46.511428;14.861767;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1128651;Polena
+TNNOMAGO-1128668;arret_car;Poljana;Poljana;Poljana;;;46.544584;14.872735;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128668;Poljana
+TNNOMAGO-1128669;arret_car;Poljana;Poljana;Poljana;;;46.544473;14.872945;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128669;Poljana
+TNNOMAGO-1128670;arret_car;Poljana Šurnik;Poljana Šurnik;Poljana Šurnik;;;46.540349;14.86464;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128670;Poljana Šurnik
+TNNOMAGO-1128671;arret_car;Poljana Šurnik;Poljana Šurnik;Poljana Šurnik;;;46.539932;14.86377;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128671;Poljana Šurnik
+TNNOMAGO-1128742;arret_car;Postojna;Postojna;Postojna;;;45.773513;14.211044;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1128742;Postojna
+TNNOMAGO-1128746;arret_car;Potoče/Ajdovščini;Potoče/Ajdovščini;Potoče/Ajdovščini;;;45.888497;13.820728;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1128746;Potoče/Ajdovščini
+TNNOMAGO-1128747;arret_car;Potoče/Ajdovščini;Potoče/Ajdovščini;Potoče/Ajdovščini;;;45.888487;13.821345;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1128747;Potoče/Ajdovščini
+TNNOMAGO-1128781;arret_car;Prapetno;Prapetno;Prapetno;;;46.170398;13.753433;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1128781;Prapetno
+TNNOMAGO-1128782;arret_car;Prapetno;Prapetno;Prapetno;;;46.170591;13.753299;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1128782;Prapetno
+TNNOMAGO-1128785;arret_car;Prapreče/Žužemb.;Prapreče/Žužemb.;Prapreče/Žužemb.;;;45.836457;14.919941;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1128785;Prapreče/Žužemb.
+TNNOMAGO-1128786;arret_car;Prapreče/Žužemb.;Prapreče/Žužemb.;Prapreče/Žužemb.;;;45.836042;14.920417;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1128786;Prapreče/Žužemb.
+TNNOMAGO-1128787;arret_car;Prapretno/Radečah;Prapretno/Radečah;Prapretno/Radečah;;;46.037455;15.230832;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1128787;Prapretno/Radečah
+TNNOMAGO-1128788;arret_car;Prapretno/Radečah;Prapretno/Radečah;Prapretno/Radečah;;;46.037677;15.230961;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1128788;Prapretno/Radečah
+TNNOMAGO-1128839;arret_car;Prekopa/Vranskem;Prekopa/Vranskem;Prekopa/Vranskem;;;46.248915;14.988746;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1128839;Prekopa/Vranskem
+TNNOMAGO-1128840;arret_car;Prekopa/Vranskem;Prekopa/Vranskem;Prekopa/Vranskem;;;46.248828;14.990133;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1128840;Prekopa/Vranskem
+TNNOMAGO-1128846;arret_car;Prelasko;Prelasko;Prelasko;;;46.110165;15.602547;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1128846;Prelasko
+TNNOMAGO-1128847;arret_car;Prelasko;Prelasko;Prelasko;;;46.110522;15.602187;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1128847;Prelasko
+TNNOMAGO-1128858;arret_car;Preloge/Sl.Konj.;Preloge/Sl.Konj.;Preloge/Sl.Konj.;;;46.366416;15.505158;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1128858;Preloge/Sl.Konj.
+TNNOMAGO-1128859;arret_car;Preloge/Sl.Konj.;Preloge/Sl.Konj.;Preloge/Sl.Konj.;;;46.366359;15.503799;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1128859;Preloge/Sl.Konj.
+TNNOMAGO-1128860;arret_car;Preloge/Vel.;Preloge/Vel.;Preloge/Vel.;;;46.368509;15.072111;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128860;Preloge/Vel.
+TNNOMAGO-1128861;arret_car;Preloge/Vel.;Preloge/Vel.;Preloge/Vel.;;;46.368374;15.072025;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1128861;Preloge/Vel.
+TNNOMAGO-1128905;arret_car;Prevalje;Prevalje;Prevalje;;;46.545558;14.915904;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128905;Prevalje
+TNNOMAGO-1128906;arret_car;Prevalje;Prevalje;Prevalje;;;46.545618;14.915716;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128906;Prevalje
+TNNOMAGO-1128909;arret_car;Prevalje Flajmiž;Prevalje Flajmiž;Prevalje Flajmiž;;;46.546181;14.923819;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128909;Prevalje Flajmiž
+TNNOMAGO-1128910;arret_car;Prevalje Flajmiž;Prevalje Flajmiž;Prevalje Flajmiž;;;46.546036;14.923982;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128910;Prevalje Flajmiž
+TNNOMAGO-1128913;arret_car;Prevalje Perzonali;Prevalje Perzonali;Prevalje Perzonali;;;46.541932;14.905313;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128913;Prevalje Perzonali
+TNNOMAGO-1128914;arret_car;Prevalje Perzonali;Prevalje Perzonali;Prevalje Perzonali;;;46.542391;14.904848;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1128914;Prevalje Perzonali
+TNNOMAGO-1128919;arret_car;Prevoje;Prevoje;Prevoje;;;46.162139;14.669826;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1128919;Prevoje
+TNNOMAGO-1128920;arret_car;Prevoje;Prevoje;Prevoje;;;46.162214;14.668671;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1128920;Prevoje
+TNNOMAGO-1128940;arret_car;Pri Vogriču;Pri Vogriču;Pri Vogriču;;;46.064484;14.002876;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1128940;Pri Vogriču
+TNNOMAGO-1128941;arret_car;Pri Vogriču;Pri Vogriču;Pri Vogriču;;;46.06467;14.002472;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1128941;Pri Vogriču
+TNNOMAGO-1128944;arret_car;Prihova K;Prihova K;Prihova K;;;46.356678;15.492304;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1128944;Prihova K
+TNNOMAGO-1128945;arret_car;Prihova K;Prihova K;Prihova K;;;46.356702;15.491273;SI;Europe/Ljubljana;Q1587261;;Nomago;gtfs;;;;;1128945;Prihova K
+TNNOMAGO-1128965;arret_car;Pristava/Mestinju;Pristava/Mestinju;Pristava/Mestinju;;;46.194336;15.596451;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1128965;Pristava/Mestinju
+TNNOMAGO-1128966;arret_car;Pristava/Mestinju;Pristava/Mestinju;Pristava/Mestinju;;;46.194462;15.596541;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1128966;Pristava/Mestinju
+TNNOMAGO-1129080;arret_car;Pusto Polje;Pusto Polje;Pusto Polje;;;46.292464;14.919396;SI;Europe/Ljubljana;Q954987;;Nomago;gtfs;;;;;1129080;Pusto Polje
+TNNOMAGO-1129102;arret_car;Radeče;Radeče;Radeče;;;46.066733;15.182467;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1129102;Radeče
+TNNOMAGO-1129111;arret_car;Radeče ŽP;Radeče ŽP;Radeče ŽP;;;46.064306;15.19177;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1129111;Radeče ŽP
+TNNOMAGO-1129123;arret_car;Radlje ob Dravi;Radlje ob Dravi;Radlje ob Dravi;;;46.614732;15.223498;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1129123;Radlje ob Dravi
+TNNOMAGO-1129124;arret_car;Radlje ob Dravi;Radlje ob Dravi;Radlje ob Dravi;;;46.614786;15.22197;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1129124;Radlje ob Dravi
+TNNOMAGO-1129133;arret_car;Radna;Radna;Radna;;;46.004209;15.303383;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1129133;Radna
+TNNOMAGO-1129134;arret_car;Radna;Radna;Radna;;;46.004324;15.302672;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1129134;Radna
+TNNOMAGO-1129232;arret_car;Ravne na Kor.;Ravne na Kor.;Ravne na Kor.;;;46.54534;14.962705;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1129232;Ravne na Kor.
+TNNOMAGO-1129233;arret_car;Ravne na Kor.;Ravne na Kor.;Ravne na Kor.;;;46.545377;14.963094;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1129233;Ravne na Kor.
+TNNOMAGO-1129271;arret_car;Razdelj;Razdelj;Razdelj;;;46.319475;15.280714;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1129271;Razdelj
+TNNOMAGO-1129272;arret_car;Razdelj;Razdelj;Razdelj;;;46.32006;15.280739;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1129272;Razdelj
+TNNOMAGO-1129273;arret_car;Razdrto;Razdrto;Razdrto;;;45.756919;14.061718;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1129273;Razdrto
+TNNOMAGO-1129274;arret_car;Razdrto;Razdrto;Razdrto;;;45.756987;14.061284;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1129274;Razdrto
+TNNOMAGO-1129275;arret_car;Razdrto K;Razdrto K;Razdrto K;;;45.758546;14.071489;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1129275;Razdrto K
+TNNOMAGO-1129276;arret_car;Razdrto K;Razdrto K;Razdrto K;;;45.75818;14.070035;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1129276;Razdrto K
+TNNOMAGO-1129278;arret_car;Razdrto tri hiše;Razdrto tri hiše;Razdrto tri hiše;;;45.760722;14.086189;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1129278;Razdrto tri hiše
+TNNOMAGO-1129279;arret_car;Razdrto tri hiše;Razdrto tri hiše;Razdrto tri hiše;;;45.760622;14.086118;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1129279;Razdrto tri hiše
+TNNOMAGO-1129310;arret_car;Rečica ob Paki;Rečica ob Paki;Rečica ob Paki;;;46.321989;15.039421;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1129310;Rečica ob Paki
+TNNOMAGO-1129311;arret_car;Rečica ob Paki;Rečica ob Paki;Rečica ob Paki;;;46.322352;15.039298;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1129311;Rečica ob Paki
+TNNOMAGO-1129323;arret_car;Reka/Cerknem;Reka/Cerknem;Reka/Cerknem;;;46.115443;13.9237;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1129323;Reka/Cerknem
+TNNOMAGO-1129324;arret_car;Reka/Cerknem;Reka/Cerknem;Reka/Cerknem;;;46.115429;13.923597;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1129324;Reka/Cerknem
+TNNOMAGO-1129413;arret_car;Rimske Toplice;Rimske Toplice;Rimske Toplice;;;46.127373;15.195842;SI;Europe/Ljubljana;Q15887;;Nomago;gtfs;;;;;1129413;Rimske Toplice
+TNNOMAGO-1129415;arret_car;Rimske Toplice;Rimske Toplice;Rimske Toplice;;;46.127412;15.195651;SI;Europe/Ljubljana;Q15887;;Nomago;gtfs;;;;;1129415;Rimske Toplice
+TNNOMAGO-1129436;arret_car;Ročinj;Ročinj;Ročinj;;;46.108256;13.671377;SI;Europe/Ljubljana;Q3435496;;Nomago;gtfs;;;;;1129436;Ročinj
+TNNOMAGO-1129443;arret_car;Rodne;Rodne;Rodne;;;46.181835;13.740233;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1129443;Rodne
+TNNOMAGO-1129444;arret_car;Rodne;Rodne;Rodne;;;46.181796;13.740373;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1129444;Rodne
+TNNOMAGO-1129474;arret_car;Ronet;Ronet;Ronet;;;46.567396;15.01143;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1129474;Ronet
+TNNOMAGO-1129475;arret_car;Ronet;Ronet;Ronet;;;46.567856;15.011681;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1129475;Ronet
+TNNOMAGO-1129502;arret_car;Rožanec K;Rožanec K;Rožanec K;;;45.60375;15.171326;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1129502;Rožanec K
+TNNOMAGO-1129503;arret_car;Rožanec K;Rožanec K;Rožanec K;;;45.603795;15.171179;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1129503;Rožanec K
+TNNOMAGO-1129516;arret_car;Rožno K;Rožno K;Rožno K;;;45.9927;15.431792;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1129516;Rožno K
+TNNOMAGO-1129517;arret_car;Rožno K;Rožno K;Rožno K;;;45.992806;15.431732;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1129517;Rožno K
+TNNOMAGO-1129519;arret_car;Rožno Kancijan;Rožno Kancijan;Rožno Kancijan;;;45.992044;15.421668;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1129519;Rožno Kancijan
+TNNOMAGO-1129527;arret_car;Rudarjevo;Rudarjevo;Rudarjevo;;;46.475343;14.851675;SI;Europe/Ljubljana;Q279072;;Nomago;gtfs;;;;;1129527;Rudarjevo
+TNNOMAGO-1129528;arret_car;Rudarjevo;Rudarjevo;Rudarjevo;;;46.475156;14.851795;SI;Europe/Ljubljana;Q279072;;Nomago;gtfs;;;;;1129528;Rudarjevo
+TNNOMAGO-1129571;arret_car;Sajevce;Sajevce;Sajevce;;;45.857424;15.435237;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1129571;Sajevce
+TNNOMAGO-1129572;arret_car;Sajevce;Sajevce;Sajevce;;;45.857594;15.435636;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1129572;Sajevce
+TNNOMAGO-1129651;arret_car;Sedlarjevo;Sedlarjevo;Sedlarjevo;;;46.099822;15.611306;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1129651;Sedlarjevo
+TNNOMAGO-1129652;arret_car;Sedlarjevo;Sedlarjevo;Sedlarjevo;;;46.1;15.611425;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1129652;Sedlarjevo
+TNNOMAGO-1129674;arret_car;Sela pri Dragatušu;Sela pri Dragatušu;Sela pri Dragatušu;;;45.53012;15.163314;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1129674;Sela pri Dragatušu
+TNNOMAGO-1129681;arret_car;Sela/Dol.T.;Sela/Dol.T.;Sela/Dol.T.;;;45.749357;15.048382;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1129681;Sela/Dol.T.
+TNNOMAGO-1129682;arret_car;Sela/Dol.T.;Sela/Dol.T.;Sela/Dol.T.;;;45.749537;15.049409;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1129682;Sela/Dol.T.
+TNNOMAGO-1129725;arret_car;Selnica ob Dravi;Selnica ob Dravi;Selnica ob Dravi;;;46.550537;15.491208;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1129725;Selnica ob Dravi
+TNNOMAGO-1129743;arret_car;Selo/Ajdovščini;Selo/Ajdovščini;Selo/Ajdovščini;;;45.893349;13.7935;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1129743;Selo/Ajdovščini
+TNNOMAGO-1129744;arret_car;Selo/Ajdovščini;Selo/Ajdovščini;Selo/Ajdovščini;;;45.893475;13.792622;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1129744;Selo/Ajdovščini
+TNNOMAGO-1129757;arret_car;Semič;Semič;Semič;;;45.651985;15.1807;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1129757;Semič
+TNNOMAGO-1129759;arret_car;Šempas;Šempas;Šempas;;;45.927893;13.747087;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1129759;Šempas
+TNNOMAGO-1129760;arret_car;Šempas;Šempas;Šempas;;;45.927838;13.747542;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1129760;Šempas
+TNNOMAGO-1129763;arret_car;Šempeter v Savinj.d.nadv.;Šempeter v Savinj.d.nadv.;Šempeter v Savinj.d.nadv.;;;46.254885;15.137769;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1129763;Šempeter v Savinj.d.nadv.
+TNNOMAGO-1129764;arret_car;Šempeter v Savinj.d.nadv.;Šempeter v Savinj.d.nadv.;Šempeter v Savinj.d.nadv.;;;46.254695;15.138197;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1129764;Šempeter v Savinj.d.nadv.
+TNNOMAGO-1129765;arret_car;Šempeter v Savinj.d.PTT;Šempeter v Savinj.d.PTT;Šempeter v Savinj.d.PTT;;;46.256702;15.119661;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1129765;Šempeter v Savinj.d.PTT
+TNNOMAGO-1129766;arret_car;Šempeter v Savinj.d.PTT;Šempeter v Savinj.d.PTT;Šempeter v Savinj.d.PTT;;;46.256744;15.118674;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1129766;Šempeter v Savinj.d.PTT
+TNNOMAGO-1129767;arret_car;Šempeter v Savinj.d.SIP;Šempeter v Savinj.d.SIP;Šempeter v Savinj.d.SIP;;;46.259112;15.111039;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1129767;Šempeter v Savinj.d.SIP
+TNNOMAGO-1129768;arret_car;Šempeter v Savinj.d.SIP;Šempeter v Savinj.d.SIP;Šempeter v Savinj.d.SIP;;;46.258666;15.112021;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1129768;Šempeter v Savinj.d.SIP
+TNNOMAGO-1129778;arret_car;Senčna vas;Senčna vas;Senčna vas;;;46.525639;14.855109;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1129778;Senčna vas
+TNNOMAGO-1129779;arret_car;Senčna vas;Senčna vas;Senčna vas;;;46.526462;14.85535;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1129779;Senčna vas
+TNNOMAGO-1129818;arret_car;Šentilj pod Turjakom K;Šentilj pod Turjakom K;Šentilj pod Turjakom K;;;46.446068;15.182385;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1129818;Šentilj pod Turjakom K
+TNNOMAGO-1129819;arret_car;Šentilj pod Turjakom K;Šentilj pod Turjakom K;Šentilj pod Turjakom K;;;46.445841;15.182549;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1129819;Šentilj pod Turjakom K
+TNNOMAGO-1129827;arret_car;Šentjanž pri Dravogradu;Šentjanž pri Dravogradu;Šentjanž pri Dravogradu;;;46.561901;15.039666;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1129827;Šentjanž pri Dravogradu
+TNNOMAGO-1129828;arret_car;Šentjanž pri Dravogradu;Šentjanž pri Dravogradu;Šentjanž pri Dravogradu;;;46.562286;15.03937;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1129828;Šentjanž pri Dravogradu
+TNNOMAGO-1129836;arret_car;Šentjernej;Šentjernej;Šentjernej;;;45.843463;15.337979;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1129836;Šentjernej
+TNNOMAGO-1129837;arret_car;Šentjernej;Šentjernej;Šentjernej;;;45.842085;15.334419;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1129837;Šentjernej
+TNNOMAGO-1129840;arret_car;Šentjernej OŠ;Šentjernej OŠ;Šentjernej OŠ;;;45.845516;15.34103;SI;Europe/Ljubljana;Q1016812;;Nomago;gtfs;;;;;1129840;Šentjernej OŠ
+TNNOMAGO-1129859;arret_car;Šentožbolt;Šentožbolt;Šentožbolt;;;46.185484;14.861129;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1129859;Šentožbolt
+TNNOMAGO-1129860;arret_car;Šentožbolt;Šentožbolt;Šentožbolt;;;46.18503;14.860865;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1129860;Šentožbolt
+TNNOMAGO-1129866;arret_car;Šentrupert/Savinj.d.;Šentrupert/Savinj.d.;Šentrupert/Savinj.d.;;;46.250319;15.0752;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1129866;Šentrupert/Savinj.d.
+TNNOMAGO-1129867;arret_car;Šentrupert/Savinj.d.;Šentrupert/Savinj.d.;Šentrupert/Savinj.d.;;;46.250408;15.076361;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1129867;Šentrupert/Savinj.d.
+TNNOMAGO-1129904;arret_car;Sevnica;Sevnica;Sevnica;;;46.007739;15.303961;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1129904;Sevnica
+TNNOMAGO-1129909;arret_car;Sevnica Šmarje;Sevnica Šmarje;Sevnica Šmarje;;;46.01296;15.297731;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1129909;Sevnica Šmarje
+TNNOMAGO-1129910;arret_car;Sevnica Šmarje;Sevnica Šmarje;Sevnica Šmarje;;;46.013085;15.297819;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1129910;Sevnica Šmarje
+TNNOMAGO-1129986;arret_car;Škofja vas;Škofja vas;Škofja vas;;;46.269482;15.290823;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1129986;Škofja vas
+TNNOMAGO-1130017;arret_car;Skorno vrh;Skorno vrh;Skorno vrh;;;46.357678;15.020339;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1130017;Skorno vrh
+TNNOMAGO-1130018;arret_car;Skorno vrh;Skorno vrh;Skorno vrh;;;46.357572;15.020519;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1130018;Skorno vrh
+TNNOMAGO-1130019;arret_car;Skorno Zapečnik;Skorno Zapečnik;Skorno Zapečnik;;;46.350163;15.014198;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1130019;Skorno Zapečnik
+TNNOMAGO-1130020;arret_car;Skorno Zapečnik;Skorno Zapečnik;Skorno Zapečnik;;;46.350307;15.014512;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1130020;Skorno Zapečnik
+TNNOMAGO-1130025;arret_car;Škrjanče/Iv.G.;Škrjanče/Iv.G.;Škrjanče/Iv.G.;;;45.925919;14.804962;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1130025;Škrjanče/Iv.G.
+TNNOMAGO-1130026;arret_car;Škrjanče/Iv.G.;Škrjanče/Iv.G.;Škrjanče/Iv.G.;;;45.926903;14.805325;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1130026;Škrjanče/Iv.G.
+TNNOMAGO-1130032;arret_car;Sl.Bistrica;Sl.Bistrica;Sl.Bistrica;;;46.390813;15.577176;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1130032;Sl.Bistrica
+TNNOMAGO-1130033;arret_car;Sl.Bistrica Leonardo;Sl.Bistrica Leonardo;Sl.Bistrica Leonardo;;;46.383977;15.564634;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1130033;Sl.Bistrica Leonardo
+TNNOMAGO-1130034;arret_car;Sl.Bistrica Leonardo;Sl.Bistrica Leonardo;Sl.Bistrica Leonardo;;;46.383427;15.564193;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1130034;Sl.Bistrica Leonardo
+TNNOMAGO-1130043;arret_car;Sl.Bistrica Mercator;Sl.Bistrica Mercator;Sl.Bistrica Mercator;;;46.388193;15.569969;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1130043;Sl.Bistrica Mercator
+TNNOMAGO-1130044;arret_car;Sl.Bistrica Mercator;Sl.Bistrica Mercator;Sl.Bistrica Mercator;;;46.387717;15.569115;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1130044;Sl.Bistrica Mercator
+TNNOMAGO-1130049;arret_car;Sl.Gradec;Sl.Gradec;Sl.Gradec;;;46.511301;15.082308;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1130049;Sl.Gradec
+TNNOMAGO-1130052;arret_car;Sl.Gradec Murko;Sl.Gradec Murko;Sl.Gradec Murko;;;46.517314;15.08454;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1130052;Sl.Gradec Murko
+TNNOMAGO-1130053;arret_car;Sl.Gradec Murko;Sl.Gradec Murko;Sl.Gradec Murko;;;46.516895;15.083059;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1130053;Sl.Gradec Murko
+TNNOMAGO-1130055;arret_car;Sl.Gradec ŽP;Sl.Gradec ŽP;Sl.Gradec ŽP;;;46.503696;15.086232;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1130055;Sl.Gradec ŽP
+TNNOMAGO-1130057;arret_car;Sl.Gradec ŽP;Sl.Gradec ŽP;Sl.Gradec ŽP;;;46.503821;15.085195;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1130057;Sl.Gradec ŽP
+TNNOMAGO-1130058;arret_car;Sl.Konjice;Sl.Konjice;Sl.Konjice;;;46.340363;15.427428;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1130058;Sl.Konjice
+TNNOMAGO-1130066;arret_car;Slap ob Idrijci;Slap ob Idrijci;Slap ob Idrijci;;;46.12308;13.801019;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1130066;Slap ob Idrijci
+TNNOMAGO-1130067;arret_car;Slap ob Idrijci;Slap ob Idrijci;Slap ob Idrijci;;;46.123534;13.800376;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1130067;Slap ob Idrijci
+TNNOMAGO-1130068;arret_car;Slap ob Idrijci PTT;Slap ob Idrijci PTT;Slap ob Idrijci PTT;;;46.118803;13.805767;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1130068;Slap ob Idrijci PTT
+TNNOMAGO-1130069;arret_car;Slap ob Idrijci PTT;Slap ob Idrijci PTT;Slap ob Idrijci PTT;;;46.118704;13.805727;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1130069;Slap ob Idrijci PTT
+TNNOMAGO-1130153;arret_car;Šmartno ob Dreti;Šmartno ob Dreti;Šmartno ob Dreti;;;46.283734;14.888026;SI;Europe/Ljubljana;Q954987;;Nomago;gtfs;;;;;1130153;Šmartno ob Dreti
+TNNOMAGO-1130155;arret_car;Šmartno ob Paki;Šmartno ob Paki;Šmartno ob Paki;;;46.327389;15.036053;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1130155;Šmartno ob Paki
+TNNOMAGO-1130156;arret_car;Šmartno ob Paki;Šmartno ob Paki;Šmartno ob Paki;;;46.326571;15.036623;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1130156;Šmartno ob Paki
+TNNOMAGO-1130157;arret_car;Šmartno ob Paki Baron;Šmartno ob Paki Baron;Šmartno ob Paki Baron;;;46.331768;15.033459;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1130157;Šmartno ob Paki Baron
+TNNOMAGO-1130158;arret_car;Šmartno ob Paki Baron;Šmartno ob Paki Baron;Šmartno ob Paki Baron;;;46.331994;15.034095;SI;Europe/Ljubljana;Q392188;;Nomago;gtfs;;;;;1130158;Šmartno ob Paki Baron
+TNNOMAGO-1130166;arret_car;Šmartno pri Sl.Gradcu;Šmartno pri Sl.Gradcu;Šmartno pri Sl.Gradcu;;;46.490388;15.103504;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1130166;Šmartno pri Sl.Gradcu
+TNNOMAGO-1130167;arret_car;Šmartno pri Sl.Gradcu;Šmartno pri Sl.Gradcu;Šmartno pri Sl.Gradcu;;;46.490961;15.103098;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1130167;Šmartno pri Sl.Gradcu
+TNNOMAGO-1130184;arret_car;Šmihel pri Žužemb.;Šmihel pri Žužemb.;Šmihel pri Žužemb.;;;45.855479;14.883236;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1130184;Šmihel pri Žužemb.
+TNNOMAGO-1130185;arret_car;Šmihel pri Žužemb.;Šmihel pri Žužemb.;Šmihel pri Žužemb.;;;45.855349;14.883416;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1130185;Šmihel pri Žužemb.
+TNNOMAGO-1130186;arret_car;Šmihel/Novi Gorici;Šmihel/Novi Gorici;Šmihel/Novi Gorici;;;45.94659;13.711437;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1130186;Šmihel/Novi Gorici
+TNNOMAGO-1130187;arret_car;Šmihel/Novi Gorici;Šmihel/Novi Gorici;Šmihel/Novi Gorici;;;45.947759;13.708883;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1130187;Šmihel/Novi Gorici
+TNNOMAGO-1130255;arret_car;Socka;Socka;Socka;;;46.341832;15.273954;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1130255;Socka
+TNNOMAGO-1130295;arret_car;Šoštanj;Šoštanj;Šoštanj;;;46.377271;15.048888;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1130295;Šoštanj
+TNNOMAGO-1130298;arret_car;Šoštanj TEŠ;Šoštanj TEŠ;Šoštanj TEŠ;;;46.374585;15.051792;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1130298;Šoštanj TEŠ
+TNNOMAGO-1130299;arret_car;Šoštanj TEŠ;Šoštanj TEŠ;Šoštanj TEŠ;;;46.374817;15.051424;SI;Europe/Ljubljana;Q15923;;Nomago;gtfs;;;;;1130299;Šoštanj TEŠ
+TNNOMAGO-1130310;arret_car;Soteska/Mozirju;Soteska/Mozirju;Soteska/Mozirju;;;46.336759;14.989899;SI;Europe/Ljubljana;Q670975;;Nomago;gtfs;;;;;1130310;Soteska/Mozirju
+TNNOMAGO-1130311;arret_car;Soteska/Mozirju;Soteska/Mozirju;Soteska/Mozirju;;;46.336116;14.990878;SI;Europe/Ljubljana;Q670975;;Nomago;gtfs;;;;;1130311;Soteska/Mozirju
+TNNOMAGO-1130401;arret_car;Sp.Kraše;Sp.Kraše;Sp.Kraše;;;46.28452;14.908247;SI;Europe/Ljubljana;Q954987;;Nomago;gtfs;;;;;1130401;Sp.Kraše
+TNNOMAGO-1130420;arret_car;Sp.Loke/Blagovici;Sp.Loke/Blagovici;Sp.Loke/Blagovici;;;46.166154;14.762547;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1130420;Sp.Loke/Blagovici
+TNNOMAGO-1130421;arret_car;Sp.Loke/Blagovici;Sp.Loke/Blagovici;Sp.Loke/Blagovici;;;46.166348;14.762628;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1130421;Sp.Loke/Blagovici
+TNNOMAGO-1130426;arret_car;Sp.Ložnica/Sl.Bist.K;Sp.Ložnica/Sl.Bist.K;Sp.Ložnica/Sl.Bist.K;;;46.376524;15.548933;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1130426;Sp.Ložnica/Sl.Bist.K
+TNNOMAGO-1130427;arret_car;Sp.Ložnica/Sl.Bist.K;Sp.Ložnica/Sl.Bist.K;Sp.Ložnica/Sl.Bist.K;;;46.376676;15.548975;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1130427;Sp.Ložnica/Sl.Bist.K
+TNNOMAGO-1130432;arret_car;Sp.Pijavško;Sp.Pijavško;Sp.Pijavško;;;45.987412;15.437432;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1130432;Sp.Pijavško
+TNNOMAGO-1130433;arret_car;Sp.Pijavško;Sp.Pijavško;Sp.Pijavško;;;45.987245;15.437767;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1130433;Sp.Pijavško
+TNNOMAGO-1130434;arret_car;Sp.Pohanca;Sp.Pohanca;Sp.Pohanca;;;45.948165;15.5681;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1130434;Sp.Pohanca
+TNNOMAGO-1130436;arret_car;Sp.Pohanca;Sp.Pohanca;Sp.Pohanca;;;45.94687;15.570016;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1130436;Sp.Pohanca
+TNNOMAGO-1130475;arret_car;Sp.Slemen;Sp.Slemen;Sp.Slemen;;;46.562696;15.550535;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1130475;Sp.Slemen
+TNNOMAGO-1130476;arret_car;Sp.Slemen;Sp.Slemen;Sp.Slemen;;;46.56267;15.551278;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1130476;Sp.Slemen
+TNNOMAGO-1130489;arret_car;Sp.Vižinga;Sp.Vižinga;Sp.Vižinga;;;46.600191;15.258025;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1130489;Sp.Vižinga
+TNNOMAGO-1130490;arret_car;Sp.Vižinga;Sp.Vižinga;Sp.Vižinga;;;46.599457;15.259998;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1130490;Sp.Vižinga
+TNNOMAGO-1130549;arret_car;Sr.Pijavško;Sr.Pijavško;Sr.Pijavško;;;45.98767;15.43031;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1130549;Sr.Pijavško
+TNNOMAGO-1130550;arret_car;Sr.Pijavško;Sr.Pijavško;Sr.Pijavško;;;45.987553;15.430202;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1130550;Sr.Pijavško
+TNNOMAGO-1130559;arret_car;Sr.vas/Črmošnjicah;Sr.vas/Črmošnjicah;Sr.vas/Črmošnjicah;;;45.665528;15.108327;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1130559;Sr.vas/Črmošnjicah
+TNNOMAGO-1130560;arret_car;Sr.vas/Črmošnjicah;Sr.vas/Črmošnjicah;Sr.vas/Črmošnjicah;;;45.665316;15.108256;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1130560;Sr.vas/Črmošnjicah
+TNNOMAGO-1130595;arret_car;Srpenica;Srpenica;Srpenica;;;46.292274;13.497255;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1130595;Srpenica
+TNNOMAGO-1130596;arret_car;Srpenica;Srpenica;Srpenica;;;46.292357;13.497292;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1130596;Srpenica
+TNNOMAGO-1130597;arret_car;Srpenica TKK;Srpenica TKK;Srpenica TKK;;;46.283694;13.516494;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1130597;Srpenica TKK
+TNNOMAGO-1130598;arret_car;Srpenica TKK;Srpenica TKK;Srpenica TKK;;;46.283378;13.51728;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1130598;Srpenica TKK
+TNNOMAGO-1130603;arret_car;St.Grad/Krškem;St.Grad/Krškem;St.Grad/Krškem;;;45.947138;15.538822;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1130603;St.Grad/Krškem
+TNNOMAGO-1130607;arret_car;St.Lipa;St.Lipa;St.Lipa;;;45.483178;15.201584;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1130607;St.Lipa
+TNNOMAGO-1130631;arret_car;St.vas-Bizeljsko;St.vas-Bizeljsko;St.vas-Bizeljsko;;;45.987581;15.696932;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1130631;St.vas-Bizeljsko
+TNNOMAGO-1130639;arret_car;St.Žage;St.Žage;St.Žage;;;45.697704;15.083851;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1130639;St.Žage
+TNNOMAGO-1130640;arret_car;St.Žage;St.Žage;St.Žage;;;45.698627;15.083386;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1130640;St.Žage
+TNNOMAGO-1130704;arret_car;Štopar;Štopar;Štopar;;;46.548128;14.893733;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1130704;Štopar
+TNNOMAGO-1130705;arret_car;Štopar;Štopar;Štopar;;;46.548312;14.892602;SI;Europe/Ljubljana;Q650009;;Nomago;gtfs;;;;;1130705;Štopar
+TNNOMAGO-1130713;arret_car;Stopnik/Cerknem;Stopnik/Cerknem;Stopnik/Cerknem;;;46.094277;13.898347;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1130713;Stopnik/Cerknem
+TNNOMAGO-1130714;arret_car;Stopnik/Cerknem;Stopnik/Cerknem;Stopnik/Cerknem;;;46.094298;13.898489;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1130714;Stopnik/Cerknem
+TNNOMAGO-1130738;arret_car;Stranice K;Stranice K;Stranice K;;;46.359211;15.371342;SI;Europe/Ljubljana;Q227163;;Nomago;gtfs;;;;;1130738;Stranice K
+TNNOMAGO-1130739;arret_car;Stranice K;Stranice K;Stranice K;;;46.359156;15.372182;SI;Europe/Ljubljana;Q227163;;Nomago;gtfs;;;;;1130739;Stranice K
+TNNOMAGO-1130740;arret_car;Stranice trg.;Stranice trg.;Stranice trg.;;;46.35707;15.360958;SI;Europe/Ljubljana;Q227163;;Nomago;gtfs;;;;;1130740;Stranice trg.
+TNNOMAGO-1130741;arret_car;Stranice trg.;Stranice trg.;Stranice trg.;;;46.357144;15.360924;SI;Europe/Ljubljana;Q227163;;Nomago;gtfs;;;;;1130741;Stranice trg.
+TNNOMAGO-1130759;arret_car;Straža/Cerknem;Straža/Cerknem;Straža/Cerknem;;;46.094093;13.962677;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1130759;Straža/Cerknem
+TNNOMAGO-1130760;arret_car;Straža/Cerknem;Straža/Cerknem;Straža/Cerknem;;;46.094118;13.96263;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1130760;Straža/Cerknem
+TNNOMAGO-1130761;arret_car;Straža/Cerknem;Straža/Cerknem;Straža/Cerknem;;;46.094132;13.962754;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1130761;Straža/Cerknem
+TNNOMAGO-1130766;arret_car;Straže;Straže;Straže;;;46.447296;15.174196;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1130766;Straže
+TNNOMAGO-1130767;arret_car;Straže;Straže;Straže;;;46.446846;15.174816;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1130767;Straže
+TNNOMAGO-1130807;arret_car;Studence Socka;Studence Socka;Studence Socka;;;46.29879;15.171075;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1130807;Studence Socka
+TNNOMAGO-1130808;arret_car;Studence Socka;Studence Socka;Studence Socka;;;46.298891;15.171308;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1130808;Studence Socka
+TNNOMAGO-1130809;arret_car;Studence Vodosteč;Studence Vodosteč;Studence Vodosteč;;;46.314421;15.174024;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1130809;Studence Vodosteč
+TNNOMAGO-1130810;arret_car;Studence Vodosteč;Studence Vodosteč;Studence Vodosteč;;;46.315204;15.17531;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1130810;Studence Vodosteč
+TNNOMAGO-1130832;arret_car;Suhi Vrh;Suhi Vrh;Suhi Vrh;;;46.607345;15.248706;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1130832;Suhi Vrh
+TNNOMAGO-1130833;arret_car;Suhi Vrh;Suhi Vrh;Suhi Vrh;;;46.606451;15.249215;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1130833;Suhi Vrh
+TNNOMAGO-1130876;arret_car;Sv.Ema;Sv.Ema;Sv.Ema;;;46.187498;15.603528;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1130876;Sv.Ema
+TNNOMAGO-1130877;arret_car;Sv.Ema;Sv.Ema;Sv.Ema;;;46.187181;15.603553;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1130877;Sv.Ema
+TNNOMAGO-1130878;arret_car;Sv.Gore K;Sv.Gore K;Sv.Gore K;;;46.045939;15.682313;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1130878;Sv.Gore K
+TNNOMAGO-1130880;arret_car;Sv.Jedert;Sv.Jedert;Sv.Jedert;;;46.543367;15.059478;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1130880;Sv.Jedert
+TNNOMAGO-1130881;arret_car;Sv.Jedert;Sv.Jedert;Sv.Jedert;;;46.543415;15.059641;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1130881;Sv.Jedert
+TNNOMAGO-1130951;arret_car;Tabor/Vranskem K;Tabor/Vranskem K;Tabor/Vranskem K;;;46.248135;15.019625;SI;Europe/Ljubljana;Q999530;;Nomago;gtfs;;;;;1130951;Tabor/Vranskem K
+TNNOMAGO-1130952;arret_car;Tabor/Vranskem K;Tabor/Vranskem K;Tabor/Vranskem K;;;46.248186;15.019077;SI;Europe/Ljubljana;Q999530;;Nomago;gtfs;;;;;1130952;Tabor/Vranskem K
+TNNOMAGO-1130975;arret_car;Tepanje;Tepanje;Tepanje;;;46.346643;15.475883;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1130975;Tepanje
+TNNOMAGO-1130976;arret_car;Tepanje;Tepanje;Tepanje;;;46.346125;15.475146;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1130976;Tepanje
+TNNOMAGO-1131017;arret_car;Tolmin;Tolmin;Tolmin;;;46.183148;13.734775;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1131017;Tolmin
+TNNOMAGO-1131019;arret_car;Tolsti vrh;Tolsti vrh;Tolsti vrh;;;46.556183;14.989146;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1131019;Tolsti vrh
+TNNOMAGO-1131020;arret_car;Tolsti vrh;Tolsti vrh;Tolsti vrh;;;46.556088;14.988984;SI;Europe/Ljubljana;Q13378051;;Nomago;gtfs;;;;;1131020;Tolsti vrh
+TNNOMAGO-1131029;arret_car;Tomaška vas;Tomaška vas;Tomaška vas;;;46.47803;15.122171;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1131029;Tomaška vas
+TNNOMAGO-1131030;arret_car;Tomaška vas;Tomaška vas;Tomaška vas;;;46.477942;15.122061;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1131030;Tomaška vas
+TNNOMAGO-1131031;arret_car;Tomaška vas lipa;Tomaška vas lipa;Tomaška vas lipa;;;46.483799;15.114791;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1131031;Tomaška vas lipa
+TNNOMAGO-1131032;arret_car;Tomaška vas lipa;Tomaška vas lipa;Tomaška vas lipa;;;46.483367;15.115337;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1131032;Tomaška vas lipa
+TNNOMAGO-1131064;arret_car;Topovlje;Topovlje;Topovlje;;;46.271364;15.065055;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1131064;Topovlje
+TNNOMAGO-1131065;arret_car;Topovlje;Topovlje;Topovlje;;;46.270165;15.065095;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1131065;Topovlje
+TNNOMAGO-1131066;arret_car;Torčeva žaga;Torčeva žaga;Torčeva žaga;;;46.531783;14.859483;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1131066;Torčeva žaga
+TNNOMAGO-1131067;arret_car;Torčeva žaga;Torčeva žaga;Torčeva žaga;;;46.532098;14.859221;SI;Europe/Ljubljana;Q678147;;Nomago;gtfs;;;;;1131067;Torčeva žaga
+TNNOMAGO-1131088;arret_car;Travnik/Otaležu;Travnik/Otaležu;Travnik/Otaležu;;;46.0692;13.994515;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1131088;Travnik/Otaležu
+TNNOMAGO-1131089;arret_car;Travnik/Otaležu;Travnik/Otaležu;Travnik/Otaležu;;;46.069158;13.994335;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1131089;Travnik/Otaležu
+TNNOMAGO-1131147;arret_car;Trebeliško;Trebeliško;Trebeliško;;;46.376251;15.140719;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1131147;Trebeliško
+TNNOMAGO-1131148;arret_car;Trebeliško;Trebeliško;Trebeliško;;;46.377353;15.141273;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1131148;Trebeliško
+TNNOMAGO-1131159;arret_car;Trebnje;Trebnje;Trebnje;;;45.907343;15.005997;SI;Europe/Ljubljana;Q13378243;;Nomago;gtfs;;;;;1131159;Trebnje
+TNNOMAGO-1131180;arret_car;Trnjava;Trnjava;Trnjava;;;46.171603;14.712316;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1131180;Trnjava
+TNNOMAGO-1131181;arret_car;Trnjava;Trnjava;Trnjava;;;46.172259;14.710537;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1131181;Trnjava
+TNNOMAGO-1131197;arret_car;Trnovec/Metliki;Trnovec/Metliki;Trnovec/Metliki;;;45.668444;15.289739;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1131197;Trnovec/Metliki
+TNNOMAGO-1131198;arret_car;Trnovec/Metliki;Trnovec/Metliki;Trnovec/Metliki;;;45.66796;15.289722;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1131198;Trnovec/Metliki
+TNNOMAGO-1131211;arret_car;Trnovo ob Soči;Trnovo ob Soči;Trnovo ob Soči;;;46.280023;13.551471;SI;Europe/Ljubljana;Q688287;;Nomago;gtfs;;;;;1131211;Trnovo ob Soči
+TNNOMAGO-1131212;arret_car;Trnovo ob Soči;Trnovo ob Soči;Trnovo ob Soči;;;46.280492;13.550092;SI;Europe/Ljubljana;Q688287;;Nomago;gtfs;;;;;1131212;Trnovo ob Soči
+TNNOMAGO-1131226;arret_car;Trojane;Trojane;Trojane;;;46.188375;14.883324;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1131226;Trojane
+TNNOMAGO-1131227;arret_car;Trojane;Trojane;Trojane;;;46.188154;14.883083;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1131227;Trojane
+TNNOMAGO-1131259;arret_car;Trzin ind.cona;Trzin ind.cona;Trzin ind.cona;;;46.119903;14.551691;SI;Europe/Ljubljana;Q773160;;Nomago;gtfs;;;;;1131259;Trzin ind.cona
+TNNOMAGO-1131260;arret_car;Trzin ind.cona;Trzin ind.cona;Trzin ind.cona;;;46.118878;14.550572;SI;Europe/Ljubljana;Q773160;;Nomago;gtfs;;;;;1131260;Trzin ind.cona
+TNNOMAGO-1131286;arret_car;Turiška vas;Turiška vas;Turiška vas;;;46.471453;15.126563;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1131286;Turiška vas
+TNNOMAGO-1131287;arret_car;Turiška vas;Turiška vas;Turiška vas;;;46.471319;15.126484;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1131287;Turiška vas
+TNNOMAGO-1131333;arret_car;Ušnik;Ušnik;Ušnik;;;46.150122;13.715541;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1131333;Ušnik
+TNNOMAGO-1131373;arret_car;V.Lese;V.Lese;V.Lese;;;45.873608;14.808574;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1131373;V.Lese
+TNNOMAGO-1131374;arret_car;V.Lese;V.Lese;V.Lese;;;45.873456;14.809232;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1131374;V.Lese
+TNNOMAGO-1131395;arret_car;V.Mraševo;V.Mraševo;V.Mraševo;;;45.880815;15.474937;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1131395;V.Mraševo
+TNNOMAGO-1131396;arret_car;V.Mraševo;V.Mraševo;V.Mraševo;;;45.880882;15.474905;SI;Europe/Ljubljana;Q3484655;;Nomago;gtfs;;;;;1131396;V.Mraševo
+TNNOMAGO-1131402;arret_car;V.Pirešica;V.Pirešica;V.Pirešica;;;46.282323;15.17878;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1131402;V.Pirešica
+TNNOMAGO-1131403;arret_car;V.Pirešica;V.Pirešica;V.Pirešica;;;46.283112;15.178036;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1131403;V.Pirešica
+TNNOMAGO-1131478;arret_car;Velenje Gorenje;Velenje Gorenje;Velenje Gorenje;;;46.360196;15.097909;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1131478;Velenje Gorenje
+TNNOMAGO-1131479;arret_car;Velenje Gorenje;Velenje Gorenje;Velenje Gorenje;;;46.359689;15.099158;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1131479;Velenje Gorenje
+TNNOMAGO-1131491;arret_car;Velka;Velka;Velka;;;46.604584;15.081349;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1131491;Velka
+TNNOMAGO-1131492;arret_car;Velka;Velka;Velka;;;46.605034;15.079571;SI;Europe/Ljubljana;Q3503123;;Nomago;gtfs;;;;;1131492;Velka
+TNNOMAGO-1131497;arret_car;Verpete;Verpete;Verpete;;;46.338435;15.32492;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131497;Verpete
+TNNOMAGO-1131498;arret_car;Verpete;Verpete;Verpete;;;46.337898;15.324455;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131498;Verpete
+TNNOMAGO-1131547;arret_car;Viltuš;Viltuš;Viltuš;;;46.560246;15.532802;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1131547;Viltuš
+TNNOMAGO-1131548;arret_car;Viltuš;Viltuš;Viltuš;;;46.560729;15.534314;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1131548;Viltuš
+TNNOMAGO-1131551;arret_car;Vinica;Vinica;Vinica;;;45.461448;15.253754;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1131551;Vinica
+TNNOMAGO-1131559;arret_car;Vinska Gora;Vinska Gora;Vinska Gora;;;46.340852;15.172384;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1131559;Vinska Gora
+TNNOMAGO-1131560;arret_car;Vinska Gora;Vinska Gora;Vinska Gora;;;46.341624;15.171864;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1131560;Vinska Gora
+TNNOMAGO-1131578;arret_car;Vir/Domžalah;Vir/Domžalah;Vir/Domžalah;;;46.148179;14.609242;SI;Europe/Ljubljana;Q13377763;;Nomago;gtfs;;;;;1131578;Vir/Domžalah
+TNNOMAGO-1131580;arret_car;Vir/Domžalah;Vir/Domžalah;Vir/Domžalah;;;46.147973;14.609015;SI;Europe/Ljubljana;Q13377763;;Nomago;gtfs;;;;;1131580;Vir/Domžalah
+TNNOMAGO-1131594;arret_car;Višnja vas;Višnja vas;Višnja vas;;;46.298854;15.301807;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131594;Višnja vas
+TNNOMAGO-1131595;arret_car;Višnja vas;Višnja vas;Višnja vas;;;46.299671;15.301775;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131595;Višnja vas
+TNNOMAGO-1131596;arret_car;Višnja vas;Višnja vas;Višnja vas;;;46.29926;15.300838;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131596;Višnja vas
+TNNOMAGO-1131597;arret_car;Višnja vas Trobiš;Višnja vas Trobiš;Višnja vas Trobiš;;;46.304084;15.290856;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131597;Višnja vas Trobiš
+TNNOMAGO-1131598;arret_car;Višnja vas Trobiš;Višnja vas Trobiš;Višnja vas Trobiš;;;46.304198;15.290871;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131598;Višnja vas Trobiš
+TNNOMAGO-1131655;arret_car;Vojnik;Vojnik;Vojnik;;;46.292726;15.302476;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131655;Vojnik
+TNNOMAGO-1131656;arret_car;Vojnik;Vojnik;Vojnik;;;46.290965;15.301883;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131656;Vojnik
+TNNOMAGO-1131658;arret_car;Vojnik bol.;Vojnik bol.;Vojnik bol.;;;46.283701;15.303531;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131658;Vojnik bol.
+TNNOMAGO-1131659;arret_car;Vojnik bol.;Vojnik bol.;Vojnik bol.;;;46.283806;15.303368;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1131659;Vojnik bol.
+TNNOMAGO-1131675;arret_car;Volarje;Volarje;Volarje;;;46.204674;13.672942;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1131675;Volarje
+TNNOMAGO-1131676;arret_car;Volarje;Volarje;Volarje;;;46.204816;13.67286;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1131676;Volarje
+TNNOMAGO-1131683;arret_car;Volče;Volče;Volče;;;46.175686;13.708317;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1131683;Volče
+TNNOMAGO-1131700;arret_car;Volog;Volog;Volog;;;46.283089;14.880633;SI;Europe/Ljubljana;Q954987;;Nomago;gtfs;;;;;1131700;Volog
+TNNOMAGO-1131711;arret_car;Vranoviči;Vranoviči;Vranoviči;;;45.600463;15.231843;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1131711;Vranoviči
+TNNOMAGO-1131712;arret_car;Vranoviči;Vranoviči;Vranoviči;;;45.600531;15.232188;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1131712;Vranoviči
+TNNOMAGO-1131713;arret_car;Vransko;Vransko;Vransko;;;46.244588;14.953574;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1131713;Vransko
+TNNOMAGO-1131730;arret_car;Vrčice;Vrčice;Vrčice;;;45.647726;15.142784;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1131730;Vrčice
+TNNOMAGO-1131731;arret_car;Vrčice;Vrčice;Vrčice;;;45.64811;15.141785;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1131731;Vrčice
+TNNOMAGO-1131763;arret_car;Vrhnika;Vrhnika;Vrhnika;;;45.965519;14.29787;SI;Europe/Ljubljana;Q9014817;;Nomago;gtfs;;;;;1131763;Vrhnika
+TNNOMAGO-1131764;arret_car;Vrhnika;Vrhnika;Vrhnika;;;45.965801;14.298286;SI;Europe/Ljubljana;Q9014817;;Nomago;gtfs;;;;;1131764;Vrhnika
+TNNOMAGO-1131776;arret_car;Vrhole pri Sl.Konj.;Vrhole pri Sl.Konj.;Vrhole pri Sl.Konj.;;;46.370847;15.524196;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1131776;Vrhole pri Sl.Konj.
+TNNOMAGO-1131777;arret_car;Vrhole pri Sl.Konj.;Vrhole pri Sl.Konj.;Vrhole pri Sl.Konj.;;;46.369805;15.522185;SI;Europe/Ljubljana;Q11211457;;Nomago;gtfs;;;;;1131777;Vrhole pri Sl.Konj.
+TNNOMAGO-1131786;arret_car;Vrhovo pri Žužemb.;Vrhovo pri Žužemb.;Vrhovo pri Žužemb.;;;45.850912;14.900651;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1131786;Vrhovo pri Žužemb.
+TNNOMAGO-1131787;arret_car;Vrhovo pri Žužemb.;Vrhovo pri Žužemb.;Vrhovo pri Žužemb.;;;45.85128;14.900027;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1131787;Vrhovo pri Žužemb.
+TNNOMAGO-1131788;arret_car;Vrhovo/Savi;Vrhovo/Savi;Vrhovo/Savi;;;46.042284;15.210649;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1131788;Vrhovo/Savi
+TNNOMAGO-1131789;arret_car;Vrhovo/Savi;Vrhovo/Savi;Vrhovo/Savi;;;46.042655;15.210269;SI;Europe/Ljubljana;Q13377986;;Nomago;gtfs;;;;;1131789;Vrhovo/Savi
+TNNOMAGO-1131814;arret_car;Vrtovin;Vrtovin;Vrtovin;;;45.892833;13.809326;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1131814;Vrtovin
+TNNOMAGO-1131815;arret_car;Vrtovin;Vrtovin;Vrtovin;;;45.892253;13.810419;SI;Europe/Ljubljana;Q331701;;Nomago;gtfs;;;;;1131815;Vrtovin
+TNNOMAGO-1131827;arret_car;Vuhred;Vuhred;Vuhred;;;46.595731;15.231616;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1131827;Vuhred
+TNNOMAGO-1131829;arret_car;Vuhred HE;Vuhred HE;Vuhred HE;;;46.588382;15.274945;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1131829;Vuhred HE
+TNNOMAGO-1131837;arret_car;Vurmat Šturm;Vurmat Šturm;Vurmat Šturm;;;46.582563;15.445517;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1131837;Vurmat Šturm
+TNNOMAGO-1131838;arret_car;Vurmat Šturm;Vurmat Šturm;Vurmat Šturm;;;46.582909;15.444956;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1131838;Vurmat Šturm
+TNNOMAGO-1131839;arret_car;Vuzenica GD;Vuzenica GD;Vuzenica GD;;;46.600296;15.164539;SI;Europe/Ljubljana;Q370390;;Nomago;gtfs;;;;;1131839;Vuzenica GD
+TNNOMAGO-1131891;arret_car;Žaga/Bovcu;Žaga/Bovcu;Žaga/Bovcu;;;46.304055;13.481587;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1131891;Žaga/Bovcu
+TNNOMAGO-1131892;arret_car;Žaga/Bovcu;Žaga/Bovcu;Žaga/Bovcu;;;46.303674;13.482291;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1131892;Žaga/Bovcu
+TNNOMAGO-1131971;arret_car;Zagradec/Krki;Zagradec/Krki;Zagradec/Krki;;;45.861107;14.832897;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1131971;Zagradec/Krki
+TNNOMAGO-1131972;arret_car;Zagradec/Krki;Zagradec/Krki;Zagradec/Krki;;;45.860723;14.833231;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1131972;Zagradec/Krki
+TNNOMAGO-1131995;arret_car;Žalec;Žalec;Žalec;;;46.252644;15.161529;SI;Europe/Ljubljana;Q15931;;Nomago;gtfs;;;;;1131995;Žalec
+TNNOMAGO-1132100;arret_car;Završe/Huda Luknja;Završe/Huda Luknja;Završe/Huda Luknja;;;46.411683;15.177426;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1132100;Završe/Huda Luknja
+TNNOMAGO-1132101;arret_car;Završe/Huda Luknja;Završe/Huda Luknja;Završe/Huda Luknja;;;46.411062;15.178036;SI;Europe/Ljubljana;Q999584;;Nomago;gtfs;;;;;1132101;Završe/Huda Luknja
+TNNOMAGO-1132151;arret_car;Zeče/Sl.Konj.;Zeče/Sl.Konj.;Zeče/Sl.Konj.;;;46.346352;15.408094;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1132151;Zeče/Sl.Konj.
+TNNOMAGO-1132152;arret_car;Zeče/Sl.Konj.;Zeče/Sl.Konj.;Zeče/Sl.Konj.;;;46.346166;15.408664;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1132152;Zeče/Sl.Konj.
+TNNOMAGO-1132180;arret_car;Želin;Želin;Želin;;;46.103886;13.949232;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1132180;Želin
+TNNOMAGO-1132181;arret_car;Želin;Želin;Želin;;;46.103058;13.948477;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1132181;Želin
+TNNOMAGO-1132182;arret_car;Želin pri Pirhu;Želin pri Pirhu;Želin pri Pirhu;;;46.096067;13.959575;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1132182;Želin pri Pirhu
+TNNOMAGO-1132183;arret_car;Želin pri Pirhu;Želin pri Pirhu;Želin pri Pirhu;;;46.09614;13.959625;SI;Europe/Ljubljana;Q13220435;;Nomago;gtfs;;;;;1132183;Želin pri Pirhu
+TNNOMAGO-1132200;arret_car;Žerjav;Žerjav;Žerjav;;;46.484462;14.868914;SI;Europe/Ljubljana;Q279072;;Nomago;gtfs;;;;;1132200;Žerjav
+TNNOMAGO-1132201;arret_car;Žerjav;Žerjav;Žerjav;;;46.484843;14.869387;SI;Europe/Ljubljana;Q279072;;Nomago;gtfs;;;;;1132201;Žerjav
+TNNOMAGO-1132214;arret_car;Zg.Boč;Zg.Boč;Zg.Boč;;;46.573494;15.45656;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1132214;Zg.Boč
+TNNOMAGO-1132215;arret_car;Zg.Boč;Zg.Boč;Zg.Boč;;;46.573179;15.456995;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1132215;Zg.Boč
+TNNOMAGO-1132262;arret_car;Zg.Kraše;Zg.Kraše;Zg.Kraše;;;46.284819;14.897553;SI;Europe/Ljubljana;Q954987;;Nomago;gtfs;;;;;1132262;Zg.Kraše
+TNNOMAGO-1132277;arret_car;Zg.Loke;Zg.Loke;Zg.Loke;;;46.172285;14.78327;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1132277;Zg.Loke
+TNNOMAGO-1132278;arret_car;Zg.Loke;Zg.Loke;Zg.Loke;;;46.172192;14.782164;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1132278;Zg.Loke
+TNNOMAGO-1132363;arret_car;Zg.Vižinga;Zg.Vižinga;Zg.Vižinga;;;46.614024;15.2018;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1132363;Zg.Vižinga
+TNNOMAGO-1132364;arret_car;Zg.Vižinga;Zg.Vižinga;Zg.Vižinga;;;46.614148;15.20123;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1132364;Zg.Vižinga
+TNNOMAGO-1132401;arret_car;Zidani Most;Zidani Most;Zidani Most;;;46.085529;15.173222;SI;Europe/Ljubljana;Q15887;;Nomago;gtfs;;;;;1132401;Zidani Most
+TNNOMAGO-1132402;arret_car;Zidani Most;Zidani Most;Zidani Most;;;46.085552;15.173062;SI;Europe/Ljubljana;Q15887;;Nomago;gtfs;;;;;1132402;Zidani Most
+TNNOMAGO-1132446;arret_car;Zlatoper;Zlatoper;Zlatoper;;;46.497534;15.096939;SI;Europe/Ljubljana;Q3441817;;Nomago;gtfs;;;;;1132446;Zlatoper
+TNNOMAGO-1132464;arret_car;Znojilje K;Znojilje K;Znojilje K;;;45.892429;14.798981;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1132464;Znojilje K
+TNNOMAGO-1132465;arret_car;Znojilje K;Znojilje K;Znojilje K;;;45.89221;14.79859;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1132465;Znojilje K
+TNNOMAGO-1132466;arret_car;Zreče;Zreče;Zreče;;;46.369798;15.39122;SI;Europe/Ljubljana;Q227163;;Nomago;gtfs;;;;;1132466;Zreče
+TNNOMAGO-1132467;arret_car;Zreče K;Zreče K;Zreče K;;;46.360208;15.39384;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1132467;Zreče K
+TNNOMAGO-1132468;arret_car;Zreče K;Zreče K;Zreče K;;;46.358936;15.396256;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1132468;Zreče K
+TNNOMAGO-1132469;arret_car;Zreče K;Zreče K;Zreče K;;;46.358372;15.396497;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1132469;Zreče K
+TNNOMAGO-1132470;arret_car;Zreče K;Zreče K;Zreče K;;;46.35985;15.394502;SI;Europe/Ljubljana;Q13378155;;Nomago;gtfs;;;;;1132470;Zreče K
+TNNOMAGO-1132487;arret_car;Župelevec;Župelevec;Župelevec;;;45.959865;15.684796;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1132487;Župelevec
+TNNOMAGO-1132497;arret_car;Žviker;Žviker;Žviker;;;46.319898;13.499691;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1132497;Žviker
+TNNOMAGO-1132498;arret_car;Žviker;Žviker;Žviker;;;46.319893;13.499862;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1132498;Žviker
+TNNOMAGO-1132603;arret_car;Liplje;Liplje;Liplje;;;45.84607;14.24966;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1132603;Liplje
+TNNOMAGO-1132604;arret_car;Liplje;Liplje;Liplje;;;45.846828;14.249606;SI;Europe/Ljubljana;Q2242799;;Nomago;gtfs;;;;;1132604;Liplje
+TNNOMAGO-1150212;arret_car;D.Trebuša Plaščak;D.Trebuša Plaščak;D.Trebuša Plaščak;;;46.102217;13.864592;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1150212;D.Trebuša Plaščak
+TNNOMAGO-1150219;arret_car;Laze/Cerknem Vojsk;Laze/Cerknem Vojsk;Laze/Cerknem Vojsk;;;46.111563;13.899675;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1150219;Laze/Cerknem Vojsk
+TNNOMAGO-1150235;arret_car;Laze/Cerknem Vojsk;Laze/Cerknem Vojsk;Laze/Cerknem Vojsk;;;46.111402;13.899631;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1150235;Laze/Cerknem Vojsk
+TNNOMAGO-1150239;arret_car;Stopnik/Cerknem Log;Stopnik/Cerknem Log;Stopnik/Cerknem Log;;;46.092259;13.885008;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1150239;Stopnik/Cerknem Log
+TNNOMAGO-1150240;arret_car;Stopnik/Cerknem Koren;Stopnik/Cerknem Koren;Stopnik/Cerknem Koren;;;46.104801;13.898758;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1150240;Stopnik/Cerknem Koren
+TNNOMAGO-1150241;arret_car;Stopnik/Cerknem Koren;Stopnik/Cerknem Koren;Stopnik/Cerknem Koren;;;46.104689;13.898798;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1150241;Stopnik/Cerknem Koren
+TNNOMAGO-1150308;arret_car;Trzin Mlake K;Trzin Mlake K;Trzin Mlake K;;;46.128866;14.560008;SI;Europe/Ljubljana;Q773160;;Nomago;gtfs;;;;;1150308;Trzin Mlake K
+TNNOMAGO-1150493;arret_car;Baraka;Baraka;Baraka;;;45.969581;14.063328;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1150493;Baraka
+TNNOMAGO-1150500;arret_car;Jelični vrh K;Jelični vrh K;Jelični vrh K;;;45.969778;14.067396;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1150500;Jelični vrh K
+TNNOMAGO-1150501;arret_car;Jelični vrh K;Jelični vrh K;Jelični vrh K;;;45.969886;14.067248;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1150501;Jelični vrh K
+TNNOMAGO-1150502;arret_car;Godovič Log;Godovič Log;Godovič Log;;;45.963536;14.084869;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1150502;Godovič Log
+TNNOMAGO-1150504;arret_car;Baraka;Baraka;Baraka;;;45.969061;14.061713;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1150504;Baraka
+TNNOMAGO-1150515;arret_car;Godovič Log;Godovič Log;Godovič Log;;;45.963822;14.084534;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1150515;Godovič Log
+TNNOMAGO-1150530;arret_car;Bovec Š;Bovec Š;Bovec Š;;;46.338514;13.553899;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1150530;Bovec Š
+TNNOMAGO-1150818;arret_car;D.Trebuša Plaščak;D.Trebuša Plaščak;D.Trebuša Plaščak;;;46.102275;13.865153;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1150818;D.Trebuša Plaščak
+TNNOMAGO-1150820;arret_car;Stopnik/Cerknem Log;Stopnik/Cerknem Log;Stopnik/Cerknem Log;;;46.09229;13.885077;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1150820;Stopnik/Cerknem Log
+TNNOMAGO-1150833;arret_car;Trzin Mlake K;Trzin Mlake K;Trzin Mlake K;;;46.12796;14.558364;SI;Europe/Ljubljana;Q773160;;Nomago;gtfs;;;;;1150833;Trzin Mlake K
+TNNOMAGO-1150878;arret_car;Bovec Š;Bovec Š;Bovec Š;;;46.338549;13.553803;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1150878;Bovec Š
+TNNOMAGO-1151301;arret_car;Zaplanina;Zaplanina;Zaplanina;;;46.22015;14.93866;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1151301;Zaplanina
+TNNOMAGO-1151302;arret_car;Zaplanina;Zaplanina;Zaplanina;;;46.220506;14.939536;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1151302;Zaplanina
+TNNOMAGO-1151469;arret_car;Idrija pri Bači Lajbič;Idrija pri Bači Lajbič;Idrija pri Bači Lajbič;;;46.13004;13.793127;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1151469;Idrija pri Bači Lajbič
+TNNOMAGO-1151470;arret_car;Idrija pri Bači Lajbič;Idrija pri Bači Lajbič;Idrija pri Bači Lajbič;;;46.130093;13.793233;SI;Europe/Ljubljana;Q15924;;Nomago;gtfs;;;;;1151470;Idrija pri Bači Lajbič
+TNNOMAGO-1151845;arret_car;Bovec brdo;Bovec brdo;Bovec brdo;;;46.336071;13.549453;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1151845;Bovec brdo
+TNNOMAGO-1151848;arret_car;Bovec brdo;Bovec brdo;Bovec brdo;;;46.335839;13.549339;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1151848;Bovec brdo
+TNNOMAGO-1151903;arret_car;Kompolje/Savi;Kompolje/Savi;Kompolje/Savi;;;46.039516;15.256702;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1151903;Kompolje/Savi
+TNNOMAGO-1151904;arret_car;Kompolje/Savi;Kompolje/Savi;Kompolje/Savi;;;46.039404;15.25663;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1151904;Kompolje/Savi
+TNNOMAGO-1151905;arret_car;Šmarčna;Šmarčna;Šmarčna;;;46.040207;15.246992;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1151905;Šmarčna
+TNNOMAGO-1151906;arret_car;Šmarčna;Šmarčna;Šmarčna;;;46.040118;15.246918;SI;Europe/Ljubljana;Q11214302;;Nomago;gtfs;;;;;1151906;Šmarčna
+TNNOMAGO-1151994;arret_car;Muta;Muta;Muta;;;46.608004;15.164278;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1151994;Muta
+TNNOMAGO-1152024;arret_car;Učak;Učak;Učak;;;46.184083;14.872126;SI;Europe/Ljubljana;Q946766;;Nomago;gtfs;;;;;1152024;Učak
+TNNOMAGO-1164871;arret_car;Velenje Hartl;Velenje Hartl;Velenje Hartl;;;46.365443;15.088285;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1164871;Velenje Hartl
+TNNOMAGO-1164872;arret_car;Velenje Hartl;Velenje Hartl;Velenje Hartl;;;46.365219;15.088633;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1164872;Velenje Hartl
+TNNOMAGO-1164929;arret_car;Novo mesto viadukt B.;Novo mesto viadukt B.;Novo mesto viadukt B.;;;45.822196;15.1561;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1164929;Novo mesto viadukt B.
+TNNOMAGO-1164973;arret_car;Novo mesto Ljubljanska;Novo mesto Ljubljanska;Novo mesto Ljubljanska;;;45.805084;15.162407;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1164973;Novo mesto Ljubljanska
+TNNOMAGO-1165193;arret_car;Dob 2/Domžalah;Dob 2/Domžalah;Dob 2/Domžalah;;;46.154977;14.631401;SI;Europe/Ljubljana;Q13377763;;Nomago;gtfs;;;;;1165193;Dob 2/Domžalah
+TNNOMAGO-1165194;arret_car;Dob 2/Domžalah;Dob 2/Domžalah;Dob 2/Domžalah;;;46.155539;14.632712;SI;Europe/Ljubljana;Q13377763;;Nomago;gtfs;;;;;1165194;Dob 2/Domžalah
+TNNOMAGO-1165255;arret_car;Novo mesto Turkova ulica;Novo mesto Turkova ulica;Novo mesto Turkova ulica;;;45.828868;15.157353;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1165255;Novo mesto Turkova ulica
+TNNOMAGO-1165424;arret_car;Krška vas G;Krška vas G;Krška vas G;;;45.891784;15.574668;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1165424;Krška vas G
+TNNOMAGO-1165425;arret_car;Krška vas G;Krška vas G;Krška vas G;;;45.891653;15.574753;SI;Europe/Ljubljana;Q906879;;Nomago;gtfs;;;;;1165425;Krška vas G
+TNNOMAGO-1165438;arret_car;Nova Cerkev/Dobrni;Nova Cerkev/Dobrni;Nova Cerkev/Dobrni;;;46.311118;15.285406;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1165438;Nova Cerkev/Dobrni
+TNNOMAGO-1165440;arret_car;Nova Cerkev/Dobrni;Nova Cerkev/Dobrni;Nova Cerkev/Dobrni;;;46.311428;15.285447;SI;Europe/Ljubljana;Q2134561;;Nomago;gtfs;;;;;1165440;Nova Cerkev/Dobrni
+TNNOMAGO-1165625;arret_car;Ljubljana AMZS;Ljubljana AMZS;Ljubljana AMZS;;;46.077635;14.512092;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165625;Ljubljana AMZS
+TNNOMAGO-1165626;arret_car;Ljubljana AMZS;Ljubljana AMZS;Ljubljana AMZS;;;46.07732;14.512282;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165626;Ljubljana AMZS
+TNNOMAGO-1165643;arret_car;Ljubljana Hajdrihova;Ljubljana Hajdrihova;Ljubljana Hajdrihova;;;46.04569;14.490499;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165643;Ljubljana Hajdrihova
+TNNOMAGO-1165676;arret_car;Ljubljana Stadion;Ljubljana Stadion;Ljubljana Stadion;;;46.069405;14.510483;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165676;Ljubljana Stadion
+TNNOMAGO-1165677;arret_car;Ljubljana Stadion;Ljubljana Stadion;Ljubljana Stadion;;;46.069299;14.510235;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165677;Ljubljana Stadion
+TNNOMAGO-1165678;arret_car;Ljubljana Strelišče;Ljubljana Strelišče;Ljubljana Strelišče;;;46.038229;14.518281;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165678;Ljubljana Strelišče
+TNNOMAGO-1165679;arret_car;Ljubljana Strelišče;Ljubljana Strelišče;Ljubljana Strelišče;;;46.039372;14.517092;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165679;Ljubljana Strelišče
+TNNOMAGO-1165689;arret_car;Ljubljana Tobačna;Ljubljana Tobačna;Ljubljana Tobačna;;;46.046942;14.493499;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165689;Ljubljana Tobačna
+TNNOMAGO-1165698;arret_car;Ljubljana Zmajski most;Ljubljana Zmajski most;Ljubljana Zmajski most;;;46.052249;14.510301;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165698;Ljubljana Zmajski most
+TNNOMAGO-1165699;arret_car;Ljubljana Zmajski most;Ljubljana Zmajski most;Ljubljana Zmajski most;;;46.051475;14.510698;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1165699;Ljubljana Zmajski most
+TNNOMAGO-1166075;arret_car;Bresternica - rondo;Bresternica - rondo;Bresternica - rondo;;;46.56672;15.578779;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166075;Bresternica - rondo
+TNNOMAGO-1166076;arret_car;Bresternica - rondo;Bresternica - rondo;Bresternica - rondo;;;46.56674;15.578205;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166076;Bresternica - rondo
+TNNOMAGO-1166081;arret_car;Kamnica - križišče;Kamnica - križišče;Kamnica - križišče;;;46.571084;15.614195;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166081;Kamnica - križišče
+TNNOMAGO-1166082;arret_car;Kamnica - križišče;Kamnica - križišče;Kamnica - križišče;;;46.571165;15.612485;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166082;Kamnica - križišče
+TNNOMAGO-1166103;arret_car;Maribor Terme Fontana;Maribor Terme Fontana;Maribor Terme Fontana;;;46.564925;15.624318;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166103;Maribor Terme Fontana
+TNNOMAGO-1166104;arret_car;Maribor Terme Fontana;Maribor Terme Fontana;Maribor Terme Fontana;;;46.565614;15.623574;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166104;Maribor Terme Fontana
+TNNOMAGO-1166116;arret_car;Maribor Titova - Nasipna;Maribor Titova - Nasipna;Maribor Titova - Nasipna;;;46.543871;15.649051;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166116;Maribor Titova - Nasipna
+TNNOMAGO-1166117;arret_car;Maribor Titova - Nasipna;Maribor Titova - Nasipna;Maribor Titova - Nasipna;;;46.544667;15.648768;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166117;Maribor Titova - Nasipna
+TNNOMAGO-1166118;arret_car;Maribor TPC City;Maribor TPC City;Maribor TPC City;;;46.558522;15.650904;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166118;Maribor TPC City
+TNNOMAGO-1166119;arret_car;Maribor TPC City;Maribor TPC City;Maribor TPC City;;;46.559209;15.651286;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166119;Maribor TPC City
+TNNOMAGO-1166122;arret_car;Maribor Ptujska - Tržaška;Maribor Ptujska - Tržaška;Maribor Ptujska - Tržaška;;;46.539666;15.653999;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166122;Maribor Ptujska - Tržaška
+TNNOMAGO-1166123;arret_car;Maribor Ptujska - Tržaška;Maribor Ptujska - Tržaška;Maribor Ptujska - Tržaška;;;46.538651;15.654743;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166123;Maribor Ptujska - Tržaška
+TNNOMAGO-1166124;arret_car;Maribor Ptujska - Kovinar;Maribor Ptujska - Kovinar;Maribor Ptujska - Kovinar;;;46.536962;15.658589;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166124;Maribor Ptujska - Kovinar
+TNNOMAGO-1166125;arret_car;Maribor Ptujska - Kovinar;Maribor Ptujska - Kovinar;Maribor Ptujska - Kovinar;;;46.536126;15.659824;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166125;Maribor Ptujska - Kovinar
+TNNOMAGO-1166126;arret_car;Maribor Ptujska - TAM;Maribor Ptujska - TAM;Maribor Ptujska - TAM;;;46.529495;15.67184;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166126;Maribor Ptujska - TAM
+TNNOMAGO-1166127;arret_car;Maribor Ptujska - TAM;Maribor Ptujska - TAM;Maribor Ptujska - TAM;;;46.528474;15.672559;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166127;Maribor Ptujska - TAM
+TNNOMAGO-1166130;arret_car;Maribor Ul.Pariške komune;Maribor Ul.Pariške komune;Maribor Ul.Pariške komune;;;46.548878;15.64153;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166130;Maribor Ul.Pariške komune
+TNNOMAGO-1166131;arret_car;Maribor Ul.Pariške komune;Maribor Ul.Pariške komune;Maribor Ul.Pariške komune;;;46.548933;15.640825;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166131;Maribor Ul.Pariške komune
+TNNOMAGO-1166136;arret_car;Bresternica Marib.otok HE;Bresternica Marib.otok HE;Bresternica Marib.otok HE;;;46.570107;15.60147;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166136;Bresternica Marib.otok HE
+TNNOMAGO-1166137;arret_car;Bresternica Marib.otok HE;Bresternica Marib.otok HE;Bresternica Marib.otok HE;;;46.570163;15.600684;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166137;Bresternica Marib.otok HE
+TNNOMAGO-1166243;arret_car;Mali Slatnik;Mali Slatnik;Mali Slatnik;;;45.808735;15.204292;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1166243;Mali Slatnik
+TNNOMAGO-1166351;arret_car;Podhosta;Podhosta;Podhosta;;;45.759737;15.031213;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1166351;Podhosta
+TNNOMAGO-1166352;arret_car;Podhosta;Podhosta;Podhosta;;;45.759451;15.032049;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1166352;Podhosta
+TNNOMAGO-1166406;arret_car;Celje Sp.Hudinja;Celje Sp.Hudinja;Celje Sp.Hudinja;;;46.245095;15.278001;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1166406;Celje Sp.Hudinja
+TNNOMAGO-1166407;arret_car;Celje Sp.Hudinja;Celje Sp.Hudinja;Celje Sp.Hudinja;;;46.246036;15.279058;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1166407;Celje Sp.Hudinja
+TNNOMAGO-1166417;arret_car;Celje Zg.Hudinja;Celje Zg.Hudinja;Celje Zg.Hudinja;;;46.24989;15.279972;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1166417;Celje Zg.Hudinja
+TNNOMAGO-1166418;arret_car;Celje Zg.Hudinja;Celje Zg.Hudinja;Celje Zg.Hudinja;;;46.25006;15.280288;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1166418;Celje Zg.Hudinja
+TNNOMAGO-1166500;arret_car;Bovec;Bovec;Bovec;;;46.338501;13.554994;SI;Europe/Ljubljana;Q3259688;;Nomago;gtfs;;;;;1166500;Bovec
+TNNOMAGO-1166513;arret_car;Godovič;Godovič;Godovič;;;45.957885;14.091903;SI;Europe/Ljubljana;Q3441842;;Nomago;gtfs;;;;;1166513;Godovič
+TNNOMAGO-1166521;arret_car;Ivančna Gorica K;Ivančna Gorica K;Ivančna Gorica K;;;45.945136;14.803289;SI;Europe/Ljubljana;Q1008048;;Nomago;gtfs;;;;;1166521;Ivančna Gorica K
+TNNOMAGO-1166538;arret_car;Plave;Plave;Plave;;;46.039995;13.590752;SI;Europe/Ljubljana;Q3435496;;Nomago;gtfs;;;;;1166538;Plave
+TNNOMAGO-1166554;arret_car;Rožna Dolina;Rožna Dolina;Rožna Dolina;;;45.941056;13.641383;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1166554;Rožna Dolina
+TNNOMAGO-1166625;arret_car;Soteska/Dvoru;Soteska/Dvoru;Soteska/Dvoru;;;45.77969;15.01902;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1166625;Soteska/Dvoru
+TNNOMAGO-1166633;arret_car;Soteska/Dvoru;Soteska/Dvoru;Soteska/Dvoru;;;45.77961;15.01897;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1166633;Soteska/Dvoru
+TNNOMAGO-1166730;arret_car;Velenje Pesje;Velenje Pesje;Velenje Pesje;;;46.367737;15.082962;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166730;Velenje Pesje
+TNNOMAGO-1166731;arret_car;Velenje Pesje;Velenje Pesje;Velenje Pesje;;;46.36797;15.081709;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166731;Velenje Pesje
+TNNOMAGO-1166735;arret_car;Črnova sp.;Črnova sp.;Črnova sp.;;;46.322569;15.183176;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166735;Črnova sp.
+TNNOMAGO-1166736;arret_car;Črnova sp.;Črnova sp.;Črnova sp.;;;46.322218;15.182695;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166736;Črnova sp.
+TNNOMAGO-1166738;arret_car;Velenje Šalek;Velenje Šalek;Velenje Šalek;;;46.366418;15.129354;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166738;Velenje Šalek
+TNNOMAGO-1166739;arret_car;Velenje Šalek;Velenje Šalek;Velenje Šalek;;;46.366412;15.129561;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166739;Velenje Šalek
+TNNOMAGO-1166740;arret_car;Velenje Šalek K;Velenje Šalek K;Velenje Šalek K;;;46.360704;15.124344;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166740;Velenje Šalek K
+TNNOMAGO-1166741;arret_car;Velenje Šalek K;Velenje Šalek K;Velenje Šalek K;;;46.36082;15.125463;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166741;Velenje Šalek K
+TNNOMAGO-1166746;arret_car;Velenje Velenjka;Velenje Velenjka;Velenje Velenjka;;;46.353288;15.125671;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166746;Velenje Velenjka
+TNNOMAGO-1166747;arret_car;Velenje Velenjka;Velenje Velenjka;Velenje Velenjka;;;46.352798;15.127112;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166747;Velenje Velenjka
+TNNOMAGO-1166748;arret_car;Črnova zg.;Črnova zg.;Črnova zg.;;;46.347861;15.14553;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166748;Črnova zg.
+TNNOMAGO-1166749;arret_car;Črnova zg.;Črnova zg.;Črnova zg.;;;46.348091;15.144043;SI;Europe/Ljubljana;Q3441849;;Nomago;gtfs;;;;;1166749;Črnova zg.
+TNNOMAGO-1166787;arret_car;Škofja vas Etol;Škofja vas Etol;Škofja vas Etol;;;46.26685;15.284698;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1166787;Škofja vas Etol
+TNNOMAGO-1166788;arret_car;Škofja vas Etol;Škofja vas Etol;Škofja vas Etol;;;46.266411;15.284438;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1166788;Škofja vas Etol
+TNNOMAGO-1166857;arret_car;Grčarevski Vrh;Grčarevski Vrh;Grčarevski Vrh;;;45.879712;14.207409;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1166857;Grčarevski Vrh
+TNNOMAGO-1166858;arret_car;Grčarevski Vrh;Grčarevski Vrh;Grčarevski Vrh;;;45.878735;14.20823;SI;Europe/Ljubljana;Q15893;;Nomago;gtfs;;;;;1166858;Grčarevski Vrh
+TNNOMAGO-1166859;arret_car;Maribor Na Poljanah Tuš;Maribor Na Poljanah Tuš;Maribor Na Poljanah Tuš;;;46.551744;15.628721;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166859;Maribor Na Poljanah Tuš
+TNNOMAGO-1166860;arret_car;Maribor Na Poljanah Tuš;Maribor Na Poljanah Tuš;Maribor Na Poljanah Tuš;;;46.551937;15.628362;SI;Europe/Ljubljana;Q3435104;;Nomago;gtfs;;;;;1166860;Maribor Na Poljanah Tuš
+TNNOMAGO-1167089;arret_car;Novo mesto Turkova ulica;Novo mesto Turkova ulica;Novo mesto Turkova ulica;;;45.827479;15.156144;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1167089;Novo mesto Turkova ulica
+TNNOMAGO-1167090;arret_car;Meniška vas;Meniška vas;Meniška vas;;;45.76173;15.041622;SI;Europe/Ljubljana;Q1016840;;Nomago;gtfs;;;;;1167090;Meniška vas
+TNNOMAGO-1167096;arret_car;Muta Petrol;Muta Petrol;Muta Petrol;;;46.603197;15.163073;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1167096;Muta Petrol
+TNNOMAGO-1167097;arret_car;Muta Petrol;Muta Petrol;Muta Petrol;;;46.603449;15.163576;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1167097;Muta Petrol
+TNNOMAGO-1167098;arret_car;Muta Petrol;Muta Petrol;Muta Petrol;;;46.602949;15.162451;SI;Europe/Ljubljana;Q6309297;;Nomago;gtfs;;;;;1167098;Muta Petrol
+TNNOMAGO-1167393;arret_car;Žužemberk;Žužemberk;Žužemberk;;;45.831066;14.93151;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1167393;Žužemberk
+TNNOMAGO-1167394;arret_car;Dvor/Žužemb.;Dvor/Žužemb.;Dvor/Žužemb.;;;45.811709;14.964471;SI;Europe/Ljubljana;Q13377798;;Nomago;gtfs;;;;;1167394;Dvor/Žužemb.
+TNNOMAGO-1167404;arret_car;Semič;Semič;Semič;;;45.651169;15.18301;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1167404;Semič
+TNNOMAGO-1167405;arret_car;Semič;Semič;Semič;;;45.650702;15.182778;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1167405;Semič
+TNNOMAGO-1167616;arret_car;Novo mesto BTC;Novo mesto BTC;Novo mesto BTC;;;45.816383;15.154297;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1167616;Novo mesto BTC
+TNNOMAGO-1167618;arret_car;Novo mesto Cikava;Novo mesto Cikava;Novo mesto Cikava;;;45.803442;15.192078;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1167618;Novo mesto Cikava
+TNNOMAGO-1167619;arret_car;Novo mesto Cikava;Novo mesto Cikava;Novo mesto Cikava;;;45.804001;15.19403;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1167619;Novo mesto Cikava
+TNNOMAGO-1167621;arret_car;Ručetna vas K;Ručetna vas K;Ručetna vas K;;;45.621232;15.16629;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1167621;Ručetna vas K
+TNNOMAGO-1167622;arret_car;Ručetna vas K;Ručetna vas K;Ručetna vas K;;;45.621795;15.165988;SI;Europe/Ljubljana;Q3482211;;Nomago;gtfs;;;;;1167622;Ručetna vas K
+TNNOMAGO-1167624;arret_car;Kot pri Semiču K;Kot pri Semiču K;Kot pri Semiču K;;;45.6297;15.160358;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1167624;Kot pri Semiču K
+TNNOMAGO-1167625;arret_car;Kot pri Semiču K;Kot pri Semiču K;Kot pri Semiču K;;;45.629227;15.160531;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1167625;Kot pri Semiču K
+TNNOMAGO-1167663;arret_car;Mali Slatnik obračališče;Mali Slatnik obračališče;Mali Slatnik obračališče;;;45.811151;15.208839;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1167663;Mali Slatnik obračališče
+TNNOMAGO-1167728;arret_car;Grm pri Podzemlju;Grm pri Podzemlju;Grm pri Podzemlju;;;45.617696;15.279304;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1167728;Grm pri Podzemlju
+TNNOMAGO-1167729;arret_car;Grm pri Podzemlju;Grm pri Podzemlju;Grm pri Podzemlju;;;45.617715;15.279578;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1167729;Grm pri Podzemlju
+TNNOMAGO-1167731;arret_car;Dobruška vas GTC Škocjan;Dobruška vas GTC Škocjan;Dobruška vas GTC Škocjan;;;45.881186;15.309457;SI;Europe/Ljubljana;Q391800;;Nomago;gtfs;;;;;1167731;Dobruška vas GTC Škocjan
+TNNOMAGO-1167767;arret_car;Primostek;Primostek;Primostek;;;45.627578;15.294232;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1167767;Primostek
+TNNOMAGO-1167768;arret_car;Primostek;Primostek;Primostek;;;45.627806;15.294323;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1167768;Primostek
+TNNOMAGO-1167771;arret_car;Otok K;Otok K;Otok K;;;45.621505;15.287729;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1167771;Otok K
+TNNOMAGO-1167772;arret_car;Otok K;Otok K;Otok K;;;45.621084;15.286219;SI;Europe/Ljubljana;Q3441856;;Nomago;gtfs;;;;;1167772;Otok K
+TNNOMAGO-1167947;arret_car;Semič Vajdova industrijska cona;Semič Vajdova industrijska cona;Semič Vajdova industrijska cona;;;45.65797;15.193066;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1167947;Semič Vajdova industrijska cona
+TNNOMAGO-1167983;arret_car;Sveta Ema Marčja vas;Sveta Ema Marčja vas;Sveta Ema Marčja vas;;;46.174301;15.601139;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1167983;Sveta Ema Marčja vas
+TNNOMAGO-1167984;arret_car;Sveta Ema Marčja vas;Sveta Ema Marčja vas;Sveta Ema Marčja vas;;;46.174539;15.601239;SI;Europe/Ljubljana;Q999540;;Nomago;gtfs;;;;;1167984;Sveta Ema Marčja vas
+TNNOMAGO-1168140;arret_car;Starihov Vrh K;Starihov Vrh K;Starihov Vrh K;;;45.63217;15.17741;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1168140;Starihov Vrh K
+TNNOMAGO-1168141;arret_car;Starihov Vrh K;Starihov Vrh K;Starihov Vrh K;;;45.631081;15.17705;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1168141;Starihov Vrh K
+TNNOMAGO-1168142;arret_car;Lipovec (Semič);Lipovec (Semič);Lipovec (Semič);;;45.638313;15.178284;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1168142;Lipovec (Semič)
+TNNOMAGO-1168143;arret_car;Lipovec (Semič);Lipovec (Semič);Lipovec (Semič);;;45.63812;15.17804;SI;Europe/Ljubljana;Q1587704;;Nomago;gtfs;;;;;1168143;Lipovec (Semič)
+TNNOMAGO-1168270;arret_car;Dobrava pri Kostanjevici;Dobrava pri Kostanjevici;Dobrava pri Kostanjevici;;;45.853239;15.388966;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1168270;Dobrava pri Kostanjevici
+TNNOMAGO-1168272;arret_car;Kostanjevica na Krki;Kostanjevica na Krki;Kostanjevica na Krki;;;45.845082;15.417796;SI;Europe/Ljubljana;Q12062190;;Nomago;gtfs;;;;;1168272;Kostanjevica na Krki
+TNNOMAGO-1168481;arret_car;Šmarjeta pri Celju Prekorje;Šmarjeta pri Celju Prekorje;Šmarjeta pri Celju Prekorje;;;46.263847;15.28329;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1168481;Šmarjeta pri Celju Prekorje
+TNNOMAGO-1168482;arret_car;Šmarjeta pri Celju Prekorje;Šmarjeta pri Celju Prekorje;Šmarjeta pri Celju Prekorje;;;46.263266;15.282948;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1168482;Šmarjeta pri Celju Prekorje
+TNNOMAGO-1168483;arret_car;Celje Šmarjeta;Celje Šmarjeta;Celje Šmarjeta;;;46.256473;15.283354;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1168483;Celje Šmarjeta
+TNNOMAGO-1168484;arret_car;Celje Šmarjeta;Celje Šmarjeta;Celje Šmarjeta;;;46.257055;15.283792;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1168484;Celje Šmarjeta
+TNNOMAGO-1168488;arret_car;Škofja vas;Škofja vas;Škofja vas;;;46.270422;15.291328;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1168488;Škofja vas
+TNNOMAGO-1168611;arret_car;Logatec Cesarski Vrh;Logatec Cesarski Vrh;Logatec Cesarski Vrh;;;45.944687;14.246986;SI;Europe/Ljubljana;Q9014817;;Nomago;gtfs;;;;;1168611;Logatec Cesarski Vrh
+TNNOMAGO-1168612;arret_car;Logatec Cesarski Vrh;Logatec Cesarski Vrh;Logatec Cesarski Vrh;;;45.944892;14.246942;SI;Europe/Ljubljana;Q9014817;;Nomago;gtfs;;;;;1168612;Logatec Cesarski Vrh
+TNNOMAGO-1168695;arret_car;Rožna Dolina pokopališče;Rožna Dolina pokopališče;Rožna Dolina pokopališče;;;45.941309;13.643087;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1168695;Rožna Dolina pokopališče
+TNNOMAGO-1168696;arret_car;Rožna Dolina pokopališče;Rožna Dolina pokopališče;Rožna Dolina pokopališče;;;45.941347;13.644316;SI;Europe/Ljubljana;Q3435478;;Nomago;gtfs;;;;;1168696;Rožna Dolina pokopališče
+TNNOMAGO-1168746;arret_car;Vipava;Vipava;Vipava;;;45.846418;13.958712;SI;Europe/Ljubljana;Q1002229;;Nomago;gtfs;;;;;1168746;Vipava
+TNNOMAGO-1168760;arret_car;M.Braslovče;M.Braslovče;M.Braslovče;;;46.299398;15.041486;SI;Europe/Ljubljana;Q1034410;;Nomago;gtfs;;;;;1168760;M.Braslovče
+TNNOMAGO-1168761;arret_car;Celje Glazija;Celje Glazija;Celje Glazija;;;46.231749;15.259534;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1168761;Celje Glazija
+TNNOMAGO-1168762;arret_car;Celje Glazija;Celje Glazija;Celje Glazija;;;46.232497;15.258427;SI;Europe/Ljubljana;Q3441823;;Nomago;gtfs;;;;;1168762;Celje Glazija
+TNNOMAGO-1168789;arret_car;Ratež;Ratež;Ratež;;;45.819506;15.234059;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1168789;Ratež
+TNNOMAGO-1168790;arret_car;Ratež;Ratež;Ratež;;;45.81936;15.234848;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1168790;Ratež
+TNNOMAGO-1168813;arret_car;Ljubljana AP;Ljubljana AP;Ljubljana AP;;;46.057944;14.514695;SI;Europe/Ljubljana;Q3434113;;Nomago;gtfs;;;;;1168813;Ljubljana AP
+TNNOMAGO-1169016;arret_car;Novo mesto Kandija;Novo mesto Kandija;Novo mesto Kandija;;;45.80071;15.17211;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1169016;Novo mesto Kandija
+TNNOMAGO-1169021;arret_car;Novo mesto Bršljin;Novo mesto Bršljin;Novo mesto Bršljin;;;45.81251;15.156097;SI;Europe/Ljubljana;Q398116;;Nomago;gtfs;;;;;1169021;Novo mesto Bršljin
+TNNOMAGO-1169041;arret_car;Podvelka;Podvelka;Podvelka;;;46.590495;15.326741;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1169041;Podvelka
+TNNOMAGO-1169042;arret_car;Podvelka;Podvelka;Podvelka;;;46.590425;15.32627;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1169042;Podvelka
+TNNOMAGO-1169043;arret_car;Ožbalt;Ožbalt;Ožbalt;;;46.583781;15.389459;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1169043;Ožbalt
+TNNOMAGO-1169044;arret_car;Ožbalt;Ožbalt;Ožbalt;;;46.583725;15.390499;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1169044;Ožbalt
+TNNOMAGO-1169045;arret_car;Fala HE;Fala HE;Fala HE;;;46.555838;15.459685;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1169045;Fala HE
+TNNOMAGO-1169046;arret_car;Fala HE;Fala HE;Fala HE;;;46.556488;15.459205;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1169046;Fala HE
+TNNOMAGO-1169047;arret_car;Selnica ob Dravi;Selnica ob Dravi;Selnica ob Dravi;;;46.550118;15.490235;SI;Europe/Ljubljana;Q919934;;Nomago;gtfs;;;;;1169047;Selnica ob Dravi
+TNNOMAGO-1169048;arret_car;Brezniški Potok;Brezniški Potok;Brezniški Potok;;;46.598336;15.309087;SI;Europe/Ljubljana;Q1016800;;Nomago;gtfs;;;;;1169048;Brezniški Potok
+TNNOMAGO-1169049;arret_car;Vuhred HE;Vuhred HE;Vuhred HE;;;46.588505;15.273883;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1169049;Vuhred HE
+TNNOMAGO-1169050;arret_car;Radlje ob Dravi ZD;Radlje ob Dravi ZD;Radlje ob Dravi ZD;;;46.613206;15.231174;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1169050;Radlje ob Dravi ZD
+TNNOMAGO-1169051;arret_car;Radlje ob Dravi ZD;Radlje ob Dravi ZD;Radlje ob Dravi ZD;;;46.613315;15.230462;SI;Europe/Ljubljana;Q1005364;;Nomago;gtfs;;;;;1169051;Radlje ob Dravi ZD
+TNNOMAGO-1169054;arret_car;Kapla;Kapla;Kapla;;;46.247741;15.007349;SI;Europe/Ljubljana;Q999530;;Nomago;gtfs;;;;;1169054;Kapla
+TNNOMAGO-1169068;arret_car;Pondor;Pondor;Pondor;;;46.248248;15.00146;SI;Europe/Ljubljana;Q13378299;;Nomago;gtfs;;;;;1169068;Pondor

@@ -1,0 +1,558 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNGOBUS-1053;arret_car;Järve;Järve;Järve;;;59.400015;24.728134;EE;;Q1770;;GoBus;gtfs;;;;;1053;Järve
+TNGOBUS-1054;arret_car;Virve;Virve;Virve;;;59.397688;24.72596;EE;;Q1770;;GoBus;gtfs;;;;;1054;Virve
+TNGOBUS-111188;arret_car;Lilleoru;Lilleoru;Lilleoru;;;59.328258;26.363231;EE;;Q23890468;;GoBus;gtfs;;;;;111188;Lilleoru
+TNGOBUS-119164;arret_car;Võhma rist;Võhma rist;Võhma rist;;;58.6295;25.570874;EE;;Q31273591;;GoBus;gtfs;;;;;119164;Võhma rist
+TNGOBUS-119167;arret_car;Võhma rist;Võhma rist;Võhma rist;;;58.629469;25.5712;EE;;Q31273591;;GoBus;gtfs;;;;;119167;Võhma rist
+TNGOBUS-119191;arret_car;Kesklinna;Kesklinna;Kesklinna;;;58.886745;25.566086;EE;;Q44792192;;GoBus;gtfs;;;;;119191;Kesklinna
+TNGOBUS-123166;arret_car;Märjamaa;Märjamaa;Märjamaa;;;58.904915;24.428547;EE;;Q44848112;;GoBus;gtfs;;;;;123166;Märjamaa
+TNGOBUS-123180;arret_car;Kirikuvärava;Kirikuvärava;Kirikuvärava;;;58.910502;24.432708;EE;;Q44848112;;GoBus;gtfs;;;;;123180;Kirikuvärava
+TNGOBUS-123181;arret_car;Kirikuvärava;Kirikuvärava;Kirikuvärava;;;58.910687;24.432898;EE;;Q44848112;;GoBus;gtfs;;;;;123181;Kirikuvärava
+TNGOBUS-124198;arret_car;KURESSAARE;KURESSAARE;KURESSAARE;;;58.25515;22.49445;EE;;Q31273165;;GoBus;gtfs;;;;;124198;KURESSAARE
+TNGOBUS-125293;arret_car;Tolli;Tolli;Tolli;;;57.791114;26.033124;EE;;Q42846054;;GoBus;gtfs;;;;;125293;Tolli
+TNGOBUS-125303;arret_car;Kampuse;Kampuse;Kampuse;;;57.789372;26.033321;EE;;Q42846054;;GoBus;gtfs;;;;;125303;Kampuse
+TNGOBUS-127828;arret_car;Umbaia;Umbaia;Umbaia;;;59.260972;26.284259;EE;;Q44857261;;GoBus;gtfs;;;;;127828;Umbaia
+TNGOBUS-127829;arret_car;Umbaia;Umbaia;Umbaia;;;59.260105;26.283755;EE;;Q44857261;;GoBus;gtfs;;;;;127829;Umbaia
+TNGOBUS-132436;arret_car;Paide bussijaam 6;Paide bussijaam 6;Paide bussijaam 6;;;58.884569;25.555137;EE;;Q44792192;;GoBus;gtfs;;;;;132436;Paide bussijaam 6
+TNGOBUS-135290;arret_car;Priisle;Priisle;Priisle;;;59.446559;24.898496;EE;;Q1770;;GoBus;gtfs;;;;;135290;Priisle
+TNGOBUS-138870;arret_car;Lennujaam (airport);Lennujaam (airport);Lennujaam (airport);;;59.418203;24.799563;EE;;Q1770;;GoBus;gtfs;;;;;138870;Lennujaam (airport)
+TNGOBUS-139821;arret_car;Rohuküla sadam;Rohuküla sadam;Rohuküla sadam;;;58.906342;23.424583;EE;;Q43281004;;GoBus;gtfs;;;;;139821;Rohuküla sadam
+TNGOBUS-139823;arret_car;Rohuküla sadam;Rohuküla sadam;Rohuküla sadam;;;58.906382;23.424538;EE;;Q43281004;;GoBus;gtfs;;;;;139823;Rohuküla sadam
+TNGOBUS-142789;arret_car;Orgita ristmik;Orgita ristmik;Orgita ristmik;;;58.923934;24.459541;EE;;Q44848112;;GoBus;gtfs;;;;;142789;Orgita ristmik
+TNGOBUS-142790;arret_car;Orgita ristmik;Orgita ristmik;Orgita ristmik;;;58.922587;24.458574;EE;;Q44848112;;GoBus;gtfs;;;;;142790;Orgita ristmik
+TNGOBUS-143419;arret_car;Leemeti;Leemeti;Leemeti;;;58.392304;25.726493;EE;;Q15100022;;GoBus;gtfs;;;;;143419;Leemeti
+TNGOBUS-143420;arret_car;Leemeti;Leemeti;Leemeti;;;58.391907;25.729139;EE;;Q15100022;;GoBus;gtfs;;;;;143420;Leemeti
+TNGOBUS-145677;arret_car;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;;;58.607443;24.512058;EE;;Q42329911;;GoBus;gtfs;;;;;145677;Pärnu-Jaagupi tee
+TNGOBUS-145678;arret_car;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;;;58.608625;24.512474;EE;;Q42329911;;GoBus;gtfs;;;;;145678;Pärnu-Jaagupi tee
+TNGOBUS-1472;arret_car;Mustakivi;Mustakivi;Mustakivi;;;59.443163;24.871912;EE;;Q1770;;GoBus;gtfs;;;;;1472;Mustakivi
+TNGOBUS-1476;arret_car;Mustakivi;Mustakivi;Mustakivi;;;59.442796;24.875588;EE;;Q1770;;GoBus;gtfs;;;;;1476;Mustakivi
+TNGOBUS-147995;arret_car;Vana-Pääsküla;Vana-Pääsküla;Vana-Pääsküla;;;59.355208;24.630468;EE;;Q1770;;GoBus;gtfs;;;;;147995;Vana-Pääsküla
+TNGOBUS-149540;arret_car;Ardu rist;Ardu rist;Ardu rist;;;59.106457;25.314903;EE;;Q992983;;GoBus;gtfs;;;;;149540;Ardu rist
+TNGOBUS-149541;arret_car;Ardu rist;Ardu rist;Ardu rist;;;59.104298;25.313509;EE;;Q992983;;GoBus;gtfs;;;;;149541;Ardu rist
+TNGOBUS-150155;arret_car;Haiba sild;Haiba sild;Haiba sild;;;59.126805;24.478238;EE;;Q44822024;;GoBus;gtfs;;;;;150155;Haiba sild
+TNGOBUS-150156;arret_car;Haiba sild;Haiba sild;Haiba sild;;;59.126652;24.479333;EE;;Q44822024;;GoBus;gtfs;;;;;150156;Haiba sild
+TNGOBUS-150703;arret_car;Mustakivi;Mustakivi;Mustakivi;;;59.442795;24.87427;EE;;Q1770;;GoBus;gtfs;;;;;150703;Mustakivi
+TNGOBUS-152062;arret_car;Tindimäe parkla;Tindimäe parkla;Tindimäe parkla;;;59.182832;25.127685;EE;;Q992983;;GoBus;gtfs;;;;;152062;Tindimäe parkla
+TNGOBUS-159419;arret_car;Kuivastu kaugliinid;Kuivastu kaugliinid;Kuivastu kaugliinid;;;58.57347;23.392416;EE;;Q634654;;GoBus;gtfs;;;;;159419;Kuivastu kaugliinid
+TNGOBUS-20018;arret_car;Särevere;Särevere;Särevere;;;58.785833;25.427222;EE;;Q44818587;;GoBus;gtfs;;;;;20018;Särevere
+TNGOBUS-20019;arret_car;Nurme;Nurme;Nurme;;;58.447303;24.499387;EE;;Q44492102;;GoBus;gtfs;;;;;20019;Nurme
+TNGOBUS-20027;arret_car;Ranna;Ranna;Ranna;;;58.358879;26.640148;EE;;Q42307965;;GoBus;gtfs;;;;;20027;Ranna
+TNGOBUS-20037;arret_car;Kõrgessaare;Kõrgessaare;Kõrgessaare;;;58.976145;22.494369;EE;;Q31277892;;GoBus;gtfs;;;;;20037;Kõrgessaare
+TNGOBUS-20038;arret_car;Jõeranna;Jõeranna;Jõeranna;;;58.95816;22.471856;EE;;Q31277892;;GoBus;gtfs;;;;;20038;Jõeranna
+TNGOBUS-20045;arret_car;Reigi;Reigi;Reigi;;;58.997315;22.529482;EE;;Q31277892;;GoBus;gtfs;;;;;20045;Reigi
+TNGOBUS-20047;arret_car;Kärdla keskväljak;Kärdla keskväljak;Kärdla keskväljak;;;58.997131;22.746399;EE;;Q31277892;;GoBus;gtfs;;;;;20047;Kärdla keskväljak
+TNGOBUS-20052;arret_car;Ruunavere;Ruunavere;Ruunavere;;;59.077209;24.454403;EE;;Q44848112;;GoBus;gtfs;;;;;20052;Ruunavere
+TNGOBUS-20105;arret_car;Savioru;Savioru;Savioru;;;57.869689;26.933291;EE;;Q44827469;;GoBus;gtfs;;;;;20105;Savioru
+TNGOBUS-20114;arret_car;Raba;Raba;Raba;;;58.71817;24.340682;EE;;Q44848112;;GoBus;gtfs;;;;;20114;Raba
+TNGOBUS-20136;arret_car;Vaimõisa;Vaimõisa;Vaimõisa;;;58.97609;24.474717;EE;;Q44848112;;GoBus;gtfs;;;;;20136;Vaimõisa
+TNGOBUS-20159;arret_car;Konnaveski;Konnaveski;Konnaveski;;;58.948344;24.467797;EE;;Q44848112;;GoBus;gtfs;;;;;20159;Konnaveski
+TNGOBUS-20186;arret_car;Taebla tee;Taebla tee;Taebla tee;;;58.957185;23.723922;EE;;Q43281154;;GoBus;gtfs;;;;;20186;Taebla tee
+TNGOBUS-20187;arret_car;Varbola tee;Varbola tee;Varbola tee;;;59.046693;24.443477;EE;;Q44848112;;GoBus;gtfs;;;;;20187;Varbola tee
+TNGOBUS-20282;arret_car;Priguldi;Priguldi;Priguldi;;;58.956063;23.774755;EE;;Q43281154;;GoBus;gtfs;;;;;20282;Priguldi
+TNGOBUS-20330;arret_car;Tihemetsa;Tihemetsa;Tihemetsa;;;58.149514;25.044322;EE;;Q44856630;;GoBus;gtfs;;;;;20330;Tihemetsa
+TNGOBUS-20353;arret_car;Nurme;Nurme;Nurme;;;58.449093;24.502209;EE;;Q44492102;;GoBus;gtfs;;;;;20353;Nurme
+TNGOBUS-20385;arret_car;Ülenurme;Ülenurme;Ülenurme;;;58.315803;26.718786;EE;;Q44625992;;GoBus;gtfs;;;;;20385;Ülenurme
+TNGOBUS-20430;arret_car;Säästu;Säästu;Säästu;;;58.261625;22.50557;EE;;Q31273165;;GoBus;gtfs;;;;;20430;Säästu
+TNGOBUS-20431;arret_car;Säästu;Säästu;Säästu;;;58.26181;22.505713;EE;;Q31273165;;GoBus;gtfs;;;;;20431;Säästu
+TNGOBUS-20458;arret_car;Metsalaane;Metsalaane;Metsalaane;;;58.240482;26.400407;EE;;Q42811297;;GoBus;gtfs;;;;;20458;Metsalaane
+TNGOBUS-20459;arret_car;Metsalaane;Metsalaane;Metsalaane;;;58.240586;26.401337;EE;;Q42811297;;GoBus;gtfs;;;;;20459;Metsalaane
+TNGOBUS-20467;arret_car;Vaimõisa;Vaimõisa;Vaimõisa;;;58.976479;24.474764;EE;;Q44848112;;GoBus;gtfs;;;;;20467;Vaimõisa
+TNGOBUS-20499;arret_car;Ülenurme;Ülenurme;Ülenurme;;;58.315651;26.719364;EE;;Q44625992;;GoBus;gtfs;;;;;20499;Ülenurme
+TNGOBUS-20518;arret_car;Kullamaa;Kullamaa;Kullamaa;;;58.88382;24.08905;EE;;Q43281154;;GoBus;gtfs;;;;;20518;Kullamaa
+TNGOBUS-20594;arret_car;Teenuse tee;Teenuse tee;Teenuse tee;;;58.814387;24.290161;EE;;Q44848112;;GoBus;gtfs;;;;;20594;Teenuse tee
+TNGOBUS-20611;arret_car;Herjava;Herjava;Herjava;;;58.94906;23.637105;EE;;Q43281004;;GoBus;gtfs;;;;;20611;Herjava
+TNGOBUS-20612;arret_car;Herjava;Herjava;Herjava;;;58.949048;23.640058;EE;;Q43281004;;GoBus;gtfs;;;;;20612;Herjava
+TNGOBUS-20613;arret_car;Laikmaa tee;Laikmaa tee;Laikmaa tee;;;58.960907;23.699677;EE;;Q43281154;;GoBus;gtfs;;;;;20613;Laikmaa tee
+TNGOBUS-20614;arret_car;Laikmaa tee;Laikmaa tee;Laikmaa tee;;;58.961337;23.696783;EE;;Q43281154;;GoBus;gtfs;;;;;20614;Laikmaa tee
+TNGOBUS-20615;arret_car;Võntküla;Võntküla;Võntküla;;;58.958005;23.807428;EE;;Q43281154;;GoBus;gtfs;;;;;20615;Võntküla
+TNGOBUS-20616;arret_car;Võntküla;Võntküla;Võntküla;;;58.957647;23.804392;EE;;Q43281154;;GoBus;gtfs;;;;;20616;Võntküla
+TNGOBUS-20617;arret_car;Turvalepa tee;Turvalepa tee;Turvalepa tee;;;58.962929;23.824619;EE;;Q43281154;;GoBus;gtfs;;;;;20617;Turvalepa tee
+TNGOBUS-20633;arret_car;Ristimäe;Ristimäe;Ristimäe;;;58.335198;26.306475;EE;;Q42811297;;GoBus;gtfs;;;;;20633;Ristimäe
+TNGOBUS-20698;arret_car;Kangermaa;Kangermaa;Kangermaa;;;58.991562;24.466438;EE;;Q44848112;;GoBus;gtfs;;;;;20698;Kangermaa
+TNGOBUS-20785;arret_car;Kuuda;Kuuda;Kuuda;;;58.857948;24.334492;EE;;Q44848112;;GoBus;gtfs;;;;;20785;Kuuda
+TNGOBUS-20786;arret_car;Kuuda;Kuuda;Kuuda;;;58.857948;24.33391;EE;;Q44848112;;GoBus;gtfs;;;;;20786;Kuuda
+TNGOBUS-20787;arret_car;Tolli;Tolli;Tolli;;;58.843977;24.315359;EE;;Q44848112;;GoBus;gtfs;;;;;20787;Tolli
+TNGOBUS-20788;arret_car;Tolli;Tolli;Tolli;;;58.843749;24.315423;EE;;Q44848112;;GoBus;gtfs;;;;;20788;Tolli
+TNGOBUS-20885;arret_car;Tolli tee;Tolli tee;Tolli tee;;;58.831394;24.308311;EE;;Q44848112;;GoBus;gtfs;;;;;20885;Tolli tee
+TNGOBUS-20886;arret_car;Teenuse tee;Teenuse tee;Teenuse tee;;;58.814686;24.290603;EE;;Q44848112;;GoBus;gtfs;;;;;20886;Teenuse tee
+TNGOBUS-21136;arret_car;Liiva;Liiva;Liiva;;;58.605661;23.230308;EE;;Q634654;;GoBus;gtfs;;;;;21136;Liiva
+TNGOBUS-21146;arret_car;Kõpu;Kõpu;Kõpu;;;58.326727;25.3068;EE;;Q31273591;;GoBus;gtfs;;;;;21146;Kõpu
+TNGOBUS-21147;arret_car;Kõpu;Kõpu;Kõpu;;;58.326829;25.307146;EE;;Q31273591;;GoBus;gtfs;;;;;21147;Kõpu
+TNGOBUS-21154;arret_car;Sultsi;Sultsi;Sultsi;;;58.245338;25.593087;EE;;Q15100022;;GoBus;gtfs;;;;;21154;Sultsi
+TNGOBUS-21158;arret_car;Sultsi;Sultsi;Sultsi;;;58.245768;25.593191;EE;;Q15100022;;GoBus;gtfs;;;;;21158;Sultsi
+TNGOBUS-21177;arret_car;Pikasilla;Pikasilla;Pikasilla;;;58.082566;26.054011;EE;;Q42814725;;GoBus;gtfs;;;;;21177;Pikasilla
+TNGOBUS-21188;arret_car;Kalmetu;Kalmetu;Kalmetu;;;58.39202;25.816439;EE;;Q15100022;;GoBus;gtfs;;;;;21188;Kalmetu
+TNGOBUS-21189;arret_car;Tusti;Tusti;Tusti;;;58.391611;25.763346;EE;;Q15100022;;GoBus;gtfs;;;;;21189;Tusti
+TNGOBUS-21196;arret_car;Kalmetu;Kalmetu;Kalmetu;;;58.392209;25.815724;EE;;Q15100022;;GoBus;gtfs;;;;;21196;Kalmetu
+TNGOBUS-21239;arret_car;Märja;Märja;Märja;;;58.361786;26.657246;EE;;Q44625992;;GoBus;gtfs;;;;;21239;Märja
+TNGOBUS-21240;arret_car;Märja;Märja;Märja;;;58.362099;26.659273;EE;;Q44625992;;GoBus;gtfs;;;;;21240;Märja
+TNGOBUS-21256;arret_car;Teemeistri;Teemeistri;Teemeistri;;;58.36785;25.646175;EE;;Q15100022;;GoBus;gtfs;;;;;21256;Teemeistri
+TNGOBUS-21257;arret_car;Teemeistri;Teemeistri;Teemeistri;;;58.368372;25.646816;EE;;Q15100022;;GoBus;gtfs;;;;;21257;Teemeistri
+TNGOBUS-21263;arret_car;Vana-Võidu teerist;Vana-Võidu teerist;Vana-Võidu teerist;;;58.384035;25.674366;EE;;Q15100022;;GoBus;gtfs;;;;;21263;Vana-Võidu teerist
+TNGOBUS-21264;arret_car;Vana-Võidu teerist;Vana-Võidu teerist;Vana-Võidu teerist;;;58.382788;25.671973;EE;;Q15100022;;GoBus;gtfs;;;;;21264;Vana-Võidu teerist
+TNGOBUS-21281;arret_car;Tusti;Tusti;Tusti;;;58.392002;25.760206;EE;;Q15100022;;GoBus;gtfs;;;;;21281;Tusti
+TNGOBUS-21323;arret_car;Liiva;Liiva;Liiva;;;58.605315;23.229573;EE;;Q634654;;GoBus;gtfs;;;;;21323;Liiva
+TNGOBUS-21356;arret_car;Paide kutsekool;Paide kutsekool;Paide kutsekool;;;58.89173;25.5693;EE;;Q44792192;;GoBus;gtfs;;;;;21356;Paide kutsekool
+TNGOBUS-21502;arret_car;Pärnu-Jaagupi;Pärnu-Jaagupi;Pärnu-Jaagupi;;;58.611398;24.503277;EE;;Q42329911;;GoBus;gtfs;;;;;21502;Pärnu-Jaagupi
+TNGOBUS-21535;arret_car;Linna küla;Linna küla;Linna küla;;;58.030737;25.844809;EE;;Q42814725;;GoBus;gtfs;;;;;21535;Linna küla
+TNGOBUS-21572;arret_car;Pikasilla;Pikasilla;Pikasilla;;;58.082681;26.052982;EE;;Q42814725;;GoBus;gtfs;;;;;21572;Pikasilla
+TNGOBUS-21635;arret_car;Rohuküla;Rohuküla;Rohuküla;;;58.908822;23.429812;EE;;Q43281004;;GoBus;gtfs;;;;;21635;Rohuküla
+TNGOBUS-21656;arret_car;Hummuli;Hummuli;Hummuli;;;57.904819;26.053874;EE;;Q42814725;;GoBus;gtfs;;;;;21656;Hummuli
+TNGOBUS-21659;arret_car;Helme;Helme;Helme;;;58.013985;25.88197;EE;;Q42814725;;GoBus;gtfs;;;;;21659;Helme
+TNGOBUS-21660;arret_car;Linna küla;Linna küla;Linna küla;;;58.030835;25.844219;EE;;Q42814725;;GoBus;gtfs;;;;;21660;Linna küla
+TNGOBUS-21661;arret_car;Karjatnurme;Karjatnurme;Karjatnurme;;;58.007295;25.771611;EE;;Q42814725;;GoBus;gtfs;;;;;21661;Karjatnurme
+TNGOBUS-21662;arret_car;Ala;Ala;Ala;;;58.012049;25.69455;EE;;Q42814725;;GoBus;gtfs;;;;;21662;Ala
+TNGOBUS-21757;arret_car;Haavamägi;Haavamägi;Haavamägi;;;58.899126;22.931602;EE;;Q31277892;;GoBus;gtfs;;;;;21757;Haavamägi
+TNGOBUS-21761;arret_car;Vahtrepa teerist;Vahtrepa teerist;Vahtrepa teerist;;;58.871626;22.960402;EE;;Q31277892;;GoBus;gtfs;;;;;21761;Vahtrepa teerist
+TNGOBUS-21763;arret_car;Pihlamägi;Pihlamägi;Pihlamägi;;;58.983542;22.511523;EE;;Q31277892;;GoBus;gtfs;;;;;21763;Pihlamägi
+TNGOBUS-21767;arret_car;Kullamaa;Kullamaa;Kullamaa;;;58.88405;24.08957;EE;;Q43281154;;GoBus;gtfs;;;;;21767;Kullamaa
+TNGOBUS-21822;arret_car;Tolli tee;Tolli tee;Tolli tee;;;58.832801;24.309187;EE;;Q44848112;;GoBus;gtfs;;;;;21822;Tolli tee
+TNGOBUS-21849;arret_car;Hellamaa;Hellamaa;Hellamaa;;;58.931592;22.92176;EE;;Q31277892;;GoBus;gtfs;;;;;21849;Hellamaa
+TNGOBUS-21850;arret_car;Palade;Palade;Palade;;;58.96286;22.843447;EE;;Q31277892;;GoBus;gtfs;;;;;21850;Palade
+TNGOBUS-21851;arret_car;Rootsi;Rootsi;Rootsi;;;58.990905;22.519419;EE;;Q31277892;;GoBus;gtfs;;;;;21851;Rootsi
+TNGOBUS-21853;arret_car;Malvaste tee;Malvaste tee;Malvaste tee;;;59.007817;22.619849;EE;;Q31277892;;GoBus;gtfs;;;;;21853;Malvaste tee
+TNGOBUS-21858;arret_car;Loomse;Loomse;Loomse;;;58.596881;24.509915;EE;;Q42329911;;GoBus;gtfs;;;;;21858;Loomse
+TNGOBUS-21879;arret_car;Ristimäe;Ristimäe;Ristimäe;;;58.334692;26.305674;EE;;Q42811297;;GoBus;gtfs;;;;;21879;Ristimäe
+TNGOBUS-21907;arret_car;Vene;Vene;Vene;;;58.771848;24.415395;EE;;Q44848112;;GoBus;gtfs;;;;;21907;Vene
+TNGOBUS-21915;arret_car;Kilingi-Nõmme;Kilingi-Nõmme;Kilingi-Nõmme;;;58.14892;24.951385;EE;;Q44856630;;GoBus;gtfs;;;;;21915;Kilingi-Nõmme
+TNGOBUS-21945;arret_car;Haapsalu bussijaam;Haapsalu bussijaam;Haapsalu bussijaam;;;58.938423;23.533169;EE;;Q43281004;;GoBus;gtfs;;;;;21945;Haapsalu bussijaam
+TNGOBUS-21953;arret_car;Rõhu;Rõhu;Rõhu;;;58.350476;26.523714;EE;;Q42307965;;GoBus;gtfs;;;;;21953;Rõhu
+TNGOBUS-21984;arret_car;Härma;Härma;Härma;;;58.403269;24.492724;EE;;Q23890603;;GoBus;gtfs;;;;;21984;Härma
+TNGOBUS-22011;arret_car;Räägu;Räägu;Räägu;;;58.476264;24.52748;EE;;Q44492102;;GoBus;gtfs;;;;;22011;Räägu
+TNGOBUS-22019;arret_car;Jänesselja;Jänesselja;Jänesselja;;;58.428261;24.497935;EE;;Q44492102;;GoBus;gtfs;;;;;22019;Jänesselja
+TNGOBUS-22032;arret_car;Kilingi-Nõmme ringtee;Kilingi-Nõmme ringtee;Kilingi-Nõmme ringtee;;;58.15612;24.952123;EE;;Q44856630;;GoBus;gtfs;;;;;22032;Kilingi-Nõmme ringtee
+TNGOBUS-22035;arret_car;Kanaküla;Kanaküla;Kanaküla;;;58.244564;25.137405;EE;;Q44856630;;GoBus;gtfs;;;;;22035;Kanaküla
+TNGOBUS-22136;arret_car;Raanitsa;Raanitsa;Raanitsa;;;58.188648;26.694121;EE;;Q44625992;;GoBus;gtfs;;;;;22136;Raanitsa
+TNGOBUS-22143;arret_car;Tallinna maantee;Tallinna maantee;Tallinna maantee;;;58.390619;24.495313;EE;;Q23890603;;GoBus;gtfs;;;;;22143;Tallinna maantee
+TNGOBUS-22155;arret_car;Vardi;Vardi;Vardi;;;59.062933;24.449326;EE;;Q44848112;;GoBus;gtfs;;;;;22155;Vardi
+TNGOBUS-22209;arret_car;Papiniidu;Papiniidu;Papiniidu;;;58.370675;24.546663;EE;;Q23890603;;GoBus;gtfs;;;;;22209;Papiniidu
+TNGOBUS-22250;arret_car;Raeküla;Raeküla;Raeküla;;;58.36053;24.566757;EE;;Q23890603;;GoBus;gtfs;;;;;22250;Raeküla
+TNGOBUS-22275;arret_car;Kambja;Kambja;Kambja;;;58.234841;26.693418;EE;;Q44625992;;GoBus;gtfs;;;;;22275;Kambja
+TNGOBUS-22338;arret_car;Kõrgessaare;Kõrgessaare;Kõrgessaare;;;58.975663;22.492469;EE;;Q31277892;;GoBus;gtfs;;;;;22338;Kõrgessaare
+TNGOBUS-22343;arret_car;Kangermaa;Kangermaa;Kangermaa;;;58.990883;24.467048;EE;;Q44848112;;GoBus;gtfs;;;;;22343;Kangermaa
+TNGOBUS-22459;arret_car;Kivi-Vigala;Kivi-Vigala;Kivi-Vigala;;;58.712853;24.366996;EE;;Q44848112;;GoBus;gtfs;;;;;22459;Kivi-Vigala
+TNGOBUS-22460;arret_car;Kivi-Vigala;Kivi-Vigala;Kivi-Vigala;;;58.712571;24.367415;EE;;Q44848112;;GoBus;gtfs;;;;;22460;Kivi-Vigala
+TNGOBUS-22461;arret_car;Poti;Poti;Poti;;;58.707458;24.400077;EE;;Q44848112;;GoBus;gtfs;;;;;22461;Poti
+TNGOBUS-22462;arret_car;Poti;Poti;Poti;;;58.707287;24.400714;EE;;Q44848112;;GoBus;gtfs;;;;;22462;Poti
+TNGOBUS-22463;arret_car;Jädivere;Jädivere;Jädivere;;;58.700924;24.425723;EE;;Q44848112;;GoBus;gtfs;;;;;22463;Jädivere
+TNGOBUS-22464;arret_car;Jädivere;Jädivere;Jädivere;;;58.700816;24.426735;EE;;Q44848112;;GoBus;gtfs;;;;;22464;Jädivere
+TNGOBUS-22516;arret_car;Nelgi;Nelgi;Nelgi;;;58.929867;23.525607;EE;;Q43281004;;GoBus;gtfs;;;;;22516;Nelgi
+TNGOBUS-22649;arret_car;Loomse;Loomse;Loomse;;;58.596548;24.509995;EE;;Q42329911;;GoBus;gtfs;;;;;22649;Loomse
+TNGOBUS-22653;arret_car;Viskoosa;Viskoosa;Viskoosa;;;58.981968;22.470335;EE;;Q31277892;;GoBus;gtfs;;;;;22653;Viskoosa
+TNGOBUS-22718;arret_car;Taebla;Taebla;Taebla;;;58.956608;23.743402;EE;;Q43281154;;GoBus;gtfs;;;;;22718;Taebla
+TNGOBUS-22773;arret_car;Väike-Rakke;Väike-Rakke;Väike-Rakke;;;58.339957;26.180078;EE;;Q42811297;;GoBus;gtfs;;;;;22773;Väike-Rakke
+TNGOBUS-22882;arret_car;Riitsaare;Riitsaare;Riitsaare;;;58.133115;25.11526;EE;;Q44856630;;GoBus;gtfs;;;;;22882;Riitsaare
+TNGOBUS-22889;arret_car;Väike-Rakke;Väike-Rakke;Väike-Rakke;;;58.340863;26.179528;EE;;Q42811297;;GoBus;gtfs;;;;;22889;Väike-Rakke
+TNGOBUS-22997;arret_car;Vana-Vigala;Vana-Vigala;Vana-Vigala;;;58.780342;24.247522;EE;;Q44848112;;GoBus;gtfs;;;;;22997;Vana-Vigala
+TNGOBUS-22998;arret_car;Jaama;Jaama;Jaama;;;58.764351;24.256868;EE;;Q44848112;;GoBus;gtfs;;;;;22998;Jaama
+TNGOBUS-22999;arret_car;Jaama;Jaama;Jaama;;;58.764238;24.257128;EE;;Q44848112;;GoBus;gtfs;;;;;22999;Jaama
+TNGOBUS-23000;arret_car;Oese;Oese;Oese;;;58.751301;24.259041;EE;;Q44848112;;GoBus;gtfs;;;;;23000;Oese
+TNGOBUS-23001;arret_car;Kesk-Vigala;Kesk-Vigala;Kesk-Vigala;;;58.734863;24.283585;EE;;Q44848112;;GoBus;gtfs;;;;;23001;Kesk-Vigala
+TNGOBUS-23002;arret_car;Kesk-Vigala;Kesk-Vigala;Kesk-Vigala;;;58.73508;24.283515;EE;;Q44848112;;GoBus;gtfs;;;;;23002;Kesk-Vigala
+TNGOBUS-23003;arret_car;Araste;Araste;Araste;;;58.729103;24.310582;EE;;Q44848112;;GoBus;gtfs;;;;;23003;Araste
+TNGOBUS-23004;arret_car;Araste;Araste;Araste;;;58.728614;24.311614;EE;;Q44848112;;GoBus;gtfs;;;;;23004;Araste
+TNGOBUS-23099;arret_car;Vanause;Vanause;Vanause;;;58.361907;26.157576;EE;;Q42811297;;GoBus;gtfs;;;;;23099;Vanause
+TNGOBUS-23100;arret_car;Vanause;Vanause;Vanause;;;58.362337;26.15738;EE;;Q42811297;;GoBus;gtfs;;;;;23100;Vanause
+TNGOBUS-23101;arret_car;Verevi;Verevi;Verevi;;;58.371712;26.151452;EE;;Q42811297;;GoBus;gtfs;;;;;23101;Verevi
+TNGOBUS-23102;arret_car;Verevi;Verevi;Verevi;;;58.372148;26.151414;EE;;Q42811297;;GoBus;gtfs;;;;;23102;Verevi
+TNGOBUS-23223;arret_car;Jänesselja;Jänesselja;Jänesselja;;;58.429125;24.499336;EE;;Q44492102;;GoBus;gtfs;;;;;23223;Jänesselja
+TNGOBUS-23306;arret_car;Lemmiku;Lemmiku;Lemmiku;;;58.900665;24.420865;EE;;Q44848112;;GoBus;gtfs;;;;;23306;Lemmiku
+TNGOBUS-23307;arret_car;Postijaama;Postijaama;Postijaama;;;58.883942;24.387923;EE;;Q44848112;;GoBus;gtfs;;;;;23307;Postijaama
+TNGOBUS-23308;arret_car;Paeküla;Paeküla;Paeküla;;;58.858505;24.369015;EE;;Q44848112;;GoBus;gtfs;;;;;23308;Paeküla
+TNGOBUS-23309;arret_car;Paeküla;Paeküla;Paeküla;;;58.858197;24.368677;EE;;Q44848112;;GoBus;gtfs;;;;;23309;Paeküla
+TNGOBUS-23645;arret_car;Karjatnurme;Karjatnurme;Karjatnurme;;;58.007185;25.772135;EE;;Q42814725;;GoBus;gtfs;;;;;23645;Karjatnurme
+TNGOBUS-23660;arret_car;Ala;Ala;Ala;;;58.011804;25.695681;EE;;Q42814725;;GoBus;gtfs;;;;;23660;Ala
+TNGOBUS-23781;arret_car;Väike-Ulila;Väike-Ulila;Väike-Ulila;;;58.347372;26.433081;EE;;Q42811297;;GoBus;gtfs;;;;;23781;Väike-Ulila
+TNGOBUS-23831;arret_car;Kidaste;Kidaste;Kidaste;;;59.002849;22.588383;EE;;Q31277892;;GoBus;gtfs;;;;;23831;Kidaste
+TNGOBUS-23901;arret_car;Helme;Helme;Helme;;;58.014055;25.882195;EE;;Q42814725;;GoBus;gtfs;;;;;23901;Helme
+TNGOBUS-23910;arret_car;Nautse;Nautse;Nautse;;;58.582472;23.164709;EE;;Q634654;;GoBus;gtfs;;;;;23910;Nautse
+TNGOBUS-23911;arret_car;Nautse;Nautse;Nautse;;;58.582245;23.16437;EE;;Q634654;;GoBus;gtfs;;;;;23911;Nautse
+TNGOBUS-23923;arret_car;Kilingi-Nõmme ringtee;Kilingi-Nõmme ringtee;Kilingi-Nõmme ringtee;;;58.156034;24.952832;EE;;Q44856630;;GoBus;gtfs;;;;;23923;Kilingi-Nõmme ringtee
+TNGOBUS-23969;arret_car;Langerma;Langerma;Langerma;;;58.668601;24.45424;EE;;Q42329911;;GoBus;gtfs;;;;;23969;Langerma
+TNGOBUS-24034;arret_car;Laboratooriumi;Laboratooriumi;Laboratooriumi;;;58.385756;25.595249;EE;;Q15100022;;GoBus;gtfs;;;;;24034;Laboratooriumi
+TNGOBUS-24229;arret_car;Kodesmaa;Kodesmaa;Kodesmaa;;;58.639436;24.492072;EE;;Q42329911;;GoBus;gtfs;;;;;24229;Kodesmaa
+TNGOBUS-24307;arret_car;Rõngu;Rõngu;Rõngu;;;58.143155;26.247802;EE;;Q42811297;;GoBus;gtfs;;;;;24307;Rõngu
+TNGOBUS-24650;arret_car;Türi keskväljak;Türi keskväljak;Türi keskväljak;;;58.807064;25.428298;EE;;Q44818587;;GoBus;gtfs;;;;;24650;Türi keskväljak
+TNGOBUS-24703;arret_car;Suuremõisa;Suuremõisa;Suuremõisa;;;58.871413;22.943909;EE;;Q31277892;;GoBus;gtfs;;;;;24703;Suuremõisa
+TNGOBUS-24813;arret_car;Mõisaküla teerist;Mõisaküla teerist;Mõisaküla teerist;;;58.114999;25.197811;EE;;Q31273592;;GoBus;gtfs;;;;;24813;Mõisaküla teerist
+TNGOBUS-24814;arret_car;Mõisaküla teerist;Mõisaküla teerist;Mõisaküla teerist;;;58.115219;25.200195;EE;;Q31273592;;GoBus;gtfs;;;;;24814;Mõisaküla teerist
+TNGOBUS-24836;arret_car;Väimela;Väimela;Väimela;;;57.891436;27.011035;EE;;Q44827469;;GoBus;gtfs;;;;;24836;Väimela
+TNGOBUS-24931;arret_car;Haljala tee;Haljala tee;Haljala tee;;;59.422363;26.273975;EE;;Q44518517;;GoBus;gtfs;;;;;24931;Haljala tee
+TNGOBUS-24984;arret_car;Padu;Padu;Padu;;;58.991729;22.753451;EE;;Q31277892;;GoBus;gtfs;;;;;24984;Padu
+TNGOBUS-24985;arret_car;Aia;Aia;Aia;;;58.994138;22.730695;EE;;Q31277892;;GoBus;gtfs;;;;;24985;Aia
+TNGOBUS-24987;arret_car;Priguldi;Priguldi;Priguldi;;;58.956078;23.771652;EE;;Q43281154;;GoBus;gtfs;;;;;24987;Priguldi
+TNGOBUS-24988;arret_car;Taebla tee;Taebla tee;Taebla tee;;;58.956573;23.727313;EE;;Q43281154;;GoBus;gtfs;;;;;24988;Taebla tee
+TNGOBUS-25205;arret_car;Kisuvere;Kisuvere;Kisuvere;;;59.41608;26.287921;EE;;Q44518517;;GoBus;gtfs;;;;;25205;Kisuvere
+TNGOBUS-25209;arret_car;Läsna;Läsna;Läsna;;;59.45426;25.917333;EE;;Q1013773;;GoBus;gtfs;;;;;25209;Läsna
+TNGOBUS-25252;arret_car;Oiu;Oiu;Oiu;;;58.399604;25.975696;EE;;Q15100022;;GoBus;gtfs;;;;;25252;Oiu
+TNGOBUS-25253;arret_car;Oiu;Oiu;Oiu;;;58.400331;25.976951;EE;;Q15100022;;GoBus;gtfs;;;;;25253;Oiu
+TNGOBUS-25256;arret_car;Leie;Leie;Leie;;;58.419348;26.032377;EE;;Q15100022;;GoBus;gtfs;;;;;25256;Leie
+TNGOBUS-25257;arret_car;Leie;Leie;Leie;;;58.41953;26.036154;EE;;Q15100022;;GoBus;gtfs;;;;;25257;Leie
+TNGOBUS-25258;arret_car;Vaibla;Vaibla;Vaibla;;;58.408533;26.07658;EE;;Q15100022;;GoBus;gtfs;;;;;25258;Vaibla
+TNGOBUS-25259;arret_car;Vaibla;Vaibla;Vaibla;;;58.407079;26.078103;EE;;Q15100022;;GoBus;gtfs;;;;;25259;Vaibla
+TNGOBUS-25260;arret_car;Jõesuu;Jõesuu;Jõesuu;;;58.38758;26.132581;EE;;Q15100022;;GoBus;gtfs;;;;;25260;Jõesuu
+TNGOBUS-25261;arret_car;Jõesuu;Jõesuu;Jõesuu;;;58.388997;26.130596;EE;;Q15100022;;GoBus;gtfs;;;;;25261;Jõesuu
+TNGOBUS-25267;arret_car;Nõo tee;Nõo tee;Nõo tee;;;58.286448;26.539198;EE;;Q1020142;;GoBus;gtfs;;;;;25267;Nõo tee
+TNGOBUS-25291;arret_car;Rannaküla;Rannaküla;Rannaküla;;;58.957133;23.667255;EE;;Q43281154;;GoBus;gtfs;;;;;25291;Rannaküla
+TNGOBUS-25292;arret_car;Rannaküla;Rannaküla;Rannaküla;;;58.956442;23.665235;EE;;Q43281154;;GoBus;gtfs;;;;;25292;Rannaküla
+TNGOBUS-25332;arret_car;Nõmmküla teerist;Nõmmküla teerist;Nõmmküla teerist;;;59.04391;23.62318;EE;;Q43281154;;GoBus;gtfs;;;;;25332;Nõmmküla teerist
+TNGOBUS-25335;arret_car;Nõmmküla teerist;Nõmmküla teerist;Nõmmküla teerist;;;59.04365;23.62328;EE;;Q43281154;;GoBus;gtfs;;;;;25335;Nõmmküla teerist
+TNGOBUS-25469;arret_car;Risti;Risti;Risti;;;58.998702;24.058795;EE;;Q43281154;;GoBus;gtfs;;;;;25469;Risti
+TNGOBUS-25470;arret_car;Risti;Risti;Risti;;;58.9985;24.058858;EE;;Q43281154;;GoBus;gtfs;;;;;25470;Risti
+TNGOBUS-25481;arret_car;Lai;Lai;Lai;;;59.351089;26.3573;EE;;Q23890468;;GoBus;gtfs;;;;;25481;Lai
+TNGOBUS-25514;arret_car;Libatse;Libatse;Libatse;;;58.656952;24.473145;EE;;Q42329911;;GoBus;gtfs;;;;;25514;Libatse
+TNGOBUS-25522;arret_car;Laboratooriumi;Laboratooriumi;Laboratooriumi;;;58.385941;25.594847;EE;;Q15100022;;GoBus;gtfs;;;;;25522;Laboratooriumi
+TNGOBUS-25561;arret_car;Hellamaa;Hellamaa;Hellamaa;;;58.600038;23.319004;EE;;Q634654;;GoBus;gtfs;;;;;25561;Hellamaa
+TNGOBUS-25562;arret_car;Hellamaa;Hellamaa;Hellamaa;;;58.600079;23.318403;EE;;Q634654;;GoBus;gtfs;;;;;25562;Hellamaa
+TNGOBUS-25578;arret_car;Abja-Paluoja;Abja-Paluoja;Abja-Paluoja;;;58.12657;25.357228;EE;;Q31273592;;GoBus;gtfs;;;;;25578;Abja-Paluoja
+TNGOBUS-25592;arret_car;Kroogi;Kroogi;Kroogi;;;59.009914;22.678292;EE;;Q31277892;;GoBus;gtfs;;;;;25592;Kroogi
+TNGOBUS-25593;arret_car;Kroogi;Kroogi;Kroogi;;;59.010117;22.67799;EE;;Q31277892;;GoBus;gtfs;;;;;25593;Kroogi
+TNGOBUS-25595;arret_car;Malvaste tee;Malvaste tee;Malvaste tee;;;59.007574;22.619232;EE;;Q31277892;;GoBus;gtfs;;;;;25595;Malvaste tee
+TNGOBUS-25599;arret_car;Reigi;Reigi;Reigi;;;58.997447;22.52998;EE;;Q31277892;;GoBus;gtfs;;;;;25599;Reigi
+TNGOBUS-25601;arret_car;Teaduspark;Teaduspark;Teaduspark;;;58.355021;26.67914;EE;;Q42307965;;GoBus;gtfs;;;;;25601;Teaduspark
+TNGOBUS-25615;arret_car;Raiste tee;Raiste tee;Raiste tee;;;57.890707;26.850117;EE;;Q44827469;;GoBus;gtfs;;;;;25615;Raiste tee
+TNGOBUS-25634;arret_car;Ingküla;Ingküla;Ingküla;;;59.03001;23.6509;EE;;Q43281154;;GoBus;gtfs;;;;;25634;Ingküla
+TNGOBUS-25636;arret_car;Ingküla;Ingküla;Ingküla;;;59.02989;23.6512;EE;;Q43281154;;GoBus;gtfs;;;;;25636;Ingküla
+TNGOBUS-25648;arret_car;Väänla;Väänla;Väänla;;;58.969281;23.838669;EE;;Q43281154;;GoBus;gtfs;;;;;25648;Väänla
+TNGOBUS-25649;arret_car;Väänla;Väänla;Väänla;;;58.968122;23.83567;EE;;Q43281154;;GoBus;gtfs;;;;;25649;Väänla
+TNGOBUS-25667;arret_car;Kangru;Kangru;Kangru;;;58.55705;24.525844;EE;;Q42329911;;GoBus;gtfs;;;;;25667;Kangru
+TNGOBUS-25759;arret_car;Pihla;Pihla;Pihla;;;58.867795;23.008729;EE;;Q31277892;;GoBus;gtfs;;;;;25759;Pihla
+TNGOBUS-25760;arret_car;Aruküla;Aruküla;Aruküla;;;58.865622;22.979046;EE;;Q31277892;;GoBus;gtfs;;;;;25760;Aruküla
+TNGOBUS-25761;arret_car;Aruküla;Aruküla;Aruküla;;;58.865794;22.978788;EE;;Q31277892;;GoBus;gtfs;;;;;25761;Aruküla
+TNGOBUS-25762;arret_car;Haavamägi;Haavamägi;Haavamägi;;;58.899142;22.931412;EE;;Q31277892;;GoBus;gtfs;;;;;25762;Haavamägi
+TNGOBUS-25763;arret_car;Värssu;Värssu;Värssu;;;58.916976;22.925062;EE;;Q31277892;;GoBus;gtfs;;;;;25763;Värssu
+TNGOBUS-25781;arret_car;Kangru;Kangru;Kangru;;;58.557013;24.526256;EE;;Q42329911;;GoBus;gtfs;;;;;25781;Kangru
+TNGOBUS-25794;arret_car;Hellamaa;Hellamaa;Hellamaa;;;58.931636;22.921615;EE;;Q31277892;;GoBus;gtfs;;;;;25794;Hellamaa
+TNGOBUS-25804;arret_car;Linavabrik;Linavabrik;Linavabrik;;;57.857926;26.974996;EE;;Q23890457;;GoBus;gtfs;;;;;25804;Linavabrik
+TNGOBUS-25805;arret_car;Alaküla;Alaküla;Alaküla;;;57.877343;26.887747;EE;;Q44827469;;GoBus;gtfs;;;;;25805;Alaküla
+TNGOBUS-25841;arret_car;Puhja;Puhja;Puhja;;;58.340576;26.317572;EE;;Q42811297;;GoBus;gtfs;;;;;25841;Puhja
+TNGOBUS-25864;arret_car;Are;Are;Are;;;58.523668;24.559725;EE;;Q44492102;;GoBus;gtfs;;;;;25864;Are
+TNGOBUS-25944;arret_car;Soinaste I;Soinaste I;Soinaste I;;;58.364373;26.699197;EE;;Q42307965;;GoBus;gtfs;;;;;25944;Soinaste I
+TNGOBUS-25956;arret_car;Papiniidu;Papiniidu;Papiniidu;;;58.369358;24.548826;EE;;Q23890603;;GoBus;gtfs;;;;;25956;Papiniidu
+TNGOBUS-25958;arret_car;Pürksi;Pürksi;Pürksi;;;59.00698;23.52173;EE;;Q43281154;;GoBus;gtfs;;;;;25958;Pürksi
+TNGOBUS-25993;arret_car;Side;Side;Side;;;59.341783;26.375789;EE;;Q23890468;;GoBus;gtfs;;;;;25993;Side
+TNGOBUS-25994;arret_car;Side;Side;Side;;;59.341817;26.376397;EE;;Q23890468;;GoBus;gtfs;;;;;25994;Side
+TNGOBUS-26056;arret_car;Liiva;Liiva;Liiva;;;58.181998;26.825157;EE;;Q44625992;;GoBus;gtfs;;;;;26056;Liiva
+TNGOBUS-26062;arret_car;Kuuste;Kuuste;Kuuste;;;58.254448;26.783881;EE;;Q44625992;;GoBus;gtfs;;;;;26062;Kuuste
+TNGOBUS-26224;arret_car;Rootsi;Rootsi;Rootsi;;;58.990775;22.518956;EE;;Q31277892;;GoBus;gtfs;;;;;26224;Rootsi
+TNGOBUS-26225;arret_car;Pihlamägi;Pihlamägi;Pihlamägi;;;58.983745;22.511883;EE;;Q31277892;;GoBus;gtfs;;;;;26225;Pihlamägi
+TNGOBUS-26226;arret_car;Teaduspark;Teaduspark;Teaduspark;;;58.355053;26.67957;EE;;Q42307965;;GoBus;gtfs;;;;;26226;Teaduspark
+TNGOBUS-26229;arret_car;Maarjamõisa haigla;Maarjamõisa haigla;Maarjamõisa haigla;;;58.369367;26.69824;EE;;Q42307965;;GoBus;gtfs;;;;;26229;Maarjamõisa haigla
+TNGOBUS-26237;arret_car;Pauluse;Pauluse;Pauluse;;;58.371076;26.715624;EE;;Q42307965;;GoBus;gtfs;;;;;26237;Pauluse
+TNGOBUS-26255;arret_car;Rakvere bussijaam;Rakvere bussijaam;Rakvere bussijaam;;;59.346528;26.364784;EE;;Q23890468;;GoBus;gtfs;;;;;26255;Rakvere bussijaam
+TNGOBUS-26260;arret_car;Vene;Vene;Vene;;;58.385787;26.726394;EE;;Q42307965;;GoBus;gtfs;;;;;26260;Vene
+TNGOBUS-26264;arret_car;Turvalepa tee;Turvalepa tee;Turvalepa tee;;;58.961978;23.822107;EE;;Q43281154;;GoBus;gtfs;;;;;26264;Turvalepa tee
+TNGOBUS-26278;arret_car;Rakke;Rakke;Rakke;;;58.987897;26.243825;EE;;Q1020183;;GoBus;gtfs;;;;;26278;Rakke
+TNGOBUS-26284;arret_car;Päide;Päide;Päide;;;59.381636;26.32063;EE;;Q44857261;;GoBus;gtfs;;;;;26284;Päide
+TNGOBUS-26366;arret_car;Jõeranna;Jõeranna;Jõeranna;;;58.958067;22.471319;EE;;Q31277892;;GoBus;gtfs;;;;;26366;Jõeranna
+TNGOBUS-26367;arret_car;Paope;Paope;Paope;;;58.948138;22.42629;EE;;Q31277892;;GoBus;gtfs;;;;;26367;Paope
+TNGOBUS-26368;arret_car;Paope;Paope;Paope;;;58.947944;22.425804;EE;;Q31277892;;GoBus;gtfs;;;;;26368;Paope
+TNGOBUS-26369;arret_car;Rooli;Rooli;Rooli;;;58.941417;22.414526;EE;;Q31277892;;GoBus;gtfs;;;;;26369;Rooli
+TNGOBUS-26371;arret_car;Luidja;Luidja;Luidja;;;58.932066;22.391049;EE;;Q31277892;;GoBus;gtfs;;;;;26371;Luidja
+TNGOBUS-26390;arret_car;Ravila;Ravila;Ravila;;;58.369904;26.689802;EE;;Q42307965;;GoBus;gtfs;;;;;26390;Ravila
+TNGOBUS-26396;arret_car;Riia ring;Riia ring;Riia ring;;;58.358723;26.684922;EE;;Q42307965;;GoBus;gtfs;;;;;26396;Riia ring
+TNGOBUS-26405;arret_car;Suuresadama teerist;Suuresadama teerist;Suuresadama teerist;;;58.961294;22.914412;EE;;Q31277892;;GoBus;gtfs;;;;;26405;Suuresadama teerist
+TNGOBUS-26409;arret_car;Särglepa;Särglepa;Särglepa;;;58.964345;22.519082;EE;;Q31277892;;GoBus;gtfs;;;;;26409;Särglepa
+TNGOBUS-26422;arret_car;Hellamaa mägi;Hellamaa mägi;Hellamaa mägi;;;58.939178;22.932648;EE;;Q31277892;;GoBus;gtfs;;;;;26422;Hellamaa mägi
+TNGOBUS-26424;arret_car;Kuri;Kuri;Kuri;;;58.952901;22.926452;EE;;Q31277892;;GoBus;gtfs;;;;;26424;Kuri
+TNGOBUS-26426;arret_car;Nõo tee;Nõo tee;Nõo tee;;;58.287011;26.542979;EE;;Q1020142;;GoBus;gtfs;;;;;26426;Nõo tee
+TNGOBUS-26436;arret_car;Paalimäe;Paalimäe;Paalimäe;;;58.20039;26.705468;EE;;Q44625992;;GoBus;gtfs;;;;;26436;Paalimäe
+TNGOBUS-26460;arret_car;Oisu;Oisu;Oisu;;;58.754692;25.56186;EE;;Q44818587;;GoBus;gtfs;;;;;26460;Oisu
+TNGOBUS-26461;arret_car;Oisu;Oisu;Oisu;;;58.754918;25.56213;EE;;Q44818587;;GoBus;gtfs;;;;;26461;Oisu
+TNGOBUS-26463;arret_car;Reimanni;Reimanni;Reimanni;;;58.705483;25.620854;EE;;Q44818587;;GoBus;gtfs;;;;;26463;Reimanni
+TNGOBUS-26474;arret_car;Karksi-Nuia;Karksi-Nuia;Karksi-Nuia;;;58.104941;25.548338;EE;;Q31273592;;GoBus;gtfs;;;;;26474;Karksi-Nuia
+TNGOBUS-26486;arret_car;Ept;Ept;Ept;;;58.321091;26.717083;EE;;Q44625992;;GoBus;gtfs;;;;;26486;Ept
+TNGOBUS-26514;arret_car;Salvest;Salvest;Salvest;;;58.398523;26.709011;EE;;Q42307965;;GoBus;gtfs;;;;;26514;Salvest
+TNGOBUS-26522;arret_car;Linnamäe;Linnamäe;Linnamäe;;;58.99446;23.70943;EE;;Q43281154;;GoBus;gtfs;;;;;26522;Linnamäe
+TNGOBUS-26523;arret_car;Maarjamõisa haigla;Maarjamõisa haigla;Maarjamõisa haigla;;;58.369982;26.698056;EE;;Q42307965;;GoBus;gtfs;;;;;26523;Maarjamõisa haigla
+TNGOBUS-26562;arret_car;Tapa teerist;Tapa teerist;Tapa teerist;;;59.455;25.94351;EE;;Q1013773;;GoBus;gtfs;;;;;26562;Tapa teerist
+TNGOBUS-26569;arret_car;Viitna;Viitna;Viitna;;;59.456413;26.007707;EE;;Q1013773;;GoBus;gtfs;;;;;26569;Viitna
+TNGOBUS-26642;arret_car;Partsi;Partsi;Partsi;;;58.956035;22.86486;EE;;Q31277892;;GoBus;gtfs;;;;;26642;Partsi
+TNGOBUS-26643;arret_car;Partsi;Partsi;Partsi;;;58.956262;22.864524;EE;;Q31277892;;GoBus;gtfs;;;;;26643;Partsi
+TNGOBUS-26644;arret_car;Palade;Palade;Palade;;;58.96307;22.842407;EE;;Q31277892;;GoBus;gtfs;;;;;26644;Palade
+TNGOBUS-26645;arret_car;Paluküla;Paluküla;Paluküla;;;58.976116;22.816582;EE;;Q31277892;;GoBus;gtfs;;;;;26645;Paluküla
+TNGOBUS-26646;arret_car;Antoni;Antoni;Antoni;;;58.988743;22.790603;EE;;Q31277892;;GoBus;gtfs;;;;;26646;Antoni
+TNGOBUS-26647;arret_car;Antoni;Antoni;Antoni;;;58.989078;22.790108;EE;;Q31277892;;GoBus;gtfs;;;;;26647;Antoni
+TNGOBUS-26648;arret_car;Padu;Padu;Padu;;;58.990626;22.756538;EE;;Q31277892;;GoBus;gtfs;;;;;26648;Padu
+TNGOBUS-26677;arret_car;Vardi;Vardi;Vardi;;;59.062558;24.448923;EE;;Q44848112;;GoBus;gtfs;;;;;26677;Vardi
+TNGOBUS-26762;arret_car;Orgita;Orgita;Orgita;;;58.918656;24.448974;EE;;Q44848112;;GoBus;gtfs;;;;;26762;Orgita
+TNGOBUS-26763;arret_car;Orgita;Orgita;Orgita;;;58.918238;24.447274;EE;;Q44848112;;GoBus;gtfs;;;;;26763;Orgita
+TNGOBUS-26792;arret_car;Karksi;Karksi;Karksi;;;58.118443;25.580382;EE;;Q31273592;;GoBus;gtfs;;;;;26792;Karksi
+TNGOBUS-26793;arret_car;Karksi;Karksi;Karksi;;;58.118911;25.580995;EE;;Q31273592;;GoBus;gtfs;;;;;26793;Karksi
+TNGOBUS-26840;arret_car;Ept;Ept;Ept;;;58.320941;26.717597;EE;;Q44625992;;GoBus;gtfs;;;;;26840;Ept
+TNGOBUS-26892;arret_car;Aaspere;Aaspere;Aaspere;;;59.43751;26.14042;EE;;Q44518517;;GoBus;gtfs;;;;;26892;Aaspere
+TNGOBUS-26905;arret_car;Kungla;Kungla;Kungla;;;58.465851;26.676189;EE;;Q44843864;;GoBus;gtfs;;;;;26905;Kungla
+TNGOBUS-26906;arret_car;Kungla;Kungla;Kungla;;;58.466398;26.677126;EE;;Q44843864;;GoBus;gtfs;;;;;26906;Kungla
+TNGOBUS-26908;arret_car;Lähte;Lähte;Lähte;;;58.493381;26.68355;EE;;Q44843864;;GoBus;gtfs;;;;;26908;Lähte
+TNGOBUS-26909;arret_car;Lähte;Lähte;Lähte;;;58.49435;26.684085;EE;;Q44843864;;GoBus;gtfs;;;;;26909;Lähte
+TNGOBUS-26912;arret_car;Puhtaleiva;Puhtaleiva;Puhtaleiva;;;58.519032;26.658918;EE;;Q44843864;;GoBus;gtfs;;;;;26912;Puhtaleiva
+TNGOBUS-26913;arret_car;Puhtaleiva;Puhtaleiva;Puhtaleiva;;;58.520154;26.657436;EE;;Q44843864;;GoBus;gtfs;;;;;26913;Puhtaleiva
+TNGOBUS-27020;arret_car;Valma teerist;Valma teerist;Valma teerist;;;58.387495;25.933573;EE;;Q15100022;;GoBus;gtfs;;;;;27020;Valma teerist
+TNGOBUS-27021;arret_car;Valma teerist;Valma teerist;Valma teerist;;;58.386886;25.935198;EE;;Q15100022;;GoBus;gtfs;;;;;27021;Valma teerist
+TNGOBUS-27031;arret_car;Viljandi bussijaam;Viljandi bussijaam;Viljandi bussijaam;;;58.369336;25.599137;EE;;Q23890459;;GoBus;gtfs;;;;;27031;Viljandi bussijaam
+TNGOBUS-27096;arret_car;Pihla;Pihla;Pihla;;;58.867676;23.009254;EE;;Q31277892;;GoBus;gtfs;;;;;27096;Pihla
+TNGOBUS-27142;arret_car;Kärdla keskväljak;Kärdla keskväljak;Kärdla keskväljak;;;58.997278;22.746608;EE;;Q31277892;;GoBus;gtfs;;;;;27142;Kärdla keskväljak
+TNGOBUS-27143;arret_car;Aia;Aia;Aia;;;58.993939;22.730544;EE;;Q31277892;;GoBus;gtfs;;;;;27143;Aia
+TNGOBUS-27162;arret_car;Tooma;Tooma;Tooma;;;58.88049;26.294657;EE;;Q44624256;;GoBus;gtfs;;;;;27162;Tooma
+TNGOBUS-27163;arret_car;Tooma;Tooma;Tooma;;;58.879587;26.294893;EE;;Q44624256;;GoBus;gtfs;;;;;27163;Tooma
+TNGOBUS-27214;arret_car;Pärnu-Jaagupi;Pärnu-Jaagupi;Pärnu-Jaagupi;;;58.61128;24.503532;EE;;Q42329911;;GoBus;gtfs;;;;;27214;Pärnu-Jaagupi
+TNGOBUS-27215;arret_car;Heltermaa;Heltermaa;Heltermaa;;;58.865919;23.046956;EE;;Q31277892;;GoBus;gtfs;;;;;27215;Heltermaa
+TNGOBUS-27245;arret_car;Reimanni;Reimanni;Reimanni;;;58.705245;25.620792;EE;;Q44818587;;GoBus;gtfs;;;;;27245;Reimanni
+TNGOBUS-27291;arret_car;Langerma;Langerma;Langerma;;;58.668216;24.454474;EE;;Q42329911;;GoBus;gtfs;;;;;27291;Langerma
+TNGOBUS-27389;arret_car;Kidaste;Kidaste;Kidaste;;;59.002897;22.589179;EE;;Q31277892;;GoBus;gtfs;;;;;27389;Kidaste
+TNGOBUS-27396;arret_car;Kõlli;Kõlli;Kõlli;;;58.5794;24.512136;EE;;Q42329911;;GoBus;gtfs;;;;;27396;Kõlli
+TNGOBUS-27406;arret_car;Tagavere;Tagavere;Tagavere;;;58.518287;22.888614;EE;;Q31273165;;GoBus;gtfs;;;;;27406;Tagavere
+TNGOBUS-27445;arret_car;Värssu;Värssu;Värssu;;;58.9167;22.925363;EE;;Q31277892;;GoBus;gtfs;;;;;27445;Värssu
+TNGOBUS-27492;arret_car;Särevere;Särevere;Särevere;;;58.786389;25.426389;EE;;Q44818587;;GoBus;gtfs;;;;;27492;Särevere
+TNGOBUS-27554;arret_car;Turu;Turu;Turu;;;57.775415;26.040701;EE;;Q42846054;;GoBus;gtfs;;;;;27554;Turu
+TNGOBUS-27564;arret_car;Rooli;Rooli;Rooli;;;58.941363;22.414112;EE;;Q31277892;;GoBus;gtfs;;;;;27564;Rooli
+TNGOBUS-27584;arret_car;Palivere mõis;Palivere mõis;Palivere mõis;;;58.972518;23.863152;EE;;Q43281154;;GoBus;gtfs;;;;;27584;Palivere mõis
+TNGOBUS-27627;arret_car;Puhja;Puhja;Puhja;;;58.340582;26.31875;EE;;Q42811297;;GoBus;gtfs;;;;;27627;Puhja
+TNGOBUS-27652;arret_car;Raja;Raja;Raja;;;57.776147;26.028228;EE;;Q42846054;;GoBus;gtfs;;;;;27652;Raja
+TNGOBUS-27677;arret_car;Eerika;Eerika;Eerika;;;58.366053;26.674094;EE;;Q44625992;;GoBus;gtfs;;;;;27677;Eerika
+TNGOBUS-27678;arret_car;Eerika;Eerika;Eerika;;;58.366171;26.675071;EE;;Q44625992;;GoBus;gtfs;;;;;27678;Eerika
+TNGOBUS-27709;arret_car;Varbola tee;Varbola tee;Varbola tee;;;59.047735;24.444033;EE;;Q44848112;;GoBus;gtfs;;;;;27709;Varbola tee
+TNGOBUS-27711;arret_car;Ruunavere;Ruunavere;Ruunavere;;;59.076934;24.454511;EE;;Q44848112;;GoBus;gtfs;;;;;27711;Ruunavere
+TNGOBUS-27769;arret_car;Lepiku;Lepiku;Lepiku;;;58.632975;26.568763;EE;;Q44624256;;GoBus;gtfs;;;;;27769;Lepiku
+TNGOBUS-27838;arret_car;Libatse;Libatse;Libatse;;;58.65732;24.473113;EE;;Q42329911;;GoBus;gtfs;;;;;27838;Libatse
+TNGOBUS-27841;arret_car;Sulaoja;Sulaoja;Sulaoja;;;58.111615;26.736389;EE;;Q44627721;;GoBus;gtfs;;;;;27841;Sulaoja
+TNGOBUS-27845;arret_car;Uha;Uha;Uha;;;57.933084;26.798161;EE;;Q44627721;;GoBus;gtfs;;;;;27845;Uha
+TNGOBUS-27853;arret_car;Maaritsa;Maaritsa;Maaritsa;;;58.146784;26.699717;EE;;Q44627721;;GoBus;gtfs;;;;;27853;Maaritsa
+TNGOBUS-27878;arret_car;Palivere;Palivere;Palivere;;;58.970362;23.887017;EE;;Q43281154;;GoBus;gtfs;;;;;27878;Palivere
+TNGOBUS-27880;arret_car;Palivere;Palivere;Palivere;;;58.970317;23.886848;EE;;Q43281154;;GoBus;gtfs;;;;;27880;Palivere
+TNGOBUS-27883;arret_car;Luidja;Luidja;Luidja;;;58.931986;22.391668;EE;;Q31277892;;GoBus;gtfs;;;;;27883;Luidja
+TNGOBUS-27886;arret_car;Vahtrepa teerist;Vahtrepa teerist;Vahtrepa teerist;;;58.871539;22.960427;EE;;Q31277892;;GoBus;gtfs;;;;;27886;Vahtrepa teerist
+TNGOBUS-27987;arret_car;Võru bussijaam;Võru bussijaam;Võru bussijaam;;;57.850692;27.003303;EE;;Q23890457;;GoBus;gtfs;;;;;27987;Võru bussijaam
+TNGOBUS-28014;arret_car;Männimäe;Männimäe;Männimäe;;;58.349045;25.58132;EE;;Q23890459;;GoBus;gtfs;;;;;28014;Männimäe
+TNGOBUS-28015;arret_car;Männimäe;Männimäe;Männimäe;;;58.349497;25.581733;EE;;Q23890459;;GoBus;gtfs;;;;;28015;Männimäe
+TNGOBUS-28080;arret_car;Kükita tee;Kükita tee;Kükita tee;;;59.021573;24.450551;EE;;Q44848112;;GoBus;gtfs;;;;;28080;Kükita tee
+TNGOBUS-28107;arret_car;Saikla;Saikla;Saikla;;;58.534891;23.009333;EE;;Q31273165;;GoBus;gtfs;;;;;28107;Saikla
+TNGOBUS-28108;arret_car;Saikla;Saikla;Saikla;;;58.535033;23.009227;EE;;Q31273165;;GoBus;gtfs;;;;;28108;Saikla
+TNGOBUS-28136;arret_car;Räägu;Räägu;Räägu;;;58.98995;23.69825;EE;;Q43281154;;GoBus;gtfs;;;;;28136;Räägu
+TNGOBUS-28236;arret_car;Tõrva;Tõrva;Tõrva;;;58.001994;25.922263;EE;;Q42814725;;GoBus;gtfs;;;;;28236;Tõrva
+TNGOBUS-28237;arret_car;Riiska;Riiska;Riiska;;;57.992865;25.938043;EE;;Q42814725;;GoBus;gtfs;;;;;28237;Riiska
+TNGOBUS-28238;arret_car;Riiska;Riiska;Riiska;;;57.993469;25.937888;EE;;Q42814725;;GoBus;gtfs;;;;;28238;Riiska
+TNGOBUS-28253;arret_car;Hummuli;Hummuli;Hummuli;;;57.905103;26.054077;EE;;Q42814725;;GoBus;gtfs;;;;;28253;Hummuli
+TNGOBUS-28297;arret_car;Hosby;Hosby;Hosby;;;59.03851;23.50949;EE;;Q43281154;;GoBus;gtfs;;;;;28297;Hosby
+TNGOBUS-28298;arret_car;Hosby;Hosby;Hosby;;;59.03831;23.50971;EE;;Q43281154;;GoBus;gtfs;;;;;28298;Hosby
+TNGOBUS-28381;arret_car;Orissaare;Orissaare;Orissaare;;;58.559357;23.082167;EE;;Q31273165;;GoBus;gtfs;;;;;28381;Orissaare
+TNGOBUS-28382;arret_car;Orissaare;Orissaare;Orissaare;;;58.559339;23.081413;EE;;Q31273165;;GoBus;gtfs;;;;;28382;Orissaare
+TNGOBUS-28434;arret_car;Riitsaare;Riitsaare;Riitsaare;;;58.132852;25.115389;EE;;Q44856630;;GoBus;gtfs;;;;;28434;Riitsaare
+TNGOBUS-28450;arret_car;Palivere mõis;Palivere mõis;Palivere mõis;;;58.971955;23.8663;EE;;Q43281154;;GoBus;gtfs;;;;;28450;Palivere mõis
+TNGOBUS-28518;arret_car;Konnaveski;Konnaveski;Konnaveski;;;58.947944;24.467558;EE;;Q44848112;;GoBus;gtfs;;;;;28518;Konnaveski
+TNGOBUS-28519;arret_car;Vene;Vene;Vene;;;58.772153;24.415505;EE;;Q44848112;;GoBus;gtfs;;;;;28519;Vene
+TNGOBUS-28564;arret_car;Väike-Ulila;Väike-Ulila;Väike-Ulila;;;58.347391;26.435669;EE;;Q42811297;;GoBus;gtfs;;;;;28564;Väike-Ulila
+TNGOBUS-28612;arret_car;Ratla;Ratla;Ratla;;;58.477932;22.830076;EE;;Q31273165;;GoBus;gtfs;;;;;28612;Ratla
+TNGOBUS-28614;arret_car;Ratla;Ratla;Ratla;;;58.47801;22.830829;EE;;Q31273165;;GoBus;gtfs;;;;;28614;Ratla
+TNGOBUS-28675;arret_car;Kesklinna kool;Kesklinna kool;Kesklinna kool;;;58.367281;25.60906;EE;;Q23890459;;GoBus;gtfs;;;;;28675;Kesklinna kool
+TNGOBUS-28682;arret_car;Kanaküla;Kanaküla;Kanaküla;;;58.244263;25.136818;EE;;Q44856630;;GoBus;gtfs;;;;;28682;Kanaküla
+TNGOBUS-28687;arret_car;Ranna;Ranna;Ranna;;;58.3593;26.643172;EE;;Q42307965;;GoBus;gtfs;;;;;28687;Ranna
+TNGOBUS-28722;arret_car;Salvest;Salvest;Salvest;;;58.398856;26.708957;EE;;Q42307965;;GoBus;gtfs;;;;;28722;Salvest
+TNGOBUS-28752;arret_car;Valjala (kommertsliin);Valjala (kommertsliin);Valjala (kommertsliin);;;58.409493;22.778761;EE;;Q31273165;;GoBus;gtfs;;;;;28752;Valjala (kommertsliin)
+TNGOBUS-28764;arret_car;Valjala (kommertsliin);Valjala (kommertsliin);Valjala (kommertsliin);;;58.409631;22.77915;EE;;Q31273165;;GoBus;gtfs;;;;;28764;Valjala (kommertsliin)
+TNGOBUS-28784;arret_car;Postijaama;Postijaama;Postijaama;;;58.883698;24.387405;EE;;Q44848112;;GoBus;gtfs;;;;;28784;Postijaama
+TNGOBUS-28850;arret_car;Paluküla;Paluküla;Paluküla;;;58.976006;22.817153;EE;;Q31277892;;GoBus;gtfs;;;;;28850;Paluküla
+TNGOBUS-28931;arret_car;Kodesmaa;Kodesmaa;Kodesmaa;;;58.639831;24.492009;EE;;Q42329911;;GoBus;gtfs;;;;;28931;Kodesmaa
+TNGOBUS-28982;arret_car;Türi keskväljak;Türi keskväljak;Türi keskväljak;;;58.808518;25.428927;EE;;Q44818587;;GoBus;gtfs;;;;;28982;Türi keskväljak
+TNGOBUS-29016;arret_car;Kükita tee;Kükita tee;Kükita tee;;;59.02204;24.449979;EE;;Q44848112;;GoBus;gtfs;;;;;29016;Kükita tee
+TNGOBUS-29130;arret_car;Nelgi;Nelgi;Nelgi;;;58.929623;23.525193;EE;;Q43281004;;GoBus;gtfs;;;;;29130;Nelgi
+TNGOBUS-29140;arret_car;Aulepa;Aulepa;Aulepa;;;59.067834;23.58416;EE;;Q43281154;;GoBus;gtfs;;;;;29140;Aulepa
+TNGOBUS-29171;arret_car;Saunja;Saunja;Saunja;;;58.976749;23.680139;EE;;Q43281154;;GoBus;gtfs;;;;;29171;Saunja
+TNGOBUS-29172;arret_car;Saunja;Saunja;Saunja;;;58.976583;23.67961;EE;;Q43281154;;GoBus;gtfs;;;;;29172;Saunja
+TNGOBUS-29236;arret_car;Kuivastu;Kuivastu;Kuivastu;;;58.572744;23.389012;EE;;Q634654;;GoBus;gtfs;;;;;29236;Kuivastu
+TNGOBUS-29264;arret_car;Oese;Oese;Oese;;;58.751554;24.259187;EE;;Q44848112;;GoBus;gtfs;;;;;29264;Oese
+TNGOBUS-29265;arret_car;Raba;Raba;Raba;;;58.718207;24.340932;EE;;Q44848112;;GoBus;gtfs;;;;;29265;Raba
+TNGOBUS-29296;arret_car;Piiri;Piiri;Piiri;;;58.602345;23.193362;EE;;Q634654;;GoBus;gtfs;;;;;29296;Piiri
+TNGOBUS-29298;arret_car;Piiri;Piiri;Piiri;;;58.602261;23.194258;EE;;Q634654;;GoBus;gtfs;;;;;29298;Piiri
+TNGOBUS-29389;arret_car;Kalmetu kool;Kalmetu kool;Kalmetu kool;;;58.391902;25.833248;EE;;Q15100022;;GoBus;gtfs;;;;;29389;Kalmetu kool
+TNGOBUS-29390;arret_car;Kalmetu kool;Kalmetu kool;Kalmetu kool;;;58.391644;25.834982;EE;;Q15100022;;GoBus;gtfs;;;;;29390;Kalmetu kool
+TNGOBUS-29395;arret_car;Tihemetsa;Tihemetsa;Tihemetsa;;;58.149691;25.043517;EE;;Q44856630;;GoBus;gtfs;;;;;29395;Tihemetsa
+TNGOBUS-29441;arret_car;Tagavere;Tagavere;Tagavere;;;58.518282;22.889267;EE;;Q31273165;;GoBus;gtfs;;;;;29441;Tagavere
+TNGOBUS-29445;arret_car;Vabaduse plats;Vabaduse plats;Vabaduse plats;;;58.363403;25.594888;EE;;Q23890459;;GoBus;gtfs;;;;;29445;Vabaduse plats
+TNGOBUS-29452;arret_car;Paide kutsekool;Paide kutsekool;Paide kutsekool;;;58.89148;25.56926;EE;;Q44792192;;GoBus;gtfs;;;;;29452;Paide kutsekool
+TNGOBUS-29481;arret_car;Räägu;Räägu;Räägu;;;58.99078;23.70001;EE;;Q43281154;;GoBus;gtfs;;;;;29481;Räägu
+TNGOBUS-29508;arret_car;Uhti;Uhti;Uhti;;;58.285806;26.712564;EE;;Q44625992;;GoBus;gtfs;;;;;29508;Uhti
+TNGOBUS-29525;arret_car;Rõhu;Rõhu;Rõhu;;;58.350646;26.526031;EE;;Q42307965;;GoBus;gtfs;;;;;29525;Rõhu
+TNGOBUS-29559;arret_car;Linnamäe;Linnamäe;Linnamäe;;;58.99446;23.71014;EE;;Q43281154;;GoBus;gtfs;;;;;29559;Linnamäe
+TNGOBUS-29560;arret_car;Linnamäe;Linnamäe;Linnamäe;;;58.99451;23.71119;EE;;Q43281154;;GoBus;gtfs;;;;;29560;Linnamäe
+TNGOBUS-29561;arret_car;Linnamäe;Linnamäe;Linnamäe;;;58.99452;23.7114;EE;;Q43281154;;GoBus;gtfs;;;;;29561;Linnamäe
+TNGOBUS-29569;arret_car;Räägu;Räägu;Räägu;;;58.476648;24.527966;EE;;Q44492102;;GoBus;gtfs;;;;;29569;Räägu
+TNGOBUS-29570;arret_car;Are;Are;Are;;;58.524281;24.559286;EE;;Q44492102;;GoBus;gtfs;;;;;29570;Are
+TNGOBUS-29710;arret_car;Mullavere;Mullavere;Mullavere;;;58.594319;26.589474;EE;;Q44624256;;GoBus;gtfs;;;;;29710;Mullavere
+TNGOBUS-29711;arret_car;Mullavere;Mullavere;Mullavere;;;58.595138;26.589858;EE;;Q44624256;;GoBus;gtfs;;;;;29711;Mullavere
+TNGOBUS-29763;arret_car;Pusu;Pusu;Pusu;;;58.092526;26.73626;EE;;Q44627721;;GoBus;gtfs;;;;;29763;Pusu
+TNGOBUS-29767;arret_car;Silgu;Silgu;Silgu;;;58.007005;26.756777;EE;;Q44627721;;GoBus;gtfs;;;;;29767;Silgu
+TNGOBUS-29824;arret_car;Kurista;Kurista;Kurista;;;58.760328;26.334412;EE;;Q44624256;;GoBus;gtfs;;;;;29824;Kurista
+TNGOBUS-29825;arret_car;Kurista;Kurista;Kurista;;;58.761279;26.333974;EE;;Q44624256;;GoBus;gtfs;;;;;29825;Kurista
+TNGOBUS-29926;arret_car;Kalevi;Kalevi;Kalevi;;;58.688532;26.462286;EE;;Q44624256;;GoBus;gtfs;;;;;29926;Kalevi
+TNGOBUS-29927;arret_car;Kalevi;Kalevi;Kalevi;;;58.689421;26.461351;EE;;Q44624256;;GoBus;gtfs;;;;;29927;Kalevi
+TNGOBUS-29958;arret_car;Kärde;Kärde;Kärde;;;58.84898;26.291016;EE;;Q44624256;;GoBus;gtfs;;;;;29958;Kärde
+TNGOBUS-29959;arret_car;Kärde;Kärde;Kärde;;;58.848616;26.291253;EE;;Q44624256;;GoBus;gtfs;;;;;29959;Kärde
+TNGOBUS-30117;arret_car;Assamalla;Assamalla;Assamalla;;;59.225273;26.264662;EE;;Q23890484;;GoBus;gtfs;;;;;30117;Assamalla
+TNGOBUS-30118;arret_car;Assamalla;Assamalla;Assamalla;;;59.224557;26.264973;EE;;Q23890484;;GoBus;gtfs;;;;;30118;Assamalla
+TNGOBUS-30120;arret_car;Ebavere;Ebavere;Ebavere;;;59.10173;26.228977;EE;;Q1020183;;GoBus;gtfs;;;;;30120;Ebavere
+TNGOBUS-30129;arret_car;Haljala tee;Haljala tee;Haljala tee;;;59.422042;26.275739;EE;;Q44518517;;GoBus;gtfs;;;;;30129;Haljala tee
+TNGOBUS-30198;arret_car;Jaakna;Jaakna;Jaakna;;;58.982618;23.982312;EE;;Q43281154;;GoBus;gtfs;;;;;30198;Jaakna
+TNGOBUS-30199;arret_car;Jaakna;Jaakna;Jaakna;;;58.982625;23.979312;EE;;Q43281154;;GoBus;gtfs;;;;;30199;Jaakna
+TNGOBUS-30267;arret_car;Risti;Risti;Risti;;;58.149725;26.940005;EE;;Q44489788;;GoBus;gtfs;;;;;30267;Risti
+TNGOBUS-30276;arret_car;Tabivere;Tabivere;Tabivere;;;58.551974;26.603204;EE;;Q44843864;;GoBus;gtfs;;;;;30276;Tabivere
+TNGOBUS-30277;arret_car;Tabivere;Tabivere;Tabivere;;;58.552766;26.60226;EE;;Q44843864;;GoBus;gtfs;;;;;30277;Tabivere
+TNGOBUS-30422;arret_car;Kassinurme;Kassinurme;Kassinurme;;;58.673324;26.492971;EE;;Q44624256;;GoBus;gtfs;;;;;30422;Kassinurme
+TNGOBUS-30423;arret_car;Kassinurme;Kassinurme;Kassinurme;;;58.672817;26.494126;EE;;Q44624256;;GoBus;gtfs;;;;;30423;Kassinurme
+TNGOBUS-30437;arret_car;Levala;Levala;Levala;;;59.27087;26.284453;EE;;Q44857261;;GoBus;gtfs;;;;;30437;Levala
+TNGOBUS-30441;arret_car;Koonu;Koonu;Koonu;;;59.156332;26.26374;EE;;Q1020183;;GoBus;gtfs;;;;;30441;Koonu
+TNGOBUS-30452;arret_car;Aaspere;Aaspere;Aaspere;;;59.43877;26.14068;EE;;Q44518517;;GoBus;gtfs;;;;;30452;Aaspere
+TNGOBUS-30454;arret_car;Aburi;Aburi;Aburi;;;59.180957;26.266427;EE;;Q1020183;;GoBus;gtfs;;;;;30454;Aburi
+TNGOBUS-30457;arret_car;Aiand;Aiand;Aiand;;;59.361187;26.334805;EE;;Q44857261;;GoBus;gtfs;;;;;30457;Aiand
+TNGOBUS-30458;arret_car;Aiand;Aiand;Aiand;;;59.360262;26.334407;EE;;Q44857261;;GoBus;gtfs;;;;;30458;Aiand
+TNGOBUS-30596;arret_car;Kaarma;Kaarma;Kaarma;;;59.113408;26.241627;EE;;Q1020183;;GoBus;gtfs;;;;;30596;Kaarma
+TNGOBUS-30687;arret_car;Kaera;Kaera;Kaera;;;58.774728;26.3255;EE;;Q44624256;;GoBus;gtfs;;;;;30687;Kaera
+TNGOBUS-30876;arret_car;Sika teerist;Sika teerist;Sika teerist;;;57.980018;27.059853;EE;;Q44489788;;GoBus;gtfs;;;;;30876;Sika teerist
+TNGOBUS-30888;arret_car;Kanepi;Kanepi;Kanepi;;;57.986019;26.758866;EE;;Q44627721;;GoBus;gtfs;;;;;30888;Kanepi
+TNGOBUS-30983;arret_car;Pikkjärve;Pikkjärve;Pikkjärve;;;58.646133;26.546806;EE;;Q44624256;;GoBus;gtfs;;;;;30983;Pikkjärve
+TNGOBUS-30984;arret_car;Pikkjärve;Pikkjärve;Pikkjärve;;;58.647072;26.544789;EE;;Q44624256;;GoBus;gtfs;;;;;30984;Pikkjärve
+TNGOBUS-31086;arret_car;Nava;Nava;Nava;;;58.622888;26.573069;EE;;Q44624256;;GoBus;gtfs;;;;;31086;Nava
+TNGOBUS-31087;arret_car;Nava;Nava;Nava;;;58.621455;26.57329;EE;;Q44624256;;GoBus;gtfs;;;;;31087;Nava
+TNGOBUS-31105;arret_car;Vägeva;Vägeva;Vägeva;;;58.907477;26.278979;EE;;Q44624256;;GoBus;gtfs;;;;;31105;Vägeva
+TNGOBUS-31106;arret_car;Vägeva;Vägeva;Vägeva;;;58.907537;26.279377;EE;;Q44624256;;GoBus;gtfs;;;;;31106;Vägeva
+TNGOBUS-31111;arret_car;Äksi kirik;Äksi kirik;Äksi kirik;;;58.531946;26.634016;EE;;Q44843864;;GoBus;gtfs;;;;;31111;Äksi kirik
+TNGOBUS-31112;arret_car;Äksi kirik;Äksi kirik;Äksi kirik;;;58.532396;26.633298;EE;;Q44843864;;GoBus;gtfs;;;;;31112;Äksi kirik
+TNGOBUS-31241;arret_car;Lihula;Lihula;Lihula;;;58.68914;23.83522;EE;;Q31273628;;GoBus;gtfs;;;;;31241;Lihula
+TNGOBUS-31252;arret_car;Eristvere;Eristvere;Eristvere;;;58.730584;26.382037;EE;;Q44624256;;GoBus;gtfs;;;;;31252;Eristvere
+TNGOBUS-31253;arret_car;Eristvere;Eristvere;Eristvere;;;58.729453;26.38348;EE;;Q44624256;;GoBus;gtfs;;;;;31253;Eristvere
+TNGOBUS-31375;arret_car;Jõgeva;Jõgeva;Jõgeva;;;58.745596;26.400212;EE;;Q44624256;;GoBus;gtfs;;;;;31375;Jõgeva
+TNGOBUS-31378;arret_car;Kaarepere;Kaarepere;Kaarepere;;;58.660513;26.516437;EE;;Q44624256;;GoBus;gtfs;;;;;31378;Kaarepere
+TNGOBUS-31379;arret_car;Kaarepere;Kaarepere;Kaarepere;;;58.66133;26.515117;EE;;Q44624256;;GoBus;gtfs;;;;;31379;Kaarepere
+TNGOBUS-31396;arret_car;Kaera;Kaera;Kaera;;;58.773848;26.32596;EE;;Q44624256;;GoBus;gtfs;;;;;31396;Kaera
+TNGOBUS-31420;arret_car;Mammaste;Mammaste;Mammaste;;;58.071415;27.047329;EE;;Q44489788;;GoBus;gtfs;;;;;31420;Mammaste
+TNGOBUS-31424;arret_car;Taevaskoja tee;Taevaskoja tee;Taevaskoja tee;;;58.09413;27.00749;EE;;Q44489788;;GoBus;gtfs;;;;;31424;Taevaskoja tee
+TNGOBUS-31477;arret_car;Vissi;Vissi;Vissi;;;58.17269;26.691058;EE;;Q44627721;;GoBus;gtfs;;;;;31477;Vissi
+TNGOBUS-31480;arret_car;Saverna;Saverna;Saverna;;;58.067236;26.731579;EE;;Q44627721;;GoBus;gtfs;;;;;31480;Saverna
+TNGOBUS-31499;arret_car;Sutlepa;Sutlepa;Sutlepa;;;59.055488;23.607068;EE;;Q43281154;;GoBus;gtfs;;;;;31499;Sutlepa
+TNGOBUS-31547;arret_car;Paduvere;Paduvere;Paduvere;;;58.799557;26.30798;EE;;Q44624256;;GoBus;gtfs;;;;;31547;Paduvere
+TNGOBUS-31548;arret_car;Paduvere;Paduvere;Paduvere;;;58.798666;26.308111;EE;;Q44624256;;GoBus;gtfs;;;;;31548;Paduvere
+TNGOBUS-31549;arret_car;Painküla;Painküla;Painküla;;;58.714241;26.402472;EE;;Q44624256;;GoBus;gtfs;;;;;31549;Painküla
+TNGOBUS-31550;arret_car;Painküla;Painküla;Painküla;;;58.714263;26.401774;EE;;Q44624256;;GoBus;gtfs;;;;;31550;Painküla
+TNGOBUS-31597;arret_car;Aulepa;Aulepa;Aulepa;;;59.06766;23.58415;EE;;Q43281154;;GoBus;gtfs;;;;;31597;Aulepa
+TNGOBUS-31643;arret_car;Juhani;Juhani;Juhani;;;58.696463;26.435421;EE;;Q44624256;;GoBus;gtfs;;;;;31643;Juhani
+TNGOBUS-31644;arret_car;Juhani;Juhani;Juhani;;;58.697134;26.434105;EE;;Q44624256;;GoBus;gtfs;;;;;31644;Juhani
+TNGOBUS-31658;arret_car;Vaimastvere;Vaimastvere;Vaimastvere;;;58.814427;26.286091;EE;;Q44624256;;GoBus;gtfs;;;;;31658;Vaimastvere
+TNGOBUS-31659;arret_car;Vaimastvere;Vaimastvere;Vaimastvere;;;58.815456;26.286115;EE;;Q44624256;;GoBus;gtfs;;;;;31659;Vaimastvere
+TNGOBUS-31741;arret_car;Kõlli;Kõlli;Kõlli;;;58.578546;24.512467;EE;;Q42329911;;GoBus;gtfs;;;;;31741;Kõlli
+TNGOBUS-31896;arret_car;Lihula;Lihula;Lihula;;;58.688749;23.835221;EE;;Q31273628;;GoBus;gtfs;;;;;31896;Lihula
+TNGOBUS-31960;arret_car;Uuemõisa;Uuemõisa;Uuemõisa;;;58.940078;23.579673;EE;;Q43281004;;GoBus;gtfs;;;;;31960;Uuemõisa
+TNGOBUS-31961;arret_car;Virtsu sadam;Virtsu sadam;Virtsu sadam;;;58.57287;23.51194;EE;;Q31273628;;GoBus;gtfs;;;;;31961;Virtsu sadam
+TNGOBUS-31969;arret_car;Kõmsi;Kõmsi;Kõmsi;;;58.621635;23.634035;EE;;Q31273628;;GoBus;gtfs;;;;;31969;Kõmsi
+TNGOBUS-31970;arret_car;Kõmsi;Kõmsi;Kõmsi;;;58.621905;23.635694;EE;;Q31273628;;GoBus;gtfs;;;;;31970;Kõmsi
+TNGOBUS-31986;arret_car;Niine;Niine;Niine;;;58.93928;23.544825;EE;;Q43281004;;GoBus;gtfs;;;;;31986;Niine
+TNGOBUS-32137;arret_car;Virtsu sadam;Virtsu sadam;Virtsu sadam;;;58.574389;23.509112;EE;;Q31273628;;GoBus;gtfs;;;;;32137;Virtsu sadam
+TNGOBUS-32146;arret_car;Tamme;Tamme;Tamme;;;58.938001;23.55285;EE;;Q43281004;;GoBus;gtfs;;;;;32146;Tamme
+TNGOBUS-32161;arret_car;Kisuvere;Kisuvere;Kisuvere;;;59.416889;26.28702;EE;;Q44518517;;GoBus;gtfs;;;;;32161;Kisuvere
+TNGOBUS-32172;arret_car;Koonu;Koonu;Koonu;;;59.15561;26.263515;EE;;Q1020183;;GoBus;gtfs;;;;;32172;Koonu
+TNGOBUS-32206;arret_car;Vahtra rist;Vahtra rist;Vahtra rist;;;58.93763;23.558208;EE;;Q43281004;;GoBus;gtfs;;;;;32206;Vahtra rist
+TNGOBUS-32211;arret_car;Uuemõisa;Uuemõisa;Uuemõisa;;;58.93943;23.577153;EE;;Q43281004;;GoBus;gtfs;;;;;32211;Uuemõisa
+TNGOBUS-32263;arret_car;Levala;Levala;Levala;;;59.271128;26.284643;EE;;Q44857261;;GoBus;gtfs;;;;;32263;Levala
+TNGOBUS-32266;arret_car;Liiguste;Liiguste;Liiguste;;;59.44538;26.089633;EE;;Q44518517;;GoBus;gtfs;;;;;32266;Liiguste
+TNGOBUS-32267;arret_car;Liiguste;Liiguste;Liiguste;;;59.447099;26.085094;EE;;Q44518517;;GoBus;gtfs;;;;;32267;Liiguste
+TNGOBUS-32268;arret_car;Palermo;Palermo;Palermo;;;59.329253;26.363713;EE;;Q23890468;;GoBus;gtfs;;;;;32268;Palermo
+TNGOBUS-32325;arret_car;Tabani;Tabani;Tabani;;;59.295525;26.312253;EE;;Q44857261;;GoBus;gtfs;;;;;32325;Tabani
+TNGOBUS-32335;arret_car;Teater;Teater;Teater;;;59.349968;26.346837;EE;;Q23890468;;GoBus;gtfs;;;;;32335;Teater
+TNGOBUS-32344;arret_car;Turba;Turba;Turba;;;59.45698;25.862604;EE;;Q1013773;;GoBus;gtfs;;;;;32344;Turba
+TNGOBUS-32345;arret_car;Turba;Turba;Turba;;;59.456478;25.865065;EE;;Q1013773;;GoBus;gtfs;;;;;32345;Turba
+TNGOBUS-32347;arret_car;Tõrremäe;Tõrremäe;Tõrremäe;;;59.369145;26.335803;EE;;Q44857261;;GoBus;gtfs;;;;;32347;Tõrremäe
+TNGOBUS-32360;arret_car;Läsna;Läsna;Läsna;;;59.454711;25.914714;EE;;Q1013773;;GoBus;gtfs;;;;;32360;Läsna
+TNGOBUS-32554;arret_car;Pahnimäe;Pahnimäe;Pahnimäe;;;59.396079;26.308933;EE;;Q44857261;;GoBus;gtfs;;;;;32554;Pahnimäe
+TNGOBUS-32555;arret_car;Pahnimäe;Pahnimäe;Pahnimäe;;;59.393721;26.31032;EE;;Q44857261;;GoBus;gtfs;;;;;32555;Pahnimäe
+TNGOBUS-32620;arret_car;Väike-Maarja;Väike-Maarja;Väike-Maarja;;;59.129729;26.255294;EE;;Q1020183;;GoBus;gtfs;;;;;32620;Väike-Maarja
+TNGOBUS-32631;arret_car;Päide;Päide;Päide;;;59.381256;26.320812;EE;;Q44857261;;GoBus;gtfs;;;;;32631;Päide
+TNGOBUS-32649;arret_car;Rõmeda;Rõmeda;Rõmeda;;;59.450366;26.046298;EE;;Q1013773;;GoBus;gtfs;;;;;32649;Rõmeda
+TNGOBUS-32650;arret_car;Rõmeda;Rõmeda;Rõmeda;;;59.45057;26.045321;EE;;Q1013773;;GoBus;gtfs;;;;;32650;Rõmeda
+TNGOBUS-32682;arret_car;Teater;Teater;Teater;;;59.350127;26.34683;EE;;Q23890468;;GoBus;gtfs;;;;;32682;Teater
+TNGOBUS-32910;arret_car;Uku;Uku;Uku;;;58.740108;26.372323;EE;;Q44624256;;GoBus;gtfs;;;;;32910;Uku
+TNGOBUS-32911;arret_car;Uku;Uku;Uku;;;58.74038;26.375087;EE;;Q44624256;;GoBus;gtfs;;;;;32911;Uku
+TNGOBUS-32989;arret_car;Valga bussijaam;Valga bussijaam;Valga bussijaam;;;57.774799;26.052041;EE;;Q42846054;;GoBus;gtfs;;;;;32989;Valga bussijaam
+TNGOBUS-33023;arret_car;Tiduvere;Tiduvere;Tiduvere;;;58.785924;24.270774;EE;;Q44848112;;GoBus;gtfs;;;;;33023;Tiduvere
+TNGOBUS-33024;arret_car;Tiduvere;Tiduvere;Tiduvere;;;58.785809;24.270222;EE;;Q44848112;;GoBus;gtfs;;;;;33024;Tiduvere
+TNGOBUS-33183;arret_car;Tallinna bussijaam;Tallinna bussijaam;Tallinna bussijaam;;;59.427119;24.773742;EE;;Q1770;;GoBus;gtfs;;;;;33183;Tallinna bussijaam
+TNGOBUS-33385;arret_car;Tartu bussijaam;Tartu bussijaam;Tartu bussijaam;;;58.377955;26.732142;EE;;Q42307965;;GoBus;gtfs;;;;;33385;Tartu bussijaam
+TNGOBUS-4033;arret_car;Priisle;Priisle;Priisle;;;59.446564;24.896563;EE;;Q1770;;GoBus;gtfs;;;;;4033;Priisle
+TNGOBUS-4852;arret_car;Riiaküla;Riiaküla;Riiaküla;;;59.028444;24.152616;EE;;Q43281154;;GoBus;gtfs;;;;;4852;Riiaküla
+TNGOBUS-4853;arret_car;Riiaküla;Riiaküla;Riiaküla;;;59.028542;24.153052;EE;;Q43281154;;GoBus;gtfs;;;;;4853;Riiaküla
+TNGOBUS-4854;arret_car;Rehemäe;Rehemäe;Rehemäe;;;59.000363;24.107409;EE;;Q43281154;;GoBus;gtfs;;;;;4854;Rehemäe
+TNGOBUS-4855;arret_car;Rehemäe;Rehemäe;Rehemäe;;;59.000353;24.107914;EE;;Q43281154;;GoBus;gtfs;;;;;4855;Rehemäe
+TNGOBUS-4858;arret_car;Ellamaa;Ellamaa;Ellamaa;;;59.047503;24.174184;EE;;Q44822024;;GoBus;gtfs;;;;;4858;Ellamaa
+TNGOBUS-4859;arret_car;Ellamaa;Ellamaa;Ellamaa;;;59.047583;24.17448;EE;;Q44822024;;GoBus;gtfs;;;;;4859;Ellamaa
+TNGOBUS-4866;arret_car;Kivitammi;Kivitammi;Kivitammi;;;59.10018;24.252243;EE;;Q44822024;;GoBus;gtfs;;;;;4866;Kivitammi
+TNGOBUS-4867;arret_car;Kivitammi;Kivitammi;Kivitammi;;;59.09957;24.252204;EE;;Q44822024;;GoBus;gtfs;;;;;4867;Kivitammi
+TNGOBUS-4868;arret_car;Riisipere mõis;Riisipere mõis;Riisipere mõis;;;59.118954;24.281643;EE;;Q44822024;;GoBus;gtfs;;;;;4868;Riisipere mõis
+TNGOBUS-4869;arret_car;Riisipere mõis;Riisipere mõis;Riisipere mõis;;;59.118715;24.280506;EE;;Q44822024;;GoBus;gtfs;;;;;4869;Riisipere mõis
+TNGOBUS-4870;arret_car;Riisipere;Riisipere;Riisipere;;;59.123044;24.303521;EE;;Q44822024;;GoBus;gtfs;;;;;4870;Riisipere
+TNGOBUS-4871;arret_car;Riisipere;Riisipere;Riisipere;;;59.12307;24.30401;EE;;Q44822024;;GoBus;gtfs;;;;;4871;Riisipere
+TNGOBUS-4884;arret_car;Hürjapea;Hürjapea;Hürjapea;;;59.139641;24.330187;EE;;Q44822024;;GoBus;gtfs;;;;;4884;Hürjapea
+TNGOBUS-4885;arret_car;Hürjapea;Hürjapea;Hürjapea;;;59.139408;24.329853;EE;;Q44822024;;GoBus;gtfs;;;;;4885;Hürjapea
+TNGOBUS-4903;arret_car;Metsanurga;Metsanurga;Metsanurga;;;59.181457;24.501045;EE;;Q44822024;;GoBus;gtfs;;;;;4903;Metsanurga
+TNGOBUS-4904;arret_car;Metsanurga;Metsanurga;Metsanurga;;;59.182634;24.501143;EE;;Q44822024;;GoBus;gtfs;;;;;4904;Metsanurga
+TNGOBUS-4905;arret_car;Suurenõmme;Suurenõmme;Suurenõmme;;;59.19817;24.49825;EE;;Q44822024;;GoBus;gtfs;;;;;4905;Suurenõmme
+TNGOBUS-4906;arret_car;Suurenõmme;Suurenõmme;Suurenõmme;;;59.20024;24.49818;EE;;Q44822024;;GoBus;gtfs;;;;;4906;Suurenõmme
+TNGOBUS-4915;arret_car;Rallipargi;Rallipargi;Rallipargi;;;59.176676;24.36274;EE;;Q44822024;;GoBus;gtfs;;;;;4915;Rallipargi
+TNGOBUS-4916;arret_car;Rallipargi;Rallipargi;Rallipargi;;;59.177286;24.366087;EE;;Q44822024;;GoBus;gtfs;;;;;4916;Rallipargi
+TNGOBUS-4929;arret_car;Laitse tee;Laitse tee;Laitse tee;;;59.19411;24.39913;EE;;Q44822024;;GoBus;gtfs;;;;;4929;Laitse tee
+TNGOBUS-4930;arret_car;Laitse tee;Laitse tee;Laitse tee;;;59.19353;24.39767;EE;;Q44822024;;GoBus;gtfs;;;;;4930;Laitse tee
+TNGOBUS-4933;arret_car;Ruila tee;Ruila tee;Ruila tee;;;59.197798;24.411438;EE;;Q44822024;;GoBus;gtfs;;;;;4933;Ruila tee
+TNGOBUS-4934;arret_car;Ruila tee;Ruila tee;Ruila tee;;;59.197919;24.413031;EE;;Q44822024;;GoBus;gtfs;;;;;4934;Ruila tee
+TNGOBUS-4935;arret_car;Allikmäe;Allikmäe;Allikmäe;;;59.218571;24.436586;EE;;Q44822024;;GoBus;gtfs;;;;;4935;Allikmäe
+TNGOBUS-4936;arret_car;Allikmäe;Allikmäe;Allikmäe;;;59.218812;24.437009;EE;;Q44822024;;GoBus;gtfs;;;;;4936;Allikmäe
+TNGOBUS-4937;arret_car;Esku;Esku;Esku;;;59.22515;24.49365;EE;;Q44822024;;GoBus;gtfs;;;;;4937;Esku
+TNGOBUS-4938;arret_car;Esku;Esku;Esku;;;59.22628;24.49375;EE;;Q44822024;;GoBus;gtfs;;;;;4938;Esku
+TNGOBUS-4945;arret_car;Jõgisoo;Jõgisoo;Jõgisoo;;;59.267254;24.515379;EE;;Q44822024;;GoBus;gtfs;;;;;4945;Jõgisoo
+TNGOBUS-4946;arret_car;Jõgisoo;Jõgisoo;Jõgisoo;;;59.268468;24.517273;EE;;Q44822024;;GoBus;gtfs;;;;;4946;Jõgisoo
+TNGOBUS-4947;arret_car;Uku tee;Uku tee;Uku tee;;;59.276924;24.524048;EE;;Q44822024;;GoBus;gtfs;;;;;4947;Uku tee
+TNGOBUS-4948;arret_car;Uku tee;Uku tee;Uku tee;;;59.278261;24.526384;EE;;Q44822024;;GoBus;gtfs;;;;;4948;Uku tee
+TNGOBUS-4949;arret_car;Laiavainu;Laiavainu;Laiavainu;;;59.285374;24.534582;EE;;Q44822024;;GoBus;gtfs;;;;;4949;Laiavainu
+TNGOBUS-4950;arret_car;Laiavainu;Laiavainu;Laiavainu;;;59.285505;24.535461;EE;;Q44822024;;GoBus;gtfs;;;;;4950;Laiavainu
+TNGOBUS-4962;arret_car;Kanama;Kanama;Kanama;;;59.309956;24.570027;EE;;Q44822024;;GoBus;gtfs;;;;;4962;Kanama
+TNGOBUS-4963;arret_car;Kanama;Kanama;Kanama;;;59.308605;24.568969;EE;;Q44822024;;GoBus;gtfs;;;;;4963;Kanama
+TNGOBUS-5359;arret_car;Ületee;Ületee;Ületee;;;59.450984;25.050949;EE;;Q993036;;GoBus;gtfs;;;;;5359;Ületee
+TNGOBUS-5360;arret_car;Ületee;Ületee;Ületee;;;59.451364;25.04948;EE;;Q993036;;GoBus;gtfs;;;;;5360;Ületee
+TNGOBUS-5367;arret_car;Jõelähtme;Jõelähtme;Jõelähtme;;;59.439526;25.139854;EE;;Q993036;;GoBus;gtfs;;;;;5367;Jõelähtme
+TNGOBUS-5368;arret_car;Jõelähtme;Jõelähtme;Jõelähtme;;;59.439827;25.140322;EE;;Q993036;;GoBus;gtfs;;;;;5368;Jõelähtme
+TNGOBUS-5372;arret_car;Jägala jõgi;Jägala jõgi;Jägala jõgi;;;59.434895;25.196343;EE;;Q993036;;GoBus;gtfs;;;;;5372;Jägala jõgi
+TNGOBUS-5379;arret_car;Ruu mõis;Ruu mõis;Ruu mõis;;;59.436192;25.218419;EE;;Q993036;;GoBus;gtfs;;;;;5379;Ruu mõis
+TNGOBUS-5381;arret_car;Kodasoo;Kodasoo;Kodasoo;;;59.439342;25.273543;EE;;Q990542;;GoBus;gtfs;;;;;5381;Kodasoo
+TNGOBUS-5383;arret_car;Kivisilla;Kivisilla;Kivisilla;;;59.441373;25.309967;EE;;Q990542;;GoBus;gtfs;;;;;5383;Kivisilla
+TNGOBUS-5385;arret_car;Valkla tee;Valkla tee;Valkla tee;;;59.444018;25.357333;EE;;Q990542;;GoBus;gtfs;;;;;5385;Valkla tee
+TNGOBUS-5388;arret_car;Kiiu viadukt;Kiiu viadukt;Kiiu viadukt;;;59.445961;25.377685;EE;;Q990542;;GoBus;gtfs;;;;;5388;Kiiu viadukt
+TNGOBUS-5389;arret_car;Kupu;Kupu;Kupu;;;59.452252;25.477377;EE;;Q990542;;GoBus;gtfs;;;;;5389;Kupu
+TNGOBUS-5393;arret_car;Kahala;Kahala;Kahala;;;59.458096;25.55319;EE;;Q990542;;GoBus;gtfs;;;;;5393;Kahala
+TNGOBUS-5394;arret_car;Kahala;Kahala;Kahala;;;59.458377;25.552179;EE;;Q990542;;GoBus;gtfs;;;;;5394;Kahala
+TNGOBUS-5395;arret_car;Kolga tee;Kolga tee;Kolga tee;;;59.46035;25.59174;EE;;Q990542;;GoBus;gtfs;;;;;5395;Kolga tee
+TNGOBUS-5427;arret_car;Kuusalu tee;Kuusalu tee;Kuusalu tee;;;59.450052;25.431083;EE;;Q990542;;GoBus;gtfs;;;;;5427;Kuusalu tee
+TNGOBUS-5430;arret_car;Kuusalu tee;Kuusalu tee;Kuusalu tee;;;59.447473;25.432069;EE;;Q990542;;GoBus;gtfs;;;;;5430;Kuusalu tee
+TNGOBUS-5502;arret_car;Kõnnu;Kõnnu;Kõnnu;;;59.463809;25.702006;EE;;Q990542;;GoBus;gtfs;;;;;5502;Kõnnu
+TNGOBUS-5503;arret_car;Kõnnu;Kõnnu;Kõnnu;;;59.463534;25.706232;EE;;Q990542;;GoBus;gtfs;;;;;5503;Kõnnu
+TNGOBUS-6591001;arret_car;Põlva bussijaam;Põlva bussijaam;Põlva bussijaam;;;58.05204;27.04344;EE;;Q44489788;;GoBus;gtfs;;;;;6591001;Põlva bussijaam
+TNGOBUS-740089611;arret_car;KURESSAARE;KURESSAARE;KURESSAARE;;;58.25495;22.49405;EE;;Q31273165;;GoBus;gtfs;;;;;740089611;KURESSAARE
+TNGOBUS-80261;arret_car;Pärnu bussijaam;Pärnu bussijaam;Pärnu bussijaam;;;58.38567;24.504986;EE;;Q23890603;;GoBus;gtfs;;;;;80261;Pärnu bussijaam
+TNGOBUS-80622;arret_car;Kärdla bussijaam;Kärdla bussijaam;Kärdla bussijaam;;;59.001609;22.746913;EE;;Q31277892;;GoBus;gtfs;;;;;80622;Kärdla bussijaam
+TNGOBUS-80627;arret_car;Lauka;Lauka;Lauka;;;58.96254;22.522;EE;;Q31277892;;GoBus;gtfs;;;;;80627;Lauka
+TNGOBUS-80628;arret_car;Särglepa;Särglepa;Särglepa;;;58.964594;22.518133;EE;;Q31277892;;GoBus;gtfs;;;;;80628;Särglepa
+TNGOBUS-80636;arret_car;Kõrgessaare;Kõrgessaare;Kõrgessaare;;;58.975159;22.492435;EE;;Q31277892;;GoBus;gtfs;;;;;80636;Kõrgessaare
+TNGOBUS-80963;arret_car;Tõrremäe;Tõrremäe;Tõrremäe;;;59.371066;26.334776;EE;;Q44857261;;GoBus;gtfs;;;;;80963;Tõrremäe
+TNGOBUS-87500;arret_car;Kõrgessaare;Kõrgessaare;Kõrgessaare;;;58.97512;22.492157;EE;;Q31277892;;GoBus;gtfs;;;;;87500;Kõrgessaare
+TNGOBUS-87593;arret_car;Viskoosa;Viskoosa;Viskoosa;;;58.982069;22.470106;EE;;Q31277892;;GoBus;gtfs;;;;;87593;Viskoosa
+TNGOBUS-91396;arret_car;Katariina;Katariina;Katariina;;;57.847758;26.995195;EE;;Q23890457;;GoBus;gtfs;;;;;91396;Katariina
+TNGOBUS-9172;arret_car;Turba;Turba;Turba;;;59.082414;24.233032;EE;;Q44822024;;GoBus;gtfs;;;;;9172;Turba
+TNGOBUS-9173;arret_car;Turba;Turba;Turba;;;59.082334;24.232631;EE;;Q44822024;;GoBus;gtfs;;;;;9173;Turba
+TNGOBUS-91986;arret_car;Aburi;Aburi;Aburi;;;59.181721;26.266521;EE;;Q1020183;;GoBus;gtfs;;;;;91986;Aburi
+TNGOBUS-91990;arret_car;Tabani;Tabani;Tabani;;;59.294862;26.31139;EE;;Q44857261;;GoBus;gtfs;;;;;91990;Tabani
+TNGOBUS-91993;arret_car;Kaarma;Kaarma;Kaarma;;;59.113379;26.241125;EE;;Q1020183;;GoBus;gtfs;;;;;91993;Kaarma
+TNGOBUS-91994;arret_car;Ebavere;Ebavere;Ebavere;;;59.100875;26.227788;EE;;Q1020183;;GoBus;gtfs;;;;;91994;Ebavere
+TNGOBUS-9287;arret_car;Käbiküla;Käbiküla;Käbiküla;;;59.09748;24.46785;EE;;Q44848112;;GoBus;gtfs;;;;;9287;Käbiküla
+TNGOBUS-9288;arret_car;Käbiküla;Käbiküla;Käbiküla;;;59.097779;24.46828;EE;;Q44848112;;GoBus;gtfs;;;;;9288;Käbiküla
+TNGOBUS-93367;arret_car;Tapa teerist;Tapa teerist;Tapa teerist;;;59.453576;25.944699;EE;;Q1013773;;GoBus;gtfs;;;;;93367;Tapa teerist
+TNGOBUS-952;arret_car;Vana-Pääsküla;Vana-Pääsküla;Vana-Pääsküla;;;59.356081;24.631162;EE;;Q1770;;GoBus;gtfs;;;;;952;Vana-Pääsküla
+TNGOBUS-9562;arret_car;Viru raba;Viru raba;Viru raba;;;59.462161;25.640076;EE;;Q990542;;GoBus;gtfs;;;;;9562;Viru raba
+TNGOBUS-9563;arret_car;Viru raba;Viru raba;Viru raba;;;59.46254;25.63829;EE;;Q990542;;GoBus;gtfs;;;;;9563;Viru raba
+TNGOBUS-9686;arret_car;Harutee;Harutee;Harutee;;;59.243336;24.490452;EE;;Q44822024;;GoBus;gtfs;;;;;9686;Harutee
+TNGOBUS-9693;arret_car;Kiiu viadukt;Kiiu viadukt;Kiiu viadukt;;;59.444173;25.376114;EE;;Q990542;;GoBus;gtfs;;;;;9693;Kiiu viadukt
+TNGOBUS-9752;arret_car;Harutee;Harutee;Harutee;;;59.242888;24.495194;EE;;Q44822024;;GoBus;gtfs;;;;;9752;Harutee

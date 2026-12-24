@@ -1,0 +1,3 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNLAESOEFAERGEN-000813100609;port;Frederikshavn (port);Frederikshavn (ferry terminal);Frederikshavn (port);;;57.436981;10.538836;DK;Europe/Copenhagen;Q502168;;FERRY;gtfs;;;;;000813100609;Frederikshavn (port)
+TNLAESOEFAERGEN-000825200101;port;Læsø (Vesterø Havn);Læsø (Vesterø Havn);Læsø (Vesterø Havn);;;57.296527;10.922229;DK;Europe/Copenhagen;Q498457;;FERRY;gtfs;;;;;000825200101;Læsø (Vesterø Havn)

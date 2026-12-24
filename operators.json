@@ -136,6 +136,16 @@
     ]
   },
   {
+    "id": "IRYO",
+    "name": "Iryo (Espagne)",
+    "enabled": false,
+    "gtfs_url": "https://deryclem.github.io/iryo-gtfs/gtfs-iryo.zip",
+    "transport_types": [
+      "Iryo"
+    ],
+    "note": "DÉSACTIVÉ le 2026-12-23 sur décision du propriétaire du site (source tenue par un concurrent) : attendre un GTFS d'Iryo ou une autre source. Source NON OFFICIELLE : GTFS de Clément Desouche (@deryclem, contact getpanto.app) construit depuis le site public iryo.eu. Compilation sous CC BY 4.0 : le créditer (site : page des sources) ; la licence ne couvre pas les horaires d'Iryo eux-mêmes. Absent du NAP espagnol. À couper : enabled false puis reconstruire le réseau. stop_id = code Renfe à 5 chiffres. Référentiel : python referentiel/build_tout.py iryo."
+  },
+  {
     "id": "SWISS",
     "name": "SBB/CFF/FFS (Switzerland)",
     "enabled": true,
@@ -276,23 +286,23 @@
       "Srbija Voz InterCity",
       "Srbija Voz InterRegio"
     ],
-    "note": "Source NON OFFICIELLE, à ne pas activer sans l'accord de Srbija Voz : GTFS généré chaque jour depuis le site des horaires w3.srbvoz.rs par le projet bénévole gitlab.com/vekejsn/gtfs-generators. Agence Srbija Voz seule ; stop_id = UIC 72xxxxx. Référentiel : python referentiel/build_tout.py srbijavoz."
+    "note": "Resté désactivé le 2026-12-22 : le flux « srbijavoz merged » ne contient plus aucun train Srbija Voz (MÁV seule) et l'autre paquet du projet est arrêté depuis le 15/12/2025. À réactiver quand la source revient. Source NON OFFICIELLE : GTFS généré chaque jour depuis le site des horaires w3.srbvoz.rs par le projet bénévole gitlab.com/vekejsn/gtfs-generators. Agence Srbija Voz seule ; stop_id = UIC 72xxxxx. Référentiel : python referentiel/build_tout.py srbijavoz."
   },
   {
     "id": "ZPCG",
     "name": "ŽPCG (Monténégro)",
-    "enabled": false,
+    "enabled": true,
     "gtfs_path": "./BALKANS/me_gtfs.zip",
     "script_path": "./BALKANS/ingest_balkans_gtfs.py",
     "transport_types": [
       "ŽPCG"
     ],
-    "note": "Source NON OFFICIELLE, à ne pas activer sans l'accord de ŽPCG : GTFS de jbb.ghsq.de. Tous les trains, dont Bar - Belgrade (aussi chez Srbija Voz, dédoublonné par numéro). Référentiel : python referentiel/build_tout.py zpcg."
+    "note": "Activé le 2026-12-22 sur décision du propriétaire du site, sans accord écrit de la compagnie. Source NON OFFICIELLE : GTFS de jbb.ghsq.de. Tous les trains, dont Bar - Belgrade (aussi chez Srbija Voz, dédoublonné par numéro). Référentiel : python referentiel/build_tout.py zpcg."
   },
   {
     "id": "BDZ",
     "name": "BDŽ (Bulgarie)",
-    "enabled": false,
+    "enabled": true,
     "gtfs_path": "./BALKANS/bg_gtfs.zip",
     "script_path": "./BALKANS/ingest_balkans_gtfs.py",
     "transport_types": [
@@ -301,30 +311,48 @@
       "BDŽ International",
       "CFR Călători"
     ],
-    "note": "Source NON OFFICIELLE, à ne pas activer sans l'accord de BDŽ : GTFS de jbb.ghsq.de (BDŽ ne publie que razpisanie.bdz.bg et Google Maps). Sans la banlieue (KPV). Contient les trains CFR Călători Bucarest - Roussé, type « CFR Călători ». stop_id = UIC (52xxxxx, 53xxxxx en Roumanie). Référentiel : python referentiel/build_tout.py bdz."
+    "note": "Activé le 2026-12-22 sur décision du propriétaire du site, sans accord écrit de la compagnie. Source NON OFFICIELLE : GTFS de jbb.ghsq.de (BDŽ ne publie que razpisanie.bdz.bg et Google Maps). Sans la banlieue (KPV). Trains CFR Călători Bucarest - Roussé écartés : publiés par le flux CFR. stop_id = UIC (52xxxxx, 53xxxxx en Roumanie). Référentiel : python referentiel/build_tout.py bdz."
   },
   {
     "id": "MZT",
     "name": "MŽT (Macédoine du Nord)",
-    "enabled": false,
+    "enabled": true,
     "gtfs_path": "./NORTH_MACEDONIA/mk_gtfs.zip",
     "script_path": "./NORTH_MACEDONIA/ingest_mk_gtfs.py",
     "transport_types": [
       "MŽT"
     ],
-    "note": "GTFS d'un particulier (github.com/deryclem/gtfs-north-macedonia, CC0) construit à partir des extraits d'horaire officiels du gestionnaire MŽI ; MŽT ne le publie pas elle-même : à activer seulement si cette source est jugée acceptable. Référentiel : python referentiel/build_tout.py mzt."
+    "note": "Activé le 2026-12-22 sur décision du propriétaire du site, sans accord écrit de la compagnie. GTFS d'un particulier (github.com/deryclem/gtfs-north-macedonia, CC0) construit à partir des extraits d'horaire officiels du gestionnaire MŽI ; MŽT ne le publie pas elle-même. Référentiel : python referentiel/build_tout.py mzt."
+  },
+  {
+    "id": "CFR",
+    "name": "CFR Călători (Roumanie)",
+    "enabled": true,
+    "gtfs_path": "./ROMANIA/ro_gtfs.zip",
+    "script_path": "./ROMANIA/ingest_ro_xml.py",
+    "gtfs_url": "https://data.gov.ro/organization/sc-informatica-feroviara-sa",
+    "transport_types": [
+      "CFR Călători InterCity",
+      "CFR Călători InterRegio",
+      "CFR Călători InterRegio Noapte",
+      "CFR Călători Regio",
+      "CFR Călători Regio Expres",
+      "CFR Călători Regio Metropolitan",
+      "CFR Călători Bus"
+    ],
+    "note": "Horaires officiels XML d'Informatica Feroviară (data.gov.ro, licence OGL-ROU-1.0 ; CC BY 4.0 pour Ferotrafic), convertis en GTFS : les 7 compagnies roumaines. Les compagnies privées (Regio Călători, Transferoviar, InterRegional, Softrans, Astra, Ferotrafic) ont leur opérateur (RO_AGENCY_OPERATOR). UIC = 53 + code CFR. Positions : ROMANIA/gares.csv (OpenStreetMap ODbL, sinon vasile/data.gov.ro-gtfs-exporter MIT). Référentiel : python referentiel/build_tout.py cfr."
   },
   {
     "id": "HELLENIC_TRAIN",
     "name": "Hellenic Train (Grèce)",
-    "enabled": false,
+    "enabled": true,
     "gtfs_path": "./GREECE/gr_gtfs.zip",
     "script_path": "./GREECE/ingest_gr_pdf.py",
     "transport_types": [
       "Hellenic Train",
       "Hellenic Train Bus"
     ],
-    "note": "Construit à partir des fiches horaires PDF officielles de hellenictrain.gr (pas de GTFS officiel en Grèce). Grandes lignes et lignes régionales, sans la banlieue (Proastiakos). La fiche Athènes - Thessalonique est une image : transcrite dans GREECE/manuel/, à refaire quand elle change (avertissement du workflow). Gares : GREECE/gares.csv. Référentiel : python referentiel/build_tout.py hellenic_train."
+    "note": "Activé le 2026-12-22 sur décision du propriétaire du site, sans accord écrit de la compagnie. Construit à partir des fiches horaires PDF officielles de hellenictrain.gr (pas de GTFS officiel en Grèce). Grandes lignes et lignes régionales, sans la banlieue (Proastiakos). La fiche Athènes - Thessalonique est une image : transcrite dans GREECE/manuel/, à refaire quand elle change (avertissement du workflow). Gares : GREECE/gares.csv. Référentiel : python referentiel/build_tout.py hellenic_train."
   },
   {
     "id": "SZ",
@@ -444,6 +472,36 @@
     ]
   },
   {
+    "id": "VR",
+    "name": "VR (Finlande)",
+    "enabled": true,
+    "gtfs_path": "./FINLAND/fi_gtfs.zip",
+    "script_path": "./FINLAND/ingest_fi_gtfs.py",
+    "gtfs_url": "https://rata.digitraffic.fi/api/v1/trains/gtfs-passenger-stops.zip",
+    "transport_types": [
+      "VR Pendolino",
+      "VR InterCity",
+      "VR Yöjuna",
+      "VR Taajamajuna"
+    ],
+    "note": "GTFS officiel de Fintraffic (Digitraffic rautatieliikenne, licence CC BY 4.0), régénéré chaque jour. Grandes lignes et trains régionaux (route_type 102), sans les trains de banlieue d'Helsinki et Tampere (109). Arrêts ramenés à leur gare (stop_id = code court HKI, TPE...), pas d'UIC : gares rapprochées par codes.csv (referentiel/build_gares_vr.py). Oulu - Haparanda (Suède) compris."
+  },
+  {
+    "id": "CFL",
+    "name": "CFL (Luxembourg)",
+    "enabled": true,
+    "gtfs_path": "./LUXEMBOURG/lu_gtfs.zip",
+    "script_path": "./LUXEMBOURG/ingest_lu_gtfs.py",
+    "gtfs_url": "https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/",
+    "transport_types": [
+      "CFL InterCity",
+      "CFL Regional-Express",
+      "CFL Regionalbunn",
+      "CFL TER"
+    ],
+    "note": "Trains CFL du GTFS national luxembourgeois (Administration des transports publics, data.public.lu, licence CC-BY), fichier hebdomadaire choisi par l'API udata. Trains seuls, sans TGV (publié par la SNCF). Après SNCF et SNCB : les TER et IC déjà publiés sont écartés par numéro (DEDUP_AGAINST_EARLIER) ; avant DB et DB_REGIO, qui écartent les RE Trèves - Luxembourg par horaires. stop_id national (pas d'UIC) : gares rapprochées par codes.csv (referentiel/build_gares_cfl.py)."
+  },
+  {
     "id": "DB",
     "name": "Deutsche Bahn (grandes lignes)",
     "enabled": true,
@@ -487,14 +545,699 @@
   {
     "id": "FLIXBUS",
     "name": "FlixBus",
-    "enabled": false,
+    "enabled": true,
     "gtfs_path": "./FLIXBUS/flixbus_gtfs.zip",
     "script_path": "./FLIXBUS/ingest_flixbus_gtfs.py",
     "gtfs_url": "https://gtfs.gis.flix.tech/gtfs_generic_eu.zip",
     "transport_types": [
       "FlixBus"
     ],
-    "note": "Cars longue distance FlixBus (30 pays, ~2 100 arrêts, ~43 000 trajets), même flux que FLIXTRAIN réduit aux bus. Arrêts rattachés à leur ville par referentiel/build_gares_flixbus.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1 (case « Inclure les bus » du site). Désactivé tant que l'API Europe tourne sur la VM de 1 Go : à activer sur la VM A1 (12 Go)."
+    "note": "Cars longue distance FlixBus (30 pays, ~2 100 arrêts, ~43 000 trajets), même flux que FLIXTRAIN réduit aux bus. Arrêts rattachés à leur ville par referentiel/build_gares_flixbus.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1 (case « Inclure les bus » du site). Activé depuis le passage de l'API Europe sur la VM A1 (12 Go), le 24/12/2026."
+  },
+  {
+    "id": "PACO",
+    "name": "PACO",
+    "enabled": true,
+    "gtfs_path": "./PACO/paco_gtfs.zip",
+    "script_path": "./PACO/ingest_paco_gtfs.py",
+    "gtfs_url": "https://transport.data.gouv.fr/resources/84341/download",
+    "transport_types": [
+      "PACO"
+    ],
+    "note": "Cars longue distance PACO en France (successeur de BlaBlaCar Bus sur ses lignes : Paris - Chamonix, Paris - Tignes, Lyon - Grenoble, Bordeaux - Nice…, ~12 lignes, ~40 arrêts). GTFS officiel publié sur transport.data.gouv.fr (Licence Ouverte 2.0), mis à jour automatiquement par PACO. Arrêts rattachés à leur ville par referentiel/build_gares_paco.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1, comme FlixBus. Prix : API partenaire api.paco.fr (clé à demander), non utilisée."
+  },
+  {
+    "id": "ALSA",
+    "name": "ALSA",
+    "enabled": true,
+    "gtfs_path": "./ALSA/alsa_gtfs.zip",
+    "script_path": "./ALSA/ingest_alsa_gtfs.py",
+    "gtfs_url": "https://nap.transportes.gob.es/api/Fichero/download/1133",
+    "nap_api_key_header": true,
+    "transport_types": [
+      "ALSA"
+    ],
+    "note": "Cars longue distance ALSA en Espagne (Madrid - Bilbao, Barcelone - Grenade, Irun - Tui…). GTFS officiel du NAP espagnol (fichier 1133), même clé que Ouigo España (secret OUIGO_ES_API_KEY). Le flux couvre tout ALSA, bus urbains compris : seuls les trajets dont les terminus sont à plus de 100 km sont gardés (~350 lignes, ~700 trajets par jour, ~1 050 arrêts). Arrêts rattachés à leur ville par referentiel/build_gares_alsa.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1, comme FlixBus et PACO."
+  },
+  {
+    "id": "ZOU_EXPRESS",
+    "name": "ZOU ! Express (cars Région Sud)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONAUX/zou_express_gtfs.zip",
+    "script_path": "./CARS_REGIONAUX/ingest_cars_regionaux.py",
+    "gtfs_url": "https://www.data.gouv.fr/api/1/datasets/r/1164d75b-4a9f-4c5a-b765-31d861b34fda",
+    "transport_types": [
+      "ZOU! Express"
+    ],
+    "note": "Cars express de la Région Sud (Nice - Digne, Marseille - Gap, Briançon - Grenoble, navettes des stations de ski…), GTFS officiel transport.data.gouv.fr (Licence Ouverte 2.0). Le flux contient aussi les trains ZOU ! et TER, déjà publiés par ZOU et SNCF : seuls les cars « ZOU ! Express Bus » sont gardés. Arrêts nommés « Commune (arrêt) » (commune par geo.api.gouv.fr), rattachés à leur ville par referentiel/build_gares_cars_regionaux.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1, comme FlixBus et PACO."
+  },
+  {
+    "id": "CARS_REGION_EXPRESS",
+    "name": "Cars Région Express (Auvergne-Rhône-Alpes)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONAUX/cars_region_express_gtfs.zip",
+    "script_path": "./CARS_REGIONAUX/ingest_cars_regionaux.py",
+    "gtfs_url": "https://www.data.gouv.fr/api/1/datasets/r/c379471b-c554-4838-9c00-39d7ced7b53a",
+    "transport_types": [
+      "Cars Région Express"
+    ],
+    "note": "Cars express de la Région Auvergne-Rhône-Alpes (12 lignes : Saint-Étienne - Clermont-Ferrand, Valence TGV - Aubenas, Bourg-en-Bresse - Oyonnax…), GTFS officiel transport.data.gouv.fr (licence ODbL : attribution « Région Auvergne-Rhône-Alpes »). Arrêts nommés « Commune (arrêt) » (commune par geo.api.gouv.fr), rattachés à leur ville par referentiel/build_gares_cars_regionaux.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1, comme FlixBus et PACO."
+  },
+  {
+    "id": "BREIZHGO_CAR",
+    "name": "BreizhGo Car (cars Région Bretagne)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/breizhgo_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/breizhgo-car",
+    "transport_types": [
+      "BreizhGo Car"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (Licence Ouverte 2.0). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "ALEOP_CAR",
+    "name": "Aléop (cars Pays de la Loire)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/aleop_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-circuits-des-lignes-de-transports-aleop-1",
+    "transport_types": [
+      "Aléop Car"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (Licence Ouverte 2.0). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "NOMAD_CAR",
+    "name": "NOMAD Car (cars Normandie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/nomad_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/nomad-car-region-normandie",
+    "transport_types": [
+      "NOMAD Car"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (Licence Ouverte 2.0). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "REMI_CAR",
+    "name": "Rémi (cars Centre-Val de Loire)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/remi_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/remi-offre-theorique-mobilite-reseau-interurbain-regional",
+    "transport_types": [
+      "Rémi Car"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (ODbL). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "MOBIGO_CAR",
+    "name": "Mobigo (cars Bourgogne-Franche-Comté)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/mobigo_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+    "transport_types": [
+      "Mobigo Car"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (Licence Ouverte 2.0). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "LIO_CAR",
+    "name": "liO (cars Occitanie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/lio_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/reseau-lio-occitanie",
+    "transport_types": [
+      "liO Car"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (ODbL). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "FLUO_CAR",
+    "name": "Fluo Grand Est (cars)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/fluo_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/offre-du-reseau-de-transport-interurbain-fluo-grand-est",
+    "transport_types": [
+      "Fluo Car"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (Licence Ouverte 2.0). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "ZOU_PROXIMITE",
+    "name": "ZOU ! Proximité (cars Région Sud)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/zou_proximite_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/lignes-des-reseaux-transport-zou-provence-alpes-cote-d-azur-proximite-3-3",
+    "transport_types": [
+      "ZOU! Proximité"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (Licence Ouverte 2.0). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "ARA_CAR",
+    "name": "Cars Région Auvergne-Rhône-Alpes",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/ara_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-isere-38-1",
+    "transport_types": [
+      "Cars Région Auvergne-Rhône-Alpes"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (ODbL). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "NAQ_CAR",
+    "name": "Cars Région Nouvelle-Aquitaine",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/naq_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-gir-nva-m-1",
+    "transport_types": [
+      "Cars Région Nouvelle-Aquitaine"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (ODbL). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "HDF_CAR",
+    "name": "Cars Hauts-de-France",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/hdf_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-gtfs-du-reseau-routier-regional-de-transport-interurbain-62-pas-de-calais-1",
+    "transport_types": [
+      "Cars Hauts-de-France"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (licence non précisée dans le catalogue national). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "GUINGAMP_PAIMPOL",
+    "name": "Guingamp-Paimpol Mobilité (car de Bréhat)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/guingamp_paimpol_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/reseau-urbain-scolaire-guingamp-paimpol-mobilite",
+    "transport_types": [
+      "Guingamp-Paimpol Mobilité"
+    ],
+    "note": "GTFS officiel transport.data.gouv.fr (ODbL). Seul le car qui mène à l'embarcadère de Bréhat est gardé (CARS_REGIONS/ingest_cars_regions.py). L'API ne l'emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "CORSE_CAR",
+    "name": "Via Strada (cars Corse)",
+    "enabled": true,
+    "gtfs_path": "./CARS_REGIONS/corse_car_gtfs.zip",
+    "script_path": "./CARS_REGIONS/ingest_cars_regions.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/gtfs-transport-via-strada",
+    "transport_types": [
+      "Via Strada"
+    ],
+    "note": "Cars interurbains réguliers, GTFS officiel transport.data.gouv.fr (Licence Ouverte 2.0). Sans les circuits scolaires ni le transport à la demande ; un arrêt par commune et par ligne (CARS_REGIONS/ingest_cars_regions.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "NATIONAL_EXPRESS",
+    "name": "National Express (cars Grande-Bretagne)",
+    "enabled": true,
+    "gtfs_path": "./UK_COACH/national_express_gtfs.zip",
+    "script_path": "./UK_COACH/ingest_uk_coach.py",
+    "gtfs_url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/",
+    "transport_types": [
+      "National Express"
+    ],
+    "note": "Réseau national de cars d'Angleterre et du pays de Galles (Londres - Birmingham, Manchester, Bristol, aéroports…). GTFS officiel du Bus Open Data Service (ministère des Transports britannique, Open Government Licence), extrait du GTFS national (~2 Go, tous les bus du pays) par UK_COACH/ingest_uk_coach.py : seuls les cars de la compagnie (code NOC) dont le premier et le dernier arrêt sont à plus de 40 km sont gardés. Arrêts nommés « Localité (arrêt) » (localité NaPTAN), rattachés à leur ville par referentiel/build_gares_uk_coach.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1, comme FlixBus et ALSA."
+  },
+  {
+    "id": "SCOTTISH_CITYLINK",
+    "name": "Scottish Citylink (cars Écosse)",
+    "enabled": true,
+    "gtfs_path": "./UK_COACH/scottish_citylink_gtfs.zip",
+    "script_path": "./UK_COACH/ingest_uk_coach.py",
+    "gtfs_url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/",
+    "transport_types": [
+      "Scottish Citylink"
+    ],
+    "note": "Cars interurbains d'Écosse (Glasgow - Édimbourg, Inverness, Aberdeen, Fort William, île de Skye…). GTFS officiel du Bus Open Data Service (ministère des Transports britannique, Open Government Licence), extrait du GTFS national (~2 Go, tous les bus du pays) par UK_COACH/ingest_uk_coach.py : seuls les cars de la compagnie (code NOC) dont le premier et le dernier arrêt sont à plus de 40 km sont gardés. Arrêts nommés « Localité (arrêt) » (localité NaPTAN), rattachés à leur ville par referentiel/build_gares_uk_coach.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1, comme FlixBus et ALSA."
+  },
+  {
+    "id": "EMBER",
+    "name": "Ember (cars électriques Écosse)",
+    "enabled": true,
+    "gtfs_path": "./UK_COACH/ember_gtfs.zip",
+    "script_path": "./UK_COACH/ingest_uk_coach.py",
+    "gtfs_url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/",
+    "transport_types": [
+      "Ember"
+    ],
+    "note": "Cars électriques d'Écosse (Édimbourg - Dundee, Glasgow, Inverness, Aberdeen…). GTFS officiel du Bus Open Data Service (ministère des Transports britannique, Open Government Licence), extrait du GTFS national (~2 Go, tous les bus du pays) par UK_COACH/ingest_uk_coach.py : seuls les cars de la compagnie (code NOC) dont le premier et le dernier arrêt sont à plus de 40 km sont gardés. Arrêts nommés « Localité (arrêt) » (localité NaPTAN), rattachés à leur ville par referentiel/build_gares_uk_coach.py (type arret_car). L'API ne les emprunte qu'avec include_bus=1, comme FlixBus et ALSA."
+  },
+  {
+    "id": "BUS_EIREANN",
+    "name": "Bus Éireann (cars Irlande)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/bus_eireann_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://www.transportforireland.ie/transitData/Data/GTFS_Bus_Eireann.zip",
+    "transport_types": [
+      "Bus Éireann"
+    ],
+    "note": "GTFS officiel de la National Transport Authority irlandaise (CC BY 4.0), noms complétés par NaPTAN. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "AIRCOACH",
+    "name": "Aircoach (cars Irlande)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/aircoach_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://www.transportforireland.ie/transitData/Data/GTFS_Aircoach.zip",
+    "transport_types": [
+      "Aircoach"
+    ],
+    "note": "GTFS officiel de la National Transport Authority irlandaise (CC BY 4.0), noms complétés par NaPTAN. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "IRISH_CITYLINK",
+    "name": "Irish Citylink (cars Irlande)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/irish_citylink_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://www.transportforireland.ie/transitData/Data/GTFS_Citylink.zip",
+    "transport_types": [
+      "Irish Citylink"
+    ],
+    "note": "GTFS officiel de la National Transport Authority irlandaise (CC BY 4.0), noms complétés par NaPTAN. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "DUBLIN_COACH",
+    "name": "Dublin Coach (cars Irlande)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/dublin_coach_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://www.transportforireland.ie/transitData/Data/GTFS_dublin_coach.zip",
+    "transport_types": [
+      "Dublin Coach"
+    ],
+    "note": "GTFS officiel de la National Transport Authority irlandaise (CC BY 4.0), noms complétés par NaPTAN. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "JJ_KAVANAGH",
+    "name": "JJ Kavanagh (cars Irlande)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/jj_kavanagh_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://www.transportforireland.ie/transitData/Data/GTFS_JJ_Kavanagh.zip",
+    "transport_types": [
+      "JJ Kavanagh"
+    ],
+    "note": "GTFS officiel de la National Transport Authority irlandaise (CC BY 4.0), noms complétés par NaPTAN. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "WEXFORD_BUS",
+    "name": "Wexford Bus (cars Irlande)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/wexford_bus_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://www.transportforireland.ie/transitData/Data/GTFS_Wexford_Bus.zip",
+    "transport_types": [
+      "Wexford Bus"
+    ],
+    "note": "GTFS officiel de la National Transport Authority irlandaise (CC BY 4.0), noms complétés par NaPTAN. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "LUX_EXPRESS",
+    "name": "Lux Express (cars Estonie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/lux_express_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://eu-gtfs.remix.com/kaugliinid.zip",
+    "transport_types": [
+      "Lux Express"
+    ],
+    "note": "Lignes interurbaines du registre estonien des transports publics (GTFS officiel national). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "GOBUS",
+    "name": "GoBus (cars Estonie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/gobus_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://eu-gtfs.remix.com/kaugliinid.zip",
+    "transport_types": [
+      "GoBus"
+    ],
+    "note": "Lignes interurbaines du registre estonien des transports publics (GTFS officiel national). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "ESTONIAN_LINES",
+    "name": "Estonian Lines (cars Estonie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/estonian_lines_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://eu-gtfs.remix.com/kaugliinid.zip",
+    "transport_types": [
+      "Estonian Lines"
+    ],
+    "note": "Lignes interurbaines du registre estonien des transports publics (GTFS officiel national). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "NOR_WAY",
+    "name": "NOR-WAY (cars Norvège)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/nor_way_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_nwy-aggregated-gtfs.zip",
+    "transport_types": [
+      "NOR-WAY"
+    ],
+    "note": "GTFS officiel Entur (NLOD), un fichier par compagnie. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "VY_BUSS",
+    "name": "Vy Buss (cars Norvège)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/vy_buss_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_vyx-aggregated-gtfs.zip",
+    "transport_types": [
+      "Vy Buss"
+    ],
+    "note": "GTFS officiel Entur (NLOD), un fichier par compagnie. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "VY_BUS4YOU",
+    "name": "Vy Bus4You (cars Suède - Norvège)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/vy_bus4you_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_vyb-aggregated-gtfs.zip",
+    "transport_types": [
+      "Vy Bus4You"
+    ],
+    "note": "GTFS officiel Entur (NLOD), un fichier par compagnie. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "ARRIVA_SI",
+    "name": "Arriva Slovenija (cars Slovénie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/arriva_si_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://dujpp.si/gtfs/dujpp-ijpp.zip",
+    "transport_types": [
+      "Arriva Slovenija"
+    ],
+    "note": "GTFS national slovène IJPP publié par DUJPP (CC BY-SA 4.0), le même que celui des trains SŽ. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "NOMAGO",
+    "name": "Nomago (cars Slovénie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/nomago_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://dujpp.si/gtfs/dujpp-ijpp.zip",
+    "transport_types": [
+      "Nomago"
+    ],
+    "note": "GTFS national slovène IJPP publié par DUJPP (CC BY-SA 4.0), le même que celui des trains SŽ. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "APMS",
+    "name": "AP Murska Sobota (cars Slovénie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/apms_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://dujpp.si/gtfs/dujpp-ijpp.zip",
+    "transport_types": [
+      "AP Murska Sobota"
+    ],
+    "note": "GTFS national slovène IJPP publié par DUJPP (CC BY-SA 4.0), le même que celui des trains SŽ. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Tracés routiers officiels (shapes.txt). Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "Y_BUSS",
+    "name": "Y-Buss (cars Suède)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/y_buss_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip",
+    "transport_types": [
+      "Y-Buss"
+    ],
+    "note": "Trafiklab (Samtrafiken), CC0. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "MASEXPRESSEN",
+    "name": "Masexpressen (cars Suède)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/masexpressen_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip",
+    "transport_types": [
+      "Masexpressen"
+    ],
+    "note": "Trafiklab (Samtrafiken), CC0. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "BERGKVARA",
+    "name": "Bergkvara (cars Suède)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/bergkvara_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip",
+    "transport_types": [
+      "Bergkvara"
+    ],
+    "note": "Trafiklab (Samtrafiken), CC0. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "VASTERVIK_EXPRESS",
+    "name": "Västervik Express (cars Suède)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/vastervik_express_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip",
+    "transport_types": [
+      "Västervik Express"
+    ],
+    "note": "Trafiklab (Samtrafiken), CC0. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "SILVERLINJEN",
+    "name": "Silverlinjen (cars Suède)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/silverlinjen_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip",
+    "transport_types": [
+      "Silverlinjen"
+    ],
+    "note": "Trafiklab (Samtrafiken), CC0. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "KOMBARDO",
+    "name": "Kombardo Expressen (cars Suède)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/kombardo_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip",
+    "transport_types": [
+      "Kombardo Expressen"
+    ],
+    "note": "Trafiklab (Samtrafiken), CC0. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "HARJEDALINGEN",
+    "name": "Härjedalingen (cars Suède)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/harjedalingen_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip",
+    "transport_types": [
+      "Härjedalingen"
+    ],
+    "note": "Trafiklab (Samtrafiken), CC0. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "COTRAL",
+    "name": "Cotral (cars Italie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/cotral_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "http://travel.mob.cotralspa.it:7777/GTFS/GTFS_COTRAL.zip",
+    "transport_types": [
+      "Cotral"
+    ],
+    "note": "GTFS publié par l'exploitant ou sa région. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "ARST_CAR",
+    "name": "ARST Car (cars Italie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/arst_car_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://www.arstspa.info/arst-cagliari-it.zip",
+    "transport_types": [
+      "ARST Car"
+    ],
+    "note": "GTFS publié par l'exploitant ou sa région. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "CALABRIA_CAR",
+    "name": "Cars Calabre (cars Italie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/calabria_car_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://mobilita.regione.calabria.it/gtfs/otp_gtfs.zip",
+    "transport_types": [
+      "Cars Calabre"
+    ],
+    "note": "GTFS publié par l'exploitant ou sa région. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "GALEB",
+    "name": "Galeb (cars Macédoine du Nord)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/galeb_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://galeb.mk/gtfs/galeb-gtfs.zip",
+    "transport_types": [
+      "Galeb"
+    ],
+    "note": "GTFS publié par l'exploitant ou sa région. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "LIVNOBUS",
+    "name": "Livno-Bus (cars Bosnie-Herzégovine)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/livnobus_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://livnobus.com/gtfs/google-transit",
+    "transport_types": [
+      "Livno-Bus"
+    ],
+    "note": "GTFS publié par l'exploitant ou sa région. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "REGIOJET_CAR",
+    "name": "RegioJet Bus (cars Tchéquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/regiojet_car_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://motis.obehy.cz/get-feeds/cz-jdf-filtered-gtfs.zip",
+    "transport_types": [
+      "RegioJet Bus"
+    ],
+    "note": "NON OFFICIEL : horaires nationaux JDF convertis par le projet Oběhy (CC BY 4.0, © Oběhy, DELFI). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "BUSLINE_CZ",
+    "name": "BusLine (cars Tchéquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/busline_cz_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://motis.obehy.cz/get-feeds/cz-jdf-filtered-gtfs.zip",
+    "transport_types": [
+      "BusLine"
+    ],
+    "note": "NON OFFICIEL : horaires nationaux JDF convertis par le projet Oběhy (CC BY 4.0, © Oběhy, DELFI). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "ARRIVA_CZ_CAR",
+    "name": "Arriva Bus (cars Tchéquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/arriva_cz_car_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://motis.obehy.cz/get-feeds/cz-jdf-filtered-gtfs.zip",
+    "transport_types": [
+      "Arriva Bus"
+    ],
+    "note": "NON OFFICIEL : horaires nationaux JDF convertis par le projet Oběhy (CC BY 4.0, © Oběhy, DELFI). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "UNITED_BUSES",
+    "name": "United Buses (cars Tchéquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/united_buses_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://motis.obehy.cz/get-feeds/cz-jdf-filtered-gtfs.zip",
+    "transport_types": [
+      "United Buses"
+    ],
+    "note": "NON OFFICIEL : horaires nationaux JDF convertis par le projet Oběhy (CC BY 4.0, © Oběhy, DELFI). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "TRADO_BUS",
+    "name": "Trado-Bus (cars Tchéquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/trado_bus_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://motis.obehy.cz/get-feeds/cz-jdf-filtered-gtfs.zip",
+    "transport_types": [
+      "Trado-Bus"
+    ],
+    "note": "NON OFFICIEL : horaires nationaux JDF convertis par le projet Oběhy (CC BY 4.0, © Oběhy, DELFI). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "SAD_PRESOV",
+    "name": "SAD Prešov (cars Slovaquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/sad_presov_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://transiq.xhyrom.dev/gtfs/sk/sad-presov-sk.zip",
+    "transport_types": [
+      "SAD Prešov"
+    ],
+    "note": "NON OFFICIEL : horaires convertis par transiq.xhyrom.dev, licence non précisée. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "SAD_HUMENNE",
+    "name": "SAD Humenné (cars Slovaquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/sad_humenne_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://transiq.xhyrom.dev/gtfs/sk/sad-humenne-as.zip",
+    "transport_types": [
+      "SAD Humenné"
+    ],
+    "note": "NON OFFICIEL : horaires convertis par transiq.xhyrom.dev, licence non précisée. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "SAD_ZVOLEN",
+    "name": "SAD Zvolen (cars Slovaquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/sad_zvolen_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://transiq.xhyrom.dev/gtfs/sk/sad-zvolen-as.zip",
+    "transport_types": [
+      "SAD Zvolen"
+    ],
+    "note": "NON OFFICIEL : horaires convertis par transiq.xhyrom.dev, licence non précisée. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "ARRIVA_MICHALOVCE",
+    "name": "Arriva Michalovce (cars Slovaquie)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/arriva_michalovce_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://transiq.xhyrom.dev/gtfs/sk/arriva-michalovce-as.zip",
+    "transport_types": [
+      "Arriva Michalovce"
+    ],
+    "note": "NON OFFICIEL : horaires convertis par transiq.xhyrom.dev, licence non précisée. Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+  },
+  {
+    "id": "PLUSBUS",
+    "name": "PlusBus (cars Pologne)",
+    "enabled": true,
+    "gtfs_path": "./CARS_EUROPE/plusbus_gtfs.zip",
+    "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
+    "gtfs_url": "https://files.girlc.at/gtfs/plusbus.zip",
+    "transport_types": [
+      "PlusBus"
+    ],
+    "note": "NON OFFICIEL : converti par files.girlc.at (CC0). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
   },
   {
     "id": "NS",
@@ -588,5 +1331,233 @@
       "Irish Ferries"
     ],
     "note": "Dublin <-> Cherbourg (W.B. Yeats, Isle of Inisheer). Aucun GTFS ni NeTEx publié : FERRIES/irish_ferries_pdf.py transcrit les PDF d'horaires de la compagnie dans FERRIES/irish_ferries_traversees.csv (versionné), à relancer à chaque nouveau PDF ; FERRIES/ingest_ferries.py en fait le GTFS (heures dans le fuseau Europe/Dublin). Ports : referentiel/build_gares_irish_ferries.py."
+  },
+  {
+    "id": "CORSICA_LINEA",
+    "name": "Corsica Linea",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/corsica_linea_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/programme-des-rotations-corsica-linea",
+    "transport_types": [
+      "Corsica Linea"
+    ],
+    "note": "Marseille <-> Bastia, Ajaccio, Propriano, L'Île-Rousse. GTFS de la compagnie, Licence Ouverte 2.0. Algérie et Tunisie écartées. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "CORSICA_FERRIES",
+    "name": "Corsica Ferries",
+    "enabled": false,
+    "gtfs_path": "./FERRIES_EUROPE/corsica_ferries_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/programme-des-rotations-corsica-ferries",
+    "transport_types": [
+      "Corsica Ferries"
+    ],
+    "note": "DÉSACTIVÉ : le GTFS publié (Licence Ouverte 2.0) est défectueux, stop_times.txt s'arrête au 11/10/2026 alors que les dates vont au 30/12/2026. À activer dès que la compagnie publie un fichier complet (2027). Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "YEU_CONTINENT",
+    "name": "Yeu-Continent",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/yeu_continent_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-circuit-de-la-lignes-yeu-continent-gtfs",
+    "transport_types": [
+      "Yeu-Continent"
+    ],
+    "note": "Fromentine <-> Île d'Yeu. Région Pays de la Loire, Licence Ouverte 2.0. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "ILES_BRETAGNE",
+    "name": "Bateau îles bretonnes",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/iles_bretagne_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/base-de-donnees-multimodale-transports-publics-en-bretagne-korrigo-gtfs",
+    "transport_types": [
+      "Bateau îles bretonnes"
+    ],
+    "note": "Belle-Île, Groix, Houat, Hoëdic, Ouessant, Molène, Sein, Bréhat, Arz. Extrait du GTFS régional Korrigo, Région Bretagne, ODbL. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "GIRONDE_FERRIES",
+    "name": "Bac de la Gironde",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/gironde_ferries_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-bac-nva-m",
+    "transport_types": [
+      "Bac de la Gironde"
+    ],
+    "note": "Royan <-> Le Verdon, Blaye <-> Lamarque. Nouvelle-Aquitaine Mobilités, ODbL. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "TS_LAEVAD",
+    "name": "TS Laevad",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/ts_laevad_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://eu-gtfs.remix.com/tslaevad.zip",
+    "transport_types": [
+      "TS Laevad"
+    ],
+    "note": "Virtsu <-> Kuivastu (Saaremaa), Rohuküla <-> Heltermaa (Hiiumaa). Registre estonien des transports publics. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "FJORD_LINE",
+    "name": "Fjord Line",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/fjord_line_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_fjl-aggregated-gtfs.zip",
+    "transport_types": [
+      "Fjord Line"
+    ],
+    "note": "Bergen, Stavanger, Kristiansand <-> Hirtshals. Entur, NLOD. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "NORDLAND",
+    "name": "Nordland (bateau)",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/nordland_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_nor-aggregated-gtfs.zip",
+    "transport_types": [
+      "Nordland (bateau)"
+    ],
+    "note": "Bodø <-> Lofoten (Moskenes, Værøy, Røst, Svolvær), Bognes <-> Lødingen. Entur, NLOD. Seules les lignes qui touchent Bodø, Mosjøen ou les Lofoten sont gardées. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "MOLSLINJEN",
+    "name": "Molslinjen",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/molslinjen_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://www.rejseplanen.info/labs/GTFS.zip",
+    "transport_types": [
+      "Molslinjen"
+    ],
+    "note": "Ystad <-> Rønne (Bornholm), seule ligne Molslinjen du flux Rejseplanen. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "SAMSO_REDERI",
+    "name": "Samsø Rederi",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/samso_rederi_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://www.rejseplanen.info/labs/GTFS.zip",
+    "transport_types": [
+      "Samsø Rederi"
+    ],
+    "note": "Aarhus et Hou <-> Samsø. Rejseplanen. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "AEROFAERGERNE",
+    "name": "Ærøfærgerne",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/aerofaergerne_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://www.rejseplanen.info/labs/GTFS.zip",
+    "transport_types": [
+      "Ærøfærgerne"
+    ],
+    "note": "Svendborg, Faaborg, Fynshav <-> Ærø. Rejseplanen. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "LAESOEFAERGEN",
+    "name": "Læsøfærgen",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/laesoefaergen_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://www.rejseplanen.info/labs/GTFS.zip",
+    "transport_types": [
+      "Læsøfærgen"
+    ],
+    "note": "Frederikshavn <-> Læsø. Rejseplanen. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "CALMAC",
+    "name": "Caledonian MacBrayne",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/calmac_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/scotland/",
+    "transport_types": [
+      "Caledonian MacBrayne"
+    ],
+    "note": "Hébrides et Clyde (Arran, Islay, Skye - Harris / North Uist...). Bus Open Data Service, OGL. Les six lignes déjà dans National Rail (Dunoon, Rothesay, Craignure, Armadale, Barra / South Uist, Stornoway) sont écartées. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "NORTHLINK",
+    "name": "NorthLink Ferries",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/northlink_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/scotland/",
+    "transport_types": [
+      "NorthLink Ferries"
+    ],
+    "note": "Aberdeen <-> Kirkwall, Lerwick ; Scrabster <-> Stromness. Bus Open Data Service, OGL. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "PENTLAND_FERRIES",
+    "name": "Pentland Ferries",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/pentland_ferries_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/scotland/",
+    "transport_types": [
+      "Pentland Ferries"
+    ],
+    "note": "Gills Bay <-> St Margaret's Hope (Orcades). Bus Open Data Service, OGL. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "DOEKSEN",
+    "name": "Rederij Doeksen",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/doeksen_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://gtfs.ovapi.nl/nl/gtfs-nl.zip",
+    "transport_types": [
+      "Rederij Doeksen"
+    ],
+    "note": "Harlingen <-> Terschelling, Vlieland. OVapi. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "TESO",
+    "name": "TESO",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/teso_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://gtfs.ovapi.nl/nl/gtfs-nl.zip",
+    "transport_types": [
+      "TESO"
+    ],
+    "note": "Den Helder <-> Texel. OVapi. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "WAGENBORG",
+    "name": "Wagenborg",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/wagenborg_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://gtfs.ovapi.nl/nl/gtfs-nl.zip",
+    "transport_types": [
+      "Wagenborg"
+    ],
+    "note": "Holwerd <-> Ameland, Lauwersoog <-> Schiermonnikoog. OVapi. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
+  },
+  {
+    "id": "WESTERSCHELDE_FERRY",
+    "name": "Westerschelde Ferry",
+    "enabled": true,
+    "gtfs_path": "./FERRIES_EUROPE/westerschelde_ferry_gtfs.zip",
+    "script_path": "./FERRIES_EUROPE/ingest_ferries_europe.py",
+    "gtfs_url": "https://gtfs.ovapi.nl/nl/gtfs-nl.zip",
+    "transport_types": [
+      "Westerschelde Ferry"
+    ],
+    "note": "Vlissingen <-> Breskens. OVapi. Extrait par FERRIES_EUROPE/ingest_ferries_europe.py ; ports : referentiel/build_gares_ferries_europe.py."
   }
 ]

@@ -490,7 +490,8 @@ def run_all(args):
     entre deux, et une compagnie en échec n'arrête pas les suivantes), puis publier.py --release et globe.py."""
     here = os.path.dirname(os.path.abspath(__file__))
     with open(OPERATORS_FILE, encoding="utf-8") as f:
-        ops = [o for o in json.load(f) if o.get("enabled")]
+        # FlixBus tracé même désactivé (VM de 1 Go) : tracés statiques du site, prêts pour son activation
+        ops = [o for o in json.load(f) if o.get("enabled") or o["id"] == "FLIXBUS"]
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
     t0 = time.time()
     SEP = "=" * 70
@@ -514,7 +515,18 @@ def run_all(args):
         if not os.path.exists(feed_path(op)):
             bilan.append((op["id"], "GTFS absent, ignorée"))
             continue
-        code, incomplete = launch("build_traces.py", "--op", op["id"], *options)
+        if op["id"].upper() == "FLIXBUS":
+            # bus : tracés routiers publiés par Flix, secours OSRM pour les tronçons sans tracé
+            code, incomplete = launch("build_traces_bus.py", *(["--offline"] if args.offline else []))
+        elif op.get("script_path", "").endswith(("ingest_cars_europe.py", "ingest_cars_regions.py")):
+            # cars dont le GTFS donne les tracés routiers (shapes.txt)
+            code, incomplete = launch("build_traces_bus.py", "--op", op["id"].upper(), *(["--offline"] if args.offline else []))
+        elif op["id"].upper() in ("PACO", "ALSA", "ZOU_EXPRESS", "CARS_REGION_EXPRESS", "NATIONAL_EXPRESS",
+                                   "SCOTTISH_CITYLINK", "EMBER"):
+            # cars sans tracé publié (pas de shapes.txt) : itinéraire routier calculé par OSRM, jamais sur les voies
+            code, incomplete = launch("build_traces_paco.py", "--op", op["id"].upper(), *(["--offline"] if args.offline else []))
+        else:
+            code, incomplete = launch("build_traces.py", "--op", op["id"], *options)
         bilan.append((op["id"], "ÉCHEC" if code else "carreaux indisponibles : à relancer" if incomplete else "ok"))
     for script, opts in (("publier.py", ["--release"]), ("globe.py", [])):
         print(f"\n{SEP}\n{script}\n{SEP}", flush=True)

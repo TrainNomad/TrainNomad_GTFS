@@ -24,7 +24,9 @@ Usage :
 """
 import glob
 import logging
+import math
 import os
+import re
 import sys
 
 import pandas as pd
@@ -41,7 +43,7 @@ RAPPORT_CSV = os.path.join(BASE_DIR, "rapports", "fusion.csv")
 # pays de chaque opérateur : ses données font foi pour les gares de son pays
 OPERATOR_COUNTRY = {"SNCF": "FR", "SNCB": "BE", "DB": "DE", "DB_REGIO": "DE", "SWISS": "CH", "RENFE": "ES",
                     "CP": "PT", "TRENITALIA": "IT", "ITALO": "IT", "NATIONAL_RAIL": "GB", "CFL": "LU", "NS": "NL",
-                    "OBB": "AT"}
+                    "OBB": "AT", "VR": "FI", "CFR": "RO"}
 MANUAL_GARES = ["nom_force"]
 MANUAL_VILLES = ["ville_parent"]
 
@@ -76,7 +78,7 @@ def split_far_ids(gares, codes) -> int:
     gares et codes (colonne operateur) sont modifiés en place ; rend le nombre de lignes séparées."""
     taken = set(gares["id"])
     n = 0
-    for gid, g in gares.groupby("id"):
+    for gid, g in gares[gares.groupby("id")["operateur"].transform("nunique") > 1].groupby("id"):
         if g["operateur"].nunique() < 2:
             continue
         rows = sorted(g.itertuples(), key=lambda r: (r.statut not in ("uic", "code"),
@@ -128,6 +130,92 @@ def attach_ports(merged: list, villes_d: dict) -> int:
             p["ville_id"] = best[1]
             moved += 1
     return moved
+
+
+BUS_CITY_NAMED_KM = 30.0    # arrêt de bus rattaché à la ville d'une gare dont le nom ouvre le sien
+
+
+def attach_bus_stops(merged: list, villes_d: dict) -> tuple[int, int]:
+    """Un arrêt de bus (type « arret_car », FlixBus) dont le nom commence par une ville prend cette ville, si
+    une gare de cette ville est à moins de BUS_CITY_NAMED_KM : « Paris (Pont de Levallois) » est rangé avec
+    Paris et non avec Levallois-Perret, « Lyon Saint-Exupéry Airport » avec Lyon. La ville est cherchée sous
+    son nom français et anglais (les noms Flix sont en anglais), le plus long d'abord ; le nom anglais de la
+    ville est ensuite remplacé par le français dans nom_fr (« Venice (Tronchetto) » -> « Venise (Tronchetto) »).
+    Sans ville dans le nom (« Disneyland Paris - Chessy »), l'arrêt garde la commune trouvée par géocodage.
+    Renvoie (arrêts changés de ville, noms traduits)."""
+    rail = [g for g in merged if g["type"] == "gare" and g["ville_id"] and g["lat"] and g["lon"]]
+    # gares rangées par case d'un demi-degré : seules les 9 cases autour de l'arrêt peuvent être assez proches
+    grid: dict[tuple, list] = {}
+    for i, g in enumerate(rail):
+        grid.setdefault((math.floor(float(g["lat"]) * 2), math.floor(float(g["lon"]) * 2)), []).append(i)
+    moved = renamed = 0
+    for b in merged:
+        if b["type"] != "arret_car" or not b["lat"] or not b["lon"]:
+            continue
+        lat, lon = float(b["lat"]), float(b["lon"])
+        name = slug(b["nom_fr"])
+        best = None  # (longueur du nom de ville, -distance, ville, nom de ville trouvé)
+        seen = set()
+        cy, cx = math.floor(lat * 2), math.floor(lon * 2)
+        for i in sorted(i for y in (cy - 1, cy, cy + 1) for x in (cx - 1, cx, cx + 1) for i in grid.get((y, x), ())):
+            g = rail[i]
+            if abs(float(g["lat"]) - lat) > 0.3 or abs(float(g["lon"]) - lon) > 0.45 or g["ville_id"] in seen:
+                continue
+            seen.add(g["ville_id"])
+            d = km(lat, lon, float(g["lat"]), float(g["lon"]))
+            if d > BUS_CITY_NAMED_KM:
+                continue
+            v = villes_d.get(g["ville_id"], {})
+            for label in (v.get("nom_fr", ""), v.get("nom_en", "")):
+                city = slug(label)
+                if city and (name == city or name.startswith(city + "-")):
+                    cand = (len(city), -d, g["ville_id"], label)
+                    best = max(best, cand) if best else cand
+        if not best:
+            continue
+        _, _, vid, label = best
+        if vid != b["ville_id"]:
+            b["ville_id"] = vid
+            moved += 1
+        fr = villes_d.get(vid, {}).get("nom_fr", "")
+        if fr and label != fr and b["nom_fr"].lower().startswith(label.lower()):
+            b["nom_fr"] = fr + b["nom_fr"][len(label):]
+            renamed += 1
+    return moved, renamed
+
+
+# noms administratifs donnés par Wikidata à des villes : « municipalité de Ljubljana », « Commune de Saaremaa »,
+# « City Municipality of Koper », « Radeče Municipality », « Celje (Municipalité urbaine) »
+ADMIN_NAME = re.compile(
+    r"^(?:commune|district municipal|municipalit[ée](?: urbaine)?|(?:(?:city|urban|rural) )?municipality)\s+(?:de\s*|d['’]|of\s+)(?=\S)"
+    r"|\s+(?:(?:city|urban|rural) )?municipality$|\s*\(municipalit[ée][^)]*\)$", re.I)
+
+
+def clean_city_names(villes_d: dict) -> int:
+    """« municipalité de Ljubljana » -> « Ljubljana » : sinon « Ljubljana » désigne la gare du même nom et non
+    la ville, et les arrêts de car de la ville ne sont pas cherchés. Le nom est laissé tel quel si une autre
+    ville du pays le porte déjà (« Commune de Tartu », autour de la ville de Tartu)."""
+    taken = {}
+    for v in villes_d.values():
+        for c in ("nom_fr", "nom_en"):
+            taken.setdefault((v["pays"], fold(v[c])), set()).add(v["id"])
+    n = 0
+    for v in villes_d.values():
+        for c in ("nom_fr", "nom_en"):
+            short = ADMIN_NAME.sub("", v[c]).strip()
+            if short and short != v[c] and not taken.get((v["pays"], fold(short)), set()) - {v["id"]}:
+                n += c == "nom_fr"
+                v[c] = short
+                taken.setdefault((v["pays"], fold(short)), set()).add(v["id"])
+    return n
+
+
+def rows_by(df: pd.DataFrame, keys) -> list[tuple]:
+    """Comme df.groupby(keys), mais en listes de lignes : 40 000 groupes en une seconde au lieu de minutes."""
+    groups: dict = {}
+    for k, r in zip(keys, df.to_dict("records")):
+        groups.setdefault(k, []).append(r)
+    return sorted(groups.items(), key=lambda kv: kv[0])
 
 
 def main():
@@ -183,10 +271,10 @@ def main():
     # id gardé : celui d'une ligne trouvée dans OSM, de l'opérateur du pays de la gare s'il a un UIC,
     # sinon la première ligne qui a un UIC
     remap = {}
-    for _, g in gares.groupby(gares["id"].map(root)):
-        if g["id"].nunique() < 2:
+    for _, recs in rows_by(gares, gares["id"].map(root)):
+        if len({r["id"] for r in recs}) < 2:
             continue
-        rows = sorted(g.to_dict("records"), key=lambda r: r["statut"] == "gtfs")
+        rows = sorted(recs, key=lambda r: r["statut"] == "gtfs")
         target = next((r for r in rows if r["uic"] and OPERATOR_COUNTRY.get(r["operateur"]) == r["pays"]), None) \
             or next((r for r in rows if r["uic"]), rows[0])
         remap.update({r["id"]: target["id"] for r in rows if r["id"] != target["id"]})
@@ -195,9 +283,9 @@ def main():
     codes["gare_id"] = codes["gare_id"].replace(remap)
 
     merged, conflicts = [], []
-    for gid, g in gares.groupby("id", sort=True):
+    for gid, recs in rows_by(gares, gares["id"]):
         # la ligne dont l'id a été gardé d'abord, puis les lignes trouvées dans OSM
-        rows = sorted(g.to_dict("records"), key=lambda r: (r["id_origine"] != gid, r["statut"] == "gtfs"))
+        rows = sorted(recs, key=lambda r: (r["id_origine"] != gid, r["statut"] == "gtfs"))
         # données de l'opérateur du pays de la gare, sinon de la ligne trouvée par UIC, sinon la première
         main = next((r for r in rows if OPERATOR_COUNTRY.get(r["operateur"]) == r["pays"]), None) \
             or next((r for r in rows if r["statut"] == "uic"), rows[0])
@@ -224,7 +312,10 @@ def main():
         if v["id"] not in villes_d or (v["lat"] and not villes_d[v["id"]]["lat"]):
             villes_d[v["id"]] = v
     merge_cities(merged, villes_d)
+    logging.info(f"   {clean_city_names(villes_d)} noms de ville administratifs simplifiés")
     logging.info(f"   {attach_ports(merged, villes_d)} ports rattachés à la ville de leur gare")
+    moved, renamed = attach_bus_stops(merged, villes_d)
+    logging.info(f"   {moved} arrêts de bus rattachés à la ville de leur nom, {renamed} noms de ville traduits")
 
     # colonnes saisies à la main : conservées d'une fusion à l'autre
     manual_g = previous_manual(GARES_CSV, MANUAL_GARES)

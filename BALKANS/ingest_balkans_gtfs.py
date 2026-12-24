@@ -8,8 +8,8 @@ activer sans accord des compagnies, voir operators.json) :
     projet gtfs-generators (gitlab.com/vekejsn/gtfs-generators, « srbijavoz merged ») ; seule l'agence Srbija Voz
     est gardée (les trains MÁV Subotica - Szeged sont publiés par le flux hongrois, ceux de ŽPCG ci-dessous)
   - Bulgarie : GTFS BDŽ de jbb.ghsq.de, aucun GTFS officiel (BDŽ ne publie que razpisanie.bdz.bg et Google
-    Maps) ; contient aussi les trains CFR Călători qui entrent en Bulgarie (Bucarest - Roussé), gardés sous le type
-    « CFR Călători » tant que la Roumanie n'a pas son propre flux
+    Maps) ; les trains CFR Călători qui entrent en Bulgarie (Bucarest - Roussé) sont écartés : ils sont dans le
+    flux roumain (ROMANIA/ingest_ro_xml.py)
   - Monténégro : GTFS ŽPCG de jbb.ghsq.de (même hébergeur que MÁV et European Sleeper), tous les trains de
     voyageurs dont Bar - Belgrade (aussi publié par Srbija Voz sous le même numéro : dédoublonné par
     build_network.py)
@@ -26,11 +26,12 @@ Particularités :
   - horaire publié jusqu'au changement de service de décembre : build_network.py prolonge ensuite
 
 Usage :
-    python BALKANS/ingest_balkans_gtfs.py            (Serbie, Monténégro, Bulgarie)
+    python BALKANS/ingest_balkans_gtfs.py            (pays activés dans operators.json)
     python BALKANS/ingest_balkans_gtfs.py rs         (un seul pays : rs, me, bg)
     python BALKANS/ingest_balkans_gtfs.py rs --input fichier.zip
 """
 import io
+import json
 import logging
 import os
 import re
@@ -61,7 +62,7 @@ FEEDS = {
 # KPV (крайградски влак) : trains de banlieue, écartés comme les banlieues des autres pays
 BG_CATEGORIES = {"BV": "BDŽ Barz", "MBV": "BDŽ International", "PV": "BDŽ", "": "BDŽ"}
 BG_EXCLUDED = {"KPV"}
-BG_BRANDS = {"CFR Calatori": "CFR Călători"}  # trains roumains : leur marque, quelle que soit la catégorie
+BG_EXCLUDED_AGENCIES = {"CFR Calatori"}  # trains roumains : publiés par le flux CFR
 # route_type ferroviaires (GTFS de base et étendus) ; les bus de remplacement éventuels sont écartés
 RAIL_ROUTE_TYPES = {"2"} | {str(t) for t in range(100, 118)}
 # Serbie : catégorie -> type affiché
@@ -122,13 +123,13 @@ def build(src: str, dst: str, feed: dict) -> dict:
         # Bulgarie : « 10215 », « BV 1611 », « MBV 461 » : catégorie (facultative) + numéro
         parts = trips["route_id"].map(short).fillna("").str.extract(r"^\s*([A-Za-z]*)\s*(\d+)")
         cat = parts[0].fillna("")
-        keep_trip = ~cat.isin(BG_EXCLUDED)
-        stats["banlieue_ecartee"] = int((~keep_trip).sum())
+        names = dict(zip(agency["agency_id"], agency["agency_name"]))
+        brand = trips["route_id"].map(routes.set_index("route_id")["agency_id"]).map(names)
+        keep_trip = ~cat.isin(BG_EXCLUDED) & ~brand.isin(BG_EXCLUDED_AGENCIES)
+        stats["banlieue_et_cfr_ecartes"] = int((~keep_trip).sum())
         trips, cat, parts = trips[keep_trip].copy(), cat[keep_trip], parts[keep_trip]
         trips["trip_short_name"] = parts[1].fillna("")
-        names = dict(zip(agency["agency_id"], agency["agency_name"]))
-        brand = trips["route_id"].map(routes.set_index("route_id")["agency_id"]).map(names).map(BG_BRANDS)
-        trips["route_desc"] = brand.fillna(cat.map(lambda c: BG_CATEGORIES.get(c, feed["type"])))
+        trips["route_desc"] = cat.map(lambda c: BG_CATEGORIES.get(c, feed["type"]))
     else:
         trips["trip_short_name"] = trips["trip_short_name"].str.strip().map(
             lambda s: s if re.fullmatch(r"\d+", s) else "")
@@ -188,7 +189,10 @@ def build(src: str, dst: str, feed: dict) -> dict:
 def main():
     args = sys.argv[1:]
     local = args[args.index("--input") + 1] if "--input" in args else None
-    chosen = [a for a in args if a in FEEDS] or list(FEEDS)
+    # sans argument : les pays activés dans operators.json (une source en panne et désactivée ne bloque pas les autres)
+    with open(os.path.join(GTFS_DIR, "operators.json"), encoding="utf-8") as f:
+        active = {os.path.basename(o.get("gtfs_path") or "") for o in json.load(f) if o.get("enabled", True)}
+    chosen = [a for a in args if a in FEEDS] or [n for n in FEEDS if os.path.basename(FEEDS[n]["out"]) in active]
     if local and len(chosen) != 1:
         sys.exit("--input : préciser un seul pays (rs, me ou bg)")
     print("=" * 60)

@@ -1,0 +1,82 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNAPMS-1121103;arret_car;Koper;Koper;Koper;;;45.53824;13.738235;SI;Europe/Ljubljana;Q556203;;AP Murska Sobota;gtfs;;;;;1121103;Koper
+TNAPMS-1122433;arret_car;Murska Sobota AP;Murska Sobota AP;Murska Sobota AP;;;46.658791;16.16514;SI;Europe/Ljubljana;Q9273677;;AP Murska Sobota;gtfs;;;;;1122433;Murska Sobota AP
+TNAPMS-1122637;arret_car;Lucija TPC;Lucija TPC;Lucija TPC;;;45.50255;13.602919;SI;Europe/Ljubljana;Q565170;;AP Murska Sobota;gtfs;;;;;1122637;Lucija TPC
+TNAPMS-1122645;arret_car;Piran;Piran;Piran;;;45.524835;13.567225;SI;Europe/Ljubljana;Q565170;;AP Murska Sobota;gtfs;;;;;1122645;Piran
+TNAPMS-1122649;arret_car;Portorož;Portorož;Portorož;;;45.513519;13.595582;SI;Europe/Ljubljana;Q565170;;AP Murska Sobota;gtfs;;;;;1122649;Portorož
+TNAPMS-1122652;arret_car;Strunjan;Strunjan;Strunjan;;;45.525392;13.610622;SI;Europe/Ljubljana;Q565170;;AP Murska Sobota;gtfs;;;;;1122652;Strunjan
+TNAPMS-1123249;arret_car;Beltinci;Beltinci;Beltinci;;;46.608919;16.232917;SI;Europe/Ljubljana;Q778542;;AP Murska Sobota;gtfs;;;;;1123249;Beltinci
+TNAPMS-1123250;arret_car;Beltinci;Beltinci;Beltinci;;;46.608453;16.233679;SI;Europe/Ljubljana;Q778542;;AP Murska Sobota;gtfs;;;;;1123250;Beltinci
+TNAPMS-1123252;arret_car;Beltinci K;Beltinci K;Beltinci K;;;46.604131;16.243463;SI;Europe/Ljubljana;Q778542;;AP Murska Sobota;gtfs;;;;;1123252;Beltinci K
+TNAPMS-1123253;arret_car;Beltinci K;Beltinci K;Beltinci K;;;46.605363;16.243102;SI;Europe/Ljubljana;Q778542;;AP Murska Sobota;gtfs;;;;;1123253;Beltinci K
+TNAPMS-1123566;arret_car;Bratonci K;Bratonci K;Bratonci K;;;46.619532;16.220014;SI;Europe/Ljubljana;Q778542;;AP Murska Sobota;gtfs;;;;;1123566;Bratonci K
+TNAPMS-1123567;arret_car;Bratonci K;Bratonci K;Bratonci K;;;46.619257;16.220518;SI;Europe/Ljubljana;Q778542;;AP Murska Sobota;gtfs;;;;;1123567;Bratonci K
+TNAPMS-1123784;arret_car;Bučečovci;Bučečovci;Bučečovci;;;46.58892;16.109308;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1123784;Bučečovci
+TNAPMS-1124095;arret_car;Črenšovci;Črenšovci;Črenšovci;;;46.56904;16.293786;SI;Europe/Ljubljana;Q341658;;AP Murska Sobota;gtfs;;;;;1124095;Črenšovci
+TNAPMS-1124096;arret_car;Črenšovci;Črenšovci;Črenšovci;;;46.570532;16.290326;SI;Europe/Ljubljana;Q341658;;AP Murska Sobota;gtfs;;;;;1124096;Črenšovci
+TNAPMS-1124097;arret_car;Črenšovci Sabo;Črenšovci Sabo;Črenšovci Sabo;;;46.574958;16.2892;SI;Europe/Ljubljana;Q341658;;AP Murska Sobota;gtfs;;;;;1124097;Črenšovci Sabo
+TNAPMS-1124098;arret_car;Črenšovci Sabo;Črenšovci Sabo;Črenšovci Sabo;;;46.574716;16.289289;SI;Europe/Ljubljana;Q341658;;AP Murska Sobota;gtfs;;;;;1124098;Črenšovci Sabo
+TNAPMS-1124221;arret_car;D.Bistrica K;D.Bistrica K;D.Bistrica K;;;46.549058;16.312034;SI;Europe/Ljubljana;Q341658;;AP Murska Sobota;gtfs;;;;;1124221;D.Bistrica K
+TNAPMS-1124222;arret_car;D.Bistrica K;D.Bistrica K;D.Bistrica K;;;46.549625;16.311464;SI;Europe/Ljubljana;Q341658;;AP Murska Sobota;gtfs;;;;;1124222;D.Bistrica K
+TNAPMS-1125044;arret_car;Gaberje Š./Lendavi;Gaberje Š./Lendavi;Gaberje Š./Lendavi;;;46.55571;16.408167;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125044;Gaberje Š./Lendavi
+TNAPMS-1125045;arret_car;Gaberje Š./Lendavi;Gaberje Š./Lendavi;Gaberje Š./Lendavi;;;46.555189;16.410981;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125045;Gaberje Š./Lendavi
+TNAPMS-1125046;arret_car;Gaberje/Lendavi;Gaberje/Lendavi;Gaberje/Lendavi;;;46.556353;16.398819;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125046;Gaberje/Lendavi
+TNAPMS-1125047;arret_car;Gaberje/Lendavi;Gaberje/Lendavi;Gaberje/Lendavi;;;46.555981;16.400379;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125047;Gaberje/Lendavi
+TNAPMS-1125568;arret_car;Hotiza;Hotiza;Hotiza;;;46.550362;16.358811;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125568;Hotiza
+TNAPMS-1125569;arret_car;Hotiza;Hotiza;Hotiza;;;46.550511;16.357268;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125569;Hotiza
+TNAPMS-1125570;arret_car;Hotiza Grede;Hotiza Grede;Hotiza Grede;;;46.549403;16.325193;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125570;Hotiza Grede
+TNAPMS-1125571;arret_car;Hotiza Grede;Hotiza Grede;Hotiza Grede;;;46.549436;16.324103;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125571;Hotiza Grede
+TNAPMS-1125572;arret_car;Hotiza K;Hotiza K;Hotiza K;;;46.551455;16.349009;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125572;Hotiza K
+TNAPMS-1125573;arret_car;Hotiza K;Hotiza K;Hotiza K;;;46.551676;16.347439;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1125573;Hotiza K
+TNAPMS-1125715;arret_car;Iljaševci;Iljaševci;Iljaševci;;;46.573954;16.12861;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1125715;Iljaševci
+TNAPMS-1125716;arret_car;Iljaševci;Iljaševci;Iljaševci;;;46.573057;16.128983;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1125716;Iljaševci
+TNAPMS-1125769;arret_car;Izola;Izola;Izola;;;45.536741;13.660747;SI;Europe/Ljubljana;Q12042076;;AP Murska Sobota;gtfs;;;;;1125769;Izola
+TNAPMS-1126137;arret_car;Kapca;Kapca;Kapca;;;46.553877;16.382762;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1126137;Kapca
+TNAPMS-1126138;arret_car;Kapca;Kapca;Kapca;;;46.554052;16.384328;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1126138;Kapca
+TNAPMS-1126786;arret_car;Lenart v Sl.G.;Lenart v Sl.G.;Lenart v Sl.G.;;;46.576742;15.82966;SI;Europe/Ljubljana;Q13365883;;AP Murska Sobota;gtfs;;;;;1126786;Lenart v Sl.G.
+TNAPMS-1126789;arret_car;Lendava;Lendava;Lendava;;;46.560881;16.452306;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1126789;Lendava
+TNAPMS-1126796;arret_car;Lendava ŽP;Lendava ŽP;Lendava ŽP;;;46.555676;16.447675;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1126796;Lendava ŽP
+TNAPMS-1126797;arret_car;Lendava ŽP;Lendava ŽP;Lendava ŽP;;;46.554783;16.447699;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1126797;Lendava ŽP
+TNAPMS-1126898;arret_car;Lipovci K;Lipovci K;Lipovci K;;;46.625075;16.215002;SI;Europe/Ljubljana;Q778542;;AP Murska Sobota;gtfs;;;;;1126898;Lipovci K
+TNAPMS-1126899;arret_car;Lipovci K;Lipovci K;Lipovci K;;;46.624305;16.215517;SI;Europe/Ljubljana;Q778542;;AP Murska Sobota;gtfs;;;;;1126899;Lipovci K
+TNAPMS-1126970;arret_car;Ljutomer;Ljutomer;Ljutomer;;;46.51825;16.197666;SI;Europe/Ljubljana;Q15892;;AP Murska Sobota;gtfs;;;;;1126970;Ljutomer
+TNAPMS-1126971;arret_car;Ljutomer Tehnostroj;Ljutomer Tehnostroj;Ljutomer Tehnostroj;;;46.523877;16.193783;SI;Europe/Ljubljana;Q15892;;AP Murska Sobota;gtfs;;;;;1126971;Ljutomer Tehnostroj
+TNAPMS-1126972;arret_car;Ljutomer Tehnostroj;Ljutomer Tehnostroj;Ljutomer Tehnostroj;;;46.523403;16.194099;SI;Europe/Ljubljana;Q15892;;AP Murska Sobota;gtfs;;;;;1126972;Ljutomer Tehnostroj
+TNAPMS-1126973;arret_car;Ljutomer ŽP;Ljutomer ŽP;Ljutomer ŽP;;;46.528471;16.191299;SI;Europe/Ljubljana;Q15892;;AP Murska Sobota;gtfs;;;;;1126973;Ljutomer ŽP
+TNAPMS-1126974;arret_car;Ljutomer ŽP;Ljutomer ŽP;Ljutomer ŽP;;;46.529053;16.190706;SI;Europe/Ljubljana;Q15892;;AP Murska Sobota;gtfs;;;;;1126974;Ljutomer ŽP
+TNAPMS-1127129;arret_car;Lormanje K;Lormanje K;Lormanje K;;;46.574794;15.817992;SI;Europe/Ljubljana;Q13365883;;AP Murska Sobota;gtfs;;;;;1127129;Lormanje K
+TNAPMS-1127130;arret_car;Lormanje K;Lormanje K;Lormanje K;;;46.574742;15.816109;SI;Europe/Ljubljana;Q13365883;;AP Murska Sobota;gtfs;;;;;1127130;Lormanje K
+TNAPMS-1127365;arret_car;Maribor AP;Maribor AP;Maribor AP;;;46.559527;15.655789;SI;Europe/Ljubljana;Q3435104;;AP Murska Sobota;gtfs;;;;;1127365;Maribor AP
+TNAPMS-1127728;arret_car;Murska Sobota Bakša;Murska Sobota Bakša;Murska Sobota Bakša;;;46.655492;16.18214;SI;Europe/Ljubljana;Q9273677;;AP Murska Sobota;gtfs;;;;;1127728;Murska Sobota Bakša
+TNAPMS-1127729;arret_car;Murska Sobota Bakša;Murska Sobota Bakša;Murska Sobota Bakša;;;46.654889;16.18307;SI;Europe/Ljubljana;Q9273677;;AP Murska Sobota;gtfs;;;;;1127729;Murska Sobota Bakša
+TNAPMS-1127848;arret_car;Noršinci pri Ljut.;Noršinci pri Ljut.;Noršinci pri Ljut.;;;46.536013;16.175628;SI;Europe/Ljubljana;Q15892;;AP Murska Sobota;gtfs;;;;;1127848;Noršinci pri Ljut.
+TNAPMS-1127849;arret_car;Noršinci pri Ljut.;Noršinci pri Ljut.;Noršinci pri Ljut.;;;46.537025;16.175451;SI;Europe/Ljubljana;Q15892;;AP Murska Sobota;gtfs;;;;;1127849;Noršinci pri Ljut.
+TNAPMS-1127945;arret_car;Odranci;Odranci;Odranci;;;46.585444;16.28087;SI;Europe/Ljubljana;Q924698;;AP Murska Sobota;gtfs;;;;;1127945;Odranci
+TNAPMS-1127947;arret_car;Odranci cerkev;Odranci cerkev;Odranci cerkev;;;46.588841;16.273134;SI;Europe/Ljubljana;Q924698;;AP Murska Sobota;gtfs;;;;;1127947;Odranci cerkev
+TNAPMS-1127948;arret_car;Odranci cerkev;Odranci cerkev;Odranci cerkev;;;46.588757;16.273579;SI;Europe/Ljubljana;Q924698;;AP Murska Sobota;gtfs;;;;;1127948;Odranci cerkev
+TNAPMS-1129114;arret_car;Radenci;Radenci;Radenci;;;46.641643;16.040284;SI;Europe/Ljubljana;Q338743;;AP Murska Sobota;gtfs;;;;;1129114;Radenci
+TNAPMS-1129190;arret_car;Rakičan;Rakičan;Rakičan;;;46.650378;16.192324;SI;Europe/Ljubljana;Q9273677;;AP Murska Sobota;gtfs;;;;;1129190;Rakičan
+TNAPMS-1129191;arret_car;Rakičan;Rakičan;Rakičan;;;46.649768;16.19362;SI;Europe/Ljubljana;Q9273677;;AP Murska Sobota;gtfs;;;;;1129191;Rakičan
+TNAPMS-1129925;arret_car;Simonov zaliv;Simonov zaliv;Simonov zaliv;;;45.530736;13.651136;SI;Europe/Ljubljana;Q12042076;;AP Murska Sobota;gtfs;;;;;1129925;Simonov zaliv
+TNAPMS-1129926;arret_car;Simonov zaliv;Simonov zaliv;Simonov zaliv;;;45.530687;13.650753;SI;Europe/Ljubljana;Q12042076;;AP Murska Sobota;gtfs;;;;;1129926;Simonov zaliv
+TNAPMS-1131007;arret_car;Tišina;Tišina;Tišina;;;46.654222;16.094111;SI;Europe/Ljubljana;Q1276793;;AP Murska Sobota;gtfs;;;;;1131007;Tišina
+TNAPMS-1131826;arret_car;Vučja vas;Vučja vas;Vučja vas;;;46.597289;16.102363;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1131826;Vučja vas
+TNAPMS-1165356;arret_car;Tišina;Tišina;Tišina;;;46.654052;16.09225;SI;Europe/Ljubljana;Q1276793;;AP Murska Sobota;gtfs;;;;;1165356;Tišina
+TNAPMS-1165625;arret_car;Ljubljana AMZS;Ljubljana AMZS;Ljubljana AMZS;;;46.077635;14.512092;SI;Europe/Ljubljana;Q3434113;;AP Murska Sobota;gtfs;;;;;1165625;Ljubljana AMZS
+TNAPMS-1165626;arret_car;Ljubljana AMZS;Ljubljana AMZS;Ljubljana AMZS;;;46.07732;14.512282;SI;Europe/Ljubljana;Q3434113;;AP Murska Sobota;gtfs;;;;;1165626;Ljubljana AMZS
+TNAPMS-1165676;arret_car;Ljubljana Stadion;Ljubljana Stadion;Ljubljana Stadion;;;46.069405;14.510483;SI;Europe/Ljubljana;Q3434113;;AP Murska Sobota;gtfs;;;;;1165676;Ljubljana Stadion
+TNAPMS-1165677;arret_car;Ljubljana Stadion;Ljubljana Stadion;Ljubljana Stadion;;;46.069299;14.510235;SI;Europe/Ljubljana;Q3434113;;AP Murska Sobota;gtfs;;;;;1165677;Ljubljana Stadion
+TNAPMS-1167528;arret_car;Križevci pri Ljut. cerkev;Križevci pri Ljut. cerkev;Križevci pri Ljut. cerkev;;;46.562875;16.1399;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1167528;Križevci pri Ljut. cerkev
+TNAPMS-1167529;arret_car;Križevci pri Ljut. cerkev;Križevci pri Ljut. cerkev;Križevci pri Ljut. cerkev;;;46.562639;16.140714;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1167529;Križevci pri Ljut. cerkev
+TNAPMS-1167697;arret_car;Odranci;Odranci;Odranci;;;46.585148;16.281324;SI;Europe/Ljubljana;Q924698;;AP Murska Sobota;gtfs;;;;;1167697;Odranci
+TNAPMS-1168498;arret_car;Izola;Izola;Izola;;;45.536755;13.660564;SI;Europe/Ljubljana;Q12042076;;AP Murska Sobota;gtfs;;;;;1168498;Izola
+TNAPMS-1168567;arret_car;Ključarovci pri Ljutomeru K;Ključarovci pri Ljutomeru K;Ključarovci pri Ljutomeru K;;;46.55634;16.145032;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1168567;Ključarovci pri Ljutomeru K
+TNAPMS-1168569;arret_car;Ključarovci pri Ljutomeru K;Ključarovci pri Ljutomeru K;Ključarovci pri Ljutomeru K;;;46.556843;16.144453;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1168569;Ključarovci pri Ljutomeru K
+TNAPMS-1168813;arret_car;Ljubljana AP;Ljubljana AP;Ljubljana AP;;;46.057944;14.514695;SI;Europe/Ljubljana;Q3434113;;AP Murska Sobota;gtfs;;;;;1168813;Ljubljana AP
+TNAPMS-1168842;arret_car;Stara Nova vas;Stara Nova vas;Stara Nova vas;;;46.581548;16.119723;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1168842;Stara Nova vas
+TNAPMS-1168843;arret_car;Stara Nova vas;Stara Nova vas;Stara Nova vas;;;46.581338;16.119644;SI;Europe/Ljubljana;Q999563;;AP Murska Sobota;gtfs;;;;;1168843;Stara Nova vas
+TNAPMS-1168844;arret_car;Gornja Radgona;Gornja Radgona;Gornja Radgona;;;46.67669;15.992087;SI;Europe/Ljubljana;Q570397;;AP Murska Sobota;gtfs;;;;;1168844;Gornja Radgona
+TNAPMS-1168855;arret_car;Dolnji Lakoš;Dolnji Lakoš;Dolnji Lakoš;;;46.553633;16.435806;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1168855;Dolnji Lakoš
+TNAPMS-1168856;arret_car;Dolnji Lakoš;Dolnji Lakoš;Dolnji Lakoš;;;46.552766;16.430106;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1168856;Dolnji Lakoš
+TNAPMS-1168857;arret_car;Gornji Lakoš;Gornji Lakoš;Gornji Lakoš;;;46.552713;16.417678;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1168857;Gornji Lakoš
+TNAPMS-1168858;arret_car;Gornji Lakoš;Gornji Lakoš;Gornji Lakoš;;;46.55233;16.418729;SI;Europe/Ljubljana;Q587328;;AP Murska Sobota;gtfs;;;;;1168858;Gornji Lakoš

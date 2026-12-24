@@ -1,0 +1,161 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNESTONIAN_LINES-1031;arret_car;Risti;Risti;Risti;;;59.39259;24.723779;EE;;Q1770;;Estonian Lines;gtfs;;;;;1031;Risti
+TNESTONIAN_LINES-1053;arret_car;Järve;Järve;Järve;;;59.400015;24.728134;EE;;Q1770;;Estonian Lines;gtfs;;;;;1053;Järve
+TNESTONIAN_LINES-119164;arret_car;Võhma rist;Võhma rist;Võhma rist;;;58.6295;25.570874;EE;;Q31273591;;Estonian Lines;gtfs;;;;;119164;Võhma rist
+TNESTONIAN_LINES-119167;arret_car;Võhma rist;Võhma rist;Võhma rist;;;58.629469;25.5712;EE;;Q31273591;;Estonian Lines;gtfs;;;;;119167;Võhma rist
+TNESTONIAN_LINES-119191;arret_car;Kesklinna;Kesklinna;Kesklinna;;;58.886745;25.566086;EE;;Q44792192;;Estonian Lines;gtfs;;;;;119191;Kesklinna
+TNESTONIAN_LINES-123166;arret_car;Märjamaa;Märjamaa;Märjamaa;;;58.904915;24.428547;EE;;Q44848112;;Estonian Lines;gtfs;;;;;123166;Märjamaa
+TNESTONIAN_LINES-129607;arret_car;Kuivajõe 1;Kuivajõe 1;Kuivajõe 1;;;59.181766;25.115948;EE;;Q992983;;Estonian Lines;gtfs;;;;;129607;Kuivajõe 1
+TNESTONIAN_LINES-132436;arret_car;Paide bussijaam 6;Paide bussijaam 6;Paide bussijaam 6;;;58.884569;25.555137;EE;;Q44792192;;Estonian Lines;gtfs;;;;;132436;Paide bussijaam 6
+TNESTONIAN_LINES-136007;arret_car;Haljala tee;Haljala tee;Haljala tee;;;59.424037;26.271683;EE;;Q44518517;;Estonian Lines;gtfs;;;;;136007;Haljala tee
+TNESTONIAN_LINES-136008;arret_car;Haljala tee;Haljala tee;Haljala tee;;;59.422797;26.279185;EE;;Q44518517;;Estonian Lines;gtfs;;;;;136008;Haljala tee
+TNESTONIAN_LINES-138870;arret_car;Lennujaam (airport);Lennujaam (airport);Lennujaam (airport);;;59.418203;24.799563;EE;;Q1770;;Estonian Lines;gtfs;;;;;138870;Lennujaam (airport)
+TNESTONIAN_LINES-138901;arret_car;Lennujaam (airport);Lennujaam (airport);Lennujaam (airport);;;59.416461;24.796593;EE;;Q1770;;Estonian Lines;gtfs;;;;;138901;Lennujaam (airport)
+TNESTONIAN_LINES-142789;arret_car;Orgita ristmik;Orgita ristmik;Orgita ristmik;;;58.923934;24.459541;EE;;Q44848112;;Estonian Lines;gtfs;;;;;142789;Orgita ristmik
+TNESTONIAN_LINES-142790;arret_car;Orgita ristmik;Orgita ristmik;Orgita ristmik;;;58.922587;24.458574;EE;;Q44848112;;Estonian Lines;gtfs;;;;;142790;Orgita ristmik
+TNESTONIAN_LINES-145677;arret_car;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;;;58.607443;24.512058;EE;;Q42329911;;Estonian Lines;gtfs;;;;;145677;Pärnu-Jaagupi tee
+TNESTONIAN_LINES-145678;arret_car;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;Pärnu-Jaagupi tee;;;58.608625;24.512474;EE;;Q42329911;;Estonian Lines;gtfs;;;;;145678;Pärnu-Jaagupi tee
+TNESTONIAN_LINES-1472;arret_car;Mustakivi;Mustakivi;Mustakivi;;;59.443163;24.871912;EE;;Q1770;;Estonian Lines;gtfs;;;;;1472;Mustakivi
+TNESTONIAN_LINES-1476;arret_car;Mustakivi;Mustakivi;Mustakivi;;;59.442796;24.875588;EE;;Q1770;;Estonian Lines;gtfs;;;;;1476;Mustakivi
+TNESTONIAN_LINES-147995;arret_car;Vana-Pääsküla;Vana-Pääsküla;Vana-Pääsküla;;;59.355208;24.630468;EE;;Q1770;;Estonian Lines;gtfs;;;;;147995;Vana-Pääsküla
+TNESTONIAN_LINES-149540;arret_car;Ardu rist;Ardu rist;Ardu rist;;;59.106457;25.314903;EE;;Q992983;;Estonian Lines;gtfs;;;;;149540;Ardu rist
+TNESTONIAN_LINES-149541;arret_car;Ardu rist;Ardu rist;Ardu rist;;;59.104298;25.313509;EE;;Q992983;;Estonian Lines;gtfs;;;;;149541;Ardu rist
+TNESTONIAN_LINES-150703;arret_car;Mustakivi;Mustakivi;Mustakivi;;;59.442795;24.87427;EE;;Q1770;;Estonian Lines;gtfs;;;;;150703;Mustakivi
+TNESTONIAN_LINES-152062;arret_car;Tindimäe parkla;Tindimäe parkla;Tindimäe parkla;;;59.182832;25.127685;EE;;Q992983;;Estonian Lines;gtfs;;;;;152062;Tindimäe parkla
+TNESTONIAN_LINES-156452;arret_car;Annaristi;Annaristi;Annaristi;;;58.993605;25.589973;EE;;Q44792192;;Estonian Lines;gtfs;;;;;156452;Annaristi
+TNESTONIAN_LINES-156453;arret_car;Annaristi;Annaristi;Annaristi;;;58.993239;25.587446;EE;;Q44792192;;Estonian Lines;gtfs;;;;;156453;Annaristi
+TNESTONIAN_LINES-159419;arret_car;Kuivastu kaugliinid;Kuivastu kaugliinid;Kuivastu kaugliinid;;;58.57347;23.392416;EE;;Q634654;;Estonian Lines;gtfs;;;;;159419;Kuivastu kaugliinid
+TNESTONIAN_LINES-20018;arret_car;Särevere;Särevere;Särevere;;;58.785833;25.427222;EE;;Q44818587;;Estonian Lines;gtfs;;;;;20018;Särevere
+TNESTONIAN_LINES-20136;arret_car;Vaimõisa;Vaimõisa;Vaimõisa;;;58.97609;24.474717;EE;;Q44848112;;Estonian Lines;gtfs;;;;;20136;Vaimõisa
+TNESTONIAN_LINES-20187;arret_car;Varbola tee;Varbola tee;Varbola tee;;;59.046693;24.443477;EE;;Q44848112;;Estonian Lines;gtfs;;;;;20187;Varbola tee
+TNESTONIAN_LINES-20431;arret_car;Säästu;Säästu;Säästu;;;58.26181;22.505713;EE;;Q31273165;;Estonian Lines;gtfs;;;;;20431;Säästu
+TNESTONIAN_LINES-20467;arret_car;Vaimõisa;Vaimõisa;Vaimõisa;;;58.976479;24.474764;EE;;Q44848112;;Estonian Lines;gtfs;;;;;20467;Vaimõisa
+TNESTONIAN_LINES-20518;arret_car;Kullamaa;Kullamaa;Kullamaa;;;58.88382;24.08905;EE;;Q43281154;;Estonian Lines;gtfs;;;;;20518;Kullamaa
+TNESTONIAN_LINES-21136;arret_car;Liiva;Liiva;Liiva;;;58.605661;23.230308;EE;;Q634654;;Estonian Lines;gtfs;;;;;21136;Liiva
+TNESTONIAN_LINES-21154;arret_car;Sultsi;Sultsi;Sultsi;;;58.245338;25.593087;EE;;Q15100022;;Estonian Lines;gtfs;;;;;21154;Sultsi
+TNESTONIAN_LINES-21158;arret_car;Sultsi;Sultsi;Sultsi;;;58.245768;25.593191;EE;;Q15100022;;Estonian Lines;gtfs;;;;;21158;Sultsi
+TNESTONIAN_LINES-21323;arret_car;Liiva;Liiva;Liiva;;;58.605315;23.229573;EE;;Q634654;;Estonian Lines;gtfs;;;;;21323;Liiva
+TNESTONIAN_LINES-21356;arret_car;Paide kutsekool;Paide kutsekool;Paide kutsekool;;;58.89173;25.5693;EE;;Q44792192;;Estonian Lines;gtfs;;;;;21356;Paide kutsekool
+TNESTONIAN_LINES-21360;arret_car;Jõhvi bussijaam;Jõhvi bussijaam;Jõhvi bussijaam;;;59.357877;27.416954;EE;;Q136536093;;Estonian Lines;gtfs;;;;;21360;Jõhvi bussijaam
+TNESTONIAN_LINES-21474;arret_car;Postkontor;Postkontor;Postkontor;;;59.358097;27.409764;EE;;Q136536093;;Estonian Lines;gtfs;;;;;21474;Postkontor
+TNESTONIAN_LINES-21502;arret_car;Pärnu-Jaagupi;Pärnu-Jaagupi;Pärnu-Jaagupi;;;58.611398;24.503277;EE;;Q42329911;;Estonian Lines;gtfs;;;;;21502;Pärnu-Jaagupi
+TNESTONIAN_LINES-21535;arret_car;Linna küla;Linna küla;Linna küla;;;58.030737;25.844809;EE;;Q42814725;;Estonian Lines;gtfs;;;;;21535;Linna küla
+TNESTONIAN_LINES-21595;arret_car;Võhma;Võhma;Võhma;;;58.630787;25.557309;EE;;Q31273591;;Estonian Lines;gtfs;;;;;21595;Võhma
+TNESTONIAN_LINES-21659;arret_car;Helme;Helme;Helme;;;58.013985;25.88197;EE;;Q42814725;;Estonian Lines;gtfs;;;;;21659;Helme
+TNESTONIAN_LINES-21660;arret_car;Linna küla;Linna küla;Linna küla;;;58.030835;25.844219;EE;;Q42814725;;Estonian Lines;gtfs;;;;;21660;Linna küla
+TNESTONIAN_LINES-21661;arret_car;Karjatnurme;Karjatnurme;Karjatnurme;;;58.007295;25.771611;EE;;Q42814725;;Estonian Lines;gtfs;;;;;21661;Karjatnurme
+TNESTONIAN_LINES-21662;arret_car;Ala;Ala;Ala;;;58.012049;25.69455;EE;;Q42814725;;Estonian Lines;gtfs;;;;;21662;Ala
+TNESTONIAN_LINES-21767;arret_car;Kullamaa;Kullamaa;Kullamaa;;;58.88405;24.08957;EE;;Q43281154;;Estonian Lines;gtfs;;;;;21767;Kullamaa
+TNESTONIAN_LINES-21858;arret_car;Loomse;Loomse;Loomse;;;58.596881;24.509915;EE;;Q42329911;;Estonian Lines;gtfs;;;;;21858;Loomse
+TNESTONIAN_LINES-21907;arret_car;Vene;Vene;Vene;;;58.771848;24.415395;EE;;Q44848112;;Estonian Lines;gtfs;;;;;21907;Vene
+TNESTONIAN_LINES-21984;arret_car;Härma;Härma;Härma;;;58.403269;24.492724;EE;;Q23890603;;Estonian Lines;gtfs;;;;;21984;Härma
+TNESTONIAN_LINES-22019;arret_car;Jänesselja;Jänesselja;Jänesselja;;;58.428261;24.497935;EE;;Q44492102;;Estonian Lines;gtfs;;;;;22019;Jänesselja
+TNESTONIAN_LINES-22143;arret_car;Tallinna maantee;Tallinna maantee;Tallinna maantee;;;58.390619;24.495313;EE;;Q23890603;;Estonian Lines;gtfs;;;;;22143;Tallinna maantee
+TNESTONIAN_LINES-22144;arret_car;Tallinna maantee;Tallinna maantee;Tallinna maantee;;;58.390853;24.495578;EE;;Q23890603;;Estonian Lines;gtfs;;;;;22144;Tallinna maantee
+TNESTONIAN_LINES-22649;arret_car;Loomse;Loomse;Loomse;;;58.596548;24.509995;EE;;Q42329911;;Estonian Lines;gtfs;;;;;22649;Loomse
+TNESTONIAN_LINES-22753;arret_car;Olustvere;Olustvere;Olustvere;;;58.553392;25.562499;EE;;Q31273591;;Estonian Lines;gtfs;;;;;22753;Olustvere
+TNESTONIAN_LINES-22855;arret_car;Olustvere;Olustvere;Olustvere;;;58.553944;25.561457;EE;;Q31273591;;Estonian Lines;gtfs;;;;;22855;Olustvere
+TNESTONIAN_LINES-23223;arret_car;Jänesselja;Jänesselja;Jänesselja;;;58.429125;24.499336;EE;;Q44492102;;Estonian Lines;gtfs;;;;;23223;Jänesselja
+TNESTONIAN_LINES-23258;arret_car;Konuvere;Konuvere;Konuvere;;;58.809844;24.412423;EE;;Q44848112;;Estonian Lines;gtfs;;;;;23258;Konuvere
+TNESTONIAN_LINES-23645;arret_car;Karjatnurme;Karjatnurme;Karjatnurme;;;58.007185;25.772135;EE;;Q42814725;;Estonian Lines;gtfs;;;;;23645;Karjatnurme
+TNESTONIAN_LINES-23660;arret_car;Ala;Ala;Ala;;;58.011804;25.695681;EE;;Q42814725;;Estonian Lines;gtfs;;;;;23660;Ala
+TNESTONIAN_LINES-23901;arret_car;Helme;Helme;Helme;;;58.014055;25.882195;EE;;Q42814725;;Estonian Lines;gtfs;;;;;23901;Helme
+TNESTONIAN_LINES-23910;arret_car;Nautse;Nautse;Nautse;;;58.582472;23.164709;EE;;Q634654;;Estonian Lines;gtfs;;;;;23910;Nautse
+TNESTONIAN_LINES-23911;arret_car;Nautse;Nautse;Nautse;;;58.582245;23.16437;EE;;Q634654;;Estonian Lines;gtfs;;;;;23911;Nautse
+TNESTONIAN_LINES-24034;arret_car;Laboratooriumi;Laboratooriumi;Laboratooriumi;;;58.385756;25.595249;EE;;Q15100022;;Estonian Lines;gtfs;;;;;24034;Laboratooriumi
+TNESTONIAN_LINES-24353;arret_car;Mudiste;Mudiste;Mudiste;;;58.505128;25.588216;EE;;Q31273591;;Estonian Lines;gtfs;;;;;24353;Mudiste
+TNESTONIAN_LINES-24354;arret_car;Mudiste;Mudiste;Mudiste;;;58.505748;25.588158;EE;;Q31273591;;Estonian Lines;gtfs;;;;;24354;Mudiste
+TNESTONIAN_LINES-24476;arret_car;Sinimäe;Sinimäe;Sinimäe;;;59.378148;27.877373;EE;;Q43266354;;Estonian Lines;gtfs;;;;;24476;Sinimäe
+TNESTONIAN_LINES-24477;arret_car;Sinimäe;Sinimäe;Sinimäe;;;59.377856;27.878291;EE;;Q43266354;;Estonian Lines;gtfs;;;;;24477;Sinimäe
+TNESTONIAN_LINES-24640;arret_car;Türi-Alliku;Türi-Alliku;Türi-Alliku;;;58.824697;25.451667;EE;;Q44818587;;Estonian Lines;gtfs;;;;;24640;Türi-Alliku
+TNESTONIAN_LINES-24650;arret_car;Türi keskväljak;Türi keskväljak;Türi keskväljak;;;58.807064;25.428298;EE;;Q44818587;;Estonian Lines;gtfs;;;;;24650;Türi keskväljak
+TNESTONIAN_LINES-24651;arret_car;Luha;Luha;Luha;;;58.815556;25.431111;EE;;Q44818587;;Estonian Lines;gtfs;;;;;24651;Luha
+TNESTONIAN_LINES-24652;arret_car;Luha;Luha;Luha;;;58.815272;25.430556;EE;;Q44818587;;Estonian Lines;gtfs;;;;;24652;Luha
+TNESTONIAN_LINES-24992;arret_car;Ollimäe;Ollimäe;Ollimäe;;;58.93357;24.09724;EE;;Q43281154;;Estonian Lines;gtfs;;;;;24992;Ollimäe
+TNESTONIAN_LINES-24993;arret_car;Ollimäe;Ollimäe;Ollimäe;;;58.93395;24.09714;EE;;Q43281154;;Estonian Lines;gtfs;;;;;24993;Ollimäe
+TNESTONIAN_LINES-25514;arret_car;Libatse;Libatse;Libatse;;;58.656952;24.473145;EE;;Q42329911;;Estonian Lines;gtfs;;;;;25514;Libatse
+TNESTONIAN_LINES-25522;arret_car;Laboratooriumi;Laboratooriumi;Laboratooriumi;;;58.385941;25.594847;EE;;Q15100022;;Estonian Lines;gtfs;;;;;25522;Laboratooriumi
+TNESTONIAN_LINES-25561;arret_car;Hellamaa;Hellamaa;Hellamaa;;;58.600038;23.319004;EE;;Q634654;;Estonian Lines;gtfs;;;;;25561;Hellamaa
+TNESTONIAN_LINES-25562;arret_car;Hellamaa;Hellamaa;Hellamaa;;;58.600079;23.318403;EE;;Q634654;;Estonian Lines;gtfs;;;;;25562;Hellamaa
+TNESTONIAN_LINES-25578;arret_car;Abja-Paluoja;Abja-Paluoja;Abja-Paluoja;;;58.12657;25.357228;EE;;Q31273592;;Estonian Lines;gtfs;;;;;25578;Abja-Paluoja
+TNESTONIAN_LINES-25721;arret_car;Õisu;Õisu;Õisu;;;58.198783;25.546459;EE;;Q31273592;;Estonian Lines;gtfs;;;;;25721;Õisu
+TNESTONIAN_LINES-25730;arret_car;Halliste;Halliste;Halliste;;;58.163714;25.438685;EE;;Q31273592;;Estonian Lines;gtfs;;;;;25730;Halliste
+TNESTONIAN_LINES-25731;arret_car;Halliste;Halliste;Halliste;;;58.163612;25.438954;EE;;Q31273592;;Estonian Lines;gtfs;;;;;25731;Halliste
+TNESTONIAN_LINES-25753;arret_car;Aseri;Aseri;Aseri;;;59.451314;26.86516;EE;;Q44492600;;Estonian Lines;gtfs;;;;;25753;Aseri
+TNESTONIAN_LINES-25864;arret_car;Are;Are;Are;;;58.523668;24.559725;EE;;Q44492102;;Estonian Lines;gtfs;;;;;25864;Are
+TNESTONIAN_LINES-26266;arret_car;Koluvere;Koluvere;Koluvere;;;58.90239;24.10954;EE;;Q43281154;;Estonian Lines;gtfs;;;;;26266;Koluvere
+TNESTONIAN_LINES-26267;arret_car;Koluvere;Koluvere;Koluvere;;;58.902366;24.10918;EE;;Q43281154;;Estonian Lines;gtfs;;;;;26267;Koluvere
+TNESTONIAN_LINES-26277;arret_car;Padaorg;Padaorg;Padaorg;;;59.429584;26.695644;EE;;Q44492600;;Estonian Lines;gtfs;;;;;26277;Padaorg
+TNESTONIAN_LINES-26460;arret_car;Oisu;Oisu;Oisu;;;58.754692;25.56186;EE;;Q44818587;;Estonian Lines;gtfs;;;;;26460;Oisu
+TNESTONIAN_LINES-26461;arret_car;Oisu;Oisu;Oisu;;;58.754918;25.56213;EE;;Q44818587;;Estonian Lines;gtfs;;;;;26461;Oisu
+TNESTONIAN_LINES-26463;arret_car;Reimanni;Reimanni;Reimanni;;;58.705483;25.620854;EE;;Q44818587;;Estonian Lines;gtfs;;;;;26463;Reimanni
+TNESTONIAN_LINES-26474;arret_car;Karksi-Nuia;Karksi-Nuia;Karksi-Nuia;;;58.104941;25.548338;EE;;Q31273592;;Estonian Lines;gtfs;;;;;26474;Karksi-Nuia
+TNESTONIAN_LINES-26559;arret_car;Üdruma;Üdruma;Üdruma;;;58.81659;24.05545;EE;;Q43281154;;Estonian Lines;gtfs;;;;;26559;Üdruma
+TNESTONIAN_LINES-26560;arret_car;Üdruma;Üdruma;Üdruma;;;58.81662;24.05591;EE;;Q43281154;;Estonian Lines;gtfs;;;;;26560;Üdruma
+TNESTONIAN_LINES-26762;arret_car;Orgita;Orgita;Orgita;;;58.918656;24.448974;EE;;Q44848112;;Estonian Lines;gtfs;;;;;26762;Orgita
+TNESTONIAN_LINES-26763;arret_car;Orgita;Orgita;Orgita;;;58.918238;24.447274;EE;;Q44848112;;Estonian Lines;gtfs;;;;;26763;Orgita
+TNESTONIAN_LINES-27031;arret_car;Viljandi bussijaam;Viljandi bussijaam;Viljandi bussijaam;;;58.369336;25.599137;EE;;Q23890459;;Estonian Lines;gtfs;;;;;27031;Viljandi bussijaam
+TNESTONIAN_LINES-27114;arret_car;Laiküla;Laiküla;Laiküla;;;58.764362;23.988673;EE;;Q43281154;;Estonian Lines;gtfs;;;;;27114;Laiküla
+TNESTONIAN_LINES-27118;arret_car;Laiküla;Laiküla;Laiküla;;;58.765375;23.988772;EE;;Q43281154;;Estonian Lines;gtfs;;;;;27118;Laiküla
+TNESTONIAN_LINES-27214;arret_car;Pärnu-Jaagupi;Pärnu-Jaagupi;Pärnu-Jaagupi;;;58.61128;24.503532;EE;;Q42329911;;Estonian Lines;gtfs;;;;;27214;Pärnu-Jaagupi
+TNESTONIAN_LINES-27245;arret_car;Reimanni;Reimanni;Reimanni;;;58.705245;25.620792;EE;;Q44818587;;Estonian Lines;gtfs;;;;;27245;Reimanni
+TNESTONIAN_LINES-27406;arret_car;Tagavere;Tagavere;Tagavere;;;58.518287;22.888614;EE;;Q31273165;;Estonian Lines;gtfs;;;;;27406;Tagavere
+TNESTONIAN_LINES-27492;arret_car;Särevere;Särevere;Särevere;;;58.786389;25.426389;EE;;Q44818587;;Estonian Lines;gtfs;;;;;27492;Särevere
+TNESTONIAN_LINES-27709;arret_car;Varbola tee;Varbola tee;Varbola tee;;;59.047735;24.444033;EE;;Q44848112;;Estonian Lines;gtfs;;;;;27709;Varbola tee
+TNESTONIAN_LINES-27807;arret_car;Türi-Alliku;Türi-Alliku;Türi-Alliku;;;58.824394;25.449453;EE;;Q44818587;;Estonian Lines;gtfs;;;;;27807;Türi-Alliku
+TNESTONIAN_LINES-27838;arret_car;Libatse;Libatse;Libatse;;;58.65732;24.473113;EE;;Q42329911;;Estonian Lines;gtfs;;;;;27838;Libatse
+TNESTONIAN_LINES-27956;arret_car;Purtse pood;Purtse pood;Purtse pood;;;59.412074;27.02655;EE;;Q44826366;;Estonian Lines;gtfs;;;;;27956;Purtse pood
+TNESTONIAN_LINES-27959;arret_car;Purtse pood;Purtse pood;Purtse pood;;;59.412216;27.025054;EE;;Q44826366;;Estonian Lines;gtfs;;;;;27959;Purtse pood
+TNESTONIAN_LINES-28014;arret_car;Männimäe;Männimäe;Männimäe;;;58.349045;25.58132;EE;;Q23890459;;Estonian Lines;gtfs;;;;;28014;Männimäe
+TNESTONIAN_LINES-28015;arret_car;Männimäe;Männimäe;Männimäe;;;58.349497;25.581733;EE;;Q23890459;;Estonian Lines;gtfs;;;;;28015;Männimäe
+TNESTONIAN_LINES-28107;arret_car;Saikla;Saikla;Saikla;;;58.534891;23.009333;EE;;Q31273165;;Estonian Lines;gtfs;;;;;28107;Saikla
+TNESTONIAN_LINES-28108;arret_car;Saikla;Saikla;Saikla;;;58.535033;23.009227;EE;;Q31273165;;Estonian Lines;gtfs;;;;;28108;Saikla
+TNESTONIAN_LINES-28236;arret_car;Tõrva;Tõrva;Tõrva;;;58.001994;25.922263;EE;;Q42814725;;Estonian Lines;gtfs;;;;;28236;Tõrva
+TNESTONIAN_LINES-28381;arret_car;Orissaare;Orissaare;Orissaare;;;58.559357;23.082167;EE;;Q31273165;;Estonian Lines;gtfs;;;;;28381;Orissaare
+TNESTONIAN_LINES-28382;arret_car;Orissaare;Orissaare;Orissaare;;;58.559339;23.081413;EE;;Q31273165;;Estonian Lines;gtfs;;;;;28382;Orissaare
+TNESTONIAN_LINES-28519;arret_car;Vene;Vene;Vene;;;58.772153;24.415505;EE;;Q44848112;;Estonian Lines;gtfs;;;;;28519;Vene
+TNESTONIAN_LINES-28612;arret_car;Ratla;Ratla;Ratla;;;58.477932;22.830076;EE;;Q31273165;;Estonian Lines;gtfs;;;;;28612;Ratla
+TNESTONIAN_LINES-28614;arret_car;Ratla;Ratla;Ratla;;;58.47801;22.830829;EE;;Q31273165;;Estonian Lines;gtfs;;;;;28614;Ratla
+TNESTONIAN_LINES-28752;arret_car;Valjala (kommertsliin);Valjala (kommertsliin);Valjala (kommertsliin);;;58.409493;22.778761;EE;;Q31273165;;Estonian Lines;gtfs;;;;;28752;Valjala (kommertsliin)
+TNESTONIAN_LINES-28764;arret_car;Valjala (kommertsliin);Valjala (kommertsliin);Valjala (kommertsliin);;;58.409631;22.77915;EE;;Q31273165;;Estonian Lines;gtfs;;;;;28764;Valjala (kommertsliin)
+TNESTONIAN_LINES-28982;arret_car;Türi keskväljak;Türi keskväljak;Türi keskväljak;;;58.808518;25.428927;EE;;Q44818587;;Estonian Lines;gtfs;;;;;28982;Türi keskväljak
+TNESTONIAN_LINES-29145;arret_car;Varja;Varja;Varja;;;59.404133;27.095096;EE;;Q44826366;;Estonian Lines;gtfs;;;;;29145;Varja
+TNESTONIAN_LINES-29147;arret_car;Varja;Varja;Varja;;;59.404353;27.095551;EE;;Q44826366;;Estonian Lines;gtfs;;;;;29147;Varja
+TNESTONIAN_LINES-29236;arret_car;Kuivastu;Kuivastu;Kuivastu;;;58.572744;23.389012;EE;;Q634654;;Estonian Lines;gtfs;;;;;29236;Kuivastu
+TNESTONIAN_LINES-29424;arret_car;Kunstide kool;Kunstide kool;Kunstide kool;;;59.407583;27.281206;EE;;Q201391;;Estonian Lines;gtfs;;;;;29424;Kunstide kool
+TNESTONIAN_LINES-29425;arret_car;Apteek;Apteek;Apteek;;;59.408295;27.280753;EE;;Q201391;;Estonian Lines;gtfs;;;;;29425;Apteek
+TNESTONIAN_LINES-29426;arret_car;Virumaa kolledž;Virumaa kolledž;Virumaa kolledž;;;59.401568;27.292194;EE;;Q201391;;Estonian Lines;gtfs;;;;;29426;Virumaa kolledž
+TNESTONIAN_LINES-29427;arret_car;Virumaa kolledž;Virumaa kolledž;Virumaa kolledž;;;59.401238;27.292527;EE;;Q201391;;Estonian Lines;gtfs;;;;;29427;Virumaa kolledž
+TNESTONIAN_LINES-29441;arret_car;Tagavere;Tagavere;Tagavere;;;58.518282;22.889267;EE;;Q31273165;;Estonian Lines;gtfs;;;;;29441;Tagavere
+TNESTONIAN_LINES-29452;arret_car;Paide kutsekool;Paide kutsekool;Paide kutsekool;;;58.89148;25.56926;EE;;Q44792192;;Estonian Lines;gtfs;;;;;29452;Paide kutsekool
+TNESTONIAN_LINES-29456;arret_car;Konuvere;Konuvere;Konuvere;;;58.81062;24.41272;EE;;Q44848112;;Estonian Lines;gtfs;;;;;29456;Konuvere
+TNESTONIAN_LINES-29570;arret_car;Are;Are;Are;;;58.524281;24.559286;EE;;Q44492102;;Estonian Lines;gtfs;;;;;29570;Are
+TNESTONIAN_LINES-31241;arret_car;Lihula;Lihula;Lihula;;;58.68914;23.83522;EE;;Q31273628;;Estonian Lines;gtfs;;;;;31241;Lihula
+TNESTONIAN_LINES-31896;arret_car;Lihula;Lihula;Lihula;;;58.688749;23.835221;EE;;Q31273628;;Estonian Lines;gtfs;;;;;31896;Lihula
+TNESTONIAN_LINES-31947;arret_car;Kirbla;Kirbla;Kirbla;;;58.72618;23.94508;EE;;Q31273628;;Estonian Lines;gtfs;;;;;31947;Kirbla
+TNESTONIAN_LINES-31961;arret_car;Virtsu sadam;Virtsu sadam;Virtsu sadam;;;58.57287;23.51194;EE;;Q31273628;;Estonian Lines;gtfs;;;;;31961;Virtsu sadam
+TNESTONIAN_LINES-31969;arret_car;Kõmsi;Kõmsi;Kõmsi;;;58.621635;23.634035;EE;;Q31273628;;Estonian Lines;gtfs;;;;;31969;Kõmsi
+TNESTONIAN_LINES-31970;arret_car;Kõmsi;Kõmsi;Kõmsi;;;58.621905;23.635694;EE;;Q31273628;;Estonian Lines;gtfs;;;;;31970;Kõmsi
+TNESTONIAN_LINES-32001;arret_car;Kirbla;Kirbla;Kirbla;;;58.726055;23.946889;EE;;Q31273628;;Estonian Lines;gtfs;;;;;32001;Kirbla
+TNESTONIAN_LINES-32137;arret_car;Virtsu sadam;Virtsu sadam;Virtsu sadam;;;58.574389;23.509112;EE;;Q31273628;;Estonian Lines;gtfs;;;;;32137;Virtsu sadam
+TNESTONIAN_LINES-32148;arret_car;Tuudi;Tuudi;Tuudi;;;58.66344;23.73358;EE;;Q31273628;;Estonian Lines;gtfs;;;;;32148;Tuudi
+TNESTONIAN_LINES-32149;arret_car;Tuudi;Tuudi;Tuudi;;;58.663362;23.73294;EE;;Q31273628;;Estonian Lines;gtfs;;;;;32149;Tuudi
+TNESTONIAN_LINES-32278;arret_car;Sõmeru rist;Sõmeru rist;Sõmeru rist;;;59.36491;26.43595;EE;;Q44857261;;Estonian Lines;gtfs;;;;;32278;Sõmeru rist
+TNESTONIAN_LINES-32279;arret_car;Sõmeru rist;Sõmeru rist;Sõmeru rist;;;59.367112;26.431303;EE;;Q44857261;;Estonian Lines;gtfs;;;;;32279;Sõmeru rist
+TNESTONIAN_LINES-32304;arret_car;Tempo;Tempo;Tempo;;;59.383595;28.162182;EE;;Q23890604;;Estonian Lines;gtfs;;;;;32304;Tempo
+TNESTONIAN_LINES-32305;arret_car;Tempo;Tempo;Tempo;;;59.383061;28.163993;EE;;Q23890604;;Estonian Lines;gtfs;;;;;32305;Tempo
+TNESTONIAN_LINES-32372;arret_car;Peetri plats;Peetri plats;Peetri plats;;;59.374808;28.19437;EE;;Q23890604;;Estonian Lines;gtfs;;;;;32372;Peetri plats
+TNESTONIAN_LINES-32480;arret_car;Sillamäe bussijaam;Sillamäe bussijaam;Sillamäe bussijaam;;;59.39115;27.773385;EE;;Q23890602;;Estonian Lines;gtfs;;;;;32480;Sillamäe bussijaam
+TNESTONIAN_LINES-33164;arret_car;Narva;Narva;Narva;;;59.368963;28.198741;EE;;Q23890604;;Estonian Lines;gtfs;;;;;33164;Narva
+TNESTONIAN_LINES-33165;arret_car;Narva jaam;Narva jaam;Narva jaam;;;59.369368;28.197465;EE;;Q23890604;;Estonian Lines;gtfs;;;;;33165;Narva jaam
+TNESTONIAN_LINES-33183;arret_car;Tallinna bussijaam;Tallinna bussijaam;Tallinna bussijaam;;;59.427119;24.773742;EE;;Q1770;;Estonian Lines;gtfs;;;;;33183;Tallinna bussijaam
+TNESTONIAN_LINES-4430;arret_car;Mõigu;Mõigu;Mõigu;;;59.404335;24.810626;EE;;Q1770;;Estonian Lines;gtfs;;;;;4430;Mõigu
+TNESTONIAN_LINES-4431;arret_car;Mõigu;Mõigu;Mõigu;;;59.404894;24.810516;EE;;Q1770;;Estonian Lines;gtfs;;;;;4431;Mõigu
+TNESTONIAN_LINES-4868;arret_car;Riisipere mõis;Riisipere mõis;Riisipere mõis;;;59.118954;24.281643;EE;;Q44822024;;Estonian Lines;gtfs;;;;;4868;Riisipere mõis
+TNESTONIAN_LINES-4871;arret_car;Riisipere;Riisipere;Riisipere;;;59.12307;24.30401;EE;;Q44822024;;Estonian Lines;gtfs;;;;;4871;Riisipere
+TNESTONIAN_LINES-740089611;arret_car;KURESSAARE;KURESSAARE;KURESSAARE;;;58.25495;22.49405;EE;;Q31273165;;Estonian Lines;gtfs;;;;;740089611;KURESSAARE
+TNESTONIAN_LINES-80261;arret_car;Pärnu bussijaam;Pärnu bussijaam;Pärnu bussijaam;;;58.38567;24.504986;EE;;Q23890603;;Estonian Lines;gtfs;;;;;80261;Pärnu bussijaam
+TNESTONIAN_LINES-9172;arret_car;Turba;Turba;Turba;;;59.082414;24.233032;EE;;Q44822024;;Estonian Lines;gtfs;;;;;9172;Turba
+TNESTONIAN_LINES-9173;arret_car;Turba;Turba;Turba;;;59.082334;24.232631;EE;;Q44822024;;Estonian Lines;gtfs;;;;;9173;Turba
+TNESTONIAN_LINES-91998;arret_car;Padaorg;Padaorg;Padaorg;;;59.430302;26.698829;EE;;Q44492600;;Estonian Lines;gtfs;;;;;91998;Padaorg
+TNESTONIAN_LINES-952;arret_car;Vana-Pääsküla;Vana-Pääsküla;Vana-Pääsküla;;;59.356081;24.631162;EE;;Q1770;;Estonian Lines;gtfs;;;;;952;Vana-Pääsküla

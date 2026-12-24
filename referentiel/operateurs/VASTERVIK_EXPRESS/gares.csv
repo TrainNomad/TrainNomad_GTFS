@@ -1,0 +1,21 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNVASTERVIK_EXPRESS-740000007;arret_car;Norrköping Centralstation;Norrköping Centralstation;Norrköping Centralstation;;;58.596626;16.183346;SE;Europe/Stockholm;Q25724;;Västervik Express;gtfs;;;;;740000007;Norrköping Centralstation
+TNVASTERVIK_EXPRESS-740000055;arret_car;Södertälje Syd station;Södertälje Syd station;Södertälje Syd station;;;59.16241;17.645369;SE;Europe/Stockholm;Q26518;;Västervik Express;gtfs;;;;;740000055;Södertälje Syd station
+TNVASTERVIK_EXPRESS-740000082;arret_car;Västervik station;Västervik station;Västervik station;;;57.755505;16.643234;SE;Europe/Stockholm;Q515477;;Västervik Express;gtfs;;;;;740000082;Västervik station
+TNVASTERVIK_EXPRESS-740000084;arret_car;Eksjö station;Eksjö station;Eksjö station;;;57.6638;14.975676;SE;Europe/Stockholm;Q512035;;Västervik Express;gtfs;;;;;740000084;Eksjö station
+TNVASTERVIK_EXPRESS-740000090;arret_car;Jönköping Centralstation;Jönköping Centralstation;Jönköping Centralstation;;;57.784706;14.163322;SE;Europe/Stockholm;Q25415;;Västervik Express;gtfs;;;;;740000090;Jönköping Centralstation
+TNVASTERVIK_EXPRESS-740000140;arret_car;Nässjö Centralstation;Nässjö Centralstation;Nässjö Centralstation;;;57.65244;14.693982;SE;Europe/Stockholm;Q505096;;Västervik Express;gtfs;;;;;740000140;Nässjö Centralstation
+TNVASTERVIK_EXPRESS-740000300;arret_car;Borås Centralstation;Borås Centralstation;Borås Centralstation;;;57.720837;12.932004;SE;Europe/Stockholm;Q26040;;Västervik Express;gtfs;;;;;740000300;Borås Centralstation
+TNVASTERVIK_EXPRESS-740000351;arret_car;Vimmerby station;Vimmerby station;Vimmerby station;;;57.663155;15.858267;SE;Europe/Stockholm;Q505057;;Västervik Express;gtfs;;;;;740000351;Vimmerby station
+TNVASTERVIK_EXPRESS-740000622;arret_car;Stockholm Cityterminalen;Stockholm Cityterminalen;Stockholm Cityterminalen;;;59.330845;18.056374;SE;Europe/Stockholm;Q1754;;Västervik Express;gtfs;;;;;740000622;Stockholm Cityterminalen
+TNVASTERVIK_EXPRESS-740013212;arret_car;Gamleby Flisvägen;Gamleby Flisvägen;Gamleby Flisvägen;;;57.891655;16.391396;SE;Europe/Stockholm;Q515477;;Västervik Express;gtfs;;;;;740013212;Gamleby Flisvägen
+TNVASTERVIK_EXPRESS-740014410;arret_car;Verkebäcksbron;Verkebäcksbron;Verkebäcksbron;;;57.72659;16.517193;SE;Europe/Stockholm;Q515477;;Västervik Express;gtfs;;;;;740014410;Verkebäcksbron
+TNVASTERVIK_EXPRESS-740018588;arret_car;Valdemarsvik E22;Valdemarsvik E22;Valdemarsvik E22;;;58.22146;16.552975;SE;Europe/Stockholm;Q509997;;Västervik Express;gtfs;;;;;740018588;Valdemarsvik E22
+TNVASTERVIK_EXPRESS-740020483;arret_car;Göteborg Nils Ericsonterminal;Göteborg Nils Ericsonterminal;Göteborg Nils Ericsonterminal;;;57.710274;11.971855;SE;Europe/Stockholm;Q25287;;Västervik Express;gtfs;;;;;740020483;Göteborg Nils Ericsonterminal
+TNVASTERVIK_EXPRESS-740021788;arret_car;Mariannelund torget;Mariannelund torget;Mariannelund torget;;;57.616707;15.571454;SE;Europe/Stockholm;Q512035;;Västervik Express;gtfs;;;;;740021788;Mariannelund torget
+TNVASTERVIK_EXPRESS-740022706;arret_car;Delsjömotet;Delsjömotet;Delsjömotet;;;57.676785;12.025708;SE;Europe/Stockholm;Q25287;;Västervik Express;gtfs;;;;;740022706;Delsjömotet
+TNVASTERVIK_EXPRESS-740035841;arret_car;Landvettermotet;Landvettermotet;Landvettermotet;;;57.685265;12.211289;SE;Europe/Stockholm;Q500125;;Västervik Express;gtfs;;;;;740035841;Landvettermotet
+TNVASTERVIK_EXPRESS-740038855;arret_car;Ankarsrum väg 40;Ankarsrum väg 40;Ankarsrum väg 40;;;57.707813;16.329748;SE;Europe/Stockholm;Q515477;;Västervik Express;gtfs;;;;;740038855;Ankarsrum väg 40
+TNVASTERVIK_EXPRESS-740040073;arret_car;Rågången;Rågången;Rågången;;;57.647507;14.730041;SE;Europe/Stockholm;Q505096;;Västervik Express;gtfs;;;;;740040073;Rågången
+TNVASTERVIK_EXPRESS-740053522;arret_car;Västervik Rullstensrondellen;Västervik Rullstensrondellen;Västervik Rullstensrondellen;;;57.765747;16.600357;SE;Europe/Stockholm;Q515477;;Västervik Express;gtfs;;;;;740053522;Västervik Rullstensrondellen
+TNVASTERVIK_EXPRESS-740073754;arret_car;Rasta Strängsered;Rasta Strängsered;Rasta Strängsered;;;57.77941;13.662321;SE;Europe/Stockholm;Q382808;;Västervik Express;gtfs;;;;;740073754;Rasta Strängsered

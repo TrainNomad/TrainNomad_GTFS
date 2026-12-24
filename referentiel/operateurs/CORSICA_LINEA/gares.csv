@@ -1,0 +1,6 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNCORSICA_LINEA-aja;port;Ajaccio (port);Ajaccio (ferry terminal);Ajaccio (port);;;41.922506;8.740935;FR;Europe/Paris;Q40104;;FERRY;gtfs;;;;;AJA;Ajaccio (port)
+TNCORSICA_LINEA-bia;port;Bastia (port);Bastia (ferry terminal);Bastia (port);;;42.700974;9.453075;FR;Europe/Paris;Q134698;;FERRY;gtfs;;;;;BIA;Bastia (port)
+TNCORSICA_LINEA-ilr;port;L'Île-Rousse (port);L'Île-Rousse (ferry terminal);L'Île-Rousse (port);;;42.641638;8.937982;FR;Europe/Paris;Q467030;;FERRY;gtfs;;;;;ILR;L'Île-Rousse (port)
+TNCORSICA_LINEA-mrs;port;Marseille (port de la Joliette);Marseille (port de la Joliette);Marseille (port de la Joliette);;;43.305755;5.363276;FR;Europe/Paris;Q23482;;FERRY;gtfs;;;;;MRS;Marseille (port de la Joliette)
+TNCORSICA_LINEA-pro;port;Propriano (port);Propriano (ferry terminal);Propriano (port);;;41.677255;8.898533;FR;Europe/Paris;Q736749;;FERRY;gtfs;;;;;PRO;Propriano (port)

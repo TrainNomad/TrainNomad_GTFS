@@ -1,0 +1,7 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNCFL-000220301012;000220301012;Dudelange, Gare-Burange;Dudelange, Gare-Burange;gtfs;;;Dudelange;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNCFL-000190101027;000190101027;Bascharage/Sanem;Bascharage/Sanem;gtfs;;;Käerjeng;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TN8200510;000200101024;Bertrange;Bertrange;nom;0.079;Bertrange-Strassen;Bertrange;wikidata;vérifier que la gare OSM est la bonne (nom différent)
+TNCFL-000180106009;000180106009;Roodt-sur-Syre;Roodt-sur-Syre;gtfs;;;Betzdorf;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNCFL-000180210005;000180210005;Wecker-Gare;Wecker-Gare;gtfs;;;Biwer;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass
+TNCFL-000500000150;000500000150;Konz Karthaus;Konz Karthaus;gtfs;;;Konz;wikidata;gare absente d'OpenRailwayMap : relancer avec --avec-overpass

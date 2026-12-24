@@ -1,0 +1,26 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNEMBER-630040412;630040412;Kinneff (Roadside);Kinneff (Roadside);gtfs;;;Roadside of Kinneff;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-6490im629;6490IM629;Piperdam Drive;Piperdam Drive;gtfs;;;Piperdam;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-60709238;60709238;Connel (Bridge Junction);Connel (Bridge Junction);gtfs;;;North Connel;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-670090046a;670090046A;Kildary (Shandwick Inn Road End);Kildary (Shandwick Inn Road End);gtfs;;;Kildary;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-60709246;60709246;North Connel (Bonawe Road End);North Connel (Bonawe Road End);gtfs;;;North Connel;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-630040411;630040411;Kinneff (Roadside);Kinneff (Roadside);gtfs;;;Roadside of Kinneff;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-630060011;630060011;Whiteford (Home Farm);Whiteford (Home Farm);gtfs;;;Whiteford;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-60709798;60709798;North Connel (Oban Airport);North Connel (Oban Airport);gtfs;;;North Connel;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-6490im6340;6490IM6340;Muirdrum (By Pass);Muirdrum (By Pass);gtfs;;;Muirdrum;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-6490im1277;6490IM1277;Piperdam Drive;Piperdam Drive;gtfs;;;Piperdam;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-670090046b;670090046B;Kildary (Shandwick Inn Road End);Kildary (Shandwick Inn Road End);gtfs;;;Kildary;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-60709336;60709336;Connel (Bridge Junction);Connel (Bridge Junction);gtfs;;;North Connel;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-670085896;670085896;Kentallen (Holly Tree Hotel);Kentallen (Holly Tree Hotel);gtfs;;;Kentallen;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-6700714193;6700714193;Haster (Fountain Cottages);Haster (Fountain Cottages);gtfs;;;Haster;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-6700712762;6700712762;Haster (Fountain Cottages);Haster (Fountain Cottages);gtfs;;;Haster;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-630040431;630040431;Inverbervie (Slains Park Rd End);Inverbervie (Slains Park Rd End);gtfs;;;Roadside of Kinneff;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-630030531;630030531;Whiteford (Home Farm);Whiteford (Home Farm);gtfs;;;Whiteford;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-638053321;638053321;Brodie Castle;Brodie Castle;gtfs;;;Brodie;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-6490im6342;6490IM6342;Muirdrum (By Pass);Muirdrum (By Pass);gtfs;;;Muirdrum;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-60707246;60707246;North Connel (Bonawe Road End);North Connel (Bonawe Road End);gtfs;;;North Connel;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-630040432;630040432;Inverbervie (Slains Park Rd End);Inverbervie (Slains Park Rd End);gtfs;;;Roadside of Kinneff;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-6400pt1899;6400PT1899;Dundee (Riverside Drive);Dundee (Riverside Drive);gtfs;;;Dykes of Gray;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-6400l00019;6400L00019;Dundee (Riverside Drive);Dundee (Riverside Drive);gtfs;;;Dykes of Gray;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-638053322;638053322;Brodie Castle;Brodie Castle;gtfs;;;Brodie;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNEMBER-670085896a;670085896A;Kentallen (Holly Tree Hotel);Kentallen (Holly Tree Hotel);gtfs;;;Kentallen;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

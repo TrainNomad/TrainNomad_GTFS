@@ -1,0 +1,17 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNSILVERLINJEN-740000020;arret_car;Kalmar Centralstation;Kalmar Centralstation;Kalmar Centralstation;;;56.66128;16.360067;SE;Europe/Stockholm;Q26345;;Silverlinjen;gtfs;;;;;740000020;Kalmar Centralstation
+TNSILVERLINJEN-740000558;arret_car;Borgholm busstation;Borgholm busstation;Borgholm busstation;;;56.882267;16.656248;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740000558;Borgholm busstation
+TNSILVERLINJEN-740000622;arret_car;Stockholm Cityterminalen;Stockholm Cityterminalen;Stockholm Cityterminalen;;;59.330845;18.056374;SE;Europe/Stockholm;Q1754;;Silverlinjen;gtfs;;;;;740000622;Stockholm Cityterminalen
+TNSILVERLINJEN-740000909;arret_car;Böda;Böda;Böda;;;57.250385;17.056772;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740000909;Böda
+TNSILVERLINJEN-740001219;arret_car;Köpingsvik kyrka;Köpingsvik kyrka;Köpingsvik kyrka;;;56.87925;16.718493;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740001219;Köpingsvik kyrka
+TNSILVERLINJEN-740014150;arret_car;Mönsterås norra;Mönsterås norra;Mönsterås norra;;;57.051582;16.43896;SE;Europe/Stockholm;Q515250;;Silverlinjen;gtfs;;;;;740014150;Mönsterås norra
+TNSILVERLINJEN-740014160;arret_car;Föra vsk;Föra vsk;Föra vsk;;;57.02358;16.85894;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740014160;Föra vsk
+TNSILVERLINJEN-740014177;arret_car;Glömminge;Glömminge;Glömminge;;;56.717834;16.535517;SE;Europe/Stockholm;Q514756;;Silverlinjen;gtfs;;;;;740014177;Glömminge
+TNSILVERLINJEN-740014343;arret_car;Rälla centrum;Rälla centrum;Rälla centrum;;;56.773438;16.569536;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740014343;Rälla centrum
+TNSILVERLINJEN-740014402;arret_car;Färjestaden Träffpunkt Öland;Färjestaden Träffpunkt Öland;Färjestaden Träffpunkt Öland;;;56.665504;16.484844;SE;Europe/Stockholm;Q514756;;Silverlinjen;gtfs;;;;;740014402;Färjestaden Träffpunkt Öland
+TNSILVERLINJEN-740023168;arret_car;Källa;Källa;Källa;;;57.11899;16.96121;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740023168;Källa
+TNSILVERLINJEN-740023287;arret_car;Ringarum Värdshus E22;Ringarum Värdshus E22;Ringarum Värdshus E22;;;58.334206;16.45436;SE;Europe/Stockholm;Q509997;;Silverlinjen;gtfs;;;;;740023287;Ringarum Värdshus E22
+TNSILVERLINJEN-740024362;arret_car;Södvik väg 136;Södvik väg 136;Södvik väg 136;;;57.05858;16.878672;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740024362;Södvik väg 136
+TNSILVERLINJEN-740051639;arret_car;Ormöga;Ormöga;Ormöga;;;56.957672;16.791416;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740051639;Ormöga
+TNSILVERLINJEN-740051677;arret_car;Högby Löttorp OKQ8;Högby Löttorp OKQ8;Högby Löttorp OKQ8;;;57.163456;17.012646;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740051677;Högby Löttorp OKQ8
+TNSILVERLINJEN-740080008;arret_car;Öland via Kalmar;Öland via Kalmar;Öland via Kalmar;;;57.163456;17.012646;SE;Europe/Stockholm;Q509546;;Silverlinjen;gtfs;;;;;740080008;Öland via Kalmar

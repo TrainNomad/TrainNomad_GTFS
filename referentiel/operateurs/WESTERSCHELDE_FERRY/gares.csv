@@ -1,0 +1,3 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNWESTERSCHELDE_FERRY-4290105;port;Vlissingen (port);Vlissingen (ferry terminal);Vlissingen (port);;;51.444135;3.597996;NL;Europe/Amsterdam;Q33512335;;FERRY;gtfs;;;;;4290105;Vlissingen (port)
+TNWESTERSCHELDE_FERRY-4290106;port;Breskens (port);Breskens (ferry terminal);Breskens (port);;;51.401737;3.548698;NL;Europe/Amsterdam;Q641390;;FERRY;gtfs;;;;;4290106;Breskens (port)

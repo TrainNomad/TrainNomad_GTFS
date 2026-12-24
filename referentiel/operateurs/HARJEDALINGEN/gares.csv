@@ -1,0 +1,32 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNHARJEDALINGEN-740000146;arret_car;Järvsö station;Järvsö station;Järvsö station;;;61.715874;16.172237;SE;Europe/Stockholm;Q515235;;Härjedalingen;gtfs;;;;;740000146;Järvsö station
+TNHARJEDALINGEN-740000198;arret_car;Ljusdal station;Ljusdal station;Ljusdal station;;;61.826855;16.097118;SE;Europe/Stockholm;Q515235;;Härjedalingen;gtfs;;;;;740000198;Ljusdal station
+TNHARJEDALINGEN-740000408;arret_car;Sveg station;Sveg station;Sveg station;;;62.03531;14.352101;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740000408;Sveg station
+TNHARJEDALINGEN-740000460;arret_car;Färila busstation;Färila busstation;Färila busstation;;;61.798256;15.83868;SE;Europe/Stockholm;Q515235;;Härjedalingen;gtfs;;;;;740000460;Färila busstation
+TNHARJEDALINGEN-740000463;arret_car;Kårböle Pilgrimen;Kårböle Pilgrimen;Kårböle Pilgrimen;;;61.987152;15.29886;SE;Europe/Stockholm;Q515235;;Härjedalingen;gtfs;;;;;740000463;Kårböle Pilgrimen
+TNHARJEDALINGEN-740000481;arret_car;Fjällnäs Högfjällspensionat;Fjällnäs Högfjällspensionat;Fjällnäs Högfjällspensionat;;;62.598763;12.179445;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740000481;Fjällnäs Högfjällspensionat
+TNHARJEDALINGEN-740000491;arret_car;Funäsdalen busstation;Funäsdalen busstation;Funäsdalen busstation;;;62.545105;12.545373;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740000491;Funäsdalen busstation
+TNHARJEDALINGEN-740000493;arret_car;Hede Härjedalen;Hede Härjedalen;Hede Härjedalen;;;62.418327;13.514385;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740000493;Hede Härjedalen
+TNHARJEDALINGEN-740000503;arret_car;Ytterhogdal station;Ytterhogdal station;Ytterhogdal station;;;62.197254;14.855226;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740000503;Ytterhogdal station
+TNHARJEDALINGEN-740000529;arret_car;Tänndalen;Tänndalen;Tänndalen;;;62.549244;12.309829;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740000529;Tänndalen
+TNHARJEDALINGEN-740000532;arret_car;Vemdalen by;Vemdalen by;Vemdalen by;;;62.449535;13.863475;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740000532;Vemdalen by
+TNHARJEDALINGEN-740000622;arret_car;Stockholm Cityterminalen;Stockholm Cityterminalen;Stockholm Cityterminalen;;;59.330845;18.056374;SE;Europe/Stockholm;Q1754;;Härjedalingen;gtfs;;;;;740000622;Stockholm Cityterminalen
+TNHARJEDALINGEN-740001102;arret_car;Björnrike vändslinga;Björnrike vändslinga;Björnrike vändslinga;;;62.41181;13.920417;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740001102;Björnrike vändslinga
+TNHARJEDALINGEN-740001370;arret_car;Vemdalsskalet Hotell;Vemdalsskalet Hotell;Vemdalsskalet Hotell;;;62.482864;13.974011;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740001370;Vemdalsskalet Hotell
+TNHARJEDALINGEN-740006316;arret_car;Stråtjära Preem;Stråtjära Preem;Stråtjära Preem;;;61.165733;16.845331;SE;Europe/Stockholm;Q145835;;Härjedalingen;gtfs;;;;;740006316;Stråtjära Preem
+TNHARJEDALINGEN-740006563;arret_car;Hällagården;Hällagården;Hällagården;;;61.23336;16.558622;SE;Europe/Stockholm;Q62469;;Härjedalingen;gtfs;;;;;740006563;Hällagården
+TNHARJEDALINGEN-740008428;arret_car;Uppsala Business Park södra;Uppsala Business Park södra;Uppsala Business Park södra;;;59.84584;17.704641;SE;Europe/Stockholm;Q25286;;Härjedalingen;gtfs;;;;;740008428;Uppsala Business Park södra
+TNHARJEDALINGEN-740011742;arret_car;Vallsta Skolvägen;Vallsta Skolvägen;Vallsta Skolvägen;;;61.518223;16.363213;SE;Europe/Stockholm;Q62469;;Härjedalingen;gtfs;;;;;740011742;Vallsta Skolvägen
+TNHARJEDALINGEN-740013341;arret_car;Vemhån;Vemhån;Vemhån;;;62.313328;14.039891;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740013341;Vemhån
+TNHARJEDALINGEN-740013574;arret_car;Älvros Sveg;Älvros Sveg;Älvros Sveg;;;62.047714;14.650865;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740013574;Älvros Sveg
+TNHARJEDALINGEN-740018543;arret_car;Edsbyn Södra;Edsbyn Södra;Edsbyn Södra;;;61.372753;15.819295;SE;Europe/Stockholm;Q505085;;Härjedalingen;gtfs;;;;;740018543;Edsbyn Södra
+TNHARJEDALINGEN-740018549;arret_car;Undersvik södra;Undersvik södra;Undersvik södra;;;61.593575;16.300339;SE;Europe/Stockholm;Q62469;;Härjedalingen;gtfs;;;;;740018549;Undersvik södra
+TNHARJEDALINGEN-740019069;arret_car;Karsjö Järvsö;Karsjö Järvsö;Karsjö Järvsö;;;61.639492;16.258347;SE;Europe/Stockholm;Q515235;;Härjedalingen;gtfs;;;;;740019069;Karsjö Järvsö
+TNHARJEDALINGEN-740023142;arret_car;Tännäs Q8;Tännäs Q8;Tännäs Q8;;;62.440098;12.714823;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740023142;Tännäs Q8
+TNHARJEDALINGEN-740023143;arret_car;Rätan Q8;Rätan Q8;Rätan Q8;;;62.461327;14.533074;SE;Europe/Stockholm;Q845930;;Härjedalingen;gtfs;;;;;740023143;Rätan Q8
+TNHARJEDALINGEN-740023144;arret_car;Gävle Gävlebro E4;Gävle Gävlebro E4;Gävle Gävlebro E4;;;60.648876;17.118692;SE;Europe/Stockholm;Q510010;;Härjedalingen;gtfs;;;;;740023144;Gävle Gävlebro E4
+TNHARJEDALINGEN-740023567;arret_car;Arbrå väg 83 Arbrå Trä;Arbrå väg 83 Arbrå Trä;Arbrå väg 83 Arbrå Trä;;;61.463154;16.369057;SE;Europe/Stockholm;Q62469;;Härjedalingen;gtfs;;;;;740023567;Arbrå väg 83 Arbrå Trä
+TNHARJEDALINGEN-740024278;arret_car;Alfta OKQ8;Alfta OKQ8;Alfta OKQ8;;;61.344776;16.07201;SE;Europe/Stockholm;Q505085;;Härjedalingen;gtfs;;;;;740024278;Alfta OKQ8
+TNHARJEDALINGEN-740033206;arret_car;Arlanda terminal 4 buss;Arlanda terminal 4 buss;Arlanda terminal 4 buss;;;59.647808;17.928629;SE;Europe/Stockholm;Q216915;;Härjedalingen;gtfs;;;;;740033206;Arlanda terminal 4 buss
+TNHARJEDALINGEN-740072802;arret_car;Tänndalen Ski Lodge;Tänndalen Ski Lodge;Tänndalen Ski Lodge;;;62.57348;12.223735;SE;Europe/Stockholm;Q513421;;Härjedalingen;gtfs;;;;;740072802;Tänndalen Ski Lodge
+TNHARJEDALINGEN-740076272;arret_car;Bollnäs Max restaurang;Bollnäs Max restaurang;Bollnäs Max restaurang;;;61.348873;16.389727;SE;Europe/Stockholm;Q62469;;Härjedalingen;gtfs;;;;;740076272;Bollnäs Max restaurang

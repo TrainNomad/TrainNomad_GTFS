@@ -1,0 +1,101 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNJJ_KAVANAGH-821000006;arret_car;Mortarstown Upper (Carlow Institute);Mortarstown Upper (Carlow Institute);Mortarstown Upper (Carlow Institute);;;52.81932;-6.94503;IE;Europe/Dublin;Q54376637;;JJ Kavanagh;gtfs;;;;;821000006;Mortarstown Upper (Carlow Institute)
+TNJJ_KAVANAGH-8210b136061;arret_car;Carlow (SETU Carlow);Carlow (SETU Carlow);Carlow (SETU Carlow);;;52.829981;-6.935975;IE;Europe/Dublin;Q54376637;;JJ Kavanagh;gtfs;;;;;8210B136061;Carlow (SETU Carlow)
+TNJJ_KAVANAGH-8210b3355701;arret_car;Carlow Bus Station;Carlow Bus Station;Carlow Bus Station;;;52.833738;-6.926948;IE;Europe/Dublin;Q54376637;;JJ Kavanagh;gtfs;;;;;8210B3355701;Carlow Bus Station
+TNJJ_KAVANAGH-8210b5981201;arret_car;Carlow (SETU Carlow);Carlow (SETU Carlow);Carlow (SETU Carlow);;;52.830054;-6.936121;IE;Europe/Dublin;Q54376637;;JJ Kavanagh;gtfs;;;;;8210B5981201;Carlow (SETU Carlow)
+TNJJ_KAVANAGH-8210co11091;arret_car;Mortarstown Upper (Carlow Institute);Mortarstown Upper (Carlow Institute);Mortarstown Upper (Carlow Institute);;;52.819187;-6.94511;IE;Europe/Dublin;Q54376637;;JJ Kavanagh;gtfs;;;;;8210CO11091;Mortarstown Upper (Carlow Institute)
+TNJJ_KAVANAGH-8210co11123;arret_car;Mortarstown Upper (Carlow Institute);Mortarstown Upper (Carlow Institute);Mortarstown Upper (Carlow Institute);;;52.819176;-6.944918;IE;Europe/Dublin;Q54376637;;JJ Kavanagh;gtfs;;;;;8210CO11123;Mortarstown Upper (Carlow Institute)
+TNJJ_KAVANAGH-8210wb11910;arret_car;Mortarstown Upper (Tyndall College);Mortarstown Upper (Tyndall College);Mortarstown Upper (Tyndall College);;;52.81912;-6.94494;IE;Europe/Dublin;Q54376637;;JJ Kavanagh;gtfs;;;;;8210WB11910;Mortarstown Upper (Tyndall College)
+TNJJ_KAVANAGH-8220b106421;arret_car;Dublin (3Arena);Dublin (3Arena);Dublin (3Arena);;;53.346899;-6.229431;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220B106421;Dublin (3Arena)
+TNJJ_KAVANAGH-8220b10995;arret_car;Dublin (Heuston Station);Dublin (Heuston Station);Dublin (Heuston Station);;;53.34587;-6.29366;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220B10995;Dublin (Heuston Station)
+TNJJ_KAVANAGH-8220b1351401;arret_car;Dublin (George's Quay);Dublin (George's Quay);Dublin (George's Quay);;;53.34737;-6.25346;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220B1351401;Dublin (George's Quay)
+TNJJ_KAVANAGH-8220b1352701;arret_car;Dublin (Custom House Quay);Dublin (Custom House Quay);Dublin (Custom House Quay);;;53.348359;-6.253712;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220B1352701;Dublin (Custom House Quay)
+TNJJ_KAVANAGH-8220b1353501;arret_car;Dublin (Eden Quay);Dublin (Eden Quay);Dublin (Eden Quay);;;53.3478;-6.258496;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220B1353501;Dublin (Eden Quay)
+TNJJ_KAVANAGH-8220b1354001;arret_car;Dublin (Heuston Station);Dublin (Heuston Station);Dublin (Heuston Station);;;53.34601;-6.29265;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220B1354001;Dublin (Heuston Station)
+TNJJ_KAVANAGH-8220co10996;arret_car;Dublin (Parkgate Street);Dublin (Parkgate Street);Dublin (Parkgate Street);;;53.347888;-6.290712;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220CO10996;Dublin (Parkgate Street)
+TNJJ_KAVANAGH-8220db002637;arret_car;Dublin (Heuston Station);Dublin (Heuston Station);Dublin (Heuston Station);;;53.345846;-6.294308;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220DB002637;Dublin (Heuston Station)
+TNJJ_KAVANAGH-8220db007359;arret_car;Dublin (Eden Quay);Dublin (Eden Quay);Dublin (Eden Quay);;;53.347924;-6.257985;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220DB007359;Dublin (Eden Quay)
+TNJJ_KAVANAGH-8220db007611;arret_car;Dublin (North Wall Quay);Dublin (North Wall Quay);Dublin (North Wall Quay);;;53.34727;-6.23661;IE;Europe/Dublin;Q1761;;JJ Kavanagh;gtfs;;;;;8220DB007611;Dublin (North Wall Quay)
+TNJJ_KAVANAGH-8230co11058;arret_car;Dublin (Red Cow Luas);Dublin (Red Cow Luas);Dublin (Red Cow Luas);;;53.316828;-6.370498;IE;Europe/Dublin;Q822865;;JJ Kavanagh;gtfs;;;;;8230CO11058;Dublin (Red Cow Luas)
+TNJJ_KAVANAGH-8230co11059;arret_car;Dublin (Red Cow Luas);Dublin (Red Cow Luas);Dublin (Red Cow Luas);;;53.316675;-6.370504;IE;Europe/Dublin;Q822865;;JJ Kavanagh;gtfs;;;;;8230CO11059;Dublin (Red Cow Luas)
+TNJJ_KAVANAGH-8240000549;arret_car;Dublin Airport Zone 16;Dublin Airport Zone 16;Dublin Airport Zone 16;;;53.42899;-6.24108;IE;Europe/Dublin;Q520000;;JJ Kavanagh;gtfs;;;;;8240000549;Dublin Airport Zone 16
+TNJJ_KAVANAGH-826000006;arret_car;Athy Road (Gorteenoona);Athy Road (Gorteenoona);Athy Road (Gorteenoona);;;53.137811;-7.053405;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;826000006;Athy Road (Gorteenoona)
+TNJJ_KAVANAGH-826000038;arret_car;Kildare Village;Kildare Village;Kildare Village;;;53.155089;-6.917816;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;826000038;Kildare Village
+TNJJ_KAVANAGH-826000173;arret_car;Maynooth University North Campus;Maynooth University North Campus;Maynooth University North Campus;;;53.384339;-6.605168;IE;Europe/Dublin;Q54376822;;JJ Kavanagh;gtfs;;;;;826000173;Maynooth University North Campus
+TNJJ_KAVANAGH-8260b1037901;arret_car;Maudlings;Maudlings;Maudlings;;;53.231107;-6.640548;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260B1037901;Maudlings
+TNJJ_KAVANAGH-8260b1039201;arret_car;Newbridge;Newbridge;Newbridge;;;53.180539;-6.797533;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B1039201;Newbridge
+TNJJ_KAVANAGH-8260b104001;arret_car;Kildare;Kildare;Kildare;;;53.156855;-6.910385;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B104001;Kildare
+TNJJ_KAVANAGH-8260b1041101;arret_car;Newbridge;Newbridge;Newbridge;;;53.180534;-6.797907;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B1041101;Newbridge
+TNJJ_KAVANAGH-8260b1042401;arret_car;Naas (Maudlings);Naas (Maudlings);Naas (Maudlings);;;53.232168;-6.639016;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260B1042401;Naas (Maudlings)
+TNJJ_KAVANAGH-8260b1325801;arret_car;Newbridge (Ballymany);Newbridge (Ballymany);Newbridge (Ballymany);;;53.17089;-6.81063;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B1325801;Newbridge (Ballymany)
+TNJJ_KAVANAGH-8260b1325802;arret_car;Newbridge (Ballymany);Newbridge (Ballymany);Newbridge (Ballymany);;;53.17094;-6.81081;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B1325802;Newbridge (Ballymany)
+TNJJ_KAVANAGH-8260b1326401;arret_car;Kilcullen;Kilcullen;Kilcullen;;;53.12998;-6.7459;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B1326401;Kilcullen
+TNJJ_KAVANAGH-8260b1355901;arret_car;Sallins;Sallins;Sallins;;;53.250025;-6.665169;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260B1355901;Sallins
+TNJJ_KAVANAGH-8260b136431;arret_car;Kilcullen;Kilcullen;Kilcullen;;;53.13009;-6.74602;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B136431;Kilcullen
+TNJJ_KAVANAGH-8260b1370001;arret_car;Naas;Naas;Naas;;;53.217647;-6.663959;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260B1370001;Naas
+TNJJ_KAVANAGH-8260b1370301;arret_car;Naas;Naas;Naas;;;53.217609;-6.663781;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260B1370301;Naas
+TNJJ_KAVANAGH-8260b1523601;arret_car;Monasterevin;Monasterevin;Monasterevin;;;53.138516;-7.059577;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B1523601;Monasterevin
+TNJJ_KAVANAGH-8260b1552601;arret_car;Kildare;Kildare;Kildare;;;53.15674;-6.910552;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260B1552601;Kildare
+TNJJ_KAVANAGH-8260ll10123;arret_car;Kildare Village;Kildare Village;Kildare Village;;;53.154166;-6.919065;IE;Europe/Dublin;Q54376813;;JJ Kavanagh;gtfs;;;;;8260LL10123;Kildare Village
+TNJJ_KAVANAGH-8260ll11797;arret_car;Naas (White Well);Naas (White Well);Naas (White Well);;;53.200882;-6.669254;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260LL11797;Naas (White Well)
+TNJJ_KAVANAGH-8260ll11798;arret_car;Naas (White Well);Naas (White Well);Naas (White Well);;;53.200042;-6.669535;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260LL11798;Naas (White Well)
+TNJJ_KAVANAGH-8260ll11799;arret_car;Naas (Esmondale);Naas (Esmondale);Naas (Esmondale);;;53.206269;-6.666705;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260LL11799;Naas (Esmondale)
+TNJJ_KAVANAGH-8260ll11800;arret_car;Naas (Esmondale);Naas (Esmondale);Naas (Esmondale);;;53.205124;-6.666693;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260LL11800;Naas (Esmondale)
+TNJJ_KAVANAGH-8260pb001118;arret_car;Castledermot;Castledermot;Castledermot;;;52.91237;-6.83764;IE;Europe/Dublin;Q54376810;;JJ Kavanagh;gtfs;;;;;8260PB001118;Castledermot
+TNJJ_KAVANAGH-8260pb001119;arret_car;Castledermot;Castledermot;Castledermot;;;52.91299;-6.83728;IE;Europe/Dublin;Q54376810;;JJ Kavanagh;gtfs;;;;;8260PB001119;Castledermot
+TNJJ_KAVANAGH-8260pb10039;arret_car;Sallins;Sallins;Sallins;;;53.250054;-6.665318;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260PB10039;Sallins
+TNJJ_KAVANAGH-8260pb10043;arret_car;Clane Library;Clane Library;Clane Library;;;53.293499;-6.687019;IE;Europe/Dublin;Q54376822;;JJ Kavanagh;gtfs;;;;;8260PB10043;Clane Library
+TNJJ_KAVANAGH-8260pb10057;arret_car;Clane Library;Clane Library;Clane Library;;;53.293561;-6.686942;IE;Europe/Dublin;Q54376822;;JJ Kavanagh;gtfs;;;;;8260PB10057;Clane Library
+TNJJ_KAVANAGH-8260pb10061;arret_car;Sallins;Sallins;Sallins;;;53.250026;-6.665243;IE;Europe/Dublin;Q54376815;;JJ Kavanagh;gtfs;;;;;8260PB10061;Sallins
+TNJJ_KAVANAGH-827000003;arret_car;Callan;Callan;Callan;;;52.54274;-7.39136;IE;Europe/Dublin;Q72741099;;JJ Kavanagh;gtfs;;;;;827000003;Callan
+TNJJ_KAVANAGH-827000010;arret_car;Paulstown M9;Paulstown M9;Paulstown M9;;;52.67994;-7.03424;IE;Europe/Dublin;Q54376826;;JJ Kavanagh;gtfs;;;;;827000010;Paulstown M9
+TNJJ_KAVANAGH-827000011;arret_car;Paulstown M9;Paulstown M9;Paulstown M9;;;52.67986;-7.03435;IE;Europe/Dublin;Q54376826;;JJ Kavanagh;gtfs;;;;;827000011;Paulstown M9
+TNJJ_KAVANAGH-827000044;arret_car;Springmount (Killamery);Springmount (Killamery);Springmount (Killamery);;;52.476746;-7.447681;IE;Europe/Dublin;Q72741099;;JJ Kavanagh;gtfs;;;;;827000044;Springmount (Killamery)
+TNJJ_KAVANAGH-8270b337811;arret_car;Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);;;52.648113;-7.252244;IE;Europe/Dublin;Q54376831;;JJ Kavanagh;gtfs;;;;;8270B337811;Kilkenny (Ormonde Road)
+TNJJ_KAVANAGH-8270b3510501;arret_car;Callan;Callan;Callan;;;52.543143;-7.391003;IE;Europe/Dublin;Q72741099;;JJ Kavanagh;gtfs;;;;;8270B3510501;Callan
+TNJJ_KAVANAGH-8270b5571201;arret_car;Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);;;52.648229;-7.252094;IE;Europe/Dublin;Q54376831;;JJ Kavanagh;gtfs;;;;;8270B5571201;Kilkenny (Ormonde Road)
+TNJJ_KAVANAGH-8270cd10284;arret_car;Kilkenny MacDonagh Station;Kilkenny MacDonagh Station;Kilkenny MacDonagh Station;;;52.654461;-7.245543;IE;Europe/Dublin;Q54376831;;JJ Kavanagh;gtfs;;;;;8270CD10284;Kilkenny MacDonagh Station
+TNJJ_KAVANAGH-8270cd10313;arret_car;Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);;;52.648348;-7.25198;IE;Europe/Dublin;Q54376831;;JJ Kavanagh;gtfs;;;;;8270CD10313;Kilkenny (Ormonde Road)
+TNJJ_KAVANAGH-8270cd10314;arret_car;Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);Kilkenny (Ormonde Road);;;52.648533;-7.252004;IE;Europe/Dublin;Q54376831;;JJ Kavanagh;gtfs;;;;;8270CD10314;Kilkenny (Ormonde Road)
+TNJJ_KAVANAGH-8270cd10326;arret_car;Kilkenny MacDonagh Station;Kilkenny MacDonagh Station;Kilkenny MacDonagh Station;;;52.655449;-7.245512;IE;Europe/Dublin;Q54376831;;JJ Kavanagh;gtfs;;;;;8270CD10326;Kilkenny MacDonagh Station
+TNJJ_KAVANAGH-828000016;arret_car;Portlaoise (Market Square);Portlaoise (Market Square);Portlaoise (Market Square);;;53.034459;-7.302944;IE;Europe/Dublin;Q54376841;;JJ Kavanagh;gtfs;;;;;828000016;Portlaoise (Market Square)
+TNJJ_KAVANAGH-828000017;arret_car;Portlaoise (Market Square);Portlaoise (Market Square);Portlaoise (Market Square);;;53.03438;-7.30266;IE;Europe/Dublin;Q54376841;;JJ Kavanagh;gtfs;;;;;828000017;Portlaoise (Market Square)
+TNJJ_KAVANAGH-828000030;arret_car;Mountmellick;Mountmellick;Mountmellick;;;53.116707;-7.325253;IE;Europe/Dublin;Q54376839;;JJ Kavanagh;gtfs;;;;;828000030;Mountmellick
+TNJJ_KAVANAGH-828000040;arret_car;Bog Road (Portarlington);Bog Road (Portarlington);Bog Road (Portarlington);;;53.162003;-7.189613;IE;Europe/Dublin;Q54376838;;JJ Kavanagh;gtfs;;;;;828000040;Bog Road (Portarlington)
+TNJJ_KAVANAGH-828000167;arret_car;Portarlington;Portarlington;Portarlington;;;53.161758;-7.189304;IE;Europe/Dublin;Q54376838;;JJ Kavanagh;gtfs;;;;;828000167;Portarlington
+TNJJ_KAVANAGH-828000228;arret_car;Portlaoise (Kilminchy);Portlaoise (Kilminchy);Portlaoise (Kilminchy);;;53.041722;-7.266734;IE;Europe/Dublin;Q54376841;;JJ Kavanagh;gtfs;;;;;828000228;Portlaoise (Kilminchy)
+TNJJ_KAVANAGH-8280b1553201;arret_car;Portlaoise JFL Avenue;Portlaoise JFL Avenue;Portlaoise JFL Avenue;;;53.03276;-7.29629;IE;Europe/Dublin;Q54376841;;JJ Kavanagh;gtfs;;;;;8280B1553201;Portlaoise JFL Avenue
+TNJJ_KAVANAGH-8280b1554101;arret_car;Portlaoise JFL Avenue;Portlaoise JFL Avenue;Portlaoise JFL Avenue;;;53.032906;-7.297705;IE;Europe/Dublin;Q54376841;;JJ Kavanagh;gtfs;;;;;8280B1554101;Portlaoise JFL Avenue
+TNJJ_KAVANAGH-8280ll12591;arret_car;Mountmellick (Parnell Street);Mountmellick (Parnell Street);Mountmellick (Parnell Street);;;53.116621;-7.325408;IE;Europe/Dublin;Q54376839;;JJ Kavanagh;gtfs;;;;;8280LL12591;Mountmellick (Parnell Street)
+TNJJ_KAVANAGH-8280pb001327;arret_car;Portlaoise (Kilminchy);Portlaoise (Kilminchy);Portlaoise (Kilminchy);;;53.042084;-7.266098;IE;Europe/Dublin;Q54376841;;JJ Kavanagh;gtfs;;;;;8280PB001327;Portlaoise (Kilminchy)
+TNJJ_KAVANAGH-832000010;arret_car;Garryhinch;Garryhinch;Garryhinch;;;53.144273;-7.27355;IE;Europe/Dublin;Q54376913;;JJ Kavanagh;gtfs;;;;;832000010;Garryhinch
+TNJJ_KAVANAGH-832000011;arret_car;Garryhinch;Garryhinch;Garryhinch;;;53.144174;-7.273477;IE;Europe/Dublin;Q54376913;;JJ Kavanagh;gtfs;;;;;832000011;Garryhinch
+TNJJ_KAVANAGH-832000027;arret_car;Kilmalogue (Patrick Street);Kilmalogue (Patrick Street);Kilmalogue (Patrick Street);;;53.160072;-7.203107;IE;Europe/Dublin;Q54376913;;JJ Kavanagh;gtfs;;;;;832000027;Kilmalogue (Patrick Street)
+TNJJ_KAVANAGH-832000028;arret_car;Kilmalogue (Patrick Street);Kilmalogue (Patrick Street);Kilmalogue (Patrick Street);;;53.159927;-7.202976;IE;Europe/Dublin;Q54376913;;JJ Kavanagh;gtfs;;;;;832000028;Kilmalogue (Patrick Street)
+TNJJ_KAVANAGH-8400b6055701;arret_car;Limerick Arthur's Quay;Limerick Arthur's Quay;Limerick Arthur's Quay;;;52.66554;-8.62629;IE;Europe/Dublin;Q133315;;JJ Kavanagh;gtfs;;;;;8400B6055701;Limerick Arthur's Quay
+TNJJ_KAVANAGH-8400b6370801;arret_car;Limerick (TUS Moylish);Limerick (TUS Moylish);Limerick (TUS Moylish);;;52.67419;-8.64914;IE;Europe/Dublin;Q133315;;JJ Kavanagh;gtfs;;;;;8400B6370801;Limerick (TUS Moylish)
+TNJJ_KAVANAGH-841000082;arret_car;Ballinacurra (Mary Immaculate College);Ballinacurra (Mary Immaculate College);Ballinacurra (Mary Immaculate College);;;52.653546;-8.642824;IE;Europe/Dublin;Q133315;;JJ Kavanagh;gtfs;;;;;841000082;Ballinacurra (Mary Immaculate College)
+TNJJ_KAVANAGH-8410b6076301;arret_car;University of Limerick (UL Student Centre);University of Limerick (UL Student Centre);University of Limerick (UL Student Centre);;;52.672781;-8.570757;IE;Europe/Dublin;Q133315;;JJ Kavanagh;gtfs;;;;;8410B6076301;University of Limerick (UL Student Centre)
+TNJJ_KAVANAGH-842000025;arret_car;Roscrea Abbey Street;Roscrea Abbey Street;Roscrea Abbey Street;;;52.95279;-7.79963;IE;Europe/Dublin;Q54376961;;JJ Kavanagh;gtfs;;;;;842000025;Roscrea Abbey Street
+TNJJ_KAVANAGH-842000026;arret_car;Roscrea Abbey Street;Roscrea Abbey Street;Roscrea Abbey Street;;;52.95269;-7.79968;IE;Europe/Dublin;Q54376961;;JJ Kavanagh;gtfs;;;;;842000026;Roscrea Abbey Street
+TNJJ_KAVANAGH-8420b155481;arret_car;Nenagh;Nenagh;Nenagh;;;52.86428;-8.19884;IE;Europe/Dublin;Q54376957;;JJ Kavanagh;gtfs;;;;;8420B155481;Nenagh
+TNJJ_KAVANAGH-8420b300211;arret_car;Nenagh Retail Park;Nenagh Retail Park;Nenagh Retail Park;;;52.860514;-8.218573;IE;Europe/Dublin;Q54376957;;JJ Kavanagh;gtfs;;;;;8420B300211;Nenagh Retail Park
+TNJJ_KAVANAGH-8420b4553001;arret_car;Nenagh;Nenagh;Nenagh;;;52.8638;-8.19808;IE;Europe/Dublin;Q54376957;;JJ Kavanagh;gtfs;;;;;8420B4553001;Nenagh
+TNJJ_KAVANAGH-8420ll10392;arret_car;Nenagh Retail Park;Nenagh Retail Park;Nenagh Retail Park;;;52.861011;-8.216853;IE;Europe/Dublin;Q54376957;;JJ Kavanagh;gtfs;;;;;8420LL10392;Nenagh Retail Park
+TNJJ_KAVANAGH-843000018;arret_car;Gammonsfield (Seskin);Gammonsfield (Seskin);Gammonsfield (Seskin);;;52.372448;-7.587527;IE;Europe/Dublin;Q54376954;;JJ Kavanagh;gtfs;;;;;843000018;Gammonsfield (Seskin)
+TNJJ_KAVANAGH-843000030;arret_car;Gammonsfield (Seskin);Gammonsfield (Seskin);Gammonsfield (Seskin);;;52.372547;-7.5876;IE;Europe/Dublin;Q54376954;;JJ Kavanagh;gtfs;;;;;843000030;Gammonsfield (Seskin)
+TNJJ_KAVANAGH-843000031;arret_car;Springmount (Killamery);Springmount (Killamery);Springmount (Killamery);;;52.476709;-7.44752;IE;Europe/Dublin;Q72741099;;JJ Kavanagh;gtfs;;;;;843000031;Springmount (Killamery)
+TNJJ_KAVANAGH-8430b331901;arret_car;Clonmel Showgrounds;Clonmel Showgrounds;Clonmel Showgrounds;;;52.355;-7.69337;IE;Europe/Dublin;Q54376954;;JJ Kavanagh;gtfs;;;;;8430B331901;Clonmel Showgrounds
+TNJJ_KAVANAGH-8430b331911;arret_car;Clonmel Showgrounds;Clonmel Showgrounds;Clonmel Showgrounds;;;52.355043;-7.692635;IE;Europe/Dublin;Q54376954;;JJ Kavanagh;gtfs;;;;;8430B331911;Clonmel Showgrounds
+TNJJ_KAVANAGH-8430b3510901;arret_car;Mullennaglogh (Grangemockler);Mullennaglogh (Grangemockler);Mullennaglogh (Grangemockler);;;52.445592;-7.469238;IE;Europe/Dublin;Q54376949;;JJ Kavanagh;gtfs;;;;;8430B3510901;Mullennaglogh (Grangemockler)
+TNJJ_KAVANAGH-8430b3510902;arret_car;Mullennaglogh (Grangemockler);Mullennaglogh (Grangemockler);Mullennaglogh (Grangemockler);;;52.445583;-7.469371;IE;Europe/Dublin;Q54376949;;JJ Kavanagh;gtfs;;;;;8430B3510902;Mullennaglogh (Grangemockler)
+TNJJ_KAVANAGH-844000003;arret_car;Waterford (River Walk Apartments);Waterford (River Walk Apartments);Waterford (River Walk Apartments);;;52.248707;-7.11427;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;844000003;Waterford (River Walk Apartments)
+TNJJ_KAVANAGH-8440b352081;arret_car;Waterford (SETU College Street);Waterford (SETU College Street);Waterford (SETU College Street);;;52.252781;-7.115697;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8440B352081;Waterford (SETU College Street)
+TNJJ_KAVANAGH-8440b352111;arret_car;Waterford (SETU Cork Road);Waterford (SETU Cork Road);Waterford (SETU Cork Road);;;52.24487;-7.13788;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8440B352111;Waterford (SETU Cork Road)
+TNJJ_KAVANAGH-8440b352251;arret_car;Waterford (Ballybricken);Waterford (Ballybricken);Waterford (Ballybricken);;;52.25978;-7.117712;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8440B352251;Waterford (Ballybricken)
+TNJJ_KAVANAGH-8440b352501;arret_car;Waterford (SETU Cork Road);Waterford (SETU Cork Road);Waterford (SETU Cork Road);;;52.245078;-7.137685;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8440B352501;Waterford (SETU Cork Road)
+TNJJ_KAVANAGH-8440b3525301;arret_car;Waterford (SETU College Street);Waterford (SETU College Street);Waterford (SETU College Street);;;52.253309;-7.115423;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8440B3525301;Waterford (SETU College Street)
+TNJJ_KAVANAGH-8440b352541;arret_car;Waterford (Parnell Street);Waterford (Parnell Street);Waterford (Parnell Street);;;52.258168;-7.110039;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8440B352541;Waterford (Parnell Street)
+TNJJ_KAVANAGH-8440b352561;arret_car;Waterford Bus Station;Waterford Bus Station;Waterford Bus Station;;;52.263174;-7.115989;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8440B352561;Waterford Bus Station
+TNJJ_KAVANAGH-8440b3525901;arret_car;Waterford Bus Station;Waterford Bus Station;Waterford Bus Station;;;52.263113;-7.11621;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8440B3525901;Waterford Bus Station
+TNJJ_KAVANAGH-8450b3314401;arret_car;Tramore Bus Station;Tramore Bus Station;Tramore Bus Station;;;52.162197;-7.148262;IE;Europe/Dublin;Q54376970;;JJ Kavanagh;gtfs;;;;;8450B3314401;Tramore Bus Station

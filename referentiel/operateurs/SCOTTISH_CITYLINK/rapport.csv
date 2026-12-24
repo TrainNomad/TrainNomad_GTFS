@@ -1,0 +1,16 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNSCOTTISH_CITYLINK-60707315;60707315;Glenbarr (Cottages);Glenbarr (Cottages);gtfs;;;Glenbarr;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60709521;60709521;Port Ann Village;Port Ann Village;gtfs;;;Port Ann;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60707478;60707478;Castleton (Road End);Castleton (Road End);gtfs;;;Port Ann;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60709238;60709238;Connel (Bridge Junction);Connel (Bridge Junction);gtfs;;;North Connel;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60709478;60709478;Castleton (Road End);Castleton (Road End);gtfs;;;Port Ann;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60709315;60709315;Glenbarr (Cottages);Glenbarr (Cottages);gtfs;;;Glenbarr;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-6160692;6160692;Salsburgh (David Street);Salsburgh (David Street);gtfs;;;Salsburgh;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60709336;60709336;Connel (Bridge Junction);Connel (Bridge Junction);gtfs;;;North Connel;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60707521;60707521;Port Ann Village;Port Ann Village;gtfs;;;Port Ann;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60709313;60709313;Muasdale (Bus Shelter);Muasdale (Bus Shelter);gtfs;;;Muasdale;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60709481;60709481;Muasdale (Bus Shelter);Muasdale (Bus Shelter);gtfs;;;Muasdale;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-6080540;6080540;Clydebank (Kilbowie Roundabout Eastbound);Clydebank (Kilbowie Roundabout Eastbound);gtfs;;;Hardgate;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-64802210;64802210;Kinfauns (Road End);Kinfauns (Road End);gtfs;;;West Kinfauns;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60709314;60709314;Glenbarr (Primary School);Glenbarr (Primary School);gtfs;;;Glenbarr;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNSCOTTISH_CITYLINK-60707314;60707314;Glenbarr (Primary School);Glenbarr (Primary School);gtfs;;;Glenbarr;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

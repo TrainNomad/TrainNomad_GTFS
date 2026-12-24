@@ -1,0 +1,935 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNVY_BUSS-nsr-stopplace-10456;arret_car;Elverum skysstasjon;Elverum skysstasjon;Elverum skysstasjon;;;60.882234;11.547127;NO;Europe/Oslo;Q109140;;Vy Buss;gtfs;;;;;NSR:StopPlace:10456;Elverum skysstasjon
+TNVY_BUSS-nsr-stopplace-10954;arret_car;Jevnaker rutebilstasjon;Jevnaker rutebilstasjon;Jevnaker rutebilstasjon;;;60.239852;10.385621;NO;Europe/Oslo;Q486704;;Vy Buss;gtfs;;;;;NSR:StopPlace:10954;Jevnaker rutebilstasjon
+TNVY_BUSS-nsr-stopplace-11018;arret_car;Lalm;Lalm;Lalm;;;61.816685;9.275264;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:11018;Lalm
+TNVY_BUSS-nsr-stopplace-11144;arret_car;Tonsvatnet;Tonsvatnet;Tonsvatnet;;;60.86339;9.561405;NO;Europe/Oslo;Q488049;;Vy Buss;gtfs;;;;;NSR:StopPlace:11144;Tonsvatnet
+TNVY_BUSS-nsr-stopplace-11167;arret_car;Høljerast Tonsåslinna;Høljerast Tonsåslinna;Høljerast Tonsåslinna;;;60.82638;9.793464;NO;Europe/Oslo;Q488049;;Vy Buss;gtfs;;;;;NSR:StopPlace:11167;Høljerast Tonsåslinna
+TNVY_BUSS-nsr-stopplace-11189;arret_car;Fagernes skysstasjon;Fagernes skysstasjon;Fagernes skysstasjon;;;60.98583;9.239043;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11189;Fagernes skysstasjon
+TNVY_BUSS-nsr-stopplace-11196;arret_car;Tingnesøddin Fagernes;Tingnesøddin Fagernes;Tingnesøddin Fagernes;;;60.981449;9.260446;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11196;Tingnesøddin Fagernes
+TNVY_BUSS-nsr-stopplace-11216;arret_car;Hølldalsføss;Hølldalsføss;Hølldalsføss;;;61.035622;9.176945;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11216;Hølldalsføss
+TNVY_BUSS-nsr-stopplace-11222;arret_car;Breiset Fagernes;Breiset Fagernes;Breiset Fagernes;;;60.996257;9.213916;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11222;Breiset Fagernes
+TNVY_BUSS-nsr-stopplace-11326;arret_car;Fagernesbrue;Fagernesbrue;Fagernesbrue;;;60.985058;9.229289;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11326;Fagernesbrue
+TNVY_BUSS-nsr-stopplace-11342;arret_car;Valdres Gjestegard;Valdres Gjestegard;Valdres Gjestegard;;;60.950647;9.340487;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11342;Valdres Gjestegard
+TNVY_BUSS-nsr-stopplace-11352;arret_car;Aurdal omsorgssenter;Aurdal omsorgssenter;Aurdal omsorgssenter;;;60.929332;9.405276;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11352;Aurdal omsorgssenter
+TNVY_BUSS-nsr-stopplace-11356;arret_car;Aurdal kirke;Aurdal kirke;Aurdal kirke;;;60.924269;9.415143;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11356;Aurdal kirke
+TNVY_BUSS-nsr-stopplace-11359;arret_car;Aurdal sentrum Kiwi;Aurdal sentrum Kiwi;Aurdal sentrum Kiwi;;;60.920174;9.42221;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11359;Aurdal sentrum Kiwi
+TNVY_BUSS-nsr-stopplace-11369;arret_car;Bjørgo;Bjørgo;Bjørgo;;;60.896822;9.459473;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11369;Bjørgo
+TNVY_BUSS-nsr-stopplace-11374;arret_car;Klosbøle E16;Klosbøle E16;Klosbøle E16;;;60.857369;9.505027;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11374;Klosbøle E16
+TNVY_BUSS-nsr-stopplace-1138;arret_car;Strømshaug;Strømshaug;Strømshaug;;;59.34253;10.871319;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:1138;Strømshaug
+TNVY_BUSS-nsr-stopplace-1140;arret_car;Auberg;Auberg;Auberg;;;59.332683;10.878798;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:1140;Auberg
+TNVY_BUSS-nsr-stopplace-11403;arret_car;Ton Tonsåslinna;Ton Tonsåslinna;Ton Tonsåslinna;;;60.87567;9.521428;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11403;Ton Tonsåslinna
+TNVY_BUSS-nsr-stopplace-1143;arret_car;Enebekk;Enebekk;Enebekk;;;59.323528;10.883093;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:1143;Enebekk
+TNVY_BUSS-nsr-stopplace-11453;arret_car;Kvam E6;Kvam E6;Kvam E6;;;61.661852;9.675302;NO;Europe/Oslo;Q488401;;Vy Buss;gtfs;;;;;NSR:StopPlace:11453;Kvam E6
+TNVY_BUSS-nsr-stopplace-11456;arret_car;Vinstra vegpark;Vinstra vegpark;Vinstra vegpark;;;61.591541;9.720626;NO;Europe/Oslo;Q488401;;Vy Buss;gtfs;;;;;NSR:StopPlace:11456;Vinstra vegpark
+TNVY_BUSS-nsr-stopplace-1147;arret_car;Hissingby;Hissingby;Hissingby;;;59.319933;10.883265;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:1147;Hissingby
+TNVY_BUSS-nsr-stopplace-11491;arret_car;Såldsåbø Aurdal;Såldsåbø Aurdal;Såldsåbø Aurdal;;;60.931776;9.396095;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11491;Såldsåbø Aurdal
+TNVY_BUSS-nsr-stopplace-1150;arret_car;Kongsrød;Kongsrød;Kongsrød;;;59.311152;10.883818;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:1150;Kongsrød
+TNVY_BUSS-nsr-stopplace-11500;arret_car;Nerre Bjørgo;Nerre Bjørgo;Nerre Bjørgo;;;60.892986;9.472572;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11500;Nerre Bjørgo
+TNVY_BUSS-nsr-stopplace-11508;arret_car;Sebyøygarden;Sebyøygarden;Sebyøygarden;;;61.023941;9.185632;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11508;Sebyøygarden
+TNVY_BUSS-nsr-stopplace-11511;arret_car;Ton Hølldalsfoss;Ton Hølldalsfoss;Ton Hølldalsfoss;;;61.03829;9.174917;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11511;Ton Hølldalsfoss
+TNVY_BUSS-nsr-stopplace-11540;arret_car;Ulnes E16;Ulnes E16;Ulnes E16;;;60.999994;9.113281;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11540;Ulnes E16
+TNVY_BUSS-nsr-stopplace-11550;arret_car;Haganes;Haganes;Haganes;;;60.98161;9.137162;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11550;Haganes
+TNVY_BUSS-nsr-stopplace-11558;arret_car;Strand kyrkje;Strand kyrkje;Strand kyrkje;;;60.97589;9.184881;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11558;Strand kyrkje
+TNVY_BUSS-nsr-stopplace-11615;arret_car;Otta skysstasjon;Otta skysstasjon;Otta skysstasjon;;;61.772605;9.536131;NO;Europe/Oslo;Q507499;;Vy Buss;gtfs;;;;;NSR:StopPlace:11615;Otta skysstasjon
+TNVY_BUSS-nsr-stopplace-11626;arret_car;Slettmo;Slettmo;Slettmo;;;61.78732;9.379317;NO;Europe/Oslo;Q507499;;Vy Buss;gtfs;;;;;NSR:StopPlace:11626;Slettmo
+TNVY_BUSS-nsr-stopplace-11636;arret_car;Åsårbrua;Åsårbrua;Åsårbrua;;;61.792634;9.445268;NO;Europe/Oslo;Q507499;;Vy Buss;gtfs;;;;;NSR:StopPlace:11636;Åsårbrua
+TNVY_BUSS-nsr-stopplace-11685;arret_car;Leira E16;Leira E16;Leira E16;;;60.971857;9.289667;NO;Europe/Oslo;Q484074;;Vy Buss;gtfs;;;;;NSR:StopPlace:11685;Leira E16
+TNVY_BUSS-nsr-stopplace-11716;arret_car;Røn samfunnshus;Røn samfunnshus;Røn samfunnshus;;;61.037162;9.054041;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11716;Røn samfunnshus
+TNVY_BUSS-nsr-stopplace-11790;arret_car;Fossen camping Hølldalsføss;Fossen camping Hølldalsføss;Fossen camping Hølldalsføss;;;61.033268;9.176082;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11790;Fossen camping Hølldalsføss
+TNVY_BUSS-nsr-stopplace-11796;arret_car;Kvåle;Kvåle;Kvåle;;;61.125115;8.951293;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11796;Kvåle
+TNVY_BUSS-nsr-stopplace-11812;arret_car;Nesja Einangsundet bru;Nesja Einangsundet bru;Nesja Einangsundet bru;;;61.077928;8.997009;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11812;Nesja Einangsundet bru
+TNVY_BUSS-nsr-stopplace-11817;arret_car;Grotli;Grotli;Grotli;;;62.013695;7.631271;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:11817;Grotli
+TNVY_BUSS-nsr-stopplace-11821;arret_car;Hagali;Hagali;Hagali;;;61.054356;9.041716;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11821;Hagali
+TNVY_BUSS-nsr-stopplace-11839;arret_car;Hande;Hande;Hande;;;61.065867;9.021323;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11839;Hande
+TNVY_BUSS-nsr-stopplace-11845;arret_car;Langvatn;Langvatn;Langvatn;;;62.013313;7.397466;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:11845;Langvatn
+TNVY_BUSS-nsr-stopplace-11858;arret_car;Dønfoss rv. 15;Dønfoss rv. 15;Dønfoss rv. 15;;;61.914459;8.094421;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:11858;Dønfoss rv. 15
+TNVY_BUSS-nsr-stopplace-11860;arret_car;Stee Lomen;Stee Lomen;Stee Lomen;;;61.135228;8.885635;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11860;Stee Lomen
+TNVY_BUSS-nsr-stopplace-11861;arret_car;Nysætre;Nysætre;Nysætre;;;62.014413;7.776083;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:11861;Nysætre
+TNVY_BUSS-nsr-stopplace-11881;arret_car;Lom sentrum;Lom sentrum;Lom sentrum;;;61.837145;8.566721;NO;Europe/Oslo;Q488395;;Vy Buss;gtfs;;;;;NSR:StopPlace:11881;Lom sentrum
+TNVY_BUSS-nsr-stopplace-11904;arret_car;Kvamshall;Kvamshall;Kvamshall;;;61.130493;8.928355;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11904;Kvamshall
+TNVY_BUSS-nsr-stopplace-11907;arret_car;Slidre E16;Slidre E16;Slidre E16;;;61.085576;8.983109;NO;Europe/Oslo;Q488439;;Vy Buss;gtfs;;;;;NSR:StopPlace:11907;Slidre E16
+TNVY_BUSS-nsr-stopplace-11945;arret_car;Valdresflye;Valdresflye;Valdresflye;;;61.389399;8.81048;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11945;Valdresflye
+TNVY_BUSS-nsr-stopplace-11948;arret_car;Gardli;Gardli;Gardli;;;61.266202;8.867024;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11948;Gardli
+TNVY_BUSS-nsr-stopplace-11951;arret_car;Beitostølen;Beitostølen;Beitostølen;;;61.249168;8.904397;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11951;Beitostølen
+TNVY_BUSS-nsr-stopplace-11954;arret_car;Stølslie;Stølslie;Stølslie;;;61.240727;8.922934;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11954;Stølslie
+TNVY_BUSS-nsr-stopplace-11960;arret_car;Morke Bygdinvegen;Morke Bygdinvegen;Morke Bygdinvegen;;;61.215043;8.947417;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11960;Morke Bygdinvegen
+TNVY_BUSS-nsr-stopplace-11962;arret_car;Sagastogo;Sagastogo;Sagastogo;;;61.209135;8.953753;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11962;Sagastogo
+TNVY_BUSS-nsr-stopplace-11965;arret_car;Li;Li;Li;;;61.202678;8.975551;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11965;Li
+TNVY_BUSS-nsr-stopplace-11968;arret_car;Skammestein;Skammestein;Skammestein;;;61.198909;8.981252;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11968;Skammestein
+TNVY_BUSS-nsr-stopplace-11971;arret_car;Kjøk;Kjøk;Kjøk;;;61.191429;8.995344;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11971;Kjøk
+TNVY_BUSS-nsr-stopplace-11973;arret_car;Brennevegen;Brennevegen;Brennevegen;;;61.18254;9.002813;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11973;Brennevegen
+TNVY_BUSS-nsr-stopplace-11976;arret_car;Varpet Bygdinvegen;Varpet Bygdinvegen;Varpet Bygdinvegen;;;61.164864;8.996807;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11976;Varpet Bygdinvegen
+TNVY_BUSS-nsr-stopplace-11979;arret_car;Hegge stavkyrkje;Hegge stavkyrkje;Hegge stavkyrkje;;;61.159668;9.013105;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11979;Hegge stavkyrkje
+TNVY_BUSS-nsr-stopplace-11981;arret_car;Sælid;Sælid;Sælid;;;61.153408;9.04079;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11981;Sælid
+TNVY_BUSS-nsr-stopplace-11984;arret_car;Gullbakkvegen/Bygdinvegen;Gullbakkvegen/Bygdinvegen;Gullbakkvegen/Bygdinvegen;;;61.147996;9.057295;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11984;Gullbakkvegen/Bygdinvegen
+TNVY_BUSS-nsr-stopplace-11987;arret_car;Heggenes;Heggenes;Heggenes;;;61.14374;9.069412;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:11987;Heggenes
+TNVY_BUSS-nsr-stopplace-12020;arret_car;Hedalen;Hedalen;Hedalen;;;61.204604;8.964836;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12020;Hedalen
+TNVY_BUSS-nsr-stopplace-12023;arret_car;Perslett;Perslett;Perslett;;;61.193206;8.99157;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12023;Perslett
+TNVY_BUSS-nsr-stopplace-12026;arret_car;Sørbu;Sørbu;Sørbu;;;61.18768;9.001375;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12026;Sørbu
+TNVY_BUSS-nsr-stopplace-12028;arret_car;Djupedal;Djupedal;Djupedal;;;61.174138;8.99471;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12028;Djupedal
+TNVY_BUSS-nsr-stopplace-12030;arret_car;Graffer;Graffer;Graffer;;;61.851374;8.703473;NO;Europe/Oslo;Q488395;;Vy Buss;gtfs;;;;;NSR:StopPlace:12030;Graffer
+TNVY_BUSS-nsr-stopplace-12031;arret_car;Engen;Engen;Engen;;;61.149707;9.050043;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12031;Engen
+TNVY_BUSS-nsr-stopplace-12038;arret_car;Vinstervegen;Vinstervegen;Vinstervegen;;;61.196167;8.981538;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12038;Vinstervegen
+TNVY_BUSS-nsr-stopplace-12040;arret_car;Moahaugen;Moahaugen;Moahaugen;;;61.14589;9.063187;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12040;Moahaugen
+TNVY_BUSS-nsr-stopplace-12042;arret_car;Garmo;Garmo;Garmo;;;61.848681;8.804005;NO;Europe/Oslo;Q488395;;Vy Buss;gtfs;;;;;NSR:StopPlace:12042;Garmo
+TNVY_BUSS-nsr-stopplace-12043;arret_car;Bjelbølsstølen;Bjelbølsstølen;Bjelbølsstølen;;;61.244746;8.915075;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12043;Bjelbølsstølen
+TNVY_BUSS-nsr-stopplace-12046;arret_car;Heimdalen;Heimdalen;Heimdalen;;;61.432795;8.803841;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12046;Heimdalen
+TNVY_BUSS-nsr-stopplace-12051;arret_car;Beitostølen helsesportsenter Resepsjonen;Beitostølen helsesportsenter Resepsjonen;Beitostølen helsesportsenter Resepsjonen;;;61.235119;8.929852;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12051;Beitostølen helsesportsenter Resepsjonen
+TNVY_BUSS-nsr-stopplace-12053;arret_car;Storeføss;Storeføss;Storeføss;;;61.131707;9.0852;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12053;Storeføss
+TNVY_BUSS-nsr-stopplace-12055;arret_car;Moane;Moane;Moane;;;61.124789;9.092105;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12055;Moane
+TNVY_BUSS-nsr-stopplace-12058;arret_car;Skogstad;Skogstad;Skogstad;;;61.118121;9.096776;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12058;Skogstad
+TNVY_BUSS-nsr-stopplace-12060;arret_car;Rogne;Rogne;Rogne;;;61.101541;9.116057;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12060;Rogne
+TNVY_BUSS-nsr-stopplace-12063;arret_car;Eriksonsage;Eriksonsage;Eriksonsage;;;61.094336;9.123207;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12063;Eriksonsage
+TNVY_BUSS-nsr-stopplace-12067;arret_car;Rogne kyrkje;Rogne kyrkje;Rogne kyrkje;;;61.089442;9.12385;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12067;Rogne kyrkje
+TNVY_BUSS-nsr-stopplace-12072;arret_car;Velta;Velta;Velta;;;61.074214;9.135996;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12072;Velta
+TNVY_BUSS-nsr-stopplace-12075;arret_car;Hovi;Hovi;Hovi;;;61.069058;9.148875;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12075;Hovi
+TNVY_BUSS-nsr-stopplace-12127;arret_car;Sebuvegen;Sebuvegen;Sebuvegen;;;61.10531;9.110007;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12127;Sebuvegen
+TNVY_BUSS-nsr-stopplace-12130;arret_car;Skattebu;Skattebu;Skattebu;;;61.114633;9.100821;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12130;Skattebu
+TNVY_BUSS-nsr-stopplace-12132;arret_car;Furustrand;Furustrand;Furustrand;;;61.138498;9.07063;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12132;Furustrand
+TNVY_BUSS-nsr-stopplace-12141;arret_car;Ygnebrue;Ygnebrue;Ygnebrue;;;61.060609;9.165043;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12141;Ygnebrue
+TNVY_BUSS-nsr-stopplace-12144;arret_car;Skogen;Skogen;Skogen;;;61.083036;9.125599;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12144;Skogen
+TNVY_BUSS-nsr-stopplace-12146;arret_car;Tingvang;Tingvang;Tingvang;;;61.132519;9.079468;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12146;Tingvang
+TNVY_BUSS-nsr-stopplace-12149;arret_car;Solhaug;Solhaug;Solhaug;;;61.078619;9.129942;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:12149;Solhaug
+TNVY_BUSS-nsr-stopplace-12156;arret_car;Tessand Ottadalsvegen;Tessand Ottadalsvegen;Tessand Ottadalsvegen;;;61.848687;8.959632;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12156;Tessand Ottadalsvegen
+TNVY_BUSS-nsr-stopplace-12158;arret_car;Kvitlandet;Kvitlandet;Kvitlandet;;;61.850688;8.994429;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12158;Kvitlandet
+TNVY_BUSS-nsr-stopplace-12161;arret_car;Randen;Randen;Randen;;;61.849881;9.009696;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12161;Randen
+TNVY_BUSS-nsr-stopplace-12162;arret_car;Tyinkrysset;Tyinkrysset;Tyinkrysset;;;61.203389;8.237147;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12162;Tyinkrysset
+TNVY_BUSS-nsr-stopplace-12165;arret_car;Tyin;Tyin;Tyin;;;61.230773;8.234637;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12165;Tyin
+TNVY_BUSS-nsr-stopplace-12167;arret_car;Opdal;Opdal;Opdal;;;61.20984;8.342068;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12167;Opdal
+TNVY_BUSS-nsr-stopplace-12169;arret_car;Hermundstad;Hermundstad;Hermundstad;;;61.205565;8.360323;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12169;Hermundstad
+TNVY_BUSS-nsr-stopplace-12183;arret_car;Mjøsvang;Mjøsvang;Mjøsvang;;;61.128573;8.548608;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12183;Mjøsvang
+TNVY_BUSS-nsr-stopplace-12186;arret_car;Vang sentrum;Vang sentrum;Vang sentrum;;;61.125139;8.571333;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12186;Vang sentrum
+TNVY_BUSS-nsr-stopplace-12188;arret_car;Syndrol;Syndrol;Syndrol;;;61.13284;8.607179;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12188;Syndrol
+TNVY_BUSS-nsr-stopplace-12195;arret_car;Randsverk camping;Randsverk camping;Randsverk camping;;;61.730485;9.081225;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12195;Randsverk camping
+TNVY_BUSS-nsr-stopplace-12197;arret_car;Lemonsjø fjellstue;Lemonsjø fjellstue;Lemonsjø fjellstue;;;61.759343;9.074315;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12197;Lemonsjø fjellstue
+TNVY_BUSS-nsr-stopplace-12201;arret_car;Kvismoen;Kvismoen;Kvismoen;;;61.13991;8.796337;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12201;Kvismoen
+TNVY_BUSS-nsr-stopplace-12203;arret_car;Skarå camping;Skarå camping;Skarå camping;;;61.77264;9.087703;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12203;Skarå camping
+TNVY_BUSS-nsr-stopplace-12204;arret_car;Ryfoss;Ryfoss;Ryfoss;;;61.137968;8.819768;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12204;Ryfoss
+TNVY_BUSS-nsr-stopplace-12209;arret_car;Bygdin hotell;Bygdin hotell;Bygdin hotell;;;61.327626;8.797978;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12209;Bygdin hotell
+TNVY_BUSS-nsr-stopplace-12221;arret_car;Fluguhaugen;Fluguhaugen;Fluguhaugen;;;61.827534;8.965504;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12221;Fluguhaugen
+TNVY_BUSS-nsr-stopplace-12224;arret_car;Brurampa;Brurampa;Brurampa;;;61.8416;8.969253;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12224;Brurampa
+TNVY_BUSS-nsr-stopplace-12226;arret_car;Åsberg;Åsberg;Åsberg;;;61.845901;8.982756;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12226;Åsberg
+TNVY_BUSS-nsr-stopplace-12269;arret_car;Varden;Varden;Varden;;;61.178737;8.134065;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12269;Varden
+TNVY_BUSS-nsr-stopplace-12278;arret_car;Tveitabrue;Tveitabrue;Tveitabrue;;;61.152634;8.755964;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12278;Tveitabrue
+TNVY_BUSS-nsr-stopplace-12281;arret_car;Vang barne- og ungdomsskule E16;Vang barne- og ungdomsskule E16;Vang barne- og ungdomsskule E16;;;61.129044;8.596544;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12281;Vang barne- og ungdomsskule E16
+TNVY_BUSS-nsr-stopplace-12295;arret_car;Jotunheimvegen;Jotunheimvegen;Jotunheimvegen;;;61.334335;8.808991;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12295;Jotunheimvegen
+TNVY_BUSS-nsr-stopplace-12301;arret_car;Gjendesheim;Gjendesheim;Gjendesheim;;;61.495124;8.810173;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12301;Gjendesheim
+TNVY_BUSS-nsr-stopplace-12303;arret_car;Hindsæter;Hindsæter;Hindsæter;;;61.617397;8.965713;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12303;Hindsæter
+TNVY_BUSS-nsr-stopplace-12306;arret_car;Bessheim;Bessheim;Bessheim;;;61.514725;8.854358;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12306;Bessheim
+TNVY_BUSS-nsr-stopplace-12311;arret_car;Maurvangen;Maurvangen;Maurvangen;;;61.487762;8.839027;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12311;Maurvangen
+TNVY_BUSS-nsr-stopplace-12320;arret_car;Tyinstølen;Tyinstølen;Tyinstølen;;;61.253275;8.202434;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12320;Tyinstølen
+TNVY_BUSS-nsr-stopplace-12322;arret_car;Reikesteinsøddin;Reikesteinsøddin;Reikesteinsøddin;;;61.281332;8.187051;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:12322;Reikesteinsøddin
+TNVY_BUSS-nsr-stopplace-12349;arret_car;Smedsmo;Smedsmo;Smedsmo;;;61.869357;9.10357;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12349;Smedsmo
+TNVY_BUSS-nsr-stopplace-12352;arret_car;Veolivegen;Veolivegen;Veolivegen;;;61.654622;9.016635;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12352;Veolivegen
+TNVY_BUSS-nsr-stopplace-12360;arret_car;Besstrond;Besstrond;Besstrond;;;61.548429;8.915652;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:12360;Besstrond
+TNVY_BUSS-nsr-stopplace-12414;arret_car;Kronborg;Kronborg;Kronborg;;;60.805263;10.217777;NO;Europe/Oslo;Q484093;;Vy Buss;gtfs;;;;;NSR:StopPlace:12414;Kronborg
+TNVY_BUSS-nsr-stopplace-12419;arret_car;Østrønningen;Østrønningen;Østrønningen;;;60.798836;10.241393;NO;Europe/Oslo;Q484093;;Vy Buss;gtfs;;;;;NSR:StopPlace:12419;Østrønningen
+TNVY_BUSS-nsr-stopplace-12425;arret_car;Svingvoll;Svingvoll;Svingvoll;;;60.783368;10.259266;NO;Europe/Oslo;Q484093;;Vy Buss;gtfs;;;;;NSR:StopPlace:12425;Svingvoll
+TNVY_BUSS-nsr-stopplace-12531;arret_car;Fønhusbrua;Fønhusbrua;Fønhusbrua;;;60.75832;9.664575;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12531;Fønhusbrua
+TNVY_BUSS-nsr-stopplace-12655;arret_car;Øyer sentrum;Øyer sentrum;Øyer sentrum;;;61.240685;10.438905;NO;Europe/Oslo;Q316779;;Vy Buss;gtfs;;;;;NSR:StopPlace:12655;Øyer sentrum
+TNVY_BUSS-nsr-stopplace-12660;arret_car;Grimsrud bru;Grimsrud bru;Grimsrud bru;;;60.675415;9.747207;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12660;Grimsrud bru
+TNVY_BUSS-nsr-stopplace-12665;arret_car;Sørenga E16;Sørenga E16;Sørenga E16;;;60.635878;9.884418;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12665;Sørenga E16
+TNVY_BUSS-nsr-stopplace-12678;arret_car;Åsemyrvegen sør;Åsemyrvegen sør;Åsemyrvegen sør;;;60.715387;9.708154;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12678;Åsemyrvegen sør
+TNVY_BUSS-nsr-stopplace-12681;arret_car;Garthus;Garthus;Garthus;;;60.706354;9.711018;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12681;Garthus
+TNVY_BUSS-nsr-stopplace-12683;arret_car;Rustbakke bru;Rustbakke bru;Rustbakke bru;;;60.700618;9.718665;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12683;Rustbakke bru
+TNVY_BUSS-nsr-stopplace-12688;arret_car;Midtmoen;Midtmoen;Midtmoen;;;60.667963;9.74273;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12688;Midtmoen
+TNVY_BUSS-nsr-stopplace-12691;arret_car;Strandbråten;Strandbråten;Strandbråten;;;60.649389;9.755044;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12691;Strandbråten
+TNVY_BUSS-nsr-stopplace-12714;arret_car;Høneren;Høneren;Høneren;;;60.62239;9.906975;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12714;Høneren
+TNVY_BUSS-nsr-stopplace-12742;arret_car;Plassen;Plassen;Plassen;;;60.651161;9.83946;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12742;Plassen
+TNVY_BUSS-nsr-stopplace-12745;arret_car;Ruste;Ruste;Ruste;;;60.650865;9.817322;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12745;Ruste
+TNVY_BUSS-nsr-stopplace-12750;arret_car;Muggedalen;Muggedalen;Muggedalen;;;60.670926;9.742345;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12750;Muggedalen
+TNVY_BUSS-nsr-stopplace-12761;arret_car;Lybekk;Lybekk;Lybekk;;;60.719352;9.709248;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12761;Lybekk
+TNVY_BUSS-nsr-stopplace-12764;arret_car;Haugsrud bru E16;Haugsrud bru E16;Haugsrud bru E16;;;60.647437;9.854074;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12764;Haugsrud bru E16
+TNVY_BUSS-nsr-stopplace-12768;arret_car;Tollefsrud;Tollefsrud;Tollefsrud;;;60.647475;9.781523;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12768;Tollefsrud
+TNVY_BUSS-nsr-stopplace-12785;arret_car;Briskebyen;Briskebyen;Briskebyen;;;60.779732;9.628425;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:12785;Briskebyen
+TNVY_BUSS-nsr-stopplace-12795;arret_car;Holmen bru;Holmen bru;Holmen bru;;;61.307716;10.302672;NO;Europe/Oslo;Q316779;;Vy Buss;gtfs;;;;;NSR:StopPlace:12795;Holmen bru
+TNVY_BUSS-nsr-stopplace-12837;arret_car;Nordlia handel;Nordlia handel;Nordlia handel;;;60.748474;10.758335;NO;Europe/Oslo;Q308420;;Vy Buss;gtfs;;;;;NSR:StopPlace:12837;Nordlia handel
+TNVY_BUSS-nsr-stopplace-12881;arret_car;Tonsåsen;Tonsåsen;Tonsåsen;;;60.857711;9.630015;NO;Europe/Oslo;Q488049;;Vy Buss;gtfs;;;;;NSR:StopPlace:12881;Tonsåsen
+TNVY_BUSS-nsr-stopplace-12888;arret_car;Etna camping;Etna camping;Etna camping;;;60.829127;9.750506;NO;Europe/Oslo;Q488049;;Vy Buss;gtfs;;;;;NSR:StopPlace:12888;Etna camping
+TNVY_BUSS-nsr-stopplace-12891;arret_car;Rønsmoen;Rønsmoen;Rønsmoen;;;60.826562;9.768814;NO;Europe/Oslo;Q488049;;Vy Buss;gtfs;;;;;NSR:StopPlace:12891;Rønsmoen
+TNVY_BUSS-nsr-stopplace-12950;arret_car;Bergegarda;Bergegarda;Bergegarda;;;60.771783;10.302373;NO;Europe/Oslo;Q484093;;Vy Buss;gtfs;;;;;NSR:StopPlace:12950;Bergegarda
+TNVY_BUSS-nsr-stopplace-12956;arret_car;Lihågån;Lihågån;Lihågån;;;60.772489;10.345763;NO;Europe/Oslo;Q484093;;Vy Buss;gtfs;;;;;NSR:StopPlace:12956;Lihågån
+TNVY_BUSS-nsr-stopplace-12961;arret_car;Hasvalsætra;Hasvalsætra;Hasvalsætra;;;60.779933;10.3656;NO;Europe/Oslo;Q484093;;Vy Buss;gtfs;;;;;NSR:StopPlace:12961;Hasvalsætra
+TNVY_BUSS-nsr-stopplace-13018;arret_car;Otta Circle K;Otta Circle K;Otta Circle K;;;61.77194;9.542791;NO;Europe/Oslo;Q507499;;Vy Buss;gtfs;;;;;NSR:StopPlace:13018;Otta Circle K
+TNVY_BUSS-nsr-stopplace-13030;arret_car;Sjoa;Sjoa;Sjoa;;;61.679483;9.54901;NO;Europe/Oslo;Q507499;;Vy Buss;gtfs;;;;;NSR:StopPlace:13030;Sjoa
+TNVY_BUSS-nsr-stopplace-13232;arret_car;Dokka skysstasjon;Dokka skysstasjon;Dokka skysstasjon;;;60.833913;10.073157;NO;Europe/Oslo;Q486741;;Vy Buss;gtfs;;;;;NSR:StopPlace:13232;Dokka skysstasjon
+TNVY_BUSS-nsr-stopplace-13258;arret_car;Lena skysstasjon;Lena skysstasjon;Lena skysstasjon;;;60.677205;10.822217;NO;Europe/Oslo;Q308420;;Vy Buss;gtfs;;;;;NSR:StopPlace:13258;Lena skysstasjon
+TNVY_BUSS-nsr-stopplace-13269;arret_car;Bilitt;Bilitt;Bilitt;;;60.671875;10.90517;NO;Europe/Oslo;Q308420;;Vy Buss;gtfs;;;;;NSR:StopPlace:13269;Bilitt
+TNVY_BUSS-nsr-stopplace-13280;arret_car;Skreia;Skreia;Skreia;;;60.653738;10.933261;NO;Europe/Oslo;Q308420;;Vy Buss;gtfs;;;;;NSR:StopPlace:13280;Skreia
+TNVY_BUSS-nsr-stopplace-13303;arret_car;Totenviken skole Totenvegen;Totenviken skole Totenvegen;Totenviken skole Totenvegen;;;60.646031;11.002902;NO;Europe/Oslo;Q308420;;Vy Buss;gtfs;;;;;NSR:StopPlace:13303;Totenviken skole Totenvegen
+TNVY_BUSS-nsr-stopplace-13322;arret_car;Fjellhaug;Fjellhaug;Fjellhaug;;;60.630041;11.089709;NO;Europe/Oslo;Q308420;;Vy Buss;gtfs;;;;;NSR:StopPlace:13322;Fjellhaug
+TNVY_BUSS-nsr-stopplace-13333;arret_car;Harpefoss skule;Harpefoss skule;Harpefoss skule;;;61.569954;9.84684;NO;Europe/Oslo;Q488054;;Vy Buss;gtfs;;;;;NSR:StopPlace:13333;Harpefoss skule
+TNVY_BUSS-nsr-stopplace-13359;arret_car;Nystugu;Nystugu;Nystugu;;;60.840075;9.889694;NO;Europe/Oslo;Q486741;;Vy Buss;gtfs;;;;;NSR:StopPlace:13359;Nystugu
+TNVY_BUSS-nsr-stopplace-13367;arret_car;Nordsinni kirke;Nordsinni kirke;Nordsinni kirke;;;60.842012;9.957189;NO;Europe/Oslo;Q486741;;Vy Buss;gtfs;;;;;NSR:StopPlace:13367;Nordsinni kirke
+TNVY_BUSS-nsr-stopplace-13374;arret_car;Baggerudmoen;Baggerudmoen;Baggerudmoen;;;60.842824;9.978764;NO;Europe/Oslo;Q486741;;Vy Buss;gtfs;;;;;NSR:StopPlace:13374;Baggerudmoen
+TNVY_BUSS-nsr-stopplace-13425;arret_car;Ringebu skysstasjon;Ringebu skysstasjon;Ringebu skysstasjon;;;61.529511;10.138547;NO;Europe/Oslo;Q48637;;Vy Buss;gtfs;;;;;NSR:StopPlace:13425;Ringebu skysstasjon
+TNVY_BUSS-nsr-stopplace-13476;arret_car;Riisby;Riisby;Riisby;;;60.839968;10.009516;NO;Europe/Oslo;Q486741;;Vy Buss;gtfs;;;;;NSR:StopPlace:13476;Riisby
+TNVY_BUSS-nsr-stopplace-13504;arret_car;Støa;Støa;Støa;;;60.841618;9.871125;NO;Europe/Oslo;Q486741;;Vy Buss;gtfs;;;;;NSR:StopPlace:13504;Støa
+TNVY_BUSS-nsr-stopplace-13571;arret_car;Kvitfjelltunet;Kvitfjelltunet;Kvitfjelltunet;;;61.45317;10.189108;NO;Europe/Oslo;Q48637;;Vy Buss;gtfs;;;;;NSR:StopPlace:13571;Kvitfjelltunet
+TNVY_BUSS-nsr-stopplace-13831;arret_car;Borgen;Borgen;Borgen;;;60.790885;10.399388;NO;Europe/Oslo;Q108031;;Vy Buss;gtfs;;;;;NSR:StopPlace:13831;Borgen
+TNVY_BUSS-nsr-stopplace-14044;arret_car;Dalsjordet;Dalsjordet;Dalsjordet;;;60.872422;10.697042;NO;Europe/Oslo;Q108031;;Vy Buss;gtfs;;;;;NSR:StopPlace:14044;Dalsjordet
+TNVY_BUSS-nsr-stopplace-1407;arret_car;Rygge E6;Rygge E6;Rygge E6;;;59.385642;10.752201;NO;Europe/Oslo;Q13418001;;Vy Buss;gtfs;;;;;NSR:StopPlace:1407;Rygge E6
+TNVY_BUSS-nsr-stopplace-14115;arret_car;Lillehammer skysstasjon;Lillehammer skysstasjon;Lillehammer skysstasjon;;;61.114744;10.461624;NO;Europe/Oslo;Q101341;;Vy Buss;gtfs;;;;;NSR:StopPlace:14115;Lillehammer skysstasjon
+TNVY_BUSS-nsr-stopplace-14215;arret_car;Toftemo E6;Toftemo E6;Toftemo E6;;;61.99855;9.223953;NO;Europe/Oslo;Q486677;;Vy Buss;gtfs;;;;;NSR:StopPlace:14215;Toftemo E6
+TNVY_BUSS-nsr-stopplace-14282;arret_car;Dovre Motell;Dovre Motell;Dovre Motell;;;62.012701;9.208209;NO;Europe/Oslo;Q486677;;Vy Buss;gtfs;;;;;NSR:StopPlace:14282;Dovre Motell
+TNVY_BUSS-nsr-stopplace-14307;arret_car;Dombås skyssterminal;Dombås skyssterminal;Dombås skyssterminal;;;62.073237;9.125216;NO;Europe/Oslo;Q486677;;Vy Buss;gtfs;;;;;NSR:StopPlace:14307;Dombås skyssterminal
+TNVY_BUSS-nsr-stopplace-14393;arret_car;Bjorli;Bjorli;Bjorli;;;62.258465;8.204665;NO;Europe/Oslo;Q488405;;Vy Buss;gtfs;;;;;NSR:StopPlace:14393;Bjorli
+TNVY_BUSS-nsr-stopplace-14396;arret_car;Rånåvegen;Rånåvegen;Rånåvegen;;;62.248222;8.219066;NO;Europe/Oslo;Q488405;;Vy Buss;gtfs;;;;;NSR:StopPlace:14396;Rånåvegen
+TNVY_BUSS-nsr-stopplace-14406;arret_car;Bondelia;Bondelia;Bondelia;;;60.773019;10.70737;NO;Europe/Oslo;Q108031;;Vy Buss;gtfs;;;;;NSR:StopPlace:14406;Bondelia
+TNVY_BUSS-nsr-stopplace-14421;arret_car;Lesjaskogvatnet camping;Lesjaskogvatnet camping;Lesjaskogvatnet camping;;;62.230748;8.407451;NO;Europe/Oslo;Q488405;;Vy Buss;gtfs;;;;;NSR:StopPlace:14421;Lesjaskogvatnet camping
+TNVY_BUSS-nsr-stopplace-14438;arret_car;Lesjaverk;Lesjaverk;Lesjaverk;;;62.193356;8.534928;NO;Europe/Oslo;Q488405;;Vy Buss;gtfs;;;;;NSR:StopPlace:14438;Lesjaverk
+TNVY_BUSS-nsr-stopplace-14445;arret_car;Mjøsbrua vest;Mjøsbrua vest;Mjøsbrua vest;;;60.930097;10.653962;NO;Europe/Oslo;Q108031;;Vy Buss;gtfs;;;;;NSR:StopPlace:14445;Mjøsbrua vest
+TNVY_BUSS-nsr-stopplace-14482;arret_car;Lora;Lora;Lora;;;62.146148;8.691941;NO;Europe/Oslo;Q488405;;Vy Buss;gtfs;;;;;NSR:StopPlace:14482;Lora
+TNVY_BUSS-nsr-stopplace-14505;arret_car;Lesja sentrum;Lesja sentrum;Lesja sentrum;;;62.118274;8.863427;NO;Europe/Oslo;Q488405;;Vy Buss;gtfs;;;;;NSR:StopPlace:14505;Lesja sentrum
+TNVY_BUSS-nsr-stopplace-14590;arret_car;Bismo;Bismo;Bismo;;;61.88432;8.266182;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:14590;Bismo
+TNVY_BUSS-nsr-stopplace-14602;arret_car;Skjåk kyrkje;Skjåk kyrkje;Skjåk kyrkje;;;61.877404;8.373336;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:14602;Skjåk kyrkje
+TNVY_BUSS-nsr-stopplace-14605;arret_car;Ånstad;Ånstad;Ånstad;;;61.87534;8.389142;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:14605;Ånstad
+TNVY_BUSS-nsr-stopplace-14611;arret_car;Lom og Skjåk ysteri;Lom og Skjåk ysteri;Lom og Skjåk ysteri;;;61.862813;8.481708;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:14611;Lom og Skjåk ysteri
+TNVY_BUSS-nsr-stopplace-14624;arret_car;Ofossen bru;Ofossen bru;Ofossen bru;;;61.882892;8.307653;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:14624;Ofossen bru
+TNVY_BUSS-nsr-stopplace-14697;arret_car;Nordberg kyrkje;Nordberg kyrkje;Nordberg kyrkje;;;61.906583;8.154485;NO;Europe/Oslo;Q484116;;Vy Buss;gtfs;;;;;NSR:StopPlace:14697;Nordberg kyrkje
+TNVY_BUSS-nsr-stopplace-14744;arret_car;Gjøvik skysstasjon;Gjøvik skysstasjon;Gjøvik skysstasjon;;;60.79644;10.694396;NO;Europe/Oslo;Q108031;;Vy Buss;gtfs;;;;;NSR:StopPlace:14744;Gjøvik skysstasjon
+TNVY_BUSS-nsr-stopplace-14755;arret_car;Tobru Fagernesvegen;Tobru Fagernesvegen;Tobru Fagernesvegen;;;60.803173;10.526655;NO;Europe/Oslo;Q108031;;Vy Buss;gtfs;;;;;NSR:StopPlace:14755;Tobru Fagernesvegen
+TNVY_BUSS-nsr-stopplace-14874;arret_car;Finsand;Finsand;Finsand;;;60.387294;10.074832;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14874;Finsand
+TNVY_BUSS-nsr-stopplace-14896;arret_car;Nyhus grendehus;Nyhus grendehus;Nyhus grendehus;;;60.4152;10.0869;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14896;Nyhus grendehus
+TNVY_BUSS-nsr-stopplace-14917;arret_car;Buttingsrud Camping;Buttingsrud Camping;Buttingsrud Camping;;;60.4411;10.08965;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14917;Buttingsrud Camping
+TNVY_BUSS-nsr-stopplace-14947;arret_car;Sperillen Camping;Sperillen Camping;Sperillen Camping;;;60.49473;10.07162;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14947;Sperillen Camping
+TNVY_BUSS-nsr-stopplace-14951;arret_car;Skagnes;Skagnes;Skagnes;;;60.497665;10.074225;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14951;Skagnes
+TNVY_BUSS-nsr-stopplace-14955;arret_car;Bekkevoll;Bekkevoll;Bekkevoll;;;60.50166;10.077545;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14955;Bekkevoll
+TNVY_BUSS-nsr-stopplace-14969;arret_car;Bjonevika;Bjonevika;Bjonevika;;;60.52051;10.0875;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14969;Bjonevika
+TNVY_BUSS-nsr-stopplace-14974;arret_car;Nes i Ådal;Nes i Ådal;Nes i Ådal;;;60.563311;9.987599;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14974;Nes i Ådal
+TNVY_BUSS-nsr-stopplace-14978;arret_car;Pålsodden;Pålsodden;Pålsodden;;;60.56231;9.99599;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:14978;Pålsodden
+TNVY_BUSS-nsr-stopplace-15028;arret_car;Nordre Grønvoll;Nordre Grønvoll;Nordre Grønvoll;;;60.25139;10.191865;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:15028;Nordre Grønvoll
+TNVY_BUSS-nsr-stopplace-15104;arret_car;Steinsåsen E16;Steinsåsen E16;Steinsåsen E16;;;60.088869;10.288321;NO;Europe/Oslo;Q488622;;Vy Buss;gtfs;;;;;NSR:StopPlace:15104;Steinsåsen E16
+TNVY_BUSS-nsr-stopplace-15118;arret_car;Vik E16;Vik E16;Vik E16;;;60.077749;10.287194;NO;Europe/Oslo;Q488622;;Vy Buss;gtfs;;;;;NSR:StopPlace:15118;Vik E16
+TNVY_BUSS-nsr-stopplace-15130;arret_car;Sundvollen E16;Sundvollen E16;Sundvollen E16;;;60.06204;10.30825;NO;Europe/Oslo;Q488622;;Vy Buss;gtfs;;;;;NSR:StopPlace:15130;Sundvollen E16
+TNVY_BUSS-nsr-stopplace-15371;arret_car;Gulsvik brygge;Gulsvik brygge;Gulsvik brygge;;;60.38135;9.611549;NO;Europe/Oslo;Q93703;;Vy Buss;gtfs;;;;;NSR:StopPlace:15371;Gulsvik brygge
+TNVY_BUSS-nsr-stopplace-15378;arret_car;Gamle sentralen;Gamle sentralen;Gamle sentralen;;;60.3886;9.563605;NO;Europe/Oslo;Q93703;;Vy Buss;gtfs;;;;;NSR:StopPlace:15378;Gamle sentralen
+TNVY_BUSS-nsr-stopplace-15406;arret_car;Flå sentrum;Flå sentrum;Flå sentrum;;;60.429372;9.463713;NO;Europe/Oslo;Q93703;;Vy Buss;gtfs;;;;;NSR:StopPlace:15406;Flå sentrum
+TNVY_BUSS-nsr-stopplace-15475;arret_car;Hokksund Langebru;Hokksund Langebru;Hokksund Langebru;;;59.76339;9.895611;NO;Europe/Oslo;Q110311;;Vy Buss;gtfs;;;;;NSR:StopPlace:15475;Hokksund Langebru
+TNVY_BUSS-nsr-stopplace-15699;arret_car;Hagafoss;Hagafoss;Hagafoss;;;60.59879;8.345834;NO;Europe/Oslo;Q484057;;Vy Buss;gtfs;;;;;NSR:StopPlace:15699;Hagafoss
+TNVY_BUSS-nsr-stopplace-15766;arret_car;Vågård E16;Vågård E16;Vågård E16;;;60.2191;10.2589;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:15766;Vågård E16
+TNVY_BUSS-nsr-stopplace-15780;arret_car;Skårflågan;Skårflågan;Skårflågan;;;60.23781;10.206465;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:15780;Skårflågan
+TNVY_BUSS-nsr-stopplace-15799;arret_car;Hallingby nord;Hallingby nord;Hallingby nord;;;60.27353;10.186415;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:15799;Hallingby nord
+TNVY_BUSS-nsr-stopplace-15819;arret_car;Samsjøveien;Samsjøveien;Samsjøveien;;;60.3121;10.154365;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:15819;Samsjøveien
+TNVY_BUSS-nsr-stopplace-15844;arret_car;Ringmoen;Ringmoen;Ringmoen;;;60.355174;10.097012;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:15844;Ringmoen
+TNVY_BUSS-nsr-stopplace-15856;arret_car;Lio nordre kryss;Lio nordre kryss;Lio nordre kryss;;;60.867759;8.38836;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:15856;Lio nordre kryss
+TNVY_BUSS-nsr-stopplace-15948;arret_car;Lienkrysset;Lienkrysset;Lienkrysset;;;60.664145;8.72617;NO;Europe/Oslo;Q113538;;Vy Buss;gtfs;;;;;NSR:StopPlace:15948;Lienkrysset
+TNVY_BUSS-nsr-stopplace-15991;arret_car;Ål torget;Ål torget;Ål torget;;;60.63062;8.56163;NO;Europe/Oslo;Q113538;;Vy Buss;gtfs;;;;;NSR:StopPlace:15991;Ål torget
+TNVY_BUSS-nsr-stopplace-16296;arret_car;Bromma;Bromma;Bromma;;;60.487658;9.189803;NO;Europe/Oslo;Q483986;;Vy Buss;gtfs;;;;;NSR:StopPlace:16296;Bromma
+TNVY_BUSS-nsr-stopplace-16476;arret_car;Gol skysstasjon;Gol skysstasjon;Gol skysstasjon;;;60.70216;8.941663;NO;Europe/Oslo;Q493301;;Vy Buss;gtfs;;;;;NSR:StopPlace:16476;Gol skysstasjon
+TNVY_BUSS-nsr-stopplace-16538;arret_car;Granheim;Granheim;Granheim;;;60.777485;8.76007;NO;Europe/Oslo;Q493301;;Vy Buss;gtfs;;;;;NSR:StopPlace:16538;Granheim
+TNVY_BUSS-nsr-stopplace-16544;arret_car;Robru;Robru;Robru;;;60.74676;8.8679;NO;Europe/Oslo;Q493301;;Vy Buss;gtfs;;;;;NSR:StopPlace:16544;Robru
+TNVY_BUSS-nsr-stopplace-16590;arret_car;Ulsåk;Ulsåk;Ulsåk;;;60.849597;8.616487;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:16590;Ulsåk
+TNVY_BUSS-nsr-stopplace-16594;arret_car;Mjøndalen E134;Mjøndalen E134;Mjøndalen E134;;;59.75216;10.024835;NO;Europe/Oslo;Q26525;;Vy Buss;gtfs;;;;;NSR:StopPlace:16594;Mjøndalen E134
+TNVY_BUSS-nsr-stopplace-16600;arret_car;Hemsedal sentrum;Hemsedal sentrum;Hemsedal sentrum;;;60.862786;8.554634;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:16600;Hemsedal sentrum
+TNVY_BUSS-nsr-stopplace-16608;arret_car;Hemsedal skisenter rv. 52;Hemsedal skisenter rv. 52;Hemsedal skisenter rv. 52;;;60.86616;8.52154;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:16608;Hemsedal skisenter rv. 52
+TNVY_BUSS-nsr-stopplace-16610;arret_car;Tuv;Tuv;Tuv;;;60.87905;8.483425;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:16610;Tuv
+TNVY_BUSS-nsr-stopplace-16636;arret_car;Steenstrups gate;Steenstrups gate;Steenstrups gate;;;59.660488;9.643184;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16636;Steenstrups gate
+TNVY_BUSS-nsr-stopplace-16648;arret_car;Teknologiparken;Teknologiparken;Teknologiparken;;;59.657115;9.641884;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16648;Teknologiparken
+TNVY_BUSS-nsr-stopplace-16653;arret_car;Kirkegårdsveien;Kirkegårdsveien;Kirkegårdsveien;;;59.652665;9.6432;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16653;Kirkegårdsveien
+TNVY_BUSS-nsr-stopplace-16658;arret_car;Gudes gate;Gudes gate;Gudes gate;;;59.64695;9.64009;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16658;Gudes gate
+TNVY_BUSS-nsr-stopplace-16661;arret_car;Steglet;Steglet;Steglet;;;59.6428;9.64207;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16661;Steglet
+TNVY_BUSS-nsr-stopplace-16664;arret_car;Veungsdalen;Veungsdalen;Veungsdalen;;;59.639285;9.642005;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16664;Veungsdalen
+TNVY_BUSS-nsr-stopplace-16666;arret_car;Veungsdalskrysset;Veungsdalskrysset;Veungsdalskrysset;;;59.632341;9.640653;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16666;Veungsdalskrysset
+TNVY_BUSS-nsr-stopplace-16679;arret_car;Arsenalet;Arsenalet;Arsenalet;;;59.62672;9.63365;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16679;Arsenalet
+TNVY_BUSS-nsr-stopplace-16681;arret_car;Jordbrua;Jordbrua;Jordbrua;;;59.6251;9.630045;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16681;Jordbrua
+TNVY_BUSS-nsr-stopplace-16684;arret_car;Moane;Moane;Moane;;;59.6248;9.62106;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16684;Moane
+TNVY_BUSS-nsr-stopplace-16686;arret_car;Saggrenda;Saggrenda;Saggrenda;;;59.62495;9.605845;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16686;Saggrenda
+TNVY_BUSS-nsr-stopplace-16690;arret_car;Krøderen Kro;Krøderen Kro;Krøderen Kro;;;60.166322;9.704513;NO;Europe/Oslo;Q48886;;Vy Buss;gtfs;;;;;NSR:StopPlace:16690;Krøderen Kro
+TNVY_BUSS-nsr-stopplace-16719;arret_car;Noresund;Noresund;Noresund;;;60.18002;9.625105;NO;Europe/Oslo;Q48886;;Vy Buss;gtfs;;;;;NSR:StopPlace:16719;Noresund
+TNVY_BUSS-nsr-stopplace-16759;arret_car;Kongsberg sykehus;Kongsberg sykehus;Kongsberg sykehus;;;59.67035;9.659885;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16759;Kongsberg sykehus
+TNVY_BUSS-nsr-stopplace-16765;arret_car;Kjærlighetsstien;Kjærlighetsstien;Kjærlighetsstien;;;59.667815;9.666935;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16765;Kjærlighetsstien
+TNVY_BUSS-nsr-stopplace-16767;arret_car;Henckelmyra;Henckelmyra;Henckelmyra;;;59.664905;9.67449;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16767;Henckelmyra
+TNVY_BUSS-nsr-stopplace-16769;arret_car;Kongsbergtoppen;Kongsbergtoppen;Kongsbergtoppen;;;59.665215;9.683859;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16769;Kongsbergtoppen
+TNVY_BUSS-nsr-stopplace-16772;arret_car;Diseplass;Diseplass;Diseplass;;;59.665821;9.699281;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:16772;Diseplass
+TNVY_BUSS-nsr-stopplace-16788;arret_car;Ørgenvika;Ørgenvika;Ørgenvika;;;60.292556;9.681331;NO;Europe/Oslo;Q48886;;Vy Buss;gtfs;;;;;NSR:StopPlace:16788;Ørgenvika
+TNVY_BUSS-nsr-stopplace-16814;arret_car;Torget Vest;Torget Vest;Torget Vest;;;59.74524;10.202477;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:16814;Torget Vest
+TNVY_BUSS-nsr-stopplace-16961;arret_car;Hønefoss sentrum;Hønefoss sentrum;Hønefoss sentrum;;;60.165219;10.257483;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:16961;Hønefoss sentrum
+TNVY_BUSS-nsr-stopplace-16978;arret_car;Ringerike sykehus E16;Ringerike sykehus E16;Ringerike sykehus E16;;;60.148473;10.250604;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:16978;Ringerike sykehus E16
+TNVY_BUSS-nsr-stopplace-17052;arret_car;Ramsrudveien;Ramsrudveien;Ramsrudveien;;;60.177234;10.202349;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:17052;Ramsrudveien
+TNVY_BUSS-nsr-stopplace-17116;arret_car;Sokna;Sokna;Sokna;;;60.240336;9.925107;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:17116;Sokna
+TNVY_BUSS-nsr-stopplace-17201;arret_car;Farmen;Farmen;Farmen;;;59.754685;10.135105;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17201;Farmen
+TNVY_BUSS-nsr-stopplace-17203;arret_car;Åssiden vgs.;Åssiden vgs.;Åssiden vgs.;;;59.75648;10.12142;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17203;Åssiden vgs.
+TNVY_BUSS-nsr-stopplace-17205;arret_car;Drammen Travbane;Drammen Travbane;Drammen Travbane;;;59.757455;10.114185;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17205;Drammen Travbane
+TNVY_BUSS-nsr-stopplace-17268;arret_car;Dronninggata;Dronninggata;Dronninggata;;;59.747003;10.196411;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17268;Dronninggata
+TNVY_BUSS-nsr-stopplace-17271;arret_car;Fylkeshuset;Fylkeshuset;Fylkeshuset;;;59.747957;10.189779;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17271;Fylkeshuset
+TNVY_BUSS-nsr-stopplace-17277;arret_car;Ørengata;Ørengata;Ørengata;;;59.750025;10.171684;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17277;Ørengata
+TNVY_BUSS-nsr-stopplace-17281;arret_car;Olaf Bergers vei;Olaf Bergers vei;Olaf Bergers vei;;;59.75101;10.163861;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17281;Olaf Bergers vei
+TNVY_BUSS-nsr-stopplace-17286;arret_car;Åslyveien;Åslyveien;Åslyveien;;;59.752615;10.155369;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17286;Åslyveien
+TNVY_BUSS-nsr-stopplace-17288;arret_car;Vårveien;Vårveien;Vårveien;;;59.753197;10.14626;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17288;Vårveien
+TNVY_BUSS-nsr-stopplace-17348;arret_car;Erik Børresens alle;Erik Børresens alle;Erik Børresens alle;;;59.74345;10.2108;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17348;Erik Børresens alle
+TNVY_BUSS-nsr-stopplace-17353;arret_car;Drammen Bangeløkka;Drammen Bangeløkka;Drammen Bangeløkka;;;59.73091;10.216454;NO;Europe/Oslo;Q15138612;;Vy Buss;gtfs;;;;;NSR:StopPlace:17353;Drammen Bangeløkka
+TNVY_BUSS-nsr-stopplace-17354;arret_car;Kongsberg knutepunkt;Kongsberg knutepunkt;Kongsberg knutepunkt;;;59.671744;9.650339;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:17354;Kongsberg knutepunkt
+TNVY_BUSS-nsr-stopplace-17357;arret_car;Bergmannsveien;Bergmannsveien;Bergmannsveien;;;59.66697;9.643811;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:17357;Bergmannsveien
+TNVY_BUSS-nsr-stopplace-1746;arret_car;Stokken;Stokken;Stokken;;;59.125482;10.921805;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1746;Stokken
+TNVY_BUSS-nsr-stopplace-1751;arret_car;Økholmen;Økholmen;Økholmen;;;59.119027;10.908161;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1751;Økholmen
+TNVY_BUSS-nsr-stopplace-1754;arret_car;Dalsholmen;Dalsholmen;Dalsholmen;;;59.115455;10.910119;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1754;Dalsholmen
+TNVY_BUSS-nsr-stopplace-1757;arret_car;Ødegårdskilen;Ødegårdskilen;Ødegårdskilen;;;59.110088;10.909914;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1757;Ødegårdskilen
+TNVY_BUSS-nsr-stopplace-1760;arret_car;Bratte Bakke;Bratte Bakke;Bratte Bakke;;;59.105177;10.904219;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1760;Bratte Bakke
+TNVY_BUSS-nsr-stopplace-1768;arret_car;Skjelsbu;Skjelsbu;Skjelsbu;;;59.09813;10.910724;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1768;Skjelsbu
+TNVY_BUSS-nsr-stopplace-17689;arret_car;Tønsberg Sem E18 Aulerød;Tønsberg Sem E18 Aulerød;Tønsberg Sem E18 Aulerød;;;59.288591;10.331483;NO;Europe/Oslo;Q10853792;;Vy Buss;gtfs;;;;;NSR:StopPlace:17689;Tønsberg Sem E18 Aulerød
+TNVY_BUSS-nsr-stopplace-17692;arret_car;Sandefjord lufthavn Torp;Sandefjord lufthavn Torp;Sandefjord lufthavn Torp;;;59.179105;10.252672;NO;Europe/Oslo;Q13100072;;Vy Buss;gtfs;;;;;NSR:StopPlace:17692;Sandefjord lufthavn Torp
+TNVY_BUSS-nsr-stopplace-1772;arret_car;Dypedalsåsen;Dypedalsåsen;Dypedalsåsen;;;59.097193;10.920482;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1772;Dypedalsåsen
+TNVY_BUSS-nsr-stopplace-1775;arret_car;Bekkene;Bekkene;Bekkene;;;59.094744;10.925632;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1775;Bekkene
+TNVY_BUSS-nsr-stopplace-1780;arret_car;Sand;Sand;Sand;;;59.086797;10.926121;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1780;Sand
+TNVY_BUSS-nsr-stopplace-1783;arret_car;Grønnetkilen;Grønnetkilen;Grønnetkilen;;;59.080931;10.929136;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1783;Grønnetkilen
+TNVY_BUSS-nsr-stopplace-1791;arret_car;Rød Asmaløy;Rød Asmaløy;Rød Asmaløy;;;59.074976;10.938172;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1791;Rød Asmaløy
+TNVY_BUSS-nsr-stopplace-1799;arret_car;Åsebu;Åsebu;Åsebu;;;59.068285;10.934368;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1799;Åsebu
+TNVY_BUSS-nsr-stopplace-17990;arret_car;Larvik stasjon;Larvik stasjon;Larvik stasjon;;;59.050768;10.029807;NO;Europe/Oslo;Q156125;;Vy Buss;gtfs;;;;;NSR:StopPlace:17990;Larvik stasjon
+TNVY_BUSS-nsr-stopplace-1803;arret_car;Allerød;Allerød;Allerød;;;59.063047;10.93951;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1803;Allerød
+TNVY_BUSS-nsr-stopplace-1811;arret_car;Trekanten;Trekanten;Trekanten;;;59.058565;10.944386;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1811;Trekanten
+TNVY_BUSS-nsr-stopplace-1817;arret_car;Evjekaia;Evjekaia;Evjekaia;;;59.215053;10.932615;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1817;Evjekaia
+TNVY_BUSS-nsr-stopplace-1818;arret_car;Skipstad;Skipstad;Skipstad;;;59.053991;10.94791;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1818;Skipstad
+TNVY_BUSS-nsr-stopplace-1823;arret_car;N.T.P.;N.T.P.;N.T.P.;;;59.216628;10.924707;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1823;N.T.P.
+TNVY_BUSS-nsr-stopplace-1825;arret_car;Fjeldberg;Fjeldberg;Fjeldberg;;;59.219829;10.92054;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1825;Fjeldberg
+TNVY_BUSS-nsr-stopplace-1826;arret_car;Tunnelen vest;Tunnelen vest;Tunnelen vest;;;59.049435;10.951267;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1826;Tunnelen vest
+TNVY_BUSS-nsr-stopplace-1828;arret_car;Jet/Seut;Jet/Seut;Jet/Seut;;;59.22321;10.917427;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1828;Jet/Seut
+TNVY_BUSS-nsr-stopplace-1829;arret_car;Tunnelen øst;Tunnelen øst;Tunnelen øst;;;59.037413;11.008189;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1829;Tunnelen øst
+TNVY_BUSS-nsr-stopplace-1831;arret_car;Seutundergangen;Seutundergangen;Seutundergangen;;;59.229135;10.914178;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1831;Seutundergangen
+TNVY_BUSS-nsr-stopplace-1833;arret_car;Ørebekk rv. 110;Ørebekk rv. 110;Ørebekk rv. 110;;;59.231147;10.911342;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1833;Ørebekk rv. 110
+TNVY_BUSS-nsr-stopplace-1834;arret_car;Sandbakken;Sandbakken;Sandbakken;;;59.034977;11.016516;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1834;Sandbakken
+TNVY_BUSS-nsr-stopplace-1836;arret_car;Ørebekk vest;Ørebekk vest;Ørebekk vest;;;59.232772;10.905599;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1836;Ørebekk vest
+TNVY_BUSS-nsr-stopplace-1837;arret_car;Hvaler kirke;Hvaler kirke;Hvaler kirke;;;59.031693;11.024123;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1837;Hvaler kirke
+TNVY_BUSS-nsr-stopplace-1839;arret_car;Vanntroa;Vanntroa;Vanntroa;;;59.236663;10.901225;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1839;Vanntroa
+TNVY_BUSS-nsr-stopplace-1841;arret_car;Skårakrysset;Skårakrysset;Skårakrysset;;;59.246592;10.897978;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1841;Skårakrysset
+TNVY_BUSS-nsr-stopplace-1842;arret_car;Hvaler rådhus;Hvaler rådhus;Hvaler rådhus;;;59.027948;11.032363;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1842;Hvaler rådhus
+TNVY_BUSS-nsr-stopplace-1845;arret_car;Skjærhalden;Skjærhalden;Skjærhalden;;;59.025497;11.036771;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:1845;Skjærhalden
+TNVY_BUSS-nsr-stopplace-18524;arret_car;Kopstadkrysset;Kopstadkrysset;Kopstadkrysset;;;59.423262;10.366563;NO;Europe/Oslo;Q109048;;Vy Buss;gtfs;;;;;NSR:StopPlace:18524;Kopstadkrysset
+TNVY_BUSS-nsr-stopplace-19068;arret_car;Fokserød;Fokserød;Fokserød;;;59.177831;10.209677;NO;Europe/Oslo;Q13100072;;Vy Buss;gtfs;;;;;NSR:StopPlace:19068;Fokserød
+TNVY_BUSS-nsr-stopplace-1956;arret_car;Kråkerøy Super;Kråkerøy Super;Kråkerøy Super;;;59.206449;10.937532;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1956;Kråkerøy Super
+TNVY_BUSS-nsr-stopplace-1959;arret_car;Kommunehuset;Kommunehuset;Kommunehuset;;;59.203675;10.938325;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1959;Kommunehuset
+TNVY_BUSS-nsr-stopplace-1960;arret_car;Folkvang;Folkvang;Folkvang;;;59.200148;10.94035;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1960;Folkvang
+TNVY_BUSS-nsr-stopplace-1962;arret_car;Bekkhus;Bekkhus;Bekkhus;;;59.197565;10.941805;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1962;Bekkhus
+TNVY_BUSS-nsr-stopplace-1964;arret_car;Møllerodden;Møllerodden;Møllerodden;;;59.195066;10.941768;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1964;Møllerodden
+TNVY_BUSS-nsr-stopplace-1966;arret_car;Fuglevik fv. 108;Fuglevik fv. 108;Fuglevik fv. 108;;;59.191765;10.938112;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1966;Fuglevik fv. 108
+TNVY_BUSS-nsr-stopplace-1969;arret_car;Hellebekk;Hellebekk;Hellebekk;;;59.185412;10.929248;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1969;Hellebekk
+TNVY_BUSS-nsr-stopplace-1972;arret_car;Kråkerøy kirke;Kråkerøy kirke;Kråkerøy kirke;;;59.182784;10.926031;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1972;Kråkerøy kirke
+TNVY_BUSS-nsr-stopplace-1975;arret_car;Holte vest;Holte vest;Holte vest;;;59.179884;10.928075;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1975;Holte vest
+TNVY_BUSS-nsr-stopplace-1979;arret_car;Holte øst;Holte øst;Holte øst;;;59.176094;10.932214;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1979;Holte øst
+TNVY_BUSS-nsr-stopplace-19796;arret_car;Elgsjø;Elgsjø;Elgsjø;;;59.591683;9.354681;NO;Europe/Oslo;Q2326;;Vy Buss;gtfs;;;;;NSR:StopPlace:19796;Elgsjø
+TNVY_BUSS-nsr-stopplace-1982;arret_car;Femdalskrysset;Femdalskrysset;Femdalskrysset;;;59.168194;10.930904;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1982;Femdalskrysset
+TNVY_BUSS-nsr-stopplace-1985;arret_car;Lunde bedehus;Lunde bedehus;Lunde bedehus;;;59.163734;10.928563;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1985;Lunde bedehus
+TNVY_BUSS-nsr-stopplace-1987;arret_car;Lunde;Lunde;Lunde;;;59.160883;10.930871;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1987;Lunde
+TNVY_BUSS-nsr-stopplace-1993;arret_car;Lundeskogen;Lundeskogen;Lundeskogen;;;59.156347;10.933092;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1993;Lundeskogen
+TNVY_BUSS-nsr-stopplace-1997;arret_car;Tangen fv. 108;Tangen fv. 108;Tangen fv. 108;;;59.153845;10.935525;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:1997;Tangen fv. 108
+TNVY_BUSS-nsr-stopplace-20015;arret_car;Skjelsvik knutepunkt;Skjelsvik knutepunkt;Skjelsvik knutepunkt;;;59.094708;9.687965;NO;Europe/Oslo;Q10637941;;Vy Buss;gtfs;;;;;NSR:StopPlace:20015;Skjelsvik knutepunkt
+TNVY_BUSS-nsr-stopplace-2013;arret_car;Kjøkøy bru;Kjøkøy bru;Kjøkøy bru;;;59.149028;10.940936;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2013;Kjøkøy bru
+TNVY_BUSS-nsr-stopplace-2017;arret_car;Kjøkøy;Kjøkøy;Kjøkøy;;;59.142805;10.947423;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2017;Kjøkøy
+TNVY_BUSS-nsr-stopplace-2020;arret_car;Skåra;Skåra;Skåra;;;59.243339;10.899879;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2020;Skåra
+TNVY_BUSS-nsr-stopplace-2021;arret_car;Puttesund bru;Puttesund bru;Puttesund bru;;;59.135632;10.940739;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2021;Puttesund bru
+TNVY_BUSS-nsr-stopplace-2027;arret_car;Fredrikstad stadion;Fredrikstad stadion;Fredrikstad stadion;;;59.211833;10.929242;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2027;Fredrikstad stadion
+TNVY_BUSS-nsr-stopplace-2029;arret_car;Brente;Brente;Brente;;;59.065966;10.936503;NO;Europe/Oslo;Q488435;;Vy Buss;gtfs;;;;;NSR:StopPlace:2029;Brente
+TNVY_BUSS-nsr-stopplace-20645;arret_car;Nils Bjørnebu;Nils Bjørnebu;Nils Bjørnebu;;;59.570125;9.290594;NO;Europe/Oslo;Q2326;;Vy Buss;gtfs;;;;;NSR:StopPlace:20645;Nils Bjørnebu
+TNVY_BUSS-nsr-stopplace-20762;arret_car;Notodden skysstasjon;Notodden skysstasjon;Notodden skysstasjon;;;59.556691;9.256392;NO;Europe/Oslo;Q2326;;Vy Buss;gtfs;;;;;NSR:StopPlace:20762;Notodden skysstasjon
+TNVY_BUSS-nsr-stopplace-21013;arret_car;Kjærlighetsstien;Kjærlighetsstien;Kjærlighetsstien;;;59.565332;9.282898;NO;Europe/Oslo;Q2326;;Vy Buss;gtfs;;;;;NSR:StopPlace:21013;Kjærlighetsstien
+TNVY_BUSS-nsr-stopplace-21315;arret_car;Tangen;Tangen;Tangen;;;58.895669;9.284528;NO;Europe/Oslo;Q2372;;Vy Buss;gtfs;;;;;NSR:StopPlace:21315;Tangen
+TNVY_BUSS-nsr-stopplace-21451;arret_car;Toppen;Toppen;Toppen;;;59.564124;9.27631;NO;Europe/Oslo;Q2326;;Vy Buss;gtfs;;;;;NSR:StopPlace:21451;Toppen
+TNVY_BUSS-nsr-stopplace-21854;arret_car;Rom terminal;Rom terminal;Rom terminal;;;58.156029;7.102093;NO;Europe/Oslo;Q505952;;Vy Buss;gtfs;;;;;NSR:StopPlace:21854;Rom terminal
+TNVY_BUSS-nsr-stopplace-21904;arret_car;Harebakken bussterminal;Harebakken bussterminal;Harebakken bussterminal;;;58.473203;8.745071;NO;Europe/Oslo;Q2699921;;Vy Buss;gtfs;;;;;NSR:StopPlace:21904;Harebakken bussterminal
+TNVY_BUSS-nsr-stopplace-22366;arret_car;Marnarkrysset;Marnarkrysset;Marnarkrysset;;;58.032392;7.484595;NO;Europe/Oslo;Q80571266;;Vy Buss;gtfs;;;;;NSR:StopPlace:22366;Marnarkrysset
+TNVY_BUSS-nsr-stopplace-2250;arret_car;Østfoldhallen;Østfoldhallen;Østfoldhallen;;;59.252458;10.992212;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2250;Østfoldhallen
+TNVY_BUSS-nsr-stopplace-22599;arret_car;Vinterkjær;Vinterkjær;Vinterkjær;;;58.724644;9.039356;NO;Europe/Oslo;Q90595;;Vy Buss;gtfs;;;;;NSR:StopPlace:22599;Vinterkjær
+TNVY_BUSS-nsr-stopplace-2263;arret_car;Stabburet;Stabburet;Stabburet;;;59.240915;10.974301;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2263;Stabburet
+TNVY_BUSS-nsr-stopplace-2273;arret_car;Leie gravlund;Leie gravlund;Leie gravlund;;;59.225663;10.953667;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2273;Leie gravlund
+TNVY_BUSS-nsr-stopplace-2280;arret_car;Ørmenåsen;Ørmenåsen;Ørmenåsen;;;59.30589;10.88859;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2280;Ørmenåsen
+TNVY_BUSS-nsr-stopplace-2283;arret_car;Nymark;Nymark;Nymark;;;59.297877;10.892896;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2283;Nymark
+TNVY_BUSS-nsr-stopplace-2285;arret_car;Ørmen;Ørmen;Ørmen;;;59.292272;10.892983;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2285;Ørmen
+TNVY_BUSS-nsr-stopplace-22887;arret_car;Håneskrysset E18;Håneskrysset E18;Håneskrysset E18;;;58.165587;8.090401;NO;Europe/Oslo;Q26772254;;Vy Buss;gtfs;;;;;NSR:StopPlace:22887;Håneskrysset E18
+TNVY_BUSS-nsr-stopplace-2290;arret_car;Ørmenbakken;Ørmenbakken;Ørmenbakken;;;59.284508;10.900614;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2290;Ørmenbakken
+TNVY_BUSS-nsr-stopplace-2292;arret_car;Fosse;Fosse;Fosse;;;59.277115;10.90132;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2292;Fosse
+TNVY_BUSS-nsr-stopplace-2296;arret_car;Haredalen;Haredalen;Haredalen;;;59.271517;10.898569;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2296;Haredalen
+TNVY_BUSS-nsr-stopplace-2298;arret_car;Onsøy stasjon;Onsøy stasjon;Onsøy stasjon;;;59.268739;10.899922;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2298;Onsøy stasjon
+TNVY_BUSS-nsr-stopplace-2301;arret_car;Solgård;Solgård;Solgård;;;59.261563;10.892743;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2301;Solgård
+TNVY_BUSS-nsr-stopplace-2306;arret_car;Fredrikstad bussterminal;Fredrikstad bussterminal;Fredrikstad bussterminal;;;59.213885;10.940347;NO;Europe/Oslo;Q10498783;;Vy Buss;gtfs;;;;;NSR:StopPlace:2306;Fredrikstad bussterminal
+TNVY_BUSS-nsr-stopplace-23266;arret_car;Øygårdsdalen;Øygårdsdalen;Øygårdsdalen;;;58.340517;8.57038;NO;Europe/Oslo;Q90590;;Vy Buss;gtfs;;;;;NSR:StopPlace:23266;Øygårdsdalen
+TNVY_BUSS-nsr-stopplace-23369;arret_car;Songe;Songe;Songe;;;58.68815;9.005424;NO;Europe/Oslo;Q90597;;Vy Buss;gtfs;;;;;NSR:StopPlace:23369;Songe
+TNVY_BUSS-nsr-stopplace-23668;arret_car;Livoll;Livoll;Livoll;;;58.087119;7.294631;NO;Europe/Oslo;Q80571266;;Vy Buss;gtfs;;;;;NSR:StopPlace:23668;Livoll
+TNVY_BUSS-nsr-stopplace-24252;arret_car;Kristiansand rutebilstasjon;Kristiansand rutebilstasjon;Kristiansand rutebilstasjon;;;58.145091;7.98983;NO;Europe/Oslo;Q26772254;;Vy Buss;gtfs;;;;;NSR:StopPlace:24252;Kristiansand rutebilstasjon
+TNVY_BUSS-nsr-stopplace-24357;arret_car;Travparken;Travparken;Travparken;;;58.180535;8.145285;NO;Europe/Oslo;Q26772254;;Vy Buss;gtfs;;;;;NSR:StopPlace:24357;Travparken
+TNVY_BUSS-nsr-stopplace-24867;arret_car;Feda terminal;Feda terminal;Feda terminal;;;58.264794;6.845413;NO;Europe/Oslo;Q488747;;Vy Buss;gtfs;;;;;NSR:StopPlace:24867;Feda terminal
+TNVY_BUSS-nsr-stopplace-25002;arret_car;Bjørndalssletta;Bjørndalssletta;Bjørndalssletta;;;58.162122;8.023568;NO;Europe/Oslo;Q26772254;;Vy Buss;gtfs;;;;;NSR:StopPlace:25002;Bjørndalssletta
+TNVY_BUSS-nsr-stopplace-25080;arret_car;Flekkefjord rutebilstasjon;Flekkefjord rutebilstasjon;Flekkefjord rutebilstasjon;;;58.294973;6.667148;NO;Europe/Oslo;Q493481;;Vy Buss;gtfs;;;;;NSR:StopPlace:25080;Flekkefjord rutebilstasjon
+TNVY_BUSS-nsr-stopplace-2527;arret_car;Nesparken;Nesparken;Nesparken;;;59.435193;10.67057;NO;Europe/Oslo;Q13418001;;Vy Buss;gtfs;;;;;NSR:StopPlace:2527;Nesparken
+TNVY_BUSS-nsr-stopplace-25380;arret_car;Gaupemyr bussterminal;Gaupemyr bussterminal;Gaupemyr bussterminal;;;58.268655;8.395234;NO;Europe/Oslo;Q90593;;Vy Buss;gtfs;;;;;NSR:StopPlace:25380;Gaupemyr bussterminal
+TNVY_BUSS-nsr-stopplace-2545;arret_car;Greåker;Greåker;Greåker;;;59.268419;11.031674;NO;Europe/Oslo;Q10661956;;Vy Buss;gtfs;;;;;NSR:StopPlace:2545;Greåker
+TNVY_BUSS-nsr-stopplace-2553;arret_car;Yven fv. 109;Yven fv. 109;Yven fv. 109;;;59.269846;11.064589;NO;Europe/Oslo;Q10661956;;Vy Buss;gtfs;;;;;NSR:StopPlace:2553;Yven fv. 109
+TNVY_BUSS-nsr-stopplace-25572;arret_car;Dyreparken E18;Dyreparken E18;Dyreparken E18;;;58.18502;8.15108;NO;Europe/Oslo;Q2415;;Vy Buss;gtfs;;;;;NSR:StopPlace:25572;Dyreparken E18
+TNVY_BUSS-nsr-stopplace-2558;arret_car;AMFI Borg;AMFI Borg;AMFI Borg;;;59.274826;11.082424;NO;Europe/Oslo;Q10661956;;Vy Buss;gtfs;;;;;NSR:StopPlace:2558;AMFI Borg
+TNVY_BUSS-nsr-stopplace-25925;arret_car;Ualand;Ualand;Ualand;;;58.53136;6.334841;NO;Europe/Oslo;Q515536;;Vy Buss;gtfs;;;;;NSR:StopPlace:25925;Ualand
+TNVY_BUSS-nsr-stopplace-25979;arret_car;Harestad E39;Harestad E39;Harestad E39;;;59.011945;5.635718;NO;Europe/Oslo;Q492115;;Vy Buss;gtfs;;;;;NSR:StopPlace:25979;Harestad E39
+TNVY_BUSS-nsr-stopplace-26100;arret_car;Haugesund sjukehus;Haugesund sjukehus;Haugesund sjukehus;;;59.409501;5.280639;NO;Europe/Oslo;Q10518562;;Vy Buss;gtfs;;;;;NSR:StopPlace:26100;Haugesund sjukehus
+TNVY_BUSS-nsr-stopplace-26335;arret_car;Skeisvor;Skeisvor;Skeisvor;;;59.341451;5.275669;NO;Europe/Oslo;Q483902;;Vy Buss;gtfs;;;;;NSR:StopPlace:26335;Skeisvor
+TNVY_BUSS-nsr-stopplace-26458;arret_car;Vikeså;Vikeså;Vikeså;;;58.630654;6.078334;NO;Europe/Oslo;Q493308;;Vy Buss;gtfs;;;;;NSR:StopPlace:26458;Vikeså
+TNVY_BUSS-nsr-stopplace-26729;arret_car;Håvik bussterminal;Håvik bussterminal;Håvik bussterminal;;;59.320007;5.290011;NO;Europe/Oslo;Q483902;;Vy Buss;gtfs;;;;;NSR:StopPlace:26729;Håvik bussterminal
+TNVY_BUSS-nsr-stopplace-26740;arret_car;Ålgård E39;Ålgård E39;Ålgård E39;;;58.766882;5.862426;NO;Europe/Oslo;Q255148;;Vy Buss;gtfs;;;;;NSR:StopPlace:26740;Ålgård E39
+TNVY_BUSS-nsr-stopplace-26770;arret_car;Sokn bussterminal;Sokn bussterminal;Sokn bussterminal;;;59.056067;5.67308;NO;Europe/Oslo;Q25416;;Vy Buss;gtfs;;;;;NSR:StopPlace:26770;Sokn bussterminal
+TNVY_BUSS-nsr-stopplace-26926;arret_car;Mjåsund bussterminal;Mjåsund bussterminal;Mjåsund bussterminal;;;59.31546;5.448253;NO;Europe/Oslo;Q493977;;Vy Buss;gtfs;;;;;NSR:StopPlace:26926;Mjåsund bussterminal
+TNVY_BUSS-nsr-stopplace-26958;arret_car;Moi;Moi;Moi;;;58.45976;6.548509;NO;Europe/Oslo;Q515536;;Vy Buss;gtfs;;;;;NSR:StopPlace:26958;Moi
+TNVY_BUSS-nsr-stopplace-27026;arret_car;Mortavika kai;Mortavika kai;Mortavika kai;;;59.137039;5.588281;NO;Europe/Oslo;Q25416;;Vy Buss;gtfs;;;;;NSR:StopPlace:27026;Mortavika kai
+TNVY_BUSS-nsr-stopplace-27535;arret_car;Bøgata;Bøgata;Bøgata;;;59.398085;5.294525;NO;Europe/Oslo;Q10518562;;Vy Buss;gtfs;;;;;NSR:StopPlace:27535;Bøgata
+TNVY_BUSS-nsr-stopplace-27579;arret_car;SUS Våland;SUS Våland;SUS Våland;;;58.951533;5.730494;NO;Europe/Oslo;Q25416;;Vy Buss;gtfs;;;;;NSR:StopPlace:27579;SUS Våland
+TNVY_BUSS-nsr-stopplace-27698;arret_car;Kongeparken;Kongeparken;Kongeparken;;;58.779583;5.835964;NO;Europe/Oslo;Q255148;;Vy Buss;gtfs;;;;;NSR:StopPlace:27698;Kongeparken
+TNVY_BUSS-nsr-stopplace-27761;arret_car;Tastatorget;Tastatorget;Tastatorget;;;58.983257;5.66949;NO;Europe/Oslo;Q25416;;Vy Buss;gtfs;;;;;NSR:StopPlace:27761;Tastatorget
+TNVY_BUSS-nsr-stopplace-27772;arret_car;Oasen storsenter;Oasen storsenter;Oasen storsenter;;;59.378298;5.304269;NO;Europe/Oslo;Q483902;;Vy Buss;gtfs;;;;;NSR:StopPlace:27772;Oasen storsenter
+TNVY_BUSS-nsr-stopplace-27773;arret_car;Krossmoen;Krossmoen;Krossmoen;;;58.522934;6.097326;NO;Europe/Oslo;Q483877;;Vy Buss;gtfs;;;;;NSR:StopPlace:27773;Krossmoen
+TNVY_BUSS-nsr-stopplace-27792;arret_car;Kvalatre;Kvalatre;Kvalatre;;;59.436644;5.264654;NO;Europe/Oslo;Q10518562;;Vy Buss;gtfs;;;;;NSR:StopPlace:27792;Kvalatre
+TNVY_BUSS-nsr-stopplace-27940;arret_car;Eide kryss;Eide kryss;Eide kryss;;;58.474871;6.360993;NO;Europe/Oslo;Q515536;;Vy Buss;gtfs;;;;;NSR:StopPlace:27940;Eide kryss
+TNVY_BUSS-nsr-stopplace-28141;arret_car;Arsvågen kai;Arsvågen kai;Arsvågen kai;;;59.170379;5.451955;NO;Europe/Oslo;Q489351;;Vy Buss;gtfs;;;;;NSR:StopPlace:28141;Arsvågen kai
+TNVY_BUSS-nsr-stopplace-28164;arret_car;Askjekrysset;Askjekrysset;Askjekrysset;;;59.064374;5.676185;NO;Europe/Oslo;Q25416;;Vy Buss;gtfs;;;;;NSR:StopPlace:28164;Askjekrysset
+TNVY_BUSS-nsr-stopplace-28227;arret_car;Austre Bokn;Austre Bokn;Austre Bokn;;;59.225138;5.464472;NO;Europe/Oslo;Q489351;;Vy Buss;gtfs;;;;;NSR:StopPlace:28227;Austre Bokn
+TNVY_BUSS-nsr-stopplace-28251;arret_car;Avaldsnes;Avaldsnes;Avaldsnes;;;59.355592;5.276833;NO;Europe/Oslo;Q483902;;Vy Buss;gtfs;;;;;NSR:StopPlace:28251;Avaldsnes
+TNVY_BUSS-nsr-stopplace-28345;arret_car;Bergjekrysset;Bergjekrysset;Bergjekrysset;;;59.105451;5.700598;NO;Europe/Oslo;Q25416;;Vy Buss;gtfs;;;;;NSR:StopPlace:28345;Bergjekrysset
+TNVY_BUSS-nsr-stopplace-28424;arret_car;Bjerkreim E39;Bjerkreim E39;Bjerkreim E39;;;58.584516;6.069654;NO;Europe/Oslo;Q493308;;Vy Buss;gtfs;;;;;NSR:StopPlace:28424;Bjerkreim E39
+TNVY_BUSS-nsr-stopplace-2854;arret_car;Høyden Ryggeveien;Høyden Ryggeveien;Høyden Ryggeveien;;;59.42005;10.680763;NO;Europe/Oslo;Q13418001;;Vy Buss;gtfs;;;;;NSR:StopPlace:2854;Høyden Ryggeveien
+TNVY_BUSS-nsr-stopplace-28550;arret_car;Gard;Gard;Gard;;;59.426108;5.265109;NO;Europe/Oslo;Q10518562;;Vy Buss;gtfs;;;;;NSR:StopPlace:28550;Gard
+TNVY_BUSS-nsr-stopplace-28682;arret_car;Bue;Bue;Bue;;;58.666699;5.987094;NO;Europe/Oslo;Q493308;;Vy Buss;gtfs;;;;;NSR:StopPlace:28682;Bue
+TNVY_BUSS-nsr-stopplace-28707;arret_car;Finnestadkrysset;Finnestadkrysset;Finnestadkrysset;;;58.994911;5.651017;NO;Europe/Oslo;Q492115;;Vy Buss;gtfs;;;;;NSR:StopPlace:28707;Finnestadkrysset
+TNVY_BUSS-nsr-stopplace-28940;arret_car;Halhjem kai;Halhjem kai;Halhjem kai;;;60.146246;5.427205;NO;Europe/Oslo;Q60742846;;Vy Buss;gtfs;;;;;NSR:StopPlace:28940;Halhjem kai
+TNVY_BUSS-nsr-stopplace-2918;arret_car;Solli;Solli;Solli;;;59.325315;10.955432;NO;Europe/Oslo;Q10661956;;Vy Buss;gtfs;;;;;NSR:StopPlace:2918;Solli
+TNVY_BUSS-nsr-stopplace-2952;arret_car;Sarpsborg bussterminal;Sarpsborg bussterminal;Sarpsborg bussterminal;;;59.283021;11.107142;NO;Europe/Oslo;Q10661956;;Vy Buss;gtfs;;;;;NSR:StopPlace:2952;Sarpsborg bussterminal
+TNVY_BUSS-nsr-stopplace-2971;arret_car;Valaskjold omsorgsenter;Valaskjold omsorgsenter;Valaskjold omsorgsenter;;;59.291355;11.091962;NO;Europe/Oslo;Q10661956;;Vy Buss;gtfs;;;;;NSR:StopPlace:2971;Valaskjold omsorgsenter
+TNVY_BUSS-nsr-stopplace-29823;arret_car;Leirvik terminal;Leirvik terminal;Leirvik terminal;;;59.779243;5.501149;NO;Europe/Oslo;Q485253;;Vy Buss;gtfs;;;;;NSR:StopPlace:29823;Leirvik terminal
+TNVY_BUSS-nsr-stopplace-29888;arret_car;Framnes;Framnes;Framnes;;;60.783512;6.561203;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:29888;Framnes
+TNVY_BUSS-nsr-stopplace-29917;arret_car;Føyno;Føyno;Føyno;;;59.740662;5.404844;NO;Europe/Oslo;Q485253;;Vy Buss;gtfs;;;;;NSR:StopPlace:29917;Føyno
+TNVY_BUSS-nsr-stopplace-29919;arret_car;Førlandskrysset E39;Førlandskrysset E39;Førlandskrysset E39;;;59.831591;5.522847;NO;Europe/Oslo;Q485253;;Vy Buss;gtfs;;;;;NSR:StopPlace:29919;Førlandskrysset E39
+TNVY_BUSS-nsr-stopplace-30012;arret_car;Grov nord E39;Grov nord E39;Grov nord E39;;;59.844583;5.524357;NO;Europe/Oslo;Q485253;;Vy Buss;gtfs;;;;;NSR:StopPlace:30012;Grov nord E39
+TNVY_BUSS-nsr-stopplace-30019;arret_car;Jektavik ferjekai;Jektavik ferjekai;Jektavik ferjekai;;;59.885813;5.52146;NO;Europe/Oslo;Q485253;;Vy Buss;gtfs;;;;;NSR:StopPlace:30019;Jektavik ferjekai
+TNVY_BUSS-nsr-stopplace-30125;arret_car;Heiane;Heiane;Heiane;;;59.765383;5.461;NO;Europe/Oslo;Q485253;;Vy Buss;gtfs;;;;;NSR:StopPlace:30125;Heiane
+TNVY_BUSS-nsr-stopplace-30164;arret_car;Lagunen terminal;Lagunen terminal;Lagunen terminal;;;60.297619;5.327921;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:30164;Lagunen terminal
+TNVY_BUSS-nsr-stopplace-3019;arret_car;Lekevollkrysset E6;Lekevollkrysset E6;Lekevollkrysset E6;;;59.296595;11.067044;NO;Europe/Oslo;Q10661956;;Vy Buss;gtfs;;;;;NSR:StopPlace:3019;Lekevollkrysset E6
+TNVY_BUSS-nsr-stopplace-30233;arret_car;Raunholm;Raunholm;Raunholm;;;59.934429;5.448986;NO;Europe/Oslo;Q113491;;Vy Buss;gtfs;;;;;NSR:StopPlace:30233;Raunholm
+TNVY_BUSS-nsr-stopplace-30281;arret_car;Sandvikvåg;Sandvikvåg;Sandvikvåg;;;59.968382;5.335034;NO;Europe/Oslo;Q113491;;Vy Buss;gtfs;;;;;NSR:StopPlace:30281;Sandvikvåg
+TNVY_BUSS-nsr-stopplace-30284;arret_car;Færøysund;Færøysund;Færøysund;;;59.962733;5.364261;NO;Europe/Oslo;Q113491;;Vy Buss;gtfs;;;;;NSR:StopPlace:30284;Færøysund
+TNVY_BUSS-nsr-stopplace-3047;arret_car;Sykehuset Østfold Kalnes;Sykehuset Østfold Kalnes;Sykehuset Østfold Kalnes;;;59.317226;11.025521;NO;Europe/Oslo;Q10661956;;Vy Buss;gtfs;;;;;NSR:StopPlace:3047;Sykehuset Østfold Kalnes
+TNVY_BUSS-nsr-stopplace-30590;arret_car;Ekrene nord;Ekrene nord;Ekrene nord;;;59.488181;5.316099;NO;Europe/Oslo;Q48518;;Vy Buss;gtfs;;;;;NSR:StopPlace:30590;Ekrene nord
+TNVY_BUSS-nsr-stopplace-30702;arret_car;Rød;Rød;Rød;;;59.581895;5.435663;NO;Europe/Oslo;Q48518;;Vy Buss;gtfs;;;;;NSR:StopPlace:30702;Rød
+TNVY_BUSS-nsr-stopplace-30712;arret_car;Haukås terminal;Haukås terminal;Haukås terminal;;;59.563328;5.415119;NO;Europe/Oslo;Q48518;;Vy Buss;gtfs;;;;;NSR:StopPlace:30712;Haukås terminal
+TNVY_BUSS-nsr-stopplace-30759;arret_car;Liereid sør E39;Liereid sør E39;Liereid sør E39;;;59.636497;5.47759;NO;Europe/Oslo;Q48518;;Vy Buss;gtfs;;;;;NSR:StopPlace:30759;Liereid sør E39
+TNVY_BUSS-nsr-stopplace-30770;arret_car;Førde sentrum;Førde sentrum;Førde sentrum;;;59.609579;5.476293;NO;Europe/Oslo;Q48518;;Vy Buss;gtfs;;;;;NSR:StopPlace:30770;Førde sentrum
+TNVY_BUSS-nsr-stopplace-30808;arret_car;Ulveraker nord;Ulveraker nord;Ulveraker nord;;;59.678156;5.478069;NO;Europe/Oslo;Q48518;;Vy Buss;gtfs;;;;;NSR:StopPlace:30808;Ulveraker nord
+TNVY_BUSS-nsr-stopplace-30810;arret_car;Bergen busstasjon;Bergen busstasjon;Bergen busstasjon;;;60.388114;5.333857;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:30810;Bergen busstasjon
+TNVY_BUSS-nsr-stopplace-30922;arret_car;Gamle Bergen;Gamle Bergen;Gamle Bergen;;;60.419253;5.311096;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:30922;Gamle Bergen
+TNVY_BUSS-nsr-stopplace-30927;arret_car;Handelshøyskolen;Handelshøyskolen;Handelshøyskolen;;;60.424395;5.304512;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:30927;Handelshøyskolen
+TNVY_BUSS-nsr-stopplace-31021;arret_car;Eidsvåg E39;Eidsvåg E39;Eidsvåg E39;;;60.436433;5.321056;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:31021;Eidsvåg E39
+TNVY_BUSS-nsr-stopplace-31024;arret_car;Åsane terminal;Åsane terminal;Åsane terminal;;;60.463225;5.321366;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:31024;Åsane terminal
+TNVY_BUSS-nsr-stopplace-31175;arret_car;Hylkje;Hylkje;Hylkje;;;60.505896;5.353554;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:31175;Hylkje
+TNVY_BUSS-nsr-stopplace-31183;arret_car;Klauvaneset;Klauvaneset;Klauvaneset;;;60.516371;5.283571;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:31183;Klauvaneset
+TNVY_BUSS-nsr-stopplace-31250;arret_car;Matre;Matre;Matre;;;60.874465;5.588682;NO;Europe/Oslo;Q48299;;Vy Buss;gtfs;;;;;NSR:StopPlace:31250;Matre
+TNVY_BUSS-nsr-stopplace-31323;arret_car;Bolstad;Bolstad;Bolstad;;;60.637665;5.957484;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31323;Bolstad
+TNVY_BUSS-nsr-stopplace-31340;arret_car;Kristianborg;Kristianborg;Kristianborg;;;60.358337;5.341394;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:31340;Kristianborg
+TNVY_BUSS-nsr-stopplace-31376;arret_car;Voss vgs.;Voss vgs.;Voss vgs.;;;60.650379;6.435739;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31376;Voss vgs.
+TNVY_BUSS-nsr-stopplace-31381;arret_car;Skulestadmo E16;Skulestadmo E16;Skulestadmo E16;;;60.654755;6.435697;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31381;Skulestadmo E16
+TNVY_BUSS-nsr-stopplace-31440;arret_car;Evanger;Evanger;Evanger;;;60.647487;6.110489;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31440;Evanger
+TNVY_BUSS-nsr-stopplace-31478;arret_car;Jorna;Jorna;Jorna;;;60.636489;6.241817;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31478;Jorna
+TNVY_BUSS-nsr-stopplace-31592;arret_car;Tvinno;Tvinno;Tvinno;;;60.723591;6.491713;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31592;Tvinno
+TNVY_BUSS-nsr-stopplace-31777;arret_car;Sundve E16;Sundve E16;Sundve E16;;;60.781545;6.487435;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31777;Sundve E16
+TNVY_BUSS-nsr-stopplace-3178;arret_car;Feiring samvirkelag;Feiring samvirkelag;Feiring samvirkelag;;;60.482588;11.157839;NO;Europe/Oslo;Q57080;;Vy Buss;gtfs;;;;;NSR:StopPlace:3178;Feiring samvirkelag
+TNVY_BUSS-nsr-stopplace-31787;arret_car;Vinje;Vinje;Vinje;;;60.792684;6.508681;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31787;Vinje
+TNVY_BUSS-nsr-stopplace-31902;arret_car;Oppheim hotell;Oppheim hotell;Oppheim hotell;;;60.793259;6.577518;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31902;Oppheim hotell
+TNVY_BUSS-nsr-stopplace-31966;arret_car;Haugsvik handel;Haugsvik handel;Haugsvik handel;;;60.803812;6.649506;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31966;Haugsvik handel
+TNVY_BUSS-nsr-stopplace-31997;arret_car;Stalheim kryss;Stalheim kryss;Stalheim kryss;;;60.825523;6.687667;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:31997;Stalheim kryss
+TNVY_BUSS-nsr-stopplace-32009;arret_car;Stalheimsøy;Stalheimsøy;Stalheimsøy;;;60.841637;6.703414;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:32009;Stalheimsøy
+TNVY_BUSS-nsr-stopplace-32154;arret_car;Arna terminal;Arna terminal;Arna terminal;;;60.420066;5.464154;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:32154;Arna terminal
+TNVY_BUSS-nsr-stopplace-32260;arret_car;Trengereid rundkøyring;Trengereid rundkøyring;Trengereid rundkøyring;;;60.425566;5.624321;NO;Europe/Oslo;Q10428388;;Vy Buss;gtfs;;;;;NSR:StopPlace:32260;Trengereid rundkøyring
+TNVY_BUSS-nsr-stopplace-3227;arret_car;Nebbenes;Nebbenes;Nebbenes;;;60.313859;11.145574;NO;Europe/Oslo;Q57080;;Vy Buss;gtfs;;;;;NSR:StopPlace:3227;Nebbenes
+TNVY_BUSS-nsr-stopplace-32632;arret_car;Knarvik terminal;Knarvik terminal;Knarvik terminal;;;60.546743;5.287526;NO;Europe/Oslo;Q56404228;;Vy Buss;gtfs;;;;;NSR:StopPlace:32632;Knarvik terminal
+TNVY_BUSS-nsr-stopplace-32637;arret_car;Kvernhusmyrane;Kvernhusmyrane;Kvernhusmyrane;;;60.545646;5.283541;NO;Europe/Oslo;Q56404228;;Vy Buss;gtfs;;;;;NSR:StopPlace:32637;Kvernhusmyrane
+TNVY_BUSS-nsr-stopplace-32876;arret_car;Vaksdal E16;Vaksdal E16;Vaksdal E16;;;60.478678;5.744565;NO;Europe/Oslo;Q48928;;Vy Buss;gtfs;;;;;NSR:StopPlace:32876;Vaksdal E16
+TNVY_BUSS-nsr-stopplace-32891;arret_car;Stanghelle sør;Stanghelle sør;Stanghelle sør;;;60.551387;5.739479;NO;Europe/Oslo;Q48928;;Vy Buss;gtfs;;;;;NSR:StopPlace:32891;Stanghelle sør
+TNVY_BUSS-nsr-stopplace-33022;arret_car;Hillesvåg E39;Hillesvåg E39;Hillesvåg E39;;;60.582954;5.363703;NO;Europe/Oslo;Q56404228;;Vy Buss;gtfs;;;;;NSR:StopPlace:33022;Hillesvåg E39
+TNVY_BUSS-nsr-stopplace-33063;arret_car;Eikanger bru;Eikanger bru;Eikanger bru;;;60.60531;5.398726;NO;Europe/Oslo;Q56404228;;Vy Buss;gtfs;;;;;NSR:StopPlace:33063;Eikanger bru
+TNVY_BUSS-nsr-stopplace-33217;arret_car;Ostereidet senter;Ostereidet senter;Ostereidet senter;;;60.626109;5.473415;NO;Europe/Oslo;Q56404228;;Vy Buss;gtfs;;;;;NSR:StopPlace:33217;Ostereidet senter
+TNVY_BUSS-nsr-stopplace-33336;arret_car;Vike camping;Vike camping;Vike camping;;;60.698546;5.580025;NO;Europe/Oslo;Q56404228;;Vy Buss;gtfs;;;;;NSR:StopPlace:33336;Vike camping
+TNVY_BUSS-nsr-stopplace-33346;arret_car;Romarheim kryss E39;Romarheim kryss E39;Romarheim kryss E39;;;60.739641;5.632854;NO;Europe/Oslo;Q56404228;;Vy Buss;gtfs;;;;;NSR:StopPlace:33346;Romarheim kryss E39
+TNVY_BUSS-nsr-stopplace-33355;arret_car;Dyrkolbotn kryss;Dyrkolbotn kryss;Dyrkolbotn kryss;;;60.788206;5.626379;NO;Europe/Oslo;Q56404228;;Vy Buss;gtfs;;;;;NSR:StopPlace:33355;Dyrkolbotn kryss
+TNVY_BUSS-nsr-stopplace-33691;arret_car;Haugsvær kryss;Haugsvær kryss;Haugsvær kryss;;;60.907897;5.526341;NO;Europe/Oslo;Q48299;;Vy Buss;gtfs;;;;;NSR:StopPlace:33691;Haugsvær kryss
+TNVY_BUSS-nsr-stopplace-34016;arret_car;Andenes;Andenes;Andenes;;;61.823572;6.108779;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34016;Andenes
+TNVY_BUSS-nsr-stopplace-34027;arret_car;Kronborg;Kronborg;Kronborg;;;61.446633;5.887351;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34027;Kronborg
+TNVY_BUSS-nsr-stopplace-34030;arret_car;Kusslid;Kusslid;Kusslid;;;61.435177;5.958846;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34030;Kusslid
+TNVY_BUSS-nsr-stopplace-34033;arret_car;Farsundfeltet;Farsundfeltet;Farsundfeltet;;;61.429547;5.951554;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34033;Farsundfeltet
+TNVY_BUSS-nsr-stopplace-34042;arret_car;Lia;Lia;Lia;;;61.45415;5.834356;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34042;Lia
+TNVY_BUSS-nsr-stopplace-34050;arret_car;Mo;Mo;Mo;;;61.434788;5.982222;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34050;Mo
+TNVY_BUSS-nsr-stopplace-34052;arret_car;Moskog;Moskog;Moskog;;;61.441534;5.998832;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34052;Moskog
+TNVY_BUSS-nsr-stopplace-34056;arret_car;Movika;Movika;Movika;;;61.439618;5.972504;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34056;Movika
+TNVY_BUSS-nsr-stopplace-34061;arret_car;Øyrane;Øyrane;Øyrane;;;61.783064;6.203702;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34061;Øyrane
+TNVY_BUSS-nsr-stopplace-34066;arret_car;Helgheim;Helgheim;Helgheim;;;61.231983;7.115655;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34066;Helgheim
+TNVY_BUSS-nsr-stopplace-34073;arret_car;Loftesnes;Loftesnes;Loftesnes;;;61.229848;7.124157;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34073;Loftesnes
+TNVY_BUSS-nsr-stopplace-34077;arret_car;Hagalandet;Hagalandet;Hagalandet;;;61.22161;7.126016;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34077;Hagalandet
+TNVY_BUSS-nsr-stopplace-34083;arret_car;Kjørnes Camping;Kjørnes Camping;Kjørnes Camping;;;61.216564;7.125423;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34083;Kjørnes Camping
+TNVY_BUSS-nsr-stopplace-34088;arret_car;Kjørnes;Kjørnes;Kjørnes;;;61.211895;7.13257;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34088;Kjørnes
+TNVY_BUSS-nsr-stopplace-34093;arret_car;Lemhyttene;Lemhyttene;Lemhyttene;;;61.206585;7.166558;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34093;Lemhyttene
+TNVY_BUSS-nsr-stopplace-34099;arret_car;Slåttebakkane kryss;Slåttebakkane kryss;Slåttebakkane kryss;;;61.449847;5.82827;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34099;Slåttebakkane kryss
+TNVY_BUSS-nsr-stopplace-34111;arret_car;Valeberg;Valeberg;Valeberg;;;61.20735;7.173589;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34111;Valeberg
+TNVY_BUSS-nsr-stopplace-34117;arret_car;Sogn folkemuseum;Sogn folkemuseum;Sogn folkemuseum;;;61.207194;7.189114;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34117;Sogn folkemuseum
+TNVY_BUSS-nsr-stopplace-34119;arret_car;Sunde kryss;Sunde kryss;Sunde kryss;;;61.431246;5.928435;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:34119;Sunde kryss
+TNVY_BUSS-nsr-stopplace-34125;arret_car;Byrkjelo;Byrkjelo;Byrkjelo;;;61.734075;6.504947;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34125;Byrkjelo
+TNVY_BUSS-nsr-stopplace-34127;arret_car;Vesterland;Vesterland;Vesterland;;;61.205104;7.201017;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34127;Vesterland
+TNVY_BUSS-nsr-stopplace-34135;arret_car;Hole;Hole;Hole;;;61.744064;6.48592;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34135;Hole
+TNVY_BUSS-nsr-stopplace-34147;arret_car;Kaupanger rv. 5;Kaupanger rv. 5;Kaupanger rv. 5;;;61.196913;7.217655;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34147;Kaupanger rv. 5
+TNVY_BUSS-nsr-stopplace-34151;arret_car;Kaupangsenteret;Kaupangsenteret;Kaupangsenteret;;;61.19179;7.221071;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34151;Kaupangsenteret
+TNVY_BUSS-nsr-stopplace-34155;arret_car;Amla;Amla;Amla;;;61.18172;7.279402;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34155;Amla
+TNVY_BUSS-nsr-stopplace-34199;arret_car;Fjordhestgarden kryss;Fjordhestgarden kryss;Fjordhestgarden kryss;;;61.734398;6.434619;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34199;Fjordhestgarden kryss
+TNVY_BUSS-nsr-stopplace-34248;arret_car;Mannheller ferjekai;Mannheller ferjekai;Mannheller ferjekai;;;61.160513;7.336764;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:34248;Mannheller ferjekai
+TNVY_BUSS-nsr-stopplace-34269;arret_car;Aurland;Aurland;Aurland;;;60.905693;7.187982;NO;Europe/Oslo;Q486700;;Vy Buss;gtfs;;;;;NSR:StopPlace:34269;Aurland
+TNVY_BUSS-nsr-stopplace-34277;arret_car;Sogn jord- og hagebruksskule;Sogn jord- og hagebruksskule;Sogn jord- og hagebruksskule;;;60.903082;7.198606;NO;Europe/Oslo;Q486700;;Vy Buss;gtfs;;;;;NSR:StopPlace:34277;Sogn jord- og hagebruksskule
+TNVY_BUSS-nsr-stopplace-34281;arret_car;Lunde camping;Lunde camping;Lunde camping;;;60.90004;7.206468;NO;Europe/Oslo;Q486700;;Vy Buss;gtfs;;;;;NSR:StopPlace:34281;Lunde camping
+TNVY_BUSS-nsr-stopplace-34286;arret_car;Nyheim;Nyheim;Nyheim;;;60.898775;7.211277;NO;Europe/Oslo;Q486700;;Vy Buss;gtfs;;;;;NSR:StopPlace:34286;Nyheim
+TNVY_BUSS-nsr-stopplace-34314;arret_car;Gudvangen E16;Gudvangen E16;Gudvangen E16;;;60.877509;6.838056;NO;Europe/Oslo;Q486700;;Vy Buss;gtfs;;;;;NSR:StopPlace:34314;Gudvangen E16
+TNVY_BUSS-nsr-stopplace-34318;arret_car;Holmen fylkesgrensa;Holmen fylkesgrensa;Holmen fylkesgrensa;;;60.844227;6.724454;NO;Europe/Oslo;Q486700;;Vy Buss;gtfs;;;;;NSR:StopPlace:34318;Holmen fylkesgrensa
+TNVY_BUSS-nsr-stopplace-34332;arret_car;Hetle bru;Hetle bru;Hetle bru;;;61.738894;6.394857;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34332;Hetle bru
+TNVY_BUSS-nsr-stopplace-34336;arret_car;Hjelmeset;Hjelmeset;Hjelmeset;;;61.834223;6.102398;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34336;Hjelmeset
+TNVY_BUSS-nsr-stopplace-34339;arret_car;Hjelle kryss;Hjelle kryss;Hjelle kryss;;;61.7133;6.529436;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34339;Hjelle kryss
+TNVY_BUSS-nsr-stopplace-34406;arret_car;Kleivedammen;Kleivedammen;Kleivedammen;;;61.772614;6.230735;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34406;Kleivedammen
+TNVY_BUSS-nsr-stopplace-34434;arret_car;Flåm stasjon;Flåm stasjon;Flåm stasjon;;;60.863456;7.11402;NO;Europe/Oslo;Q486700;;Vy Buss;gtfs;;;;;NSR:StopPlace:34434;Flåm stasjon
+TNVY_BUSS-nsr-stopplace-34477;arret_car;Nordstranda skule;Nordstranda skule;Nordstranda skule;;;61.788807;6.192791;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34477;Nordstranda skule
+TNVY_BUSS-nsr-stopplace-34498;arret_car;Gudvangen ferjekai;Gudvangen ferjekai;Gudvangen ferjekai;;;60.88091;6.84101;NO;Europe/Oslo;Q486700;;Vy Buss;gtfs;;;;;NSR:StopPlace:34498;Gudvangen ferjekai
+TNVY_BUSS-nsr-stopplace-34503;arret_car;Re;Re;Re;;;61.737591;6.40968;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34503;Re
+TNVY_BUSS-nsr-stopplace-34505;arret_car;Lærdal rådhus;Lærdal rådhus;Lærdal rådhus;;;61.098583;7.480904;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34505;Lærdal rådhus
+TNVY_BUSS-nsr-stopplace-34508;arret_car;Øyramarki;Øyramarki;Øyramarki;;;61.097871;7.487602;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34508;Øyramarki
+TNVY_BUSS-nsr-stopplace-34511;arret_car;Hauge kyrkje;Hauge kyrkje;Hauge kyrkje;;;61.098843;7.49299;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34511;Hauge kyrkje
+TNVY_BUSS-nsr-stopplace-34518;arret_car;Brattegjerde;Brattegjerde;Brattegjerde;;;61.099982;7.499147;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34518;Brattegjerde
+TNVY_BUSS-nsr-stopplace-34528;arret_car;Sviggum rv. 5;Sviggum rv. 5;Sviggum rv. 5;;;61.100309;7.508729;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34528;Sviggum rv. 5
+TNVY_BUSS-nsr-stopplace-34531;arret_car;Eri;Eri;Eri;;;61.083224;7.508391;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34531;Eri
+TNVY_BUSS-nsr-stopplace-34534;arret_car;Erisbakken;Erisbakken;Erisbakken;;;61.074995;7.501106;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34534;Erisbakken
+TNVY_BUSS-nsr-stopplace-34537;arret_car;Håbakken;Håbakken;Håbakken;;;61.064069;7.508723;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34537;Håbakken
+TNVY_BUSS-nsr-stopplace-34541;arret_car;Tønjum;Tønjum;Tønjum;;;61.058699;7.517148;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34541;Tønjum
+TNVY_BUSS-nsr-stopplace-34544;arret_car;Teigum;Teigum;Teigum;;;61.073456;7.897684;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34544;Teigum
+TNVY_BUSS-nsr-stopplace-34550;arret_car;Voll;Voll;Voll;;;61.054418;7.529824;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34550;Voll
+TNVY_BUSS-nsr-stopplace-34553;arret_car;Øystad;Øystad;Øystad;;;61.053272;7.560765;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34553;Øystad
+TNVY_BUSS-nsr-stopplace-34557;arret_car;Nedre Ljøsne;Nedre Ljøsne;Nedre Ljøsne;;;61.051975;7.579661;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34557;Nedre Ljøsne
+TNVY_BUSS-nsr-stopplace-34560;arret_car;Midt-Ljøsne;Midt-Ljøsne;Midt-Ljøsne;;;61.048453;7.598598;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34560;Midt-Ljøsne
+TNVY_BUSS-nsr-stopplace-34562;arret_car;Sandane rutebilstasjon;Sandane rutebilstasjon;Sandane rutebilstasjon;;;61.776581;6.21389;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34562;Sandane rutebilstasjon
+TNVY_BUSS-nsr-stopplace-34564;arret_car;Ljøsne skule;Ljøsne skule;Ljøsne skule;;;61.046112;7.62023;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34564;Ljøsne skule
+TNVY_BUSS-nsr-stopplace-34568;arret_car;Saltkjelen;Saltkjelen;Saltkjelen;;;61.0485;7.632303;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34568;Saltkjelen
+TNVY_BUSS-nsr-stopplace-34571;arret_car;Øvre Ljøsne;Øvre Ljøsne;Øvre Ljøsne;;;61.051579;7.637866;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34571;Øvre Ljøsne
+TNVY_BUSS-nsr-stopplace-34578;arret_car;Bjørkum E16;Bjørkum E16;Bjørkum E16;;;61.056565;7.674885;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34578;Bjørkum E16
+TNVY_BUSS-nsr-stopplace-34585;arret_car;Seltun;Seltun;Seltun;;;61.052328;7.703969;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34585;Seltun
+TNVY_BUSS-nsr-stopplace-34590;arret_car;Spangelo;Spangelo;Spangelo;;;61.048466;7.754712;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34590;Spangelo
+TNVY_BUSS-nsr-stopplace-34593;arret_car;Sjurhaugen;Sjurhaugen;Sjurhaugen;;;61.048102;7.754124;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34593;Sjurhaugen
+TNVY_BUSS-nsr-stopplace-34600;arret_car;Husum;Husum;Husum;;;61.046283;7.788835;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34600;Husum
+TNVY_BUSS-nsr-stopplace-34611;arret_car;Borgund stavkyrkje;Borgund stavkyrkje;Borgund stavkyrkje;;;61.049825;7.813017;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34611;Borgund stavkyrkje
+TNVY_BUSS-nsr-stopplace-34617;arret_car;Lo aust;Lo aust;Lo aust;;;61.06116;7.817479;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34617;Lo aust
+TNVY_BUSS-nsr-stopplace-34620;arret_car;Voldum;Voldum;Voldum;;;61.067146;7.82256;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34620;Voldum
+TNVY_BUSS-nsr-stopplace-34625;arret_car;Steinklepp E16;Steinklepp E16;Steinklepp E16;;;61.078387;7.842533;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34625;Steinklepp E16
+TNVY_BUSS-nsr-stopplace-34629;arret_car;Vassenden;Vassenden;Vassenden;;;61.754053;6.278341;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34629;Vassenden
+TNVY_BUSS-nsr-stopplace-34636;arret_car;Vereide kryss;Vereide kryss;Vereide kryss;;;61.810441;6.153274;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:34636;Vereide kryss
+TNVY_BUSS-nsr-stopplace-34660;arret_car;Eråk;Eråk;Eråk;;;61.072523;7.934264;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34660;Eråk
+TNVY_BUSS-nsr-stopplace-34664;arret_car;Borlaug;Borlaug;Borlaug;;;61.073651;7.953064;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34664;Borlaug
+TNVY_BUSS-nsr-stopplace-34667;arret_car;Bergstølen;Bergstølen;Bergstølen;;;61.061508;7.960979;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34667;Bergstølen
+TNVY_BUSS-nsr-stopplace-34670;arret_car;Breistølen;Breistølen;Breistølen;;;61.026897;8.032189;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34670;Breistølen
+TNVY_BUSS-nsr-stopplace-34673;arret_car;Osen;Osen;Osen;;;61.008579;8.105799;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34673;Osen
+TNVY_BUSS-nsr-stopplace-34676;arret_car;Eldrehaugen;Eldrehaugen;Eldrehaugen;;;60.983249;8.150665;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34676;Eldrehaugen
+TNVY_BUSS-nsr-stopplace-34679;arret_car;Maristova;Maristova;Maristova;;;61.112277;8.033742;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34679;Maristova
+TNVY_BUSS-nsr-stopplace-34695;arret_car;Tangen;Tangen;Tangen;;;61.918576;7.166344;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34695;Tangen
+TNVY_BUSS-nsr-stopplace-34712;arret_car;Sindre kryss;Sindre kryss;Sindre kryss;;;61.926945;6.542762;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34712;Sindre kryss
+TNVY_BUSS-nsr-stopplace-34719;arret_car;Haugen;Haugen;Haugen;;;61.919025;6.555248;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34719;Haugen
+TNVY_BUSS-nsr-stopplace-34729;arret_car;Isbakken;Isbakken;Isbakken;;;61.911165;6.585846;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34729;Isbakken
+TNVY_BUSS-nsr-stopplace-34737;arret_car;Smottevegen;Smottevegen;Smottevegen;;;61.906216;6.601527;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34737;Smottevegen
+TNVY_BUSS-nsr-stopplace-34744;arret_car;Fodnes ferjekai;Fodnes ferjekai;Fodnes ferjekai;;;61.148683;7.384405;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:34744;Fodnes ferjekai
+TNVY_BUSS-nsr-stopplace-34745;arret_car;Langesethøgda;Langesethøgda;Langesethøgda;;;61.899537;6.612494;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34745;Langesethøgda
+TNVY_BUSS-nsr-stopplace-34754;arret_car;Vegtun;Vegtun;Vegtun;;;61.893408;6.611522;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34754;Vegtun
+TNVY_BUSS-nsr-stopplace-34763;arret_car;Svarstadsvingen;Svarstadsvingen;Svarstadsvingen;;;61.891719;6.638132;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34763;Svarstadsvingen
+TNVY_BUSS-nsr-stopplace-34789;arret_car;Stryn rutebilstasjon;Stryn rutebilstasjon;Stryn rutebilstasjon;;;61.902692;6.713474;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34789;Stryn rutebilstasjon
+TNVY_BUSS-nsr-stopplace-34797;arret_car;Stryn vgs.;Stryn vgs.;Stryn vgs.;;;61.903187;6.7134;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34797;Stryn vgs.
+TNVY_BUSS-nsr-stopplace-34809;arret_car;Ytreeide;Ytreeide;Ytreeide;;;61.918931;6.778051;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34809;Ytreeide
+TNVY_BUSS-nsr-stopplace-34818;arret_car;Kyrkjeeide;Kyrkjeeide;Kyrkjeeide;;;61.920182;6.7846;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34818;Kyrkjeeide
+TNVY_BUSS-nsr-stopplace-34827;arret_car;Gjørven;Gjørven;Gjørven;;;61.921177;6.808836;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34827;Gjørven
+TNVY_BUSS-nsr-stopplace-34850;arret_car;Storesunde;Storesunde;Storesunde;;;61.934694;6.878187;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34850;Storesunde
+TNVY_BUSS-nsr-stopplace-34860;arret_car;Dispen;Dispen;Dispen;;;61.93105;6.909929;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34860;Dispen
+TNVY_BUSS-nsr-stopplace-34877;arret_car;Brekkenausta;Brekkenausta;Brekkenausta;;;61.925315;7.02051;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34877;Brekkenausta
+TNVY_BUSS-nsr-stopplace-34894;arret_car;Fosnes;Fosnes;Fosnes;;;61.909344;7.055628;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34894;Fosnes
+TNVY_BUSS-nsr-stopplace-34905;arret_car;Grande;Grande;Grande;;;61.893697;7.10009;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34905;Grande
+TNVY_BUSS-nsr-stopplace-34914;arret_car;Hjelle kryss;Hjelle kryss;Hjelle kryss;;;61.918153;7.135133;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34914;Hjelle kryss
+TNVY_BUSS-nsr-stopplace-34928;arret_car;Skåre;Skåre;Skåre;;;61.933285;7.229261;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34928;Skåre
+TNVY_BUSS-nsr-stopplace-34949;arret_car;Grasdalen;Grasdalen;Grasdalen;;;61.993406;7.314122;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:34949;Grasdalen
+TNVY_BUSS-nsr-stopplace-34996;arret_car;Måløy terminal;Måløy terminal;Måløy terminal;;;61.939327;5.120002;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:34996;Måløy terminal
+TNVY_BUSS-nsr-stopplace-35004;arret_car;Kulen;Kulen;Kulen;;;61.92643;5.135581;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35004;Kulen
+TNVY_BUSS-nsr-stopplace-35010;arret_car;Rake;Rake;Rake;;;61.870602;6.801477;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:35010;Rake
+TNVY_BUSS-nsr-stopplace-35015;arret_car;Deknepollen;Deknepollen;Deknepollen;;;61.924904;5.147492;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35015;Deknepollen
+TNVY_BUSS-nsr-stopplace-35019;arret_car;Loen;Loen;Loen;;;61.871835;6.847844;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:35019;Loen
+TNVY_BUSS-nsr-stopplace-35026;arret_car;Skavøypollen;Skavøypollen;Skavøypollen;;;61.919152;5.153946;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35026;Skavøypollen
+TNVY_BUSS-nsr-stopplace-35028;arret_car;Auflem;Auflem;Auflem;;;61.852969;6.815752;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:35028;Auflem
+TNVY_BUSS-nsr-stopplace-35032;arret_car;Tennebø;Tennebø;Tennebø;;;61.918743;5.167839;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35032;Tennebø
+TNVY_BUSS-nsr-stopplace-35035;arret_car;Olden;Olden;Olden;;;61.83503;6.806437;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:35035;Olden
+TNVY_BUSS-nsr-stopplace-35040;arret_car;Nygård Skavøypollen;Nygård Skavøypollen;Nygård Skavøypollen;;;61.919815;5.180126;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35040;Nygård Skavøypollen
+TNVY_BUSS-nsr-stopplace-35044;arret_car;Torghopen Måløy kai;Torghopen Måløy kai;Torghopen Måløy kai;;;61.934004;5.113031;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35044;Torghopen Måløy kai
+TNVY_BUSS-nsr-stopplace-35052;arret_car;Almenningsfjellet;Almenningsfjellet;Almenningsfjellet;;;61.923275;5.220873;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35052;Almenningsfjellet
+TNVY_BUSS-nsr-stopplace-35064;arret_car;Almenningen;Almenningen;Almenningen;;;61.911918;5.243603;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35064;Almenningen
+TNVY_BUSS-nsr-stopplace-35073;arret_car;Innvik;Innvik;Innvik;;;61.852569;6.614818;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:35073;Innvik
+TNVY_BUSS-nsr-stopplace-35074;arret_car;Brunsvik;Brunsvik;Brunsvik;;;61.913702;5.29946;NO;Europe/Oslo;Q56405940;;Vy Buss;gtfs;;;;;NSR:StopPlace:35074;Brunsvik
+TNVY_BUSS-nsr-stopplace-35081;arret_car;Totland Ytre;Totland Ytre;Totland Ytre;;;61.929525;5.382949;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35081;Totland Ytre
+TNVY_BUSS-nsr-stopplace-35087;arret_car;Utvik;Utvik;Utvik;;;61.806459;6.519484;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:35087;Utvik
+TNVY_BUSS-nsr-stopplace-35092;arret_car;Totland Indre;Totland Indre;Totland Indre;;;61.934521;5.394707;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35092;Totland Indre
+TNVY_BUSS-nsr-stopplace-35115;arret_car;Bryggja;Bryggja;Bryggja;;;61.941846;5.449023;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35115;Bryggja
+TNVY_BUSS-nsr-stopplace-35125;arret_car;Bøyabreen kryss;Bøyabreen kryss;Bøyabreen kryss;;;61.480115;6.744006;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35125;Bøyabreen kryss
+TNVY_BUSS-nsr-stopplace-35130;arret_car;Bøyum kryss;Bøyum kryss;Bøyum kryss;;;61.441397;6.75125;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35130;Bøyum kryss
+TNVY_BUSS-nsr-stopplace-35138;arret_car;Fjærland kryss;Fjærland kryss;Fjærland kryss;;;61.422656;6.76476;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35138;Fjærland kryss
+TNVY_BUSS-nsr-stopplace-35155;arret_car;Skeie bru;Skeie bru;Skeie bru;;;61.437139;6.763494;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35155;Skeie bru
+TNVY_BUSS-nsr-stopplace-35167;arret_car;Skei Krambua;Skei Krambua;Skei Krambua;;;61.570429;6.481532;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35167;Skei Krambua
+TNVY_BUSS-nsr-stopplace-35169;arret_car;Sogndal skysstasjon;Sogndal skysstasjon;Sogndal skysstasjon;;;61.230737;7.09703;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35169;Sogndal skysstasjon
+TNVY_BUSS-nsr-stopplace-35220;arret_car;Bjørset;Bjørset;Bjørset;;;61.5262;6.307862;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35220;Bjørset
+TNVY_BUSS-nsr-stopplace-35257;arret_car;Eikås;Eikås;Eikås;;;61.462886;6.029617;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35257;Eikås
+TNVY_BUSS-nsr-stopplace-35262;arret_car;Eikås grendahus;Eikås grendahus;Eikås grendahus;;;61.46795;6.046178;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35262;Eikås grendahus
+TNVY_BUSS-nsr-stopplace-35267;arret_car;Slåtten kryss;Slåtten kryss;Slåtten kryss;;;61.466489;6.041377;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35267;Slåtten kryss
+TNVY_BUSS-nsr-stopplace-35272;arret_car;Einehaug;Einehaug;Einehaug;;;61.489887;6.101132;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35272;Einehaug
+TNVY_BUSS-nsr-stopplace-35279;arret_car;Elvatunet;Elvatunet;Elvatunet;;;61.22927;7.087725;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35279;Elvatunet
+TNVY_BUSS-nsr-stopplace-35283;arret_car;Resaland kryss;Resaland kryss;Resaland kryss;;;61.259452;7.016597;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35283;Resaland kryss
+TNVY_BUSS-nsr-stopplace-35285;arret_car;Kollsete;Kollsete;Kollsete;;;61.282511;7.000904;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35285;Kollsete
+TNVY_BUSS-nsr-stopplace-35287;arret_car;Flaten;Flaten;Flaten;;;61.457408;6.017918;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35287;Flaten
+TNVY_BUSS-nsr-stopplace-35288;arret_car;Hodlekve kryss;Hodlekve kryss;Hodlekve kryss;;;61.294115;7.00248;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35288;Hodlekve kryss
+TNVY_BUSS-nsr-stopplace-35293;arret_car;Gunvordal;Gunvordal;Gunvordal;;;61.323534;6.928619;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35293;Gunvordal
+TNVY_BUSS-nsr-stopplace-35297;arret_car;Selseng bru;Selseng bru;Selseng bru;;;61.339837;6.917943;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35297;Selseng bru
+TNVY_BUSS-nsr-stopplace-35298;arret_car;Fluge;Fluge;Fluge;;;61.487168;6.071414;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35298;Fluge
+TNVY_BUSS-nsr-stopplace-35300;arret_car;Berge;Berge;Berge;;;61.380869;6.758379;NO;Europe/Oslo;Q490923;;Vy Buss;gtfs;;;;;NSR:StopPlace:35300;Berge
+TNVY_BUSS-nsr-stopplace-35315;arret_car;Fugle;Fugle;Fugle;;;61.562254;6.444029;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35315;Fugle
+TNVY_BUSS-nsr-stopplace-35320;arret_car;Fyglabakken;Fyglabakken;Fyglabakken;;;61.568403;6.466699;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35320;Fyglabakken
+TNVY_BUSS-nsr-stopplace-35336;arret_car;Haus;Haus;Haus;;;61.922694;5.580966;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35336;Haus
+TNVY_BUSS-nsr-stopplace-35343;arret_car;Ervik Kjølsdalen;Ervik Kjølsdalen;Ervik Kjølsdalen;;;61.923743;5.598263;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35343;Ervik Kjølsdalen
+TNVY_BUSS-nsr-stopplace-35350;arret_car;Kjølsdalen;Kjølsdalen;Kjølsdalen;;;61.916642;5.629746;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35350;Kjølsdalen
+TNVY_BUSS-nsr-stopplace-35359;arret_car;Reksnes;Reksnes;Reksnes;;;61.914402;5.675073;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35359;Reksnes
+TNVY_BUSS-nsr-stopplace-35365;arret_car;Hegrenes;Hegrenes;Hegrenes;;;61.529085;6.240304;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35365;Hegrenes
+TNVY_BUSS-nsr-stopplace-35367;arret_car;Lund;Lund;Lund;;;61.912402;5.681321;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35367;Lund
+TNVY_BUSS-nsr-stopplace-35375;arret_car;Høynes;Høynes;Høynes;;;61.913235;5.716427;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35375;Høynes
+TNVY_BUSS-nsr-stopplace-35378;arret_car;Helgheim vest;Helgheim vest;Helgheim vest;;;61.558489;6.384366;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35378;Helgheim vest
+TNVY_BUSS-nsr-stopplace-35381;arret_car;Helgheim kyrkje;Helgheim kyrkje;Helgheim kyrkje;;;61.56065;6.403227;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35381;Helgheim kyrkje
+TNVY_BUSS-nsr-stopplace-35386;arret_car;Helgheim;Helgheim;Helgheim;;;61.560073;6.392798;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35386;Helgheim
+TNVY_BUSS-nsr-stopplace-35390;arret_car;Stårheim;Stårheim;Stårheim;;;61.918884;5.760532;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35390;Stårheim
+TNVY_BUSS-nsr-stopplace-35398;arret_car;Torvik;Torvik;Torvik;;;61.919937;5.788742;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35398;Torvik
+TNVY_BUSS-nsr-stopplace-35400;arret_car;Hus;Hus;Hus;;;61.56057;6.417429;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35400;Hus
+TNVY_BUSS-nsr-stopplace-35406;arret_car;Juklestad;Juklestad;Juklestad;;;61.534773;6.327687;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35406;Juklestad
+TNVY_BUSS-nsr-stopplace-35408;arret_car;Indre Røed;Indre Røed;Indre Røed;;;61.916517;5.822731;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35408;Indre Røed
+TNVY_BUSS-nsr-stopplace-35410;arret_car;Jølstraholmen;Jølstraholmen;Jølstraholmen;;;61.488245;6.081629;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35410;Jølstraholmen
+TNVY_BUSS-nsr-stopplace-35416;arret_car;Naustdal kryss;Naustdal kryss;Naustdal kryss;;;61.91701;5.833166;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35416;Naustdal kryss
+TNVY_BUSS-nsr-stopplace-35424;arret_car;Rysta;Rysta;Rysta;;;61.923566;5.867512;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35424;Rysta
+TNVY_BUSS-nsr-stopplace-35431;arret_car;Haugen;Haugen;Haugen;;;61.923689;5.888523;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35431;Haugen
+TNVY_BUSS-nsr-stopplace-35435;arret_car;Kjøsnes;Kjøsnes;Kjøsnes;;;61.555376;6.470927;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35435;Kjøsnes
+TNVY_BUSS-nsr-stopplace-35437;arret_car;Hauglandsbakken;Hauglandsbakken;Hauglandsbakken;;;61.921399;5.893149;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35437;Hauglandsbakken
+TNVY_BUSS-nsr-stopplace-35445;arret_car;Skårhaug;Skårhaug;Skårhaug;;;61.912985;5.979009;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35445;Skårhaug
+TNVY_BUSS-nsr-stopplace-35450;arret_car;Eid idrettshall;Eid idrettshall;Eid idrettshall;;;61.911818;5.987906;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35450;Eid idrettshall
+TNVY_BUSS-nsr-stopplace-35453;arret_car;Nordfjordeid rutebilstasjon;Nordfjordeid rutebilstasjon;Nordfjordeid rutebilstasjon;;;61.906336;5.991119;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35453;Nordfjordeid rutebilstasjon
+TNVY_BUSS-nsr-stopplace-35455;arret_car;Kvamsbrua;Kvamsbrua;Kvamsbrua;;;61.4734;6.058058;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35455;Kvamsbrua
+TNVY_BUSS-nsr-stopplace-35457;arret_car;Langeland;Langeland;Langeland;;;61.911865;6.011898;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35457;Langeland
+TNVY_BUSS-nsr-stopplace-35463;arret_car;Alsaker;Alsaker;Alsaker;;;61.915364;6.027868;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35463;Alsaker
+TNVY_BUSS-nsr-stopplace-35465;arret_car;Hildenes;Hildenes;Hildenes;;;61.916429;6.037575;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35465;Hildenes
+TNVY_BUSS-nsr-stopplace-35467;arret_car;Langhaugane;Langhaugane;Langhaugane;;;61.481419;6.06536;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35467;Langhaugane
+TNVY_BUSS-nsr-stopplace-35470;arret_car;Litleneset;Litleneset;Litleneset;;;61.528606;6.253366;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35470;Litleneset
+TNVY_BUSS-nsr-stopplace-35472;arret_car;Hjelle kryss;Hjelle kryss;Hjelle kryss;;;61.918775;6.060301;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35472;Hjelle kryss
+TNVY_BUSS-nsr-stopplace-35475;arret_car;Lunde turiststasjon;Lunde turiststasjon;Lunde turiststasjon;;;61.519014;6.635935;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35475;Lunde turiststasjon
+TNVY_BUSS-nsr-stopplace-35478;arret_car;Mogrenda;Mogrenda;Mogrenda;;;61.91806;6.079291;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35478;Mogrenda
+TNVY_BUSS-nsr-stopplace-35480;arret_car;Lunde i Jølster;Lunde i Jølster;Lunde i Jølster;;;61.52232;6.621175;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35480;Lunde i Jølster
+TNVY_BUSS-nsr-stopplace-35482;arret_car;Fossebakken;Fossebakken;Fossebakken;;;61.916198;6.08964;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35482;Fossebakken
+TNVY_BUSS-nsr-stopplace-35490;arret_car;Nor bru;Nor bru;Nor bru;;;61.91378;6.094437;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35490;Nor bru
+TNVY_BUSS-nsr-stopplace-35498;arret_car;Nes;Nes;Nes;;;61.90467;6.133137;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35498;Nes
+TNVY_BUSS-nsr-stopplace-35501;arret_car;Løset;Løset;Løset;;;61.503737;6.133025;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35501;Løset
+TNVY_BUSS-nsr-stopplace-35503;arret_car;Skauset;Skauset;Skauset;;;61.905325;6.154703;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35503;Skauset
+TNVY_BUSS-nsr-stopplace-35508;arret_car;Skrede;Skrede;Skrede;;;61.916395;6.30456;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35508;Skrede
+TNVY_BUSS-nsr-stopplace-35514;arret_car;Rognes;Rognes;Rognes;;;61.928428;6.354654;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35514;Rognes
+TNVY_BUSS-nsr-stopplace-35519;arret_car;Holmøyane;Holmøyane;Holmøyane;;;61.935843;6.412107;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35519;Holmøyane
+TNVY_BUSS-nsr-stopplace-35525;arret_car;Holmøyvik;Holmøyvik;Holmøyvik;;;61.93703;6.445799;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:35525;Holmøyvik
+TNVY_BUSS-nsr-stopplace-35561;arret_car;Sandnes;Sandnes;Sandnes;;;61.538216;6.337855;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35561;Sandnes
+TNVY_BUSS-nsr-stopplace-35579;arret_car;Skei;Skei;Skei;;;61.574706;6.483662;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35579;Skei
+TNVY_BUSS-nsr-stopplace-35585;arret_car;Skei hotell;Skei hotell;Skei hotell;;;61.572272;6.480147;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35585;Skei hotell
+TNVY_BUSS-nsr-stopplace-35629;arret_car;Svidal;Svidal;Svidal;;;61.516632;6.178263;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35629;Svidal
+TNVY_BUSS-nsr-stopplace-35643;arret_car;Svidalsneset;Svidalsneset;Svidalsneset;;;61.512308;6.158731;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35643;Svidalsneset
+TNVY_BUSS-nsr-stopplace-35648;arret_car;Svidal ytre;Svidal ytre;Svidal ytre;;;61.508613;6.147778;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35648;Svidal ytre
+TNVY_BUSS-nsr-stopplace-35679;arret_car;Sårheim;Sårheim;Sårheim;;;61.521827;6.203948;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35679;Sårheim
+TNVY_BUSS-nsr-stopplace-35684;arret_car;Sårheim indre;Sårheim indre;Sårheim indre;;;61.526646;6.215988;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35684;Sårheim indre
+TNVY_BUSS-nsr-stopplace-35689;arret_car;Sårheim nedre;Sårheim nedre;Sårheim nedre;;;61.519152;6.195747;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35689;Sårheim nedre
+TNVY_BUSS-nsr-stopplace-35696;arret_car;Vassenden;Vassenden;Vassenden;;;61.491968;6.110476;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35696;Vassenden
+TNVY_BUSS-nsr-stopplace-35722;arret_car;Viken;Viken;Viken;;;61.566434;6.478842;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35722;Viken
+TNVY_BUSS-nsr-stopplace-35736;arret_car;Kjøs bru;Kjøs bru;Kjøs bru;;;61.938774;6.492998;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:35736;Kjøs bru
+TNVY_BUSS-nsr-stopplace-35739;arret_car;Jutdalen kryss;Jutdalen kryss;Jutdalen kryss;;;61.933615;6.515704;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:35739;Jutdalen kryss
+TNVY_BUSS-nsr-stopplace-35744;arret_car;Maurset kryss;Maurset kryss;Maurset kryss;;;61.930305;6.537336;NO;Europe/Oslo;Q5223;;Vy Buss;gtfs;;;;;NSR:StopPlace:35744;Maurset kryss
+TNVY_BUSS-nsr-stopplace-35748;arret_car;Kjøsatunnelen;Kjøsatunnelen;Kjøsatunnelen;;;61.948288;6.464552;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:35748;Kjøsatunnelen
+TNVY_BUSS-nsr-stopplace-35752;arret_car;Ålhus;Ålhus;Ålhus;;;61.529741;6.230067;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35752;Ålhus
+TNVY_BUSS-nsr-stopplace-35755;arret_car;Grodås;Grodås;Grodås;;;61.967047;6.526732;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:35755;Grodås
+TNVY_BUSS-nsr-stopplace-35763;arret_car;Lødøen;Lødøen;Lødøen;;;61.980575;6.517475;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:35763;Lødøen
+TNVY_BUSS-nsr-stopplace-35767;arret_car;Lødemel Kvivsvegen;Lødemel Kvivsvegen;Lødemel Kvivsvegen;;;61.988115;6.51057;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:35767;Lødemel Kvivsvegen
+TNVY_BUSS-nsr-stopplace-35776;arret_car;Årdal midtre;Årdal midtre;Årdal midtre;;;61.549545;6.350924;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35776;Årdal midtre
+TNVY_BUSS-nsr-stopplace-35786;arret_car;Indre Årdal;Indre Årdal;Indre Årdal;;;61.555111;6.363192;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35786;Indre Årdal
+TNVY_BUSS-nsr-stopplace-35791;arret_car;Ytre Årdal;Ytre Årdal;Ytre Årdal;;;61.544605;6.344835;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35791;Ytre Årdal
+TNVY_BUSS-nsr-stopplace-35801;arret_car;Bjørsetstranda;Bjørsetstranda;Bjørsetstranda;;;61.529953;6.317396;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35801;Bjørsetstranda
+TNVY_BUSS-nsr-stopplace-35865;arret_car;Anda ferjekai;Anda ferjekai;Anda ferjekai;;;61.84616;6.082287;NO;Europe/Oslo;Q383492;;Vy Buss;gtfs;;;;;NSR:StopPlace:35865;Anda ferjekai
+TNVY_BUSS-nsr-stopplace-35870;arret_car;Blomreina;Blomreina;Blomreina;;;61.447856;5.881406;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35870;Blomreina
+TNVY_BUSS-nsr-stopplace-35890;arret_car;Bruland nedre;Bruland nedre;Bruland nedre;;;61.445417;5.893168;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35890;Bruland nedre
+TNVY_BUSS-nsr-stopplace-35895;arret_car;Bruland;Bruland;Bruland;;;61.437872;5.896527;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35895;Bruland
+TNVY_BUSS-nsr-stopplace-35902;arret_car;Bruland øvre;Bruland øvre;Bruland øvre;;;61.432648;5.908621;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35902;Bruland øvre
+TNVY_BUSS-nsr-stopplace-35909;arret_car;Brulandssvingen;Brulandssvingen;Brulandssvingen;;;61.43405;5.898174;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:35909;Brulandssvingen
+TNVY_BUSS-nsr-stopplace-35950;arret_car;Årdalstangen sjukeheim;Årdalstangen sjukeheim;Årdalstangen sjukeheim;;;61.238839;7.710394;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:35950;Årdalstangen sjukeheim
+TNVY_BUSS-nsr-stopplace-35954;arret_car;Årdalstangen sentrum;Årdalstangen sentrum;Årdalstangen sentrum;;;61.236041;7.702288;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:35954;Årdalstangen sentrum
+TNVY_BUSS-nsr-stopplace-35962;arret_car;Vassbugen;Vassbugen;Vassbugen;;;61.242072;7.72065;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:35962;Vassbugen
+TNVY_BUSS-nsr-stopplace-35969;arret_car;Øvre Årdal skysstasjon;Øvre Årdal skysstasjon;Øvre Årdal skysstasjon;;;61.309504;7.814053;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:35969;Øvre Årdal skysstasjon
+TNVY_BUSS-nsr-stopplace-35985;arret_car;Hjelle;Hjelle;Hjelle;;;61.34301;7.87867;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:35985;Hjelle
+TNVY_BUSS-nsr-stopplace-35987;arret_car;Holsbru;Holsbru;Holsbru;;;61.299062;7.907212;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:35987;Holsbru
+TNVY_BUSS-nsr-stopplace-35992;arret_car;Tyinosen;Tyinosen;Tyinosen;;;61.274893;8.133426;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:35992;Tyinosen
+TNVY_BUSS-nsr-stopplace-35995;arret_car;Sletterust;Sletterust;Sletterust;;;61.274307;8.033934;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:35995;Sletterust
+TNVY_BUSS-nsr-stopplace-36025;arret_car;Førde rutebilstasjon;Førde rutebilstasjon;Førde rutebilstasjon;;;61.452431;5.854045;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:36025;Førde rutebilstasjon
+TNVY_BUSS-nsr-stopplace-36090;arret_car;Hafstad;Hafstad;Hafstad;;;61.448449;5.875695;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:36090;Hafstad
+TNVY_BUSS-nsr-stopplace-36095;arret_car;Hafstadhagen;Hafstadhagen;Hafstadhagen;;;61.449527;5.86524;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:36095;Hafstadhagen
+TNVY_BUSS-nsr-stopplace-36358;arret_car;Stårheim ferjekai;Stårheim ferjekai;Stårheim ferjekai;;;61.914188;5.725105;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:36358;Stårheim ferjekai
+TNVY_BUSS-nsr-stopplace-36364;arret_car;Lote ferjekai;Lote ferjekai;Lote ferjekai;;;61.86411;6.079756;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:36364;Lote ferjekai
+TNVY_BUSS-nsr-stopplace-36369;arret_car;Lefdal;Lefdal;Lefdal;;;61.933075;5.501484;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:36369;Lefdal
+TNVY_BUSS-nsr-stopplace-36374;arret_car;Midthjell;Midthjell;Midthjell;;;61.926444;5.51599;NO;Europe/Oslo;Q61015259;;Vy Buss;gtfs;;;;;NSR:StopPlace:36374;Midthjell
+TNVY_BUSS-nsr-stopplace-36379;arret_car;Kringla;Kringla;Kringla;;;60.935215;5.497932;NO;Europe/Oslo;Q217793;;Vy Buss;gtfs;;;;;NSR:StopPlace:36379;Kringla
+TNVY_BUSS-nsr-stopplace-3643;arret_car;Oksenøyveien;Oksenøyveien;Oksenøyveien;;;59.907727;10.619788;NO;Europe/Oslo;Q57076;;Vy Buss;gtfs;;;;;NSR:StopPlace:3643;Oksenøyveien
+TNVY_BUSS-nsr-stopplace-36850;arret_car;Aven;Aven;Aven;;;61.14394;5.629239;NO;Europe/Oslo;Q113720;;Vy Buss;gtfs;;;;;NSR:StopPlace:36850;Aven
+TNVY_BUSS-nsr-stopplace-36981;arret_car;Lavik kai;Lavik kai;Lavik kai;;;61.104887;5.508008;NO;Europe/Oslo;Q113720;;Vy Buss;gtfs;;;;;NSR:StopPlace:36981;Lavik kai
+TNVY_BUSS-nsr-stopplace-37019;arret_car;Norevik;Norevik;Norevik;;;61.16565;5.722769;NO;Europe/Oslo;Q113720;;Vy Buss;gtfs;;;;;NSR:StopPlace:37019;Norevik
+TNVY_BUSS-nsr-stopplace-37026;arret_car;Langeland;Langeland;Langeland;;;61.400202;5.814128;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:37026;Langeland
+TNVY_BUSS-nsr-stopplace-37044;arret_car;Rå;Rå;Rå;;;61.141497;5.606597;NO;Europe/Oslo;Q113720;;Vy Buss;gtfs;;;;;NSR:StopPlace:37044;Rå
+TNVY_BUSS-nsr-stopplace-37071;arret_car;Lunde;Lunde;Lunde;;;61.362736;5.785601;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:37071;Lunde
+TNVY_BUSS-nsr-stopplace-37108;arret_car;Torvund midtre;Torvund midtre;Torvund midtre;;;61.14902;5.657729;NO;Europe/Oslo;Q113720;;Vy Buss;gtfs;;;;;NSR:StopPlace:37108;Torvund midtre
+TNVY_BUSS-nsr-stopplace-37124;arret_car;Vadheim;Vadheim;Vadheim;;;61.208855;5.821835;NO;Europe/Oslo;Q113720;;Vy Buss;gtfs;;;;;NSR:StopPlace:37124;Vadheim
+TNVY_BUSS-nsr-stopplace-37128;arret_car;Instefjord;Instefjord;Instefjord;;;60.983178;5.484278;NO;Europe/Oslo;Q217793;;Vy Buss;gtfs;;;;;NSR:StopPlace:37128;Instefjord
+TNVY_BUSS-nsr-stopplace-37133;arret_car;Varleite;Varleite;Varleite;;;61.14419;5.636694;NO;Europe/Oslo;Q113720;;Vy Buss;gtfs;;;;;NSR:StopPlace:37133;Varleite
+TNVY_BUSS-nsr-stopplace-37134;arret_car;Oppedal ferjekai;Oppedal ferjekai;Oppedal ferjekai;;;61.054551;5.507829;NO;Europe/Oslo;Q217793;;Vy Buss;gtfs;;;;;NSR:StopPlace:37134;Oppedal ferjekai
+TNVY_BUSS-nsr-stopplace-37196;arret_car;Sande;Sande;Sande;;;61.32563;5.797001;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:37196;Sande
+TNVY_BUSS-nsr-stopplace-37209;arret_car;Sauehammaren;Sauehammaren;Sauehammaren;;;61.337946;5.755351;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:37209;Sauehammaren
+TNVY_BUSS-nsr-stopplace-37229;arret_car;Senneset;Senneset;Senneset;;;61.291292;5.832077;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:37229;Senneset
+TNVY_BUSS-nsr-stopplace-37337;arret_car;Storehaug;Storehaug;Storehaug;;;61.380066;5.797569;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:37337;Storehaug
+TNVY_BUSS-nsr-stopplace-37452;arret_car;Øksland;Øksland;Øksland;;;61.264341;5.831521;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:37452;Øksland
+TNVY_BUSS-nsr-stopplace-37470;arret_car;Årberg;Årberg;Årberg;;;61.2955;5.817344;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:37470;Årberg
+TNVY_BUSS-nsr-stopplace-37493;arret_car;Union Hotell Geiranger;Union Hotell Geiranger;Union Hotell Geiranger;;;62.096381;7.210368;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:37493;Union Hotell Geiranger
+TNVY_BUSS-nsr-stopplace-37494;arret_car;Rjånes;Rjånes;Rjånes;;;62.249149;5.973962;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37494;Rjånes
+TNVY_BUSS-nsr-stopplace-37508;arret_car;Urdalen;Urdalen;Urdalen;;;62.44033;6.362438;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:37508;Urdalen
+TNVY_BUSS-nsr-stopplace-37547;arret_car;Romestrand;Romestrand;Romestrand;;;62.360545;6.274551;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37547;Romestrand
+TNVY_BUSS-nsr-stopplace-37577;arret_car;Rot;Rot;Rot;;;62.343231;6.211325;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37577;Rot
+TNVY_BUSS-nsr-stopplace-37582;arret_car;Rotnes;Rotnes;Rotnes;;;62.349766;6.218381;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37582;Rotnes
+TNVY_BUSS-nsr-stopplace-37628;arret_car;Rysteflata;Rysteflata;Rysteflata;;;62.187064;6.104222;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37628;Rysteflata
+TNVY_BUSS-nsr-stopplace-37630;arret_car;Rystene;Rystene;Rystene;;;62.185635;6.09606;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37630;Rystene
+TNVY_BUSS-nsr-stopplace-37652;arret_car;Hjelvik øst;Hjelvik øst;Hjelvik øst;;;62.608843;7.238654;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:37652;Hjelvik øst
+TNVY_BUSS-nsr-stopplace-37676;arret_car;Valle;Valle;Valle;;;62.479504;6.666833;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:37676;Valle
+TNVY_BUSS-nsr-stopplace-37729;arret_car;Vartdal;Vartdal;Vartdal;;;62.300974;6.083543;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37729;Vartdal
+TNVY_BUSS-nsr-stopplace-37740;arret_car;Vartdal helsetun;Vartdal helsetun;Vartdal helsetun;;;62.322025;6.13669;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37740;Vartdal helsetun
+TNVY_BUSS-nsr-stopplace-37741;arret_car;Rørstadvegen;Rørstadvegen;Rørstadvegen;;;62.462253;6.283771;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:37741;Rørstadvegen
+TNVY_BUSS-nsr-stopplace-37744;arret_car;Nordre Vartdal;Nordre Vartdal;Nordre Vartdal;;;62.324552;6.142841;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37744;Nordre Vartdal
+TNVY_BUSS-nsr-stopplace-37748;arret_car;Vartdal Plast;Vartdal Plast;Vartdal Plast;;;62.314715;6.110117;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37748;Vartdal Plast
+TNVY_BUSS-nsr-stopplace-3775;arret_car;Sirnes E39;Sirnes E39;Sirnes E39;;;58.406186;6.622835;NO;Europe/Oslo;Q493481;;Vy Buss;gtfs;;;;;NSR:StopPlace:3775;Sirnes E39
+TNVY_BUSS-nsr-stopplace-37756;arret_car;Vartdal Stranda;Vartdal Stranda;Vartdal Stranda;;;62.30921;6.100653;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37756;Vartdal Stranda
+TNVY_BUSS-nsr-stopplace-37761;arret_car;Sætre;Sætre;Sætre;;;62.303745;6.092865;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37761;Sætre
+TNVY_BUSS-nsr-stopplace-37774;arret_car;Hole;Hole;Hole;;;62.094965;7.226577;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:37774;Hole
+TNVY_BUSS-nsr-stopplace-37785;arret_car;Hole Utsikten Hotell;Hole Utsikten Hotell;Hole Utsikten Hotell;;;62.092566;7.224592;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:37785;Hole Utsikten Hotell
+TNVY_BUSS-nsr-stopplace-37838;arret_car;Veblungsnes;Veblungsnes;Veblungsnes;;;62.553416;7.667285;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:37838;Veblungsnes
+TNVY_BUSS-nsr-stopplace-37854;arret_car;Vegsund;Vegsund;Vegsund;;;62.435333;6.358642;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:37854;Vegsund
+TNVY_BUSS-nsr-stopplace-37864;arret_car;Veibust;Veibust;Veibust;;;62.429688;6.351534;NO;Europe/Oslo;Q507524;;Vy Buss;gtfs;;;;;NSR:StopPlace:37864;Veibust
+TNVY_BUSS-nsr-stopplace-37883;arret_car;Vekslet;Vekslet;Vekslet;;;62.189697;6.12009;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37883;Vekslet
+TNVY_BUSS-nsr-stopplace-37911;arret_car;Sandvik;Sandvik;Sandvik;;;62.23614;6.00677;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37911;Sandvik
+TNVY_BUSS-nsr-stopplace-37943;arret_car;Hovdebakken;Hovdebakken;Hovdebakken;;;62.183514;6.085506;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37943;Hovdebakken
+TNVY_BUSS-nsr-stopplace-37975;arret_car;Hovdevatnet;Hovdevatnet;Hovdevatnet;;;62.185775;6.037693;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:37975;Hovdevatnet
+TNVY_BUSS-nsr-stopplace-37980;arret_car;Vestnes;Vestnes;Vestnes;;;62.623754;7.094931;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:37980;Vestnes
+TNVY_BUSS-nsr-stopplace-38017;arret_car;Hunnes;Hunnes;Hunnes;;;62.090396;6.228739;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:38017;Hunnes
+TNVY_BUSS-nsr-stopplace-38034;arret_car;Selvåg;Selvåg;Selvåg;;;62.253701;5.86065;NO;Europe/Oslo;Q493961;;Vy Buss;gtfs;;;;;NSR:StopPlace:38034;Selvåg
+TNVY_BUSS-nsr-stopplace-38108;arret_car;Egset;Egset;Egset;;;62.165394;6.039538;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:38108;Egset
+TNVY_BUSS-nsr-stopplace-38111;arret_car;Egsetstranda;Egsetstranda;Egsetstranda;;;62.159544;6.042322;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:38111;Egsetstranda
+TNVY_BUSS-nsr-stopplace-38121;arret_car;Campus Ålesund;Campus Ålesund;Campus Ålesund;;;62.471487;6.234752;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:38121;Campus Ålesund
+TNVY_BUSS-nsr-stopplace-38136;arret_car;Vikebukt E136;Vikebukt E136;Vikebukt E136;;;62.613321;7.146189;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:38136;Vikebukt E136
+TNVY_BUSS-nsr-stopplace-38174;arret_car;Håhjemsvika;Håhjemsvika;Håhjemsvika;;;62.486175;6.688968;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:38174;Håhjemsvika
+TNVY_BUSS-nsr-stopplace-38176;arret_car;Eidsdal ferjekai;Eidsdal ferjekai;Eidsdal ferjekai;;;62.262707;7.172013;NO;Europe/Oslo;Q65230514;;Vy Buss;gtfs;;;;;NSR:StopPlace:38176;Eidsdal ferjekai
+TNVY_BUSS-nsr-stopplace-38190;arret_car;Vindgårdskiftet;Vindgårdskiftet;Vindgårdskiftet;;;62.46507;6.343961;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:38190;Vindgårdskiftet
+TNVY_BUSS-nsr-stopplace-38193;arret_car;Vinje;Vinje;Vinje;;;62.094888;7.218106;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:38193;Vinje
+TNVY_BUSS-nsr-stopplace-38201;arret_car;Håvoll;Håvoll;Håvoll;;;62.239708;6.001223;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:38201;Håvoll
+TNVY_BUSS-nsr-stopplace-38240;arret_car;Volda ferjekai;Volda ferjekai;Volda ferjekai;;;62.144796;6.064015;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:38240;Volda ferjekai
+TNVY_BUSS-nsr-stopplace-38245;arret_car;Volda pleieheim;Volda pleieheim;Volda pleieheim;;;62.152979;6.050622;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:38245;Volda pleieheim
+TNVY_BUSS-nsr-stopplace-38250;arret_car;Volda rutebilstasjon;Volda rutebilstasjon;Volda rutebilstasjon;;;62.145111;6.071533;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:38250;Volda rutebilstasjon
+TNVY_BUSS-nsr-stopplace-38266;arret_car;Innfjorden;Innfjorden;Innfjorden;;;62.497686;7.565176;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:38266;Innfjorden
+TNVY_BUSS-nsr-stopplace-38332;arret_car;Eiksund;Eiksund;Eiksund;;;62.252112;5.890738;NO;Europe/Oslo;Q493961;;Vy Buss;gtfs;;;;;NSR:StopPlace:38332;Eiksund
+TNVY_BUSS-nsr-stopplace-38356;arret_car;Våge E136;Våge E136;Våge E136;;;62.586747;7.349322;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:38356;Våge E136
+TNVY_BUSS-nsr-stopplace-38390;arret_car;Vågstranda;Vågstranda;Vågstranda;;;62.607095;7.288367;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:38390;Vågstranda
+TNVY_BUSS-nsr-stopplace-38422;arret_car;Grøttør bru;Grøttør bru;Grøttør bru;;;62.553187;7.706441;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:38422;Grøttør bru
+TNVY_BUSS-nsr-stopplace-38427;arret_car;Grøvik;Grøvik;Grøvik;;;62.248174;5.986311;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:38427;Grøvik
+TNVY_BUSS-nsr-stopplace-38434;arret_car;Ytre Liadal;Ytre Liadal;Ytre Liadal;;;62.245576;5.992504;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:38434;Ytre Liadal
+TNVY_BUSS-nsr-stopplace-38463;arret_car;Ytreberg;Ytreberg;Ytreberg;;;62.462622;6.292894;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:38463;Ytreberg
+TNVY_BUSS-nsr-stopplace-38478;arret_car;Gåseid;Gåseid;Gåseid;;;62.465656;6.252143;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:38478;Gåseid
+TNVY_BUSS-nsr-stopplace-38483;arret_car;Gåseidsmeden;Gåseidsmeden;Gåseidsmeden;;;62.466923;6.24661;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:38483;Gåseidsmeden
+TNVY_BUSS-nsr-stopplace-38493;arret_car;Ytre Haddal;Ytre Haddal;Ytre Haddal;;;62.28232;5.868275;NO;Europe/Oslo;Q493961;;Vy Buss;gtfs;;;;;NSR:StopPlace:38493;Ytre Haddal
+TNVY_BUSS-nsr-stopplace-38497;arret_car;Øggarden;Øggarden;Øggarden;;;62.319968;6.131489;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:38497;Øggarden
+TNVY_BUSS-nsr-stopplace-38525;arret_car;Ørjasæter;Ørjasæter;Ørjasæter;;;62.076288;7.240801;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:38525;Ørjasæter
+TNVY_BUSS-nsr-stopplace-38550;arret_car;Ørsta rutebilstasjon;Ørsta rutebilstasjon;Ørsta rutebilstasjon;;;62.197507;6.126568;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:38550;Ørsta rutebilstasjon
+TNVY_BUSS-nsr-stopplace-3871;arret_car;Strand;Strand;Strand;;;59.903439;10.598288;NO;Europe/Oslo;Q57076;;Vy Buss;gtfs;;;;;NSR:StopPlace:3871;Strand
+TNVY_BUSS-nsr-stopplace-38722;arret_car;Hatlasvingen;Hatlasvingen;Hatlasvingen;;;62.460707;6.266375;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:38722;Hatlasvingen
+TNVY_BUSS-nsr-stopplace-38753;arret_car;Hauaplassen;Hauaplassen;Hauaplassen;;;62.472871;6.227515;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:38753;Hauaplassen
+TNVY_BUSS-nsr-stopplace-38818;arret_car;Havåg;Havåg;Havåg;;;62.253067;5.874839;NO;Europe/Oslo;Q493961;;Vy Buss;gtfs;;;;;NSR:StopPlace:38818;Havåg
+TNVY_BUSS-nsr-stopplace-38832;arret_car;Åndalsnes stasjon;Åndalsnes stasjon;Åndalsnes stasjon;;;62.567555;7.689338;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:38832;Åndalsnes stasjon
+TNVY_BUSS-nsr-stopplace-3887;arret_car;Høvik kirke;Høvik kirke;Høvik kirke;;;59.899567;10.578429;NO;Europe/Oslo;Q57076;;Vy Buss;gtfs;;;;;NSR:StopPlace:3887;Høvik kirke
+TNVY_BUSS-nsr-stopplace-38906;arret_car;Fjellstova;Fjellstova;Fjellstova;;;62.519848;6.916978;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:38906;Fjellstova
+TNVY_BUSS-nsr-stopplace-38938;arret_car;Åse;Åse;Åse;;;62.465801;6.323645;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:38938;Åse
+TNVY_BUSS-nsr-stopplace-38940;arret_car;Åse vest;Åse vest;Åse vest;;;62.464695;6.304201;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:38940;Åse vest
+TNVY_BUSS-nsr-stopplace-38943;arret_car;Åsen;Åsen;Åsen;;;62.17663;6.056216;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:38943;Åsen
+TNVY_BUSS-nsr-stopplace-38968;arret_car;Hersel;Hersel;Hersel;;;62.368603;8.040896;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:38968;Hersel
+TNVY_BUSS-nsr-stopplace-38986;arret_car;Flatmark;Flatmark;Flatmark;;;62.429387;7.970875;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:38986;Flatmark
+TNVY_BUSS-nsr-stopplace-39007;arret_car;Kvithaugane;Kvithaugane;Kvithaugane;;;62.295762;6.068102;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:39007;Kvithaugane
+TNVY_BUSS-nsr-stopplace-39020;arret_car;Kylling;Kylling;Kylling;;;62.340152;8.061943;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:39020;Kylling
+TNVY_BUSS-nsr-stopplace-39025;arret_car;Kyrkjegata;Kyrkjegata;Kyrkjegata;;;62.204294;6.110582;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:39025;Kyrkjegata
+TNVY_BUSS-nsr-stopplace-39110;arret_car;Flydalsjuvet;Flydalsjuvet;Flydalsjuvet;;;62.089874;7.223149;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:39110;Flydalsjuvet
+TNVY_BUSS-nsr-stopplace-39117;arret_car;Flydalsvegen;Flydalsvegen;Flydalsvegen;;;62.086826;7.22555;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:39117;Flydalsvegen
+TNVY_BUSS-nsr-stopplace-39121;arret_car;Langvatn E39;Langvatn E39;Langvatn E39;;;62.059355;6.386836;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:39121;Langvatn E39
+TNVY_BUSS-nsr-stopplace-39162;arret_car;Flåskjer;Flåskjer;Flåskjer;;;62.279933;6.025136;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:39162;Flåskjer
+TNVY_BUSS-nsr-stopplace-39170;arret_car;Flåvika;Flåvika;Flåvika;;;62.270099;5.992074;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:39170;Flåvika
+TNVY_BUSS-nsr-stopplace-39221;arret_car;Leitesvingen;Leitesvingen;Leitesvingen;;;62.472099;6.221842;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:39221;Leitesvingen
+TNVY_BUSS-nsr-stopplace-39284;arret_car;Liadal;Liadal;Liadal;;;62.242159;5.997707;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:39284;Liadal
+TNVY_BUSS-nsr-stopplace-39288;arret_car;Lianes;Lianes;Lianes;;;62.2179;6.01515;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:39288;Lianes
+TNVY_BUSS-nsr-stopplace-39372;arret_car;Linge ferjekai;Linge ferjekai;Linge ferjekai;;;62.284455;7.187632;NO;Europe/Oslo;Q65230514;;Vy Buss;gtfs;;;;;NSR:StopPlace:39372;Linge ferjekai
+TNVY_BUSS-nsr-stopplace-39452;arret_car;Lystad;Lystad;Lystad;;;62.215246;6.019404;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:39452;Lystad
+TNVY_BUSS-nsr-stopplace-39465;arret_car;Furene;Furene;Furene;;;62.17264;6.045806;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:39465;Furene
+TNVY_BUSS-nsr-stopplace-39486;arret_car;Turisthytta;Turisthytta;Turisthytta;;;62.540224;6.958554;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:39486;Turisthytta
+TNVY_BUSS-nsr-stopplace-39489;arret_car;Furmyrhagen;Furmyrhagen;Furmyrhagen;;;62.46505;6.337451;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:39489;Furmyrhagen
+TNVY_BUSS-nsr-stopplace-39533;arret_car;Løvikneset;Løvikneset;Løvikneset;;;62.105183;6.139909;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:39533;Løvikneset
+TNVY_BUSS-nsr-stopplace-39567;arret_car;Malaga;Malaga;Malaga;;;62.461629;6.275927;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:39567;Malaga
+TNVY_BUSS-nsr-stopplace-39619;arret_car;Ulsteinvik skysstasjon;Ulsteinvik skysstasjon;Ulsteinvik skysstasjon;;;62.34159;5.849673;NO;Europe/Oslo;Q493961;;Vy Buss;gtfs;;;;;NSR:StopPlace:39619;Ulsteinvik skysstasjon
+TNVY_BUSS-nsr-stopplace-39625;arret_car;Marstein;Marstein;Marstein;;;62.447499;7.836576;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:39625;Marstein
+TNVY_BUSS-nsr-stopplace-39636;arret_car;Masdal;Masdal;Masdal;;;62.340052;6.205128;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:39636;Masdal
+TNVY_BUSS-nsr-stopplace-39712;arret_car;Garneskrysset;Garneskrysset;Garneskrysset;;;62.290566;5.849619;NO;Europe/Oslo;Q493961;;Vy Buss;gtfs;;;;;NSR:StopPlace:39712;Garneskrysset
+TNVY_BUSS-nsr-stopplace-39756;arret_car;Kalvatn E39;Kalvatn E39;Kalvatn E39;;;62.038097;6.419293;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:39756;Kalvatn E39
+TNVY_BUSS-nsr-stopplace-39820;arret_car;Kiperviktorget E136;Kiperviktorget E136;Kiperviktorget E136;;;62.4711;6.160275;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:39820;Kiperviktorget E136
+TNVY_BUSS-nsr-stopplace-39829;arret_car;Geiranger;Geiranger;Geiranger;;;62.103107;7.204867;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:39829;Geiranger
+TNVY_BUSS-nsr-stopplace-39833;arret_car;Geiranger kyrkje;Geiranger kyrkje;Geiranger kyrkje;;;62.098555;7.207612;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:39833;Geiranger kyrkje
+TNVY_BUSS-nsr-stopplace-40000;arret_car;Gjermundnes E136;Gjermundnes E136;Gjermundnes E136;;;62.620761;7.174575;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:40000;Gjermundnes E136
+TNVY_BUSS-nsr-stopplace-40001;arret_car;Koldhaugen;Koldhaugen;Koldhaugen;;;62.338918;6.198722;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:40001;Koldhaugen
+TNVY_BUSS-nsr-stopplace-40004;arret_car;Kolvikbakken;Kolvikbakken;Kolvikbakken;;;62.471558;6.213422;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:40004;Kolvikbakken
+TNVY_BUSS-nsr-stopplace-40033;arret_car;Korkedalen;Korkedalen;Korkedalen;;;62.326837;6.154067;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:40033;Korkedalen
+TNVY_BUSS-nsr-stopplace-40081;arret_car;Stupeneset;Stupeneset;Stupeneset;;;62.312855;6.104755;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:40081;Stupeneset
+TNVY_BUSS-nsr-stopplace-40113;arret_car;Sundeskiftet;Sundeskiftet;Sundeskiftet;;;62.41749;6.32791;NO;Europe/Oslo;Q507524;;Vy Buss;gtfs;;;;;NSR:StopPlace:40113;Sundeskiftet
+TNVY_BUSS-nsr-stopplace-40137;arret_car;Sunnmøre museum;Sunnmøre museum;Sunnmøre museum;;;62.468564;6.240896;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:40137;Sunnmøre museum
+TNVY_BUSS-nsr-stopplace-40177;arret_car;Svendsengarden;Svendsengarden;Svendsengarden;;;62.201472;6.124097;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:40177;Svendsengarden
+TNVY_BUSS-nsr-stopplace-4030;arret_car;Sandvika bussterminal;Sandvika bussterminal;Sandvika bussterminal;;;59.892905;10.524556;NO;Europe/Oslo;Q57076;;Vy Buss;gtfs;;;;;NSR:StopPlace:4030;Sandvika bussterminal
+TNVY_BUSS-nsr-stopplace-40380;arret_car;Abelset;Abelset;Abelset;;;62.477284;6.748576;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:40380;Abelset
+TNVY_BUSS-nsr-stopplace-40404;arret_car;Moa trafikkterminal;Moa trafikkterminal;Moa trafikkterminal;;;62.467137;6.351479;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:40404;Moa trafikkterminal
+TNVY_BUSS-nsr-stopplace-40479;arret_car;Aurstad;Aurstad;Aurstad;;;62.082927;6.293095;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:40479;Aurstad
+TNVY_BUSS-nsr-stopplace-40489;arret_car;Ålesund sjukehus;Ålesund sjukehus;Ålesund sjukehus;;;62.465773;6.31146;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:40489;Ålesund sjukehus
+TNVY_BUSS-nsr-stopplace-40546;arret_car;Barstadvik;Barstadvik;Barstadvik;;;62.359335;6.260085;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:40546;Barstadvik
+TNVY_BUSS-nsr-stopplace-40549;arret_car;Barstadvik skule;Barstadvik skule;Barstadvik skule;;;62.359778;6.267923;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:40549;Barstadvik skule
+TNVY_BUSS-nsr-stopplace-40558;arret_car;Sjøholt;Sjøholt;Sjøholt;;;62.481713;6.816668;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:40558;Sjøholt
+TNVY_BUSS-nsr-stopplace-40592;arret_car;Berg;Berg;Berg;;;62.289372;6.050804;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:40592;Berg
+TNVY_BUSS-nsr-stopplace-40678;arret_car;Måndalen;Måndalen;Måndalen;;;62.534102;7.44341;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:40678;Måndalen
+TNVY_BUSS-nsr-stopplace-40772;arret_car;Bjørndal;Bjørndal;Bjørndal;;;62.274842;6.009818;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:40772;Bjørndal
+TNVY_BUSS-nsr-stopplace-40841;arret_car;Skateflukaia;Skateflukaia;Skateflukaia;;;62.474428;6.155736;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:40841;Skateflukaia
+TNVY_BUSS-nsr-stopplace-40867;arret_car;Blixvalen;Blixvalen;Blixvalen;;;62.470768;6.163509;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:40867;Blixvalen
+TNVY_BUSS-nsr-stopplace-40922;arret_car;Botnen;Botnen;Botnen;;;62.303459;5.852632;NO;Europe/Oslo;Q493961;;Vy Buss;gtfs;;;;;NSR:StopPlace:40922;Botnen
+TNVY_BUSS-nsr-stopplace-4097;arret_car;Sandvika storsenter;Sandvika storsenter;Sandvika storsenter;;;59.890782;10.51648;NO;Europe/Oslo;Q57076;;Vy Buss;gtfs;;;;;NSR:StopPlace:4097;Sandvika storsenter
+TNVY_BUSS-nsr-stopplace-41017;arret_car;Geitvik;Geitvik;Geitvik;;;62.071903;6.320424;NO;Europe/Oslo;Q488445;;Vy Buss;gtfs;;;;;NSR:StopPlace:41017;Geitvik
+TNVY_BUSS-nsr-stopplace-41034;arret_car;Nørvasund;Nørvasund;Nørvasund;;;62.471023;6.238663;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:41034;Nørvasund
+TNVY_BUSS-nsr-stopplace-41039;arret_car;Nørvegata vest;Nørvegata vest;Nørvegata vest;;;62.471128;6.206349;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:41039;Nørvegata vest
+TNVY_BUSS-nsr-stopplace-41118;arret_car;Brusdalen;Brusdalen;Brusdalen;;;62.483676;6.518508;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:41118;Brusdalen
+TNVY_BUSS-nsr-stopplace-41133;arret_car;Opplenskedal;Opplenskedal;Opplenskedal;;;62.072384;7.250369;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:41133;Opplenskedal
+TNVY_BUSS-nsr-stopplace-41135;arret_car;Oppsalane;Oppsalane;Oppsalane;;;62.214886;6.02883;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:41135;Oppsalane
+TNVY_BUSS-nsr-stopplace-41176;arret_car;Osborg;Osborg;Osborg;;;62.18787;6.110989;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:41176;Osborg
+TNVY_BUSS-nsr-stopplace-41184;arret_car;Ose;Ose;Ose;;;62.192785;6.123133;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:41184;Ose
+TNVY_BUSS-nsr-stopplace-41232;arret_car;Skorgeura;Skorgeura;Skorgeura;;;62.214201;6.041126;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:41232;Skorgeura
+TNVY_BUSS-nsr-stopplace-4129;arret_car;Nationaltheatret;Nationaltheatret;Nationaltheatret;;;59.913039;10.73136;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:4129;Nationaltheatret
+TNVY_BUSS-nsr-stopplace-41346;arret_car;Digernesskiftet;Digernesskiftet;Digernesskiftet;;;62.491033;6.606238;NO;Europe/Oslo;Q62266;;Vy Buss;gtfs;;;;;NSR:StopPlace:41346;Digernesskiftet
+TNVY_BUSS-nsr-stopplace-41352;arret_car;Hasundkrysset;Hasundkrysset;Hasundkrysset;;;62.318372;5.865817;NO;Europe/Oslo;Q493961;;Vy Buss;gtfs;;;;;NSR:StopPlace:41352;Hasundkrysset
+TNVY_BUSS-nsr-stopplace-41368;arret_car;Ratviksvingen;Ratviksvingen;Ratviksvingen;;;62.464174;6.262465;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:41368;Ratviksvingen
+TNVY_BUSS-nsr-stopplace-41376;arret_car;Djuvasshytta;Djuvasshytta;Djuvasshytta;;;62.030667;7.276502;NO;Europe/Oslo;Q48501;;Vy Buss;gtfs;;;;;NSR:StopPlace:41376;Djuvasshytta
+TNVY_BUSS-nsr-stopplace-41547;arret_car;Sogge bru;Sogge bru;Sogge bru;;;62.533019;7.734708;NO;Europe/Oslo;Q500205;;Vy Buss;gtfs;;;;;NSR:StopPlace:41547;Sogge bru
+TNVY_BUSS-nsr-stopplace-41742;arret_car;Trondheim S;Trondheim S;Trondheim S;;;63.436107;10.40108;NO;Europe/Oslo;Q25804;;Vy Buss;gtfs;;;;;NSR:StopPlace:41742;Trondheim S
+TNVY_BUSS-nsr-stopplace-41945;arret_car;Ulsberg;Ulsberg;Ulsberg;;;62.748883;9.98257;NO;Europe/Oslo;Q488124;;Vy Buss;gtfs;;;;;NSR:StopPlace:41945;Ulsberg
+TNVY_BUSS-nsr-stopplace-4227;arret_car;Vippetangen;Vippetangen;Vippetangen;;;59.903209;10.74122;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:4227;Vippetangen
+TNVY_BUSS-nsr-stopplace-42547;arret_car;Melhus skysstasjon;Melhus skysstasjon;Melhus skysstasjon;;;63.284753;10.277964;NO;Europe/Oslo;Q488762;;Vy Buss;gtfs;;;;;NSR:StopPlace:42547;Melhus skysstasjon
+TNVY_BUSS-nsr-stopplace-4263;arret_car;Vika atrium;Vika atrium;Vika atrium;;;59.910792;10.722659;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:4263;Vika atrium
+TNVY_BUSS-nsr-stopplace-4273;arret_car;Filipstadveien;Filipstadveien;Filipstadveien;;;59.90857;10.713236;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:4273;Filipstadveien
+TNVY_BUSS-nsr-stopplace-42946;arret_car;Lundamo;Lundamo;Lundamo;;;63.151604;10.280762;NO;Europe/Oslo;Q488762;;Vy Buss;gtfs;;;;;NSR:StopPlace:42946;Lundamo
+TNVY_BUSS-nsr-stopplace-43543;arret_car;Oppdal skysstasjon;Oppdal skysstasjon;Oppdal skysstasjon;;;62.593534;9.695334;NO;Europe/Oslo;Q113595;;Vy Buss;gtfs;;;;;NSR:StopPlace:43543;Oppdal skysstasjon
+TNVY_BUSS-nsr-stopplace-43706;arret_car;Berkåk sentrum;Berkåk sentrum;Berkåk sentrum;;;62.829747;10.009875;NO;Europe/Oslo;Q488124;;Vy Buss;gtfs;;;;;NSR:StopPlace:43706;Berkåk sentrum
+TNVY_BUSS-nsr-stopplace-4377;arret_car;Lysaker stasjon;Lysaker stasjon;Lysaker stasjon;;;59.913093;10.637742;NO;Europe/Oslo;Q57076;;Vy Buss;gtfs;;;;;NSR:StopPlace:4377;Lysaker stasjon
+TNVY_BUSS-nsr-stopplace-44031;arret_car;City Syd E6;City Syd E6;City Syd E6;;;63.361155;10.373264;NO;Europe/Oslo;Q25804;;Vy Buss;gtfs;;;;;NSR:StopPlace:44031;City Syd E6
+TNVY_BUSS-nsr-stopplace-443;arret_car;Voss stasjon;Voss stasjon;Voss stasjon;;;60.628988;6.412247;NO;Europe/Oslo;Q109031;;Vy Buss;gtfs;;;;;NSR:StopPlace:443;Voss stasjon
+TNVY_BUSS-nsr-stopplace-4586;arret_car;Vestby bru;Vestby bru;Vestby bru;;;59.602632;10.743181;NO;Europe/Oslo;Q57918;;Vy Buss;gtfs;;;;;NSR:StopPlace:4586;Vestby bru
+TNVY_BUSS-nsr-stopplace-4728;arret_car;Sonsveien stasjon;Sonsveien stasjon;Sonsveien stasjon;;;59.514816;10.726524;NO;Europe/Oslo;Q57918;;Vy Buss;gtfs;;;;;NSR:StopPlace:4728;Sonsveien stasjon
+TNVY_BUSS-nsr-stopplace-5143;arret_car;Tusenfryd;Tusenfryd;Tusenfryd;;;59.749263;10.781589;NO;Europe/Oslo;Q54062;;Vy Buss;gtfs;;;;;NSR:StopPlace:5143;Tusenfryd
+TNVY_BUSS-nsr-stopplace-5311;arret_car;Korsegården;Korsegården;Korsegården;;;59.66343;10.745385;NO;Europe/Oslo;Q54062;;Vy Buss;gtfs;;;;;NSR:StopPlace:5311;Korsegården
+TNVY_BUSS-nsr-stopplace-5334;arret_car;Gardermoen næringspark;Gardermoen næringspark;Gardermoen næringspark;;;60.166033;11.154548;NO;Europe/Oslo;Q57917;;Vy Buss;gtfs;;;;;NSR:StopPlace:5334;Gardermoen næringspark
+TNVY_BUSS-nsr-stopplace-5351;arret_car;Oslo lufthavn;Oslo lufthavn;Oslo lufthavn;;;60.193376;11.099174;NO;Europe/Oslo;Q57917;;Vy Buss;gtfs;;;;;NSR:StopPlace:5351;Oslo lufthavn
+TNVY_BUSS-nsr-stopplace-5357;arret_car;Oslo lufthavn;Oslo lufthavn;Oslo lufthavn;;;60.193473;11.097244;NO;Europe/Oslo;Q57917;;Vy Buss;gtfs;;;;;NSR:StopPlace:5357;Oslo lufthavn
+TNVY_BUSS-nsr-stopplace-5517;arret_car;Olavsgaard;Olavsgaard;Olavsgaard;;;59.979161;11.001507;NO;Europe/Oslo;Q60806432;;Vy Buss;gtfs;;;;;NSR:StopPlace:5517;Olavsgaard
+TNVY_BUSS-nsr-stopplace-5618;arret_car;Dunserud E134 Darbu;Dunserud E134 Darbu;Dunserud E134 Darbu;;;59.702616;9.777515;NO;Europe/Oslo;Q110311;;Vy Buss;gtfs;;;;;NSR:StopPlace:5618;Dunserud E134 Darbu
+TNVY_BUSS-nsr-stopplace-5677;arret_car;Trosterud;Trosterud;Trosterud;;;59.929102;10.864327;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:5677;Trosterud
+TNVY_BUSS-nsr-stopplace-57575;arret_car;Filefjell fylkesgrensa;Filefjell fylkesgrensa;Filefjell fylkesgrensa;;;61.179212;8.075718;NO;Europe/Oslo;Q488975;;Vy Buss;gtfs;;;;;NSR:StopPlace:57575;Filefjell fylkesgrensa
+TNVY_BUSS-nsr-stopplace-58071;arret_car;Valdresporten Kro;Valdresporten Kro;Valdresporten Kro;;;60.584998;9.984192;NO;Europe/Oslo;Q110848;;Vy Buss;gtfs;;;;;NSR:StopPlace:58071;Valdresporten Kro
+TNVY_BUSS-nsr-stopplace-58082;arret_car;Meheia stasjon;Meheia stasjon;Meheia stasjon;;;59.629942;9.498558;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:58082;Meheia stasjon
+TNVY_BUSS-nsr-stopplace-58098;arret_car;Nesbyen rv. 7;Nesbyen rv. 7;Nesbyen rv. 7;;;60.570896;9.112499;NO;Europe/Oslo;Q483986;;Vy Buss;gtfs;;;;;NSR:StopPlace:58098;Nesbyen rv. 7
+TNVY_BUSS-nsr-stopplace-58100;arret_car;Hjortnes;Hjortnes;Hjortnes;;;59.910091;10.710329;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:58100;Hjortnes
+TNVY_BUSS-nsr-stopplace-58101;arret_car;Veamyr;Veamyr;Veamyr;;;59.616614;9.46719;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:58101;Veamyr
+TNVY_BUSS-nsr-stopplace-58103;arret_car;Korbu;Korbu;Korbu;;;59.629436;9.543249;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:58103;Korbu
+TNVY_BUSS-nsr-stopplace-58104;arret_car;Meheia hyttefelt;Meheia hyttefelt;Meheia hyttefelt;;;59.606167;9.436753;NO;Europe/Oslo;Q2326;;Vy Buss;gtfs;;;;;NSR:StopPlace:58104;Meheia hyttefelt
+TNVY_BUSS-nsr-stopplace-58105;arret_car;Øksnekrysset;Øksnekrysset;Øksnekrysset;;;59.613858;9.462515;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:58105;Øksnekrysset
+TNVY_BUSS-nsr-stopplace-58106;arret_car;Meheia;Meheia;Meheia;;;59.627711;9.478769;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:58106;Meheia
+TNVY_BUSS-nsr-stopplace-58107;arret_car;Hengsvann kryss;Hengsvann kryss;Hengsvann kryss;;;59.625891;9.47426;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:58107;Hengsvann kryss
+TNVY_BUSS-nsr-stopplace-58108;arret_car;Jerngrua;Jerngrua;Jerngrua;;;59.61059;9.451742;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:58108;Jerngrua
+TNVY_BUSS-nsr-stopplace-58115;arret_car;Storeskard;Storeskard;Storeskard;;;60.893255;8.326176;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:58115;Storeskard
+TNVY_BUSS-nsr-stopplace-58116;arret_car;Bjøberg;Bjøberg;Bjøberg;;;60.933184;8.192122;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:58116;Bjøberg
+TNVY_BUSS-nsr-stopplace-58117;arret_car;Hemsedal Høyfjellssenter;Hemsedal Høyfjellssenter;Hemsedal Høyfjellssenter;;;60.868378;8.397116;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:58117;Hemsedal Høyfjellssenter
+TNVY_BUSS-nsr-stopplace-58118;arret_car;Sørheim øvre;Sørheim øvre;Sørheim øvre;;;62.198376;6.00842;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:58118;Sørheim øvre
+TNVY_BUSS-nsr-stopplace-58120;arret_car;Nydal Circle K;Nydal Circle K;Nydal Circle K;;;60.840648;11.048673;NO;Europe/Oslo;Q113466;;Vy Buss;gtfs;;;;;NSR:StopPlace:58120;Nydal Circle K
+TNVY_BUSS-nsr-stopplace-58132;arret_car;Brastadkrysset;Brastadkrysset;Brastadkrysset;;;62.587582;7.10082;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:58132;Brastadkrysset
+TNVY_BUSS-nsr-stopplace-58167;arret_car;Mosseporten;Mosseporten;Mosseporten;;;59.445251;10.702534;NO;Europe/Oslo;Q13418001;;Vy Buss;gtfs;;;;;NSR:StopPlace:58167;Mosseporten
+TNVY_BUSS-nsr-stopplace-58445;arret_car;Strandlykkja E6;Strandlykkja E6;Strandlykkja E6;;;60.514959;11.243992;NO;Europe/Oslo;Q48542;;Vy Buss;gtfs;;;;;NSR:StopPlace:58445;Strandlykkja E6
+TNVY_BUSS-nsr-stopplace-5902;arret_car;Ryen T;Ryen T;Ryen T;;;59.895309;10.804539;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:5902;Ryen T
+TNVY_BUSS-nsr-stopplace-5919;arret_car;Manglerud T;Manglerud T;Manglerud T;;;59.898123;10.81363;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:5919;Manglerud T
+TNVY_BUSS-nsr-stopplace-59311;arret_car;Dale heradshus;Dale heradshus;Dale heradshus;;;60.590075;5.822789;NO;Europe/Oslo;Q48928;;Vy Buss;gtfs;;;;;NSR:StopPlace:59311;Dale heradshus
+TNVY_BUSS-nsr-stopplace-59821;arret_car;Klettkrysset;Klettkrysset;Klettkrysset;;;63.322878;10.302507;NO;Europe/Oslo;Q25804;;Vy Buss;gtfs;;;;;NSR:StopPlace:59821;Klettkrysset
+TNVY_BUSS-nsr-stopplace-59853;arret_car;Stavanger bussterminal;Stavanger bussterminal;Stavanger bussterminal;;;58.966444;5.73349;NO;Europe/Oslo;Q25416;;Vy Buss;gtfs;;;;;NSR:StopPlace:59853;Stavanger bussterminal
+TNVY_BUSS-nsr-stopplace-59906;arret_car;SkiStar Lodge Hemsedal;SkiStar Lodge Hemsedal;SkiStar Lodge Hemsedal;;;60.863041;8.516256;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:59906;SkiStar Lodge Hemsedal
+TNVY_BUSS-nsr-stopplace-59971;arret_car;Circle K Øyer;Circle K Øyer;Circle K Øyer;;;61.242573;10.433607;NO;Europe/Oslo;Q316779;;Vy Buss;gtfs;;;;;NSR:StopPlace:59971;Circle K Øyer
+TNVY_BUSS-nsr-stopplace-60155;arret_car;Øye Eidsbrue E16;Øye Eidsbrue E16;Øye Eidsbrue E16;;;61.183294;8.390527;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:60155;Øye Eidsbrue E16
+TNVY_BUSS-nsr-stopplace-6025;arret_car;Reinsvangen;Reinsvangen;Reinsvangen;;;61.486188;8.832753;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:6025;Reinsvangen
+TNVY_BUSS-nsr-stopplace-60273;arret_car;Olav Kyrres gate;Olav Kyrres gate;Olav Kyrres gate;;;63.420855;10.39526;NO;Europe/Oslo;Q25804;;Vy Buss;gtfs;;;;;NSR:StopPlace:60273;Olav Kyrres gate
+TNVY_BUSS-nsr-stopplace-60295;arret_car;Longumkrysset;Longumkrysset;Longumkrysset;;;58.500594;8.793751;NO;Europe/Oslo;Q2699921;;Vy Buss;gtfs;;;;;NSR:StopPlace:60295;Longumkrysset
+TNVY_BUSS-nsr-stopplace-60296;arret_car;Grenstøl bussterminal;Grenstøl bussterminal;Grenstøl bussterminal;;;58.614471;8.901307;NO;Europe/Oslo;Q90597;;Vy Buss;gtfs;;;;;NSR:StopPlace:60296;Grenstøl bussterminal
+TNVY_BUSS-nsr-stopplace-60496;arret_car;Fýri Resort Hemsedal;Fýri Resort Hemsedal;Fýri Resort Hemsedal;;;60.86082;8.534301;NO;Europe/Oslo;Q497248;;Vy Buss;gtfs;;;;;NSR:StopPlace:60496;Fýri Resort Hemsedal
+TNVY_BUSS-nsr-stopplace-60579;arret_car;Bagn E16;Bagn E16;Bagn E16;;;60.821526;9.555399;NO;Europe/Oslo;Q48414;;Vy Buss;gtfs;;;;;NSR:StopPlace:60579;Bagn E16
+TNVY_BUSS-nsr-stopplace-60623;arret_car;Sandnes bussterminal Ruten;Sandnes bussterminal Ruten;Sandnes bussterminal Ruten;;;58.851394;5.736569;NO;Europe/Oslo;Q14955813;;Vy Buss;gtfs;;;;;NSR:StopPlace:60623;Sandnes bussterminal Ruten
+TNVY_BUSS-nsr-stopplace-6066;arret_car;Helsfyr T;Helsfyr T;Helsfyr T;;;59.913004;10.79996;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:6066;Helsfyr T
+TNVY_BUSS-nsr-stopplace-6071;arret_car;Helsfyr T;Helsfyr T;Helsfyr T;;;59.912759;10.80114;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:6071;Helsfyr T
+TNVY_BUSS-nsr-stopplace-60860;arret_car;Ånestadkrysset;Ånestadkrysset;Ånestadkrysset;;;60.848781;11.370066;NO;Europe/Oslo;Q488951;;Vy Buss;gtfs;;;;;NSR:StopPlace:60860;Ånestadkrysset
+TNVY_BUSS-nsr-stopplace-60953;arret_car;Geilo stasjon;Geilo stasjon;Geilo stasjon;;;60.534734;8.207554;NO;Europe/Oslo;Q484057;;Vy Buss;gtfs;;;;;NSR:StopPlace:60953;Geilo stasjon
+TNVY_BUSS-nsr-stopplace-61102;arret_car;Norefjell Ski & Spa;Norefjell Ski & Spa;Norefjell Ski & Spa;;;60.227259;9.519954;NO;Europe/Oslo;Q48886;;Vy Buss;gtfs;;;;;NSR:StopPlace:61102;Norefjell Ski & Spa
+TNVY_BUSS-nsr-stopplace-61201;arret_car;Gesellveien;Gesellveien;Gesellveien;;;59.651488;9.641743;NO;Europe/Oslo;Q108988;;Vy Buss;gtfs;;;;;NSR:StopPlace:61201;Gesellveien
+TNVY_BUSS-nsr-stopplace-61287;arret_car;Åkerkrysset E6;Åkerkrysset E6;Åkerkrysset E6;;;60.800745;11.116756;NO;Europe/Oslo;Q3738335;;Vy Buss;gtfs;;;;;NSR:StopPlace:61287;Åkerkrysset E6
+TNVY_BUSS-nsr-stopplace-61310;arret_car;Farriseidet;Farriseidet;Farriseidet;;;59.05529;10.00814;NO;Europe/Oslo;Q156125;;Vy Buss;gtfs;;;;;NSR:StopPlace:61310;Farriseidet
+TNVY_BUSS-nsr-stopplace-61355;arret_car;Haugesund bussterminal;Haugesund bussterminal;Haugesund bussterminal;;;59.417055;5.272928;NO;Europe/Oslo;Q10518562;;Vy Buss;gtfs;;;;;NSR:StopPlace:61355;Haugesund bussterminal
+TNVY_BUSS-nsr-stopplace-61555;arret_car;Uthuskrysset E6;Uthuskrysset E6;Uthuskrysset E6;;;60.723688;11.229672;NO;Europe/Oslo;Q48542;;Vy Buss;gtfs;;;;;NSR:StopPlace:61555;Uthuskrysset E6
+TNVY_BUSS-nsr-stopplace-61698;arret_car;Mandalskrysset;Mandalskrysset;Mandalskrysset;;;58.068855;7.534663;NO;Europe/Oslo;Q80571266;;Vy Buss;gtfs;;;;;NSR:StopPlace:61698;Mandalskrysset
+TNVY_BUSS-nsr-stopplace-61763;arret_car;Eiganestunnelen;Eiganestunnelen;Eiganestunnelen;;;58.977978;5.687554;NO;Europe/Oslo;Q25416;;Vy Buss;gtfs;;;;;NSR:StopPlace:61763;Eiganestunnelen
+TNVY_BUSS-nsr-stopplace-61916;arret_car;Bøseterlia parkering;Bøseterlia parkering;Bøseterlia parkering;;;60.224397;9.528598;NO;Europe/Oslo;Q48886;;Vy Buss;gtfs;;;;;NSR:StopPlace:61916;Bøseterlia parkering
+TNVY_BUSS-nsr-stopplace-61973;arret_car;Langsetkrysset;Langsetkrysset;Langsetkrysset;;;60.413879;11.241115;NO;Europe/Oslo;Q57080;;Vy Buss;gtfs;;;;;NSR:StopPlace:61973;Langsetkrysset
+TNVY_BUSS-nsr-stopplace-61975;arret_car;Dølebru E39;Dølebru E39;Dølebru E39;;;58.093894;7.623943;NO;Europe/Oslo;Q80571266;;Vy Buss;gtfs;;;;;NSR:StopPlace:61975;Dølebru E39
+TNVY_BUSS-nsr-stopplace-61976;arret_car;Monan E39;Monan E39;Monan E39;;;58.112424;7.832614;NO;Europe/Oslo;Q2415;;Vy Buss;gtfs;;;;;NSR:StopPlace:61976;Monan E39
+TNVY_BUSS-nsr-stopplace-62005;arret_car;Festøya ferjekai;Festøya ferjekai;Festøya ferjekai;;;62.374874;6.331333;NO;Europe/Oslo;Q156453;;Vy Buss;gtfs;;;;;NSR:StopPlace:62005;Festøya ferjekai
+TNVY_BUSS-nsr-stopplace-62033;arret_car;Solavågen ferjekai;Solavågen ferjekai;Solavågen ferjekai;;;62.414125;6.327929;NO;Europe/Oslo;Q507524;;Vy Buss;gtfs;;;;;NSR:StopPlace:62033;Solavågen ferjekai
+TNVY_BUSS-nsr-stopplace-62216;arret_car;Hugavike;Hugavike;Hugavike;;;61.153098;8.679703;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:62216;Hugavike
+TNVY_BUSS-nsr-stopplace-62275;arret_car;Vestheim;Vestheim;Vestheim;;;61.146071;8.717445;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:62275;Vestheim
+TNVY_BUSS-nsr-stopplace-62321;arret_car;Grauthelleren E39;Grauthelleren E39;Grauthelleren E39;;;58.141676;7.904889;NO;Europe/Oslo;Q26772254;;Vy Buss;gtfs;;;;;NSR:StopPlace:62321;Grauthelleren E39
+TNVY_BUSS-nsr-stopplace-62749;arret_car;Circle K Sande;Circle K Sande;Circle K Sande;;;61.321275;5.776955;NO;Europe/Oslo;Q56406057;;Vy Buss;gtfs;;;;;NSR:StopPlace:62749;Circle K Sande
+TNVY_BUSS-nsr-stopplace-63050;arret_car;Olympique Norefjellstua;Olympique Norefjellstua;Olympique Norefjellstua;;;60.222127;9.562217;NO;Europe/Oslo;Q48886;;Vy Buss;gtfs;;;;;NSR:StopPlace:63050;Olympique Norefjellstua
+TNVY_BUSS-nsr-stopplace-63051;arret_car;Norefjell Skisenter;Norefjell Skisenter;Norefjell Skisenter;;;60.217745;9.565605;NO;Europe/Oslo;Q48886;;Vy Buss;gtfs;;;;;NSR:StopPlace:63051;Norefjell Skisenter
+TNVY_BUSS-nsr-stopplace-63254;arret_car;Korsegata;Korsegata;Korsegata;;;62.47147;6.15557;NO;Europe/Oslo;Q42900680;;Vy Buss;gtfs;;;;;NSR:StopPlace:63254;Korsegata
+TNVY_BUSS-nsr-stopplace-6361;arret_car;Vargebakkan;Vargebakkan;Vargebakkan;;;61.464432;8.808627;NO;Europe/Oslo;Q113438;;Vy Buss;gtfs;;;;;NSR:StopPlace:6361;Vargebakkan
+TNVY_BUSS-nsr-stopplace-63921;arret_car;Herdalskrysset;Herdalskrysset;Herdalskrysset;;;58.15316;7.14095;NO;Europe/Oslo;Q505952;;Vy Buss;gtfs;;;;;NSR:StopPlace:63921;Herdalskrysset
+TNVY_BUSS-nsr-stopplace-6396;arret_car;Stavtjernet;Stavtjernet;Stavtjernet;;;61.318838;8.806529;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:6396;Stavtjernet
+TNVY_BUSS-nsr-stopplace-6434;arret_car;Sjølyst;Sjølyst;Sjølyst;;;59.92087;10.675849;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:6434;Sjølyst
+TNVY_BUSS-nsr-stopplace-6436;arret_car;Båtskardet;Båtskardet;Båtskardet;;;61.289935;8.813187;NO;Europe/Oslo;Q329894;;Vy Buss;gtfs;;;;;NSR:StopPlace:6436;Båtskardet
+TNVY_BUSS-nsr-stopplace-64418;arret_car;Kyrkjestølane;Kyrkjestølane;Kyrkjestølane;;;61.179028;8.118778;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:64418;Kyrkjestølane
+TNVY_BUSS-nsr-stopplace-64419;arret_car;Filefjellstuene;Filefjellstuene;Filefjellstuene;;;61.196371;8.235739;NO;Europe/Oslo;Q503637;;Vy Buss;gtfs;;;;;NSR:StopPlace:64419;Filefjellstuene
+TNVY_BUSS-nsr-stopplace-64431;arret_car;Ljotelitunnelen;Ljotelitunnelen;Ljotelitunnelen;;;61.307401;7.836792;NO;Europe/Oslo;Q271140;;Vy Buss;gtfs;;;;;NSR:StopPlace:64431;Ljotelitunnelen
+TNVY_BUSS-nsr-stopplace-64529;arret_car;Islandkrysset;Islandkrysset;Islandkrysset;;;59.509231;10.209697;NO;Europe/Oslo;Q483871;;Vy Buss;gtfs;;;;;NSR:StopPlace:64529;Islandkrysset
+TNVY_BUSS-nsr-stopplace-6463;arret_car;Maritim;Maritim;Maritim;;;59.918323;10.664409;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:6463;Maritim
+TNVY_BUSS-nsr-stopplace-64654;arret_car;Vestlia resort;Vestlia resort;Vestlia resort;;;60.521768;8.195577;NO;Europe/Oslo;Q484057;;Vy Buss;gtfs;;;;;NSR:StopPlace:64654;Vestlia resort
+TNVY_BUSS-nsr-stopplace-6468;arret_car;Vækerø;Vækerø;Vækerø;;;59.915577;10.650553;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:6468;Vækerø
+TNVY_BUSS-nsr-stopplace-6505;arret_car;Oslo bussterminal;Oslo bussterminal;Oslo bussterminal;;;59.911768;10.757994;NO;Europe/Oslo;Q5245991;;Vy Buss;gtfs;;;;;NSR:StopPlace:6505;Oslo bussterminal
+TNVY_BUSS-nsr-stopplace-6812;arret_car;Sanderud;Sanderud;Sanderud;;;60.392421;11.212232;NO;Europe/Oslo;Q57080;;Vy Buss;gtfs;;;;;NSR:StopPlace:6812;Sanderud
+TNVY_BUSS-nsr-stopplace-6821;arret_car;Byrud;Byrud;Byrud;;;60.41041;11.189184;NO;Europe/Oslo;Q57080;;Vy Buss;gtfs;;;;;NSR:StopPlace:6821;Byrud
+TNVY_BUSS-nsr-stopplace-6843;arret_car;Stubberud;Stubberud;Stubberud;;;60.542287;11.1884;NO;Europe/Oslo;Q57080;;Vy Buss;gtfs;;;;;NSR:StopPlace:6843;Stubberud
+TNVY_BUSS-nsr-stopplace-7167;arret_car;Romedal rv. 3;Romedal rv. 3;Romedal rv. 3;;;60.730566;11.294474;NO;Europe/Oslo;Q48542;;Vy Buss;gtfs;;;;;NSR:StopPlace:7167;Romedal rv. 3
+TNVY_BUSS-nsr-stopplace-7218;arret_car;Espa E6;Espa E6;Espa E6;;;60.563246;11.255574;NO;Europe/Oslo;Q48542;;Vy Buss;gtfs;;;;;NSR:StopPlace:7218;Espa E6
+TNVY_BUSS-nsr-stopplace-7224;arret_car;Terningen Arena rv. 25;Terningen Arena rv. 25;Terningen Arena rv. 25;;;60.882352;11.539523;NO;Europe/Oslo;Q109140;;Vy Buss;gtfs;;;;;NSR:StopPlace:7224;Terningen Arena rv. 25
+TNVY_BUSS-nsr-stopplace-74003;arret_car;Furneset ferjekai;Furneset ferjekai;Furneset ferjekai;;;62.651381;7.084885;NO;Europe/Oslo;Q488060;;Vy Buss;gtfs;;;;;NSR:StopPlace:74003;Furneset ferjekai
+TNVY_BUSS-nsr-stopplace-80002;arret_car;Lokevegen;Lokevegen;Lokevegen;;;60.164529;11.164064;NO;Europe/Oslo;Q57917;;Vy Buss;gtfs;;;;;NSR:StopPlace:80002;Lokevegen
+TNVY_BUSS-nsr-stopplace-8105;arret_car;Brennerikrysset;Brennerikrysset;Brennerikrysset;;;60.826448;11.294031;NO;Europe/Oslo;Q488951;;Vy Buss;gtfs;;;;;NSR:StopPlace:8105;Brennerikrysset
+TNVY_BUSS-nsr-stopplace-9166;arret_car;Skavbakken E6;Skavbakken E6;Skavbakken E6;;;60.633201;11.299546;NO;Europe/Oslo;Q48542;;Vy Buss;gtfs;;;;;NSR:StopPlace:9166;Skavbakken E6
+TNVY_BUSS-nsr-stopplace-951;arret_car;Jonsten E6;Jonsten E6;Jonsten E6;;;59.356261;10.843636;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:951;Jonsten E6
+TNVY_BUSS-nsr-stopplace-956;arret_car;Kure;Kure;Kure;;;59.354736;10.848937;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:956;Kure
+TNVY_BUSS-nsr-stopplace-960;arret_car;Stensrød;Stensrød;Stensrød;;;59.354107;10.856333;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:960;Stensrød
+TNVY_BUSS-nsr-stopplace-964;arret_car;Karlshus Esso;Karlshus Esso;Karlshus Esso;;;59.353411;10.865181;NO;Europe/Oslo;Q483906;;Vy Buss;gtfs;;;;;NSR:StopPlace:964;Karlshus Esso
+TNVY_BUSS-nsr-stopplace-9687;arret_car;Brumunddal E6;Brumunddal E6;Brumunddal E6;;;60.879634;10.92697;NO;Europe/Oslo;Q113466;;Vy Buss;gtfs;;;;;NSR:StopPlace:9687;Brumunddal E6
+TNVY_BUSS-nsr-stopplace-9820;arret_car;Rudshøgda E6;Rudshøgda E6;Rudshøgda E6;;;60.911624;10.810885;NO;Europe/Oslo;Q113466;;Vy Buss;gtfs;;;;;NSR:StopPlace:9820;Rudshøgda E6
+TNVY_BUSS-nsr-stopplace-9850;arret_car;Moelv E6;Moelv E6;Moelv E6;;;60.918805;10.70394;NO;Europe/Oslo;Q113466;;Vy Buss;gtfs;;;;;NSR:StopPlace:9850;Moelv E6

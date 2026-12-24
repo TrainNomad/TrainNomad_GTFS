@@ -1,0 +1,17 @@
+id;cle;nom_gtfs;nom_fr;statut;km_osm;nom_osm;ville;ville_source;a_faire
+TNNATIONAL_EXPRESS-4600wia10482;4600WIA10482;Rudloe Arms;Rudloe Arms;gtfs;;;Rudloe;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-5210awc52561;5210AWC52561;Kilgetty Community Centre;Kilgetty Community Centre;gtfs;;;Kilgetty;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-300000092ap;300000092AP;Northampton (Delapre Crescent);Northampton (Delapre Crescent);gtfs;;;Far Cotton;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-300000286l;300000286L;Northampton (London Road);Northampton (London Road);gtfs;;;Far Cotton;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-090074643941;090074643941;Tebay (Services);Tebay (Services);gtfs;;;Greenholme;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-1500im187w;1500IM187W;Stansted Airport (Coach Station);Stansted Airport (Coach Station);gtfs;;;Molehill Green;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-900017003;900017003;Strensham Services M5;Strensham Services M5;gtfs;;;Upper Strensham;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-1500im187g;1500IM187G;Stansted Airport (Coach Station);Stansted Airport (Coach Station);gtfs;;;Molehill Green;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-4600wia10483;4600WIA10483;Rudloe Arms;Rudloe Arms;gtfs;;;Rudloe;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-1500im187be;1500IM187BE;Stansted Airport (Coach Station);Stansted Airport (Coach Station);gtfs;;;Molehill Green;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-0600ma17182;0600MA17182;Knutsford Services Coach Stop;Knutsford Services Coach Stop;gtfs;;;Over Tabley;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-0600ma17180;0600MA17180;Knutsford Services Coach Stop;Knutsford Services Coach Stop;gtfs;;;Over Tabley;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-300000286lc;300000286LC;Northampton (London Road);Northampton (London Road);gtfs;;;Far Cotton;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-1500im187bf;1500IM187BF;Stansted Airport (Coach Station);Stansted Airport (Coach Station);gtfs;;;Molehill Green;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-300000092od;300000092OD;Northampton (Delapre Crescent);Northampton (Delapre Crescent);gtfs;;;Far Cotton;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent
+TNNATIONAL_EXPRESS-900041205;900041205;Sedgemoor Services M5;Sedgemoor Services M5;gtfs;;;Rooksbridge;nominatim;ville sans Wikidata : vérifier ou renseigner ville_parent

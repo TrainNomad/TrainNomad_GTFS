@@ -1,0 +1,3 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNPENTLAND_FERRIES-9300gil;port;Gills Bay (port);Gills Bay (ferry terminal);Gills Bay (ferry terminal);;;58.6392;-3.161657;GB;Europe/London;VGB-gills-bay;;FERRY;gtfs;;;;;9300GIL;Gills Bay (port)
+TNPENTLAND_FERRIES-9300smh;port;St Margarets Hope (port);St Margarets Hope (ferry terminal);St Margarets Hope (ferry terminal);;;58.832243;-2.961715;GB;Europe/London;Q1026294;;FERRY;gtfs;;;;;9300SMH;St Margarets Hope (port)

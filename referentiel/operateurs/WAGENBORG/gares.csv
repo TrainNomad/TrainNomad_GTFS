@@ -1,0 +1,5 @@
+id;type;nom_fr;nom_en;nom_local;uic;uic8;lat;lon;pays;fuseau;ville_id;trains;cars;statut;osm_id;wikidata;ifopt;code_db;cle;nom_gtfs
+TNWAGENBORG-4284299;port;Ameland (port);Ameland (ferry terminal);Ameland (port);;;53.433431;5.77465;NL;Europe/Amsterdam;Q1000685;;FERRY;gtfs;;;;;4284299;Ameland (port)
+TNWAGENBORG-4284300;port;Holwerd (port);Holwerd (ferry terminal);Holwerd (port);;;53.395327;5.879077;NL;Europe/Amsterdam;Q611277;;FERRY;gtfs;;;;;4284300;Holwerd (port)
+TNWAGENBORG-4284301;port;Lauwersoog (port);Lauwersoog (ferry terminal);Lauwersoog (port);;;53.410576;6.198484;NL;Europe/Amsterdam;Q1007150;;FERRY;gtfs;;;;;4284301;Lauwersoog (port)
+TNWAGENBORG-4284302;port;Schiermonnikoog (port);Schiermonnikoog (ferry terminal);Schiermonnikoog (port);;;53.468635;6.203212;NL;Europe/Amsterdam;Q208011;;FERRY;gtfs;;;;;4284302;Schiermonnikoog (port)
