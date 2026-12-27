@@ -60,7 +60,8 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 NTA = "https://www.transportforireland.ie/transitData/Data/"
 ENTUR = "https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_{}-aggregated-gtfs.zip"
 SK_URL = "https://transiq.xhyrom.dev/gtfs/sk/"
-TRAFIKLAB = "https://opendata.samtrafiken.se/gtfs-sweden/sweden.zip?key="
+# « GTFS Sverige 2 », comme les trains : la clé n'ouvre pas « Sweden 3 » (403), dont les arrêts ont d'autres identifiants
+TRAFIKLAB = "https://api.resrobot.se/gtfs/sweden.zip?key="
 # fichier source -> (pays, URL)
 SOURCES = {
     "ie_be": ("IE", NTA + "GTFS_Bus_Eireann.zip"),
@@ -74,7 +75,7 @@ SOURCES = {
     "no_vyx": ("NO", ENTUR.format("vyx")),
     "no_vyb": ("NO", ENTUR.format("vyb")),
     "si": ("SI", "https://dujpp.si/gtfs/dujpp-ijpp.zip"),
-    "se": ("SE", "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip"),     # TRAFIKLAB_KEY : voir source_url
+    "se": ("SE", "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip"),     # TRAFIKLAB_KEY : voir source_urls
     "it_cotral": ("IT", "http://travel.mob.cotralspa.it:7777/GTFS/GTFS_COTRAL.zip"),
     "it_arst": ("IT", "https://www.arstspa.info/arst-cagliari-it.zip"),
     "it_calabria": ("IT", "https://mobilita.regione.calabria.it/gtfs/otp_gtfs.zip"),
@@ -311,9 +312,23 @@ def misplaced(st: pd.DataFrame, pos: pd.DataFrame) -> set:
         out.add(pd.concat([bad["a"], bad["b"]]).value_counts().index[0])
 
 
-def source_url(key: str) -> str:
+def source_urls(key: str) -> list:
+    """Adresses à essayer dans l'ordre : Trafiklab d'abord si la clé est là, sinon ou en cas d'échec sa copie."""
     secret = os.environ.get("TRAFIKLAB_KEY", "").strip()
-    return TRAFIKLAB + secret if key == "se" and secret else SOURCES[key][1]
+    return ([TRAFIKLAB + secret] if key == "se" and secret else []) + [SOURCES[key][1]]
+
+
+def fetch(key: str, dest: str) -> None:
+    urls = source_urls(key)
+    for i, url in enumerate(urls):
+        try:
+            # Samtrafiken refuse (HTTP 406) toute requête qui n'accepte pas gzip ; download() la défait
+            return download(url, dest, {"Accept-Encoding": "gzip"} if key == "se" else None)
+        except (OSError, zipfile.BadZipFile) as e:
+            if i == len(urls) - 1:
+                raise
+            status = getattr(getattr(e, "response", None), "status_code", "")
+            logging.warning(f"   {key} : source officielle refusée ({type(e).__name__} {status}), essai de la copie")
 
 
 # ---------------------------------------------------------------------------
@@ -455,8 +470,7 @@ def main():
             src = os.path.join(tmp, f"{key}.zip")
             try:
                 if not args.dossier:
-                    # Samtrafiken refuse (HTTP 406) toute requête qui n'accepte pas gzip ; download() la défait
-                    download(source_url(key), src, {"Accept-Encoding": "gzip"} if key == "se" else None)
+                    fetch(key, src)
                 if country == "IE" and names is None:
                     paths = {n: os.path.join(tmp, n) for n in ("naptan_ie.json", "nptg_ie.xml")}
                     if not args.dossier:

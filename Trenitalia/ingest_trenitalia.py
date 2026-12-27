@@ -29,6 +29,7 @@ import subprocess
 import tempfile
 import time
 import zipfile
+import zlib
 import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
@@ -98,6 +99,25 @@ def load_ntv_uic_mapping(stations_csv_path: str) -> dict:
 # Téléchargement
 # ---------------------------------------------------------------------------
 
+def check_complete(path: str) -> None:
+    """Lit l'archive jusqu'au bout : le CCISS coupe parfois l'envoi (1,5 Mo sur 9) sans que curl voie d'erreur."""
+    with open(path, "rb") as f:
+        magic = f.read(4)
+    try:
+        if magic[:2] == b"\x1f\x8b":
+            with gzip.open(path, "rb") as f:
+                while f.read(1 << 20):
+                    pass
+        elif magic == b"PK\x03\x04":
+            with zipfile.ZipFile(path) as z:
+                if z.testzip():
+                    raise zipfile.BadZipFile("contenu abîmé")
+        elif not magic.lstrip(b"\xef\xbb\xbf").startswith(b"<") or magic.lower() in (b"<htm", b"<!do"):
+            raise ValueError("ni gzip, ni zip, ni XML")
+    except (OSError, EOFError, ValueError, zlib.error, zipfile.BadZipFile) as e:
+        raise RuntimeError(f"fichier incomplet ou illisible, {os.path.getsize(path) / 1e6:.1f} Mo ({e})")
+
+
 def download_netex(dest: str, url: str, name: str, attempts: int = 4):
     logging.info(f"📥 Téléchargement du NeTEx {name} : {url}")
     for attempt in range(1, attempts + 1):
@@ -109,10 +129,11 @@ def download_netex(dest: str, url: str, name: str, attempts: int = 4):
                 ["curl", "-sSfL", "-A", USER_AGENT, "--retry", "3", "--retry-delay", "5", "-o", tmp, url],
                 check=True, timeout=600, capture_output=True
             )
+            check_complete(tmp)
             os.replace(tmp, dest)
             logging.info(f"  ✅ {os.path.getsize(dest) / 1e6:.1f} Mo reçus")
             return
-        except subprocess.SubprocessError as e:
+        except (subprocess.SubprocessError, RuntimeError) as e:
             if os.path.exists(tmp):
                 os.remove(tmp)
             if attempt == attempts:
