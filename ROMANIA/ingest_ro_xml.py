@@ -25,6 +25,10 @@ Usage :
     python ROMANIA/ingest_ro_xml.py
     python ROMANIA/ingest_ro_xml.py --input dossier/   (XML déjà téléchargés)
     python ROMANIA/ingest_ro_xml.py --gares            (refait gares.csv)
+    python ROMANIA/ingest_ro_xml.py --secours          (refait aussi ro_secours.zip, à enregistrer dans git)
+
+data.gov.ro ne répond pas aux serveurs de GitHub (décembre 2026) : le script publie alors ro_secours.zip, le GTFS
+préparé depuis un PC avec --secours. À refaire à chaque nouvel horaire (mi-décembre) ou modification en cours d'année.
 """
 import argparse
 import csv
@@ -34,6 +38,7 @@ import json
 import logging
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -46,6 +51,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_ZIP = os.path.join(BASE_DIR, "ro_gtfs.zip")
 GARES_CSV = os.path.join(BASE_DIR, "gares.csv")
+SECOURS_ZIP = os.path.join(BASE_DIR, "ro_secours.zip")
 CKAN_URL = ("https://data.gov.ro/api/3/action/package_search"
             "?fq=organization:sc-informatica-feroviara-sa&rows=100")
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
@@ -70,7 +76,7 @@ RE_SUFFIX = re.compile(r"\s+(?:Hm|hcv|hc|h|Gr\.\s?A|P\.?\s?O|P\.?\s?M|Fr)\.{0,2}
 
 
 def curl(url: str, dest: str, *extra: str) -> None:
-    subprocess.run(["curl", "-sSfL", "--retry", "4", "--max-time", "300", "-o", dest, *extra, url], check=True)
+    subprocess.run(["curl", "-sSfL", "--connect-timeout", "20", "--retry", "2", "--max-time", "300", "-o", dest, *extra, url], check=True)
 
 
 def day(s: str) -> date:
@@ -268,6 +274,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", help="dossier des XML déjà téléchargés")
     ap.add_argument("--gares", action="store_true", help="refaire gares.csv (positions des gares) et s'arrêter")
+    ap.add_argument("--secours", action="store_true", help="enregistrer aussi le résultat dans ro_secours.zip")
     args = ap.parse_args()
     print("=" * 60)
     print("🚆 Ingestion des horaires de Roumanie (CFR Călători et compagnies privées)")
@@ -277,8 +284,19 @@ def main():
             build_gares(tmp)
             return
         if not args.input:
-            fetch(tmp)
+            try:
+                fetch(tmp)
+            except subprocess.CalledProcessError as e:
+                # 6, 7, 28, 35 : serveur injoignable ; une autre erreur (fichier déplacé...) reste une erreur
+                if args.secours or e.returncode not in (6, 7, 28, 35) or not os.path.exists(SECOURS_ZIP):
+                    raise
+                shutil.copyfile(SECOURS_ZIP, OUTPUT_ZIP)
+                text = "data.gov.ro injoignable : copie de secours ROMANIA/ro_secours.zip utilisée"
+                print(f"::warning::Roumanie : {text}" if os.environ.get("GITHUB_ACTIONS") == "true" else f"⚠️ {text}")
+                return
         stats = build(args.input or tmp, OUTPUT_ZIP, date.today() - timedelta(days=1))
+    if args.secours:
+        shutil.copyfile(OUTPUT_ZIP, SECOURS_ZIP)
     for k, v in stats.items():
         logging.info(f"   {k} : {v}")
     print(f"\n✅ {OUTPUT_ZIP} ({os.path.getsize(OUTPUT_ZIP) / 1e6:.1f} Mo)")

@@ -148,7 +148,8 @@ def main():
     raw = args.input or OUTPUT_ZIP + ".raw"
     try:
         if not args.input:
-            download(GTFS_URL, raw)
+            # Digitraffic refuse (HTTP 406) toute requête qui n'accepte pas gzip (décembre 2026)
+            download(GTFS_URL, raw, {"Accept-Encoding": "gzip"})
         stats = build(raw, OUTPUT_ZIP, args.depuis)
     finally:
         if not args.input and os.path.exists(raw):

@@ -5,6 +5,8 @@
 
 # GTFS, réseaux et bases générés
 *.zip
+# horaires roumains : data.gov.ro ne répond pas à GitHub
+!ROMANIA/ro_secours.zip
 *.part
 *.db
 *.db.gz

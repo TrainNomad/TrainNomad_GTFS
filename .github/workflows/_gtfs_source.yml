@@ -39,8 +39,8 @@ jobs:
         python-version: '3.13'
 
     - name: Installer les dépendances
-      # PyMuPDF : lecture des fiches horaires PDF (Grèce)
-      run: pip install pandas numpy requests ${{ inputs.source == 'greece' && 'pymupdf' || '' }}
+      # PyMuPDF : lecture des fiches horaires PDF (Grèce) ; scipy : arrêt le plus proche (cars des régions)
+      run: pip install pandas numpy requests ${{ inputs.source == 'greece' && 'pymupdf' || inputs.source == 'cars_regions' && 'scipy' || '' }}
 
     - name: Préparer et vérifier le GTFS
       id: preparer

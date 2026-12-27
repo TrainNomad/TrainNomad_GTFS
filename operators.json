@@ -1230,14 +1230,14 @@
   {
     "id": "PLUSBUS",
     "name": "PlusBus (cars Pologne)",
-    "enabled": true,
+    "enabled": false,
     "gtfs_path": "./CARS_EUROPE/plusbus_gtfs.zip",
     "script_path": "./CARS_EUROPE/ingest_cars_europe.py",
     "gtfs_url": "https://files.girlc.at/gtfs/plusbus.zip",
     "transport_types": [
       "PlusBus"
     ],
-    "note": "NON OFFICIEL : converti par files.girlc.at (CC0). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
+    "note": "DÉSACTIVÉ le 24/12/2026 : horaires de la source arrêtés au 24/12, à réactiver quand le fichier est mis à jour. NON OFFICIEL : converti par files.girlc.at (CC0). Extrait par CARS_EUROPE/ingest_cars_europe.py : seuls les cars dont le premier et le dernier arrêt sont à plus de 60 km. Arrêts de type arret_car (referentiel/build_gares_cars_europe.py). L'API ne les emprunte qu'avec include_bus=1."
   },
   {
     "id": "NS",

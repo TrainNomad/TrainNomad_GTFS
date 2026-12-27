@@ -455,7 +455,8 @@ def main():
             src = os.path.join(tmp, f"{key}.zip")
             try:
                 if not args.dossier:
-                    download(source_url(key), src)
+                    # Samtrafiken refuse (HTTP 406) toute requête qui n'accepte pas gzip ; download() la défait
+                    download(source_url(key), src, {"Accept-Encoding": "gzip"} if key == "se" else None)
                 if country == "IE" and names is None:
                     paths = {n: os.path.join(tmp, n) for n in ("naptan_ie.json", "nptg_ie.xml")}
                     if not args.dossier:
