@@ -748,7 +748,7 @@ Hatlerdorf(Dornbirn);47.398;9.725;2026-10-06;;;;;;;
 Hattenhof Am Weißenhof;49.033;10.944;2026-12-22;;;;;;;
 Hattersheim (Main)-Eddersheim Bahnhof;50.039;8.457;2026-10-06;;;;;;;
 Haundorf (Lkr.Weißenburg-G.);49.174;10.772;2026-12-22;;;;;;;
-Hauptbahnhof;48.785;9.183;2026-12-01;;;;;;;
+Hauptbahnhof;48.785;9.183;2026-12-31;;;;;;;
 Hauptbahnhof (U, Tram);48.140;11.561;2026-10-06;344321466;Hauptbahnhof;;48.139954;11.561094;tram_stop;0.008
 Haus Bahnhof;47.417;13.800;2026-11-29;;;;;;;
 Haus Bahnhof;47.417;13.801;2026-12-20;;;;;;;
@@ -940,7 +940,7 @@ KA Ettlinger Tor/Staatstheater;49.005;8.402;2026-12-08;;;;;;;
 KA Ettlinger Tor/Staatstheater (U);49.005;8.403;2026-12-08;;;;;;;
 KA Europahalle/Europabad;48.999;8.376;2026-12-08;;;;;;;
 KA Europaplatz (U);49.010;8.394;2026-10-06;;;;;;;
-KA Europaplatz/Postgalerie;49.010;8.395;2026-12-01;;;;;;;
+KA Europaplatz/Postgalerie;49.010;8.395;2026-12-31;;;;;;;
 KA Hirtenweg/Technologiepark;49.017;8.439;2026-10-06;3111016217;Hirtenweg - Technologiepark;;49.017215;8.438922;tram_stop;0.018
 KA Karlstor/Bundesgerichtshof;49.005;8.395;2026-12-08;;;;;;;
 KA Knielinger Allee/Städt. Klinikum;49.019;8.375;2026-12-08;;;;;;;
@@ -1664,7 +1664,7 @@ Očelice;50.243;16.063;2026-10-29;280322048;Očelice;;50.243342;16.063259;halt;0
 PW-Hausberge, Porta Bahnhof;52.243;8.920;2026-12-12;;;;;;;
 PW-Hausberge, Porta Bahnhof;52.244;8.921;2026-12-08;;;;;;;
 Pabianice;51.661;19.325;2026-10-06;7164421348;Pabianice;5100188;51.660930;19.324976;station;0.009
-Pallien, Bahnhof Pallien;49.764;6.630;2026-12-01;;;;;;;
+Pallien, Bahnhof Pallien;49.764;6.630;2026-12-31;;;;;;;
 Pansky;50.948;14.464;2026-10-06;3203687679;Panský;5456489;50.948363;14.463032;station;0.055
 Papiermühle (b. Weihenzell);49.351;10.631;2026-12-22;;;;;;;
 Paradies (Hettstedt);51.623;11.532;2026-10-06;1931184083;Paradies;;51.623240;11.531587;halt;0.006
