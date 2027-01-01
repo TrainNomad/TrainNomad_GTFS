@@ -56,7 +56,9 @@ RELATIONS = [
     ("Stockholm", "Göteborg", "SJ"),
     # traversées en ferry
     ("Marseille", "Ajaccio", "CORSICA_LINEA"),
-    ("Paris", "Groix", "ILES_BRETAGNE"),
+    # Bréhat et non Groix : seule liaison du flux breton dont l'horaire dépasse le 31 décembre (les autres îles sont
+    # publiées année par année, et la nouvelle année arrive tard)
+    ("Ploubazlanec", "Île-de-Bréhat", "ILES_BRETAGNE"),
     ("Glasgow", "Brodick", "CALMAC"),
     ("Amsterdam", "Texel", "TESO"),
     ("Ystad", "Rønne", "MOLSLINJEN"),

@@ -35,3 +35,7 @@ __pycache__/
 traces/cache/
 traces/sortie/
 traces/release/
+
+# Prix officiels (prix/build_prix.py)
+prix/sortie/
+prix/cache/

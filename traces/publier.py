@@ -14,6 +14,7 @@ fichiers sont fusionnés, pas écrasés.
     python traces/publier.py --release --sans-front        (workflow : pas de front à côté)
 """
 import argparse
+import csv
 import glob
 import io
 import json
@@ -34,6 +35,57 @@ def operators() -> list:
     return sorted(op for op in os.listdir(SORTIE_DIR) if os.path.isdir(os.path.join(SORTIE_DIR, op, "gares")))
 
 
+def site_ids() -> dict:
+    """{id de la gare dans le référentiel: id utilisé par le moteur et le site}, pour les gares où ils diffèrent.
+    Le moteur nomme une gare par son UIC (Warszawa Zachodnia : TN5103350 dans gares.csv, UIC 5100067) : sans cette
+    traduction le site cherchait TN5100067.json, absent, et traçait Varsovie - Cracovie en trait droit."""
+    with open(os.path.join(ROOT, "..", "referentiel", "gares.csv"), encoding="utf-8-sig", newline="") as f:
+        return {g["id"]: "TN" + g["uic"] for g in csv.DictReader(f, delimiter=";")
+                if g["uic"] and g["id"] != "TN" + g["uic"]}
+
+
+def reverse_polyline(encoded: str) -> str:
+    """Même tracé (« encoded polyline ») parcouru dans l'autre sens."""
+    values, value, shift = [], 0, 0
+    for ch in encoded:
+        byte = ord(ch) - 63
+        value |= (byte & 0x1F) << shift
+        shift += 5
+        if byte < 0x20:
+            values.append(~(value >> 1) if value & 1 else value >> 1)
+            value = shift = 0
+    lat = lon = 0
+    points = []
+    for dlat, dlon in zip(values[::2], values[1::2]):
+        lat, lon = lat + dlat, lon + dlon
+        points.append((lat, lon))
+    out, last = [], (0, 0)
+    for p in reversed(points):
+        for new, old in zip(p, last):
+            v = (new - old) << 1
+            v = ~v if new < old else v
+            while v >= 0x20:
+                out.append(chr((0x20 | (v & 0x1F)) + 63))
+                v >>= 5
+            out.append(chr(v + 63))
+        last = p
+    return "".join(out)
+
+
+def for_site(merged: dict) -> dict:
+    """Tracés rangés sous les identifiants du site, chacun chez la gare d'identifiant inférieur (a < b)."""
+    ids = site_ids()
+    out = {}
+    for a, station in merged.items():
+        for b, variants in station.items():
+            na, nb = ids.get(a, a), ids.get(b, b)
+            if (a < b) != (na < nb):
+                na, nb = nb, na
+                variants = {k: {**v, "pts": reverse_polyline(v["pts"])} for k, v in variants.items()}
+            out.setdefault(na, {}).setdefault(nb, {}).update(variants)
+    return out
+
+
 def merge() -> dict:
     """{gare: {gare d'arrivée: {variante: tracé}}}, tous opérateurs confondus."""
     merged = {}
@@ -46,7 +98,7 @@ def merge() -> dict:
                 for dest, variants in json.load(f).items():
                     station.setdefault(dest, {}).update(variants)
         print(f"   {op} : {len(files)} fichiers")
-    return merged
+    return for_site(merged)
 
 
 def dump(station: dict) -> bytes:

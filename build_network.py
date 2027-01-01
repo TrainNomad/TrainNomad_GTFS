@@ -1034,7 +1034,12 @@ class Referentiel:
 
     def match(self, op_id: str, stop_id: str):
         op = op_id.upper()
-        return self.by_code.get((op, stop_id)) or self.by_code.get((self.CODE_SOURCES.get(op), stop_id))
+        gid = self.by_code.get((op, stop_id)) or self.by_code.get((self.CODE_SOURCES.get(op), stop_id))
+        if not gid and op == "PKP" and "_" in stop_id:
+            # Pologne : voie absente de codes.csv (« 80416_RAIL_4_4 », les voies utilisées changent à chaque horaire) :
+            # sa gare mère « 80416 ». Sans cela, build_traces.py ignorait l'arrêt (Cracovie - Varsovie en trait droit)
+            gid = self.by_code.get((op, stop_id.partition("_")[0]))
+        return gid
 
     # mots trop courants pour dire que deux noms désignent la même gare
     GENERIC_WORDS = {"bahnhof", "bf", "hbf", "hauptbahnhof", "gare", "station", "stazione", "estacion", "centraal",
