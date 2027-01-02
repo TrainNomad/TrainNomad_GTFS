@@ -1,5 +1,5 @@
 gtfs_name;gtfs_lat;gtfs_lon;checked;osm_id;osm_name;uic_ref;lat;lon;railway;km
-Aalen, West;48.827;10.063;2026-11-22;;;;;;;
+Aalen, West;48.827;10.063;2027-01-02;14201214099;Aalen West;;48.826867;10.064012;halt;0.095
 Aalen, West;48.827;10.062;2026-12-12;;;;;;;
 Aberzhausen;49.110;11.162;2026-12-22;;;;;;;
 Abz. Reichenbach (Wassertrüd);49.033;10.550;2026-12-22;;;;;;;
@@ -1364,6 +1364,7 @@ Markt Berolzheim Schule;49.013;10.842;2026-11-28;;;;;;;
 Marktl Bahnhof;48.022;15.601;2026-10-23;1309470996;Marktl;8100576;48.021614;15.600499;halt;0.006
 Marktl Bahnhof;48.022;15.600;2026-11-01;1309470996;Marktl;8100576;48.021614;15.600499;halt;0.033
 Marktoberdorf Nord;47.790;10.616;2026-10-06;13523719977;Marktoberdorf Nord;8001622;47.789488;10.615531;halt;0.018
+Marktoberdorf Nord;47.790;10.617;2027-01-02;13523719977;Marktoberdorf Nord;8001622;47.789488;10.615531;halt;0.176
 Markttriebendorf;49.376;10.744;2026-12-22;;;;;;;
 Markvartice;50.772;14.346;2026-10-06;248088554;Markvartice;5456279;50.772229;14.346187;station;0.025
 Martinice u Velkého Meziříčí;49.370;16.044;2026-10-29;249235359;Martinice u Velkého Meziříčí;;49.370204;16.044044;halt;0.018
@@ -1737,7 +1738,7 @@ Porstendorf (b. Jena), Bushaltestelle;50.979;11.648;2026-10-06;32128102;Porstend
 Postoupky;49.321;17.360;2026-10-29;3307230747;Postoupky;;49.320887;17.361072;halt;0.053
 Potsdam, Golm Bhf;52.411;12.972;2026-10-06;30231539;Golm;8003512;52.409795;12.971877;station;0.084
 Pottenstein an der Triesting Bhf.;47.962;16.089;2026-10-23;5768691429;Pottenstein an der Triesting;8101401;47.961519;16.089424;station;0.034
-Potucky, Breitenbrunn/Erzgeb.;50.460;12.729;2026-11-22;;;;;;;
+Potucky, Breitenbrunn/Erzgeb.;50.460;12.729;2027-01-02;;;;;;;
 Pozďatín;49.239;16.041;2026-10-29;249170026;Pozďatín;;49.239271;16.041232;halt;0.021
 Pr.O-Holzhausen, Bahnhof;52.289;8.544;2026-12-08;;;;;;;
 Pr.O-Holzhausen, Bahnhof;52.289;8.546;2026-12-12;;;;;;;
@@ -2371,6 +2372,7 @@ Wilburgstet. Mönchsrother Str.;49.025;10.389;2026-11-22;;;;;;;
 Wilburgstet. Mönchsrother Str.;49.025;10.388;2026-12-12;;;;;;;
 Willendorf Bahnhof;47.789;16.060;2026-10-23;6844644612;Willendorf;;47.789247;16.060617;station;0.060
 Willendorf Bahnhof;47.789;16.061;2026-11-01;6844644612;Willendorf;;47.789247;16.060617;station;0.020
+Willingen-Stryck;51.282;8.629;2027-01-02;334023751;Stryck;8005762;51.282409;8.630623;halt;0.086
 Wilnsdorf-Rudersdorf Bf;50.839;8.144;2026-10-06;2060026899;Wilnsdorf-Rudersdorf;8005205;50.839202;8.144047;station;0.022
 Windau Bahnhof;47.439;12.187;2026-12-20;3020642525;Windau im Brixental;8101776;47.438879;12.186761;halt;0.018
 Windeck Herchen Bf;50.771;7.521;2026-12-08;;;;;;;
@@ -2384,7 +2386,7 @@ Wissen Bahnhof;50.783;7.740;2026-10-06;4084081648;Wissen (Sieg);8006501;50.78306
 Wittelshofen;49.061;10.483;2026-12-22;;;;;;;
 Wittenbach Ort;49.010;10.388;2026-12-22;;;;;;;
 Witzmannsmühle Ortsrand;49.105;10.416;2026-12-22;;;;;;;
-Wolfegg Alttann, Bahnhof;47.841;9.793;2026-11-15;;;;;;;
+Wolfegg Alttann, Bahnhof;47.841;9.793;2027-01-02;;;;;;;
 Wolfershof;49.149;10.493;2026-11-28;;;;;;;
 Wolfhagen-Altenhasungen Bahnhof;51.344;9.226;2026-10-06;3985235797;Altenhasungen;8000530;51.343604;9.225886;halt;0.010
 Wolfsberg Reding Bahnhst;46.825;14.846;2026-12-24;;;;;;;
